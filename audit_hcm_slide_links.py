@@ -13,9 +13,9 @@ def audit():
     bank=json.loads((ROOT/'dist/hcm-bank-data.json').read_text(encoding='utf-8'))
     course=json.loads((ROOT/'dist/hcm-data.json').read_text(encoding='utf-8'))
     pages=course['slidePages']
-    assert Counter(p['chapter'] for p in pages)=={1:8,2:54,3:69,4:44}
+    assert Counter(p['chapter'] for p in pages)=={1:8,2:54,3:69,4:44,5:30}
     index={(p['file'],p['slide']):p for p in pages}
-    assert len(index)==175
+    assert len(index)==205
     hashes={}
     for p in pages:
         pdf=ROOT/'sources/hcm'/p['file']
@@ -23,7 +23,7 @@ def audit():
         assert p['sourceSha256']==hashes[p['file']]
         image=ROOT/'dist'/p['image'].lstrip('/')
         with Image.open(image) as im: assert im.size==(p['imageWidth'],p['imageHeight']) and im.width>=1500
-    assert [(p['file'],p['image']) for p in pages]==[(p['file'],p['image']) for p in bank['slidePages']]
+    assert [(p['file'],p['image']) for p in pages if p['chapter']<=4]==[(p['file'],p['image']) for p in bank['slidePages']]
     for q in bank['questions']+course['questions']:
         source=q['source']; match=source['slideMatch']
         assert match['status'] in ('direct','context','none') and match['reason'].strip()
@@ -50,10 +50,10 @@ def audit():
         source=q['source']
         refs=', '.join(f"C{r['chapter']} tr.{r['page']}" for r in source['slides']) or '—'
         report.append(f"| {q['id']} | {q['question'].replace('|','/')} | {source['slideMatch']['status']} | {refs} | {source['slideMatch']['reason']} |")
-    report+=['','## Ôn theo slide','',f"330/330 câu giữ ánh xạ sectionId sang đúng trang PDF của chương 1–4. Có {len(course['slidePages'])} ảnh trang trong phần đọc.",
+    report+=['','## Ôn theo slide','',f"390/390 câu giữ ánh xạ sectionId sang đúng trang PDF của chương 1–5. Có {len(course['slidePages'])} ảnh trang trong phần đọc.",
              '',f'Ngân hàng: {dict(counts)}. Mỗi câu có quyết định đối chiếu riêng, không có ánh xạ theo tìm từ khóa tự động.']
     (ROOT/'content/hcm-bank/slide-review-report.md').write_text('\n'.join(report)+'\n',encoding='utf-8')
-    return {'originalPDFs':4,'renderedPages':175,'slideCourseQuestions':330,'reviewedBankPositions':169,'allDeduplicated':147,'slideMatch':dict(counts)}
+    return {'originalPDFs':5,'renderedPages':205,'slideCourseQuestions':390,'reviewedBankPositions':169,'allDeduplicated':147,'slideMatch':dict(counts)}
 
 
 if __name__=='__main__': print(json.dumps(audit(),ensure_ascii=False,indent=2))

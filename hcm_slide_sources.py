@@ -7,7 +7,7 @@ ROOT=Path(__file__).parent
 
 def manifest():
     pages=json.loads((ROOT/'content/hcm/slide-manifest.json').read_text(encoding='utf-8'))
-    assert len(pages)==175
+    assert len(pages)==205
     return pages
 
 
@@ -38,7 +38,10 @@ def attach_course(data):
     pages=manifest()
     for page,section in zip(pages,data['studySections'],strict=True):
         assert (page['chapter'],page['slide'])==(section['chapter'],section['page'])
-        if page['chapter']==4:
+        if page['chapter']==5:
+            page['text']=section['text']
+            page['corrected']=True
+        elif page['chapter']==4:
             page['text']=section['text']
             page['corrected']=page['slide'] in (2,4,5,6,7,9,11,12,27,28,29,31,33)
     data['slidePages']=pages
@@ -50,7 +53,7 @@ def attach_course(data):
 
 
 def attach_bank(data):
-    pages=manifest()
+    pages=[page for page in manifest() if page['chapter']<=4]
     review=reviews()
     original=[q for q in data['questions'] if not q.get('pastExam')]
     assert {q['id'] for q in original}==set(review)

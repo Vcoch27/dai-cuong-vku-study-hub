@@ -1,4 +1,4 @@
-"""Import chapters 3 and 4 from the supplied Markdown; retain every text page."""
+"""Import chapters 3–5 from the supplied transcripts and PDF manifest."""
 import json
 import re
 from pathlib import Path
@@ -40,8 +40,10 @@ def run():
     assert len(data['sections']) == 131
     from import_hcm_chapter4 import append_chapter
     append_chapter(data)
+    from import_hcm_chapter5 import append_chapter as append_fifth
+    append_fifth(data)
     (ROOT / 'content.json').write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding='utf-8')
-    print('Imported chapters 3 and 4, including all 113 pages.')
+    print('Imported chapters 3–5, including all 143 pages.')
 
 
 if __name__ == '__main__':

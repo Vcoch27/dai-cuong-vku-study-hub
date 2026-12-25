@@ -11,13 +11,13 @@ def audit():
     data = json.loads((ROOT / 'dist/hcm-data.json').read_text(encoding='utf-8'))
     source = json.loads((ROOT / 'content/hcm/content.json').read_text(encoding='utf-8'))
     sections = {section['id']: section for section in source['sections']}
-    assert len(sections) == 175 and data['studySections'] == source['sections']
-    assert Counter(section['chapter'] for section in sections.values()) == {1: 8, 2: 54, 3: 69, 4: 44}
+    assert len(sections) == 205 and data['studySections'] == source['sections']
+    assert Counter(section['chapter'] for section in sections.values()) == {1: 8, 2: 54, 3: 69, 4: 44, 5: 30}
     questions = data['questions']
-    assert len(questions) == len({q['id'] for q in questions}) == 330
-    assert len({q['question'] for q in questions}) == 330
-    assert Counter(q['chapter'] for q in questions) == {1: 30, 2: 90, 3: 120, 4: 90}
-    assert Counter(q['answer'] for q in questions) == {0: 83, 1: 83, 2: 82, 3: 82}
+    assert len(questions) == len({q['id'] for q in questions}) == 390
+    assert len({q['question'] for q in questions}) == 390
+    assert Counter(q['chapter'] for q in questions) == {1: 30, 2: 90, 3: 120, 4: 90, 5: 60}
+    assert Counter(q['answer'] for q in questions) == {0: 98, 1: 98, 2: 97, 3: 97}
     for question in questions:
         section = sections[question['source']['sectionId']]
         assert question['chapter'] == section['chapter']
@@ -28,7 +28,7 @@ def audit():
         assert question['difficulty'] in {'cơ bản', 'phân biệt', 'vận dụng'}
     used = []
     by_id = {question['id']: question for question in questions}
-    assert len(data['examForms']) == 11
+    assert len(data['examForms']) == 13
     for form in data['examForms']:
         ids = form['questionIds']
         assert len(ids) == len(set(ids)) == 30 and form['durationSeconds'] == 900
@@ -38,6 +38,10 @@ def audit():
             assert counts == {3: 30}
             pages = [int(by_id[qid]['source']['sectionId'].split('-p')[1]) for qid in ids]
             assert min(pages) <= 8 and max(pages) >= 64
+        elif form['id'].startswith('hcm-chapter5-'):
+            assert counts == {5: 30}
+            assert sorted(Counter(by_id[i]['answer'] for i in ids).values())==[7,7,8,8]
+            assert sum(by_id[i]['source']['slides'][0]['page']<=16 for i in ids)==15
         elif form['id'].startswith('hcm-chapter4-'):
             assert counts == {4: 30}
             assert sorted(Counter(by_id[i]['answer'] for i in ids).values())==[7,7,8,8]
@@ -49,6 +53,11 @@ def audit():
     chapter4=[q for q in questions if q['chapter']==4]
     assert {r['page'] for q in chapter4 for r in q['source']['slides']}==set(range(2,45))-{10}
     result['chapter4']=metrics(chapter4)
+    fifth=[q for q in questions if q['chapter']==5]
+    assert {q['source']['slides'][0]['page'] for q in fifth}==set(range(2,31))
+    result['chapter5']=metrics(fifth)
+    for cue in ('pick_longest_accuracy_percent','pick_shortest_accuracy_percent'):
+        assert 20<=result['chapter5'][cue]<=30
     assert not result['length_review_ids'] and not result['distractor_cue_ids'], result
     assert 20 <= result['pick_longest_accuracy_percent'] <= 30
     assert 20 <= result['pick_shortest_accuracy_percent'] <= 30

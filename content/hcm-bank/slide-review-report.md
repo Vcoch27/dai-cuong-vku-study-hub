@@ -178,6 +178,6 @@ direct: trang chứa nội dung trả lời; context: chỉ liên quan và còn 
 
 ## Ôn theo slide
 
-330/330 câu giữ ánh xạ sectionId sang đúng trang PDF của chương 1–4. Có 175 ảnh trang trong phần đọc.
+390/390 câu giữ ánh xạ sectionId sang đúng trang PDF của chương 1–5. Có 205 ảnh trang trong phần đọc.
 
 Ngân hàng: {'direct': 93, 'none': 23, 'context': 53}. Mỗi câu có quyết định đối chiếu riêng, không có ánh xạ theo tìm từ khóa tự động.
