@@ -9,11 +9,12 @@ const app=await fs.readFile(new URL('../dist/app.js',import.meta.url),'utf8');
 const oldKey='dai-cuong-cnxh-v1';
 const byId=Object.fromEntries(raw.questions.map(q=>[q.id,q]));
 
-async function boot(initial={}, {mobile=false,course='cnxh',data=raw}={}){
+async function boot(initial={}, {mobile=false,course='cnxh',data=raw,query=''}={}){
  const memory=new Map(Object.entries(initial));
  let html='',buttons=[],panels={};
  const events={};
  const window={location:{search:course==='bank'?'?course=hcm&track=bank':course==='hcm'?'?course=hcm':''},scrollX:0,scrollY:0,scrollTo({left=0,top=0}){this.scrollX=left;this.scrollY=Math.max(0,top);}};
+ window.location.search+=query;
  const inert={scrollIntoView(){},focus(){},showModal(){}};
  const root={get innerHTML(){return html;},set innerHTML(value){
   html=value;buttons=[];
@@ -297,9 +298,9 @@ const bank=JSON.parse(await fs.readFile(new URL('../dist/hcm-bank-data.json',imp
 const slideProgress=JSON.stringify({answers:{[hcm.questions[0].id]:hcm.questions[0].answer},bookmarks:[hcm.questions[0].id]});
 const bankPage=await boot({[existingKey]:existingWork,'dai-cuong-hcm-v1':slideProgress},{course:'bank',data:bank});
 assert.equal(bankPage.api.storageKey,'dai-cuong-hcm-bank-v1');
-assert.equal(bankPage.api.visibleQuestions().length,147);
+assert.equal(bankPage.api.visibleQuestions().length,318);
 assert(!bankPage.html.includes('Chương 0'));
-assert(bankPage.html.includes('147 mục không lặp'));
+assert(bankPage.html.includes('318 mục không lặp'));
 assert(!bankPage.html.includes('data-mode="exam"'));
 const firstBank=bankPage.api.current();
 assert(!bankPage.html.includes('bank-source-occurrence'));
@@ -322,7 +323,7 @@ assert(bankPage.api.visibleQuestions().every(q=>q.groupIds.includes('tap-2-g2'))
 assert.equal(bankPage.api.current().id,'bank-departure-year','Each group follows original source numbering, including question 00');
 bankPage.click('[data-bank-set]','all');
 bankPage.click('[data-bank-kind]','pending');
-assert.equal(bankPage.api.visibleQuestions().length,4);
+assert.equal(bankPage.api.visibleQuestions().length,25);
 assert(!bankPage.html.includes('data-answer'));
 const countBefore=Object.keys(bankPage.api.state.answers).length;
 bankPage.key('1');
@@ -336,13 +337,13 @@ assert(bankPage.html.includes('Gợi ý:'));
 assert.equal(Object.keys(bankPage.api.state.answers).length,countBefore,'Essay reveal is not a correct quiz answer');
 bankPage.click('[data-bank-kind]','all');
 bankPage.click('[data-mode]','reader');
-assert.equal([...bankPage.html.matchAll(/class="reader-item"/g)].length,147);
-assert.equal([...bankPage.html.matchAll(/class="bank-source-title"/g)].length,291,'Every original source occurrence is readable after deduplication');
+assert.equal([...bankPage.html.matchAll(/class="reader-item"/g)].length,318);
+assert.equal([...bankPage.html.matchAll(/class="bank-source-title"/g)].length,484,'Every original source occurrence is readable after deduplication');
 assert.equal(bankPage.memory.get('dai-cuong-hcm-v1'),slideProgress);
 assert.equal(bankPage.memory.get(existingKey),existingWork);
 const reloadedBank=await boot(Object.fromEntries(bankPage.memory),{course:'bank',data:bank});
 assert.equal(reloadedBank.api.state.answers[firstBank.id],firstBank.answer);
-console.log('PASS: bank deduplication, seven sets/subgroups, shared retries, read-only pending/essay items, 291 source occurrences and three isolated progress stores');
+console.log('PASS: bank deduplication, eight sets/subgroups, shared retries, read-only pending/essay items, 484 source occurrences and three isolated progress stores');
 
 bankPage.click('[data-bank-set]','past-exam-1');
 bankPage.click('[data-mode]','quiz');
@@ -379,14 +380,14 @@ bankPage.click('[data-answer]',String(past20.answer));
 assert.equal(bankPage.api.overall(),totalBeforeDuplicate+1,'Same content never inflates unique progress');
 bankPage.click('[data-bookmark]');
 bankPage.click('[data-bank-set]','all');
-assert.equal(bankPage.api.visibleQuestions().length,147);
+assert.equal(bankPage.api.visibleQuestions().length,318);
 assert(!bankPage.api.visibleQuestions().some(q=>q.duplicateOf));
 bankPage.click('[data-review]','saved');
 assert(bankPage.api.visibleQuestions().some(q=>q.id===past17.duplicateOf),'Bookmark in past exam appears on canonical item in All');
 bankPage.click('[data-bank-set]','past-exam-1');
 bankPage.click('[data-index]','20');
 bankPage.click('[data-answer]',String(bankPage.api.current().answer));
-assert(bankPage.html.includes('Không có căn cứ trực tiếp trong bốn PDF'));
+assert(bankPage.html.includes('Không có căn cứ trực tiếp trong sáu PDF'));
 assert(!bankPage.html.includes('data-slide-image'),'No fabricated slide when the fact is absent');
 bankPage.click('[data-index]','6');
 bankPage.click('[data-answer]',String(bankPage.api.current().answer));
@@ -395,6 +396,39 @@ bankPage.click('[data-mode]','reader');
 assert.equal([...bankPage.html.matchAll(/class="reader-item"/g)].length,30,'Past exam reader preserves all 30 source positions');
 
 const hcmImages=await boot({}, {course:'hcm',data:hcm});
+const finals=await boot({}, {course:'bank',data:bank,query:'&set=final-exam'});
+const finalItems=finals.api.visibleQuestions();
+assert.equal(finalItems.length,193);
+for(const [i,q] of finalItems.entries()){
+ finals.click('[data-index]',String(i));
+ assert.equal(finals.api.current().id,q.id);
+ assert(finals.html.includes(q.source.label));
+ assert(!finals.html.includes('data-slide-image'));
+ if(q.kind==='pending'){
+  assert(!finals.html.includes('data-answer'));
+  finals.click('[data-bank-reveal]');
+ }else{
+  assert.equal(finals.document.querySelectorAll('[data-answer]').length,q.choices.length);
+  finals.key(String(q.answer+1));
+  assert(finals.html.includes('Chính xác · Đáp án'));
+ }
+ assert(finals.html.includes(q.explanation),q.id);
+ assert.equal(finals.html.includes('data-slide-image'),q.source.slides.length>0);
+ for(const r of q.source.slides){
+  assert(finals.html.includes('Chương '+r.chapter+' · Trang '+r.page+' ↗'));
+  assert(finals.html.includes('/hcm-slides/chapter-'+r.chapter+'/page-'+String(r.page).padStart(3,'0')+'.webp'));
+ }
+ if(q.originalNumber===244){
+  finals.click('[data-practice-retry]','question');
+  const order=finals.api.state.practiceOrders[q.id];
+  assert(finals.html.includes('Các phương án '+order.flatMap((v,j)=>v===4?[]:['ABCDE'[j]]).join(', ')));
+  finals.key(String(order.indexOf(4)+1));
+  assert(finals.html.includes('Chính xác · Đáp án'));
+ }
+}
+finals.click('[data-mode]','reader');
+assert.equal([...finals.html.matchAll(/class="reader-item"/g)].length,193);
+console.log('PASS: all 193 final positions, source visibility, grading, pending, shuffle and direct URL');
 const c6=await boot({}, {course:'hcm',data:hcm});
 c6.click('[data-chapter]','6');
 assert.equal(c6.api.visibleQuestions().length,90);
@@ -466,7 +500,7 @@ hcmImages.click('[data-practice-retry]','question');
 assert(!hcmImages.html.includes('data-slide-image'));
 hcmImages.click('[data-mode]','reader');
 assert.equal(hcmImages.document.querySelectorAll('[data-slide-open]').length,254,'HCM reader shows all original chapter 1–6 images');
-console.log('PASS: 30 preserved exam positions, 147 deduplicated items, variant-aware progress/bookmarks, direct/context/absent evidence, image privacy, modal navigation and original PDF reader');
+console.log('PASS: 30 preserved exam positions, 318 deduplicated items, variant-aware progress/bookmarks, direct/context/absent evidence, image privacy, modal navigation and original PDF reader');
 
 for(const [course,data] of [['cnxh',raw],['hcm',hcm],['bank',bank]]){
  const retry=await boot({}, {course,data});

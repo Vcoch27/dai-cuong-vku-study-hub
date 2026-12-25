@@ -25,7 +25,7 @@ Mở từ ảnh bên phải hoặc nút chương/trang dưới giải thích. C�
 | --- | --- | --- |
 | **Chủ nghĩa xã hội khoa học** | 249 câu: 123 từ ghi chú, 126 từ slide; 8 đề giữa kỳ; 125 trang slide gốc | Học ghi chú trước, sau đó ôn ý chính từ slide chương 1–4 |
 | **Tư tưởng Hồ Chí Minh · Ôn theo slide** | 480 câu · Chương 1 có 30, chương 2 có 90, chương 3 có 120, chương 4 có 90, chương 5 có 60, chương 6 có 90 · 16 đề · 254 trang học liệu | Chọn từng chương, luyện câu hỏi và đối chiếu văn bản, ảnh PDF gốc |
-| **Tư tưởng Hồ Chí Minh · Ngân hàng riêng** | Sáu tập và **Đề năm trước 1** giữ đủ 30 vị trí câu; mục Toàn bộ có 147 nội dung sau gộp trùng | Ôn theo tập/nhóm hoặc toàn bộ; xem bản câu gốc và các vị trí xuất hiện |
+| **Tư tưởng Hồ Chí Minh · Ngân hàng riêng** | Sáu tập, **Đề năm trước 1** (30 câu) và [**Trắc nghiệm cuối kỳ**](https://dai-cuong-study-hub.vercel.app/?course=hcm&track=bank&set=final-exam) (193 vị trí). Mục Toàn bộ có 318 nội dung sau gộp trùng | Ôn theo tập/nhóm hoặc toàn bộ; xem bản câu gốc và các vị trí xuất hiện |
 
 Mỗi đề giữa kỳ có **30 câu trong 15 phút**, tự nộp khi hết giờ. HCM có bốn đề chương 1–2 và bốn đề riêng chương 3.
 
@@ -57,11 +57,11 @@ Tiến trình lưu bằng **localStorage trên trình duyệt đang dùng**, ch�
 
 ### Hiểu các nhãn đối chiếu
 
-Ảnh HCM được xuất trực tiếp từ sáu PDF gốc, tổng **254 trang**. Các chương 4–6 có bản chữ hiệu đính bên cạnh ảnh gốc. Ngân hàng riêng đối chiếu bốn PDF chương 1–4.
+Ảnh HCM được xuất trực tiếp từ sáu PDF gốc, tổng **254 trang**. Các chương 4–6 có bản chữ hiệu đính bên cạnh ảnh gốc. Ngân hàng riêng đối chiếu sáu PDF chương 1–6.
 
 - **Căn cứ trong slide gốc:** có nội dung hỗ trợ trả lời; ghi rõ chương và trang PDF, đếm từ 1.
 - **Slide liên quan:** cùng chủ đề nhưng thiếu chi tiết cần chấm; cần xem nguồn bổ sung.
-- **Không có căn cứ trực tiếp trong bốn PDF:** chi tiết không có trong bộ slide đã nhận.
+- **Không có căn cứ trực tiếp trong sáu PDF:** chi tiết không có trong bộ slide đã nhận.
 - **Cần đối chiếu / Tự luận:** không tự chấm A–D khi chưa xác định được một đáp án duy nhất hoặc câu yêu cầu phân tích.
 
 Ngân hàng HCM có 141 mục trắc nghiệm chấm điểm, 4 mục cần đối chiếu và 2 mục tự luận ở chế độ Toàn bộ. Đề năm trước 1 giữ đủ 30 vị trí; câu 1 chưa chấm do phương án chồng lấn. Các câu phục dựng và hiệu đính có ghi chú để kiểm tra.

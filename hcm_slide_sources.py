@@ -53,9 +53,14 @@ def attach_course(data):
 
 
 def attach_bank(data):
-    pages=[page for page in manifest() if page['chapter']<=4]
+    pages=manifest()
+    sections=json.loads((ROOT/'content/hcm/content.json').read_text(encoding='utf-8'))['sections']
+    for page,section in zip(pages,sections,strict=True):
+        assert (page['chapter'],page['slide'])==(section['chapter'],section['page'])
+        if page['chapter']>=4:
+            page.update(text=section['text'],corrected=True)
     review=reviews()
-    original=[q for q in data['questions'] if not q.get('pastExam')]
+    original=[q for q in data['questions'] if '_slideReview' not in q]
     assert {q['id'] for q in original}==set(review)
     for q in data['questions']:
         attach(q, q.pop('_slideReview') if '_slideReview' in q else review[q['id']], pages)

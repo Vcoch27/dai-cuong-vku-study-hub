@@ -1,9 +1,9 @@
 # id without bank- | relation: direct/context/none | chapter:page references or - | reviewed reason
 october-1917|direct|2:5 2:7|Nêu Cách mạng Tháng Mười năm 1917 và ý nghĩa mở đường giải phóng.
 declaration-commitment|direct|3:5|Có nguyên văn đủ tinh thần, lực lượng, tính mạng và của cải.
-father-phobang-year|none|-|Bốn PDF không nêu năm thi đỗ Phó bảng của Nguyễn Sinh Sắc; xem nguồn tiểu sử đính kèm.
-first-home-visit|none|-|Không có mốc lần đầu về thăm quê năm 1957 trong bốn PDF.
-maternal-village|none|-|Không có địa chỉ quê ngoại chi tiết trong bốn PDF; không gắn ảnh quê hương làm bằng chứng địa danh.
+father-phobang-year|none|-|Sáu PDF không nêu năm thi đỗ Phó bảng của Nguyễn Sinh Sắc; xem nguồn tiểu sử đính kèm.
+first-home-visit|none|-|Không có mốc lần đầu về thăm quê năm 1957 trong sáu PDF.
+maternal-village|none|-|Không có địa chỉ quê ngoại chi tiết trong sáu PDF; không gắn ảnh quê hương làm bằng chứng địa danh.
 marxist-nature|direct|2:21|Sơ đồ nối hệ tư tưởng Mác – Lênin với tính khoa học, cách mạng.
 subjective-factors|direct|2:23 2:27|Hai trang lần lượt trình bày phẩm chất và tài năng hoạt động, tổng kết thực tiễn.
 sacred-rights|direct|3:2|Khẳng định độc lập, tự do là quyền thiêng liêng bất khả xâm phạm và quyền bình đẳng dân tộc.
@@ -25,7 +25,7 @@ departure-year|direct|2:28 2:30|Sơ đồ và tiêu đề gắn xuất dương v
 party-foundation|context|2:53 4:15|Trang 2:53 nêu tư tưởng HCM là nền tảng, kim chỉ nam; 4:15 nêu Mác – Lênin, nhưng không có trọn công thức trong một phát biểu.
 colonial-before-metropole|direct|3:24|Tiêu đề nêu có khả năng thắng trước cách mạng vô sản chính quốc.
 versailles-date|context|2:31|Ghi năm 1919, không ghi ngày 18/6; cần nguồn ngoài slide để xác định ngày tháng.
-hue-family-visits|none|-|Không có số lần gia đình vào Huế hoặc đủ các mốc để suy ra trong bốn PDF.
+hue-family-visits|none|-|Không có số lần gia đình vào Huế hoặc đủ các mốc để suy ra trong sáu PDF.
 colonial-nature-period|direct|2:32 2:34|Trang 32 xác định thời kỳ, trang 34 nêu nội dung nhận thức bản chất chủ nghĩa thực dân của thời kỳ ấy.
 return-landmark|context|2:35|Có ngày về nước 28/1/1941, không có đầy đủ số cột mốc và địa chỉ Trường Hà, Hà Quảng.
 imperialist-context|direct|2:5 2:6|Nêu tư bản bước sang độc quyền, đế quốc chủ nghĩa và bối cảnh quốc tế.
@@ -41,7 +41,7 @@ national-task-first|direct|3:62|Nêu giải phóng dân tộc là nhiệm vụ h
 happiness-quote-ambiguous|direct|3:8|Có nguyên văn độc lập phải gắn tự do, hạnh phúc; vẫn không giải quyết được các đáp án chồng lấn của câu hỏi gốc.
 definition-fill|context|1:2|Có toàn diện, sâu sắc và cách mạng Việt Nam; phiên bản định nghĩa trên trang không trùng toàn văn Đại hội XI và cụm giá trị truyền thống.
 marx-self-emancipation|context|3:24|Có các luận điểm tự giải phóng của HCM nhưng không ghi tác giả câu về giai cấp công nhân; cần đối chiếu nguồn ngoài để quy thuộc cho Mác.
-father-death-place|none|-|Không có nơi qua đời của Nguyễn Sinh Sắc trong bốn PDF.
+father-death-place|none|-|Không có nơi qua đời của Nguyễn Sinh Sắc trong sáu PDF.
 party-before-revolution|direct|3:17|Có trích Đường Kách mệnh: trước hết phải có Đảng cách mệnh.
 nothing-precious-work|context|3:7|Trang đặt khẩu hiệu cạnh tư liệu 19/12/1946; không lấy bố cục này để gán khẩu hiệu cho Lời kêu gọi toàn quốc kháng chiến. Đối chiếu văn kiện năm 1966 qua nguồn ngoài.
 personal-qualities|direct|2:23|Sơ đồ có đủ bốn phẩm chất cá nhân.
@@ -56,7 +56,7 @@ return-date|direct|2:35|Có ngày trở về Tổ quốc 28/1/1941.
 plenum-eight|context|2:35|Có việc chuyển hướng chiến lược năm 1941, không ghi số thứ tự Hội nghị Trung ương 8.
 socialist-party-year|context|2:21|Có lời kể gia nhập Đảng Xã hội Pháp nhưng không ghi năm 1919.
 three-peoples|context|2:13|Có nhận xét về chủ nghĩa Tôn Dật Tiên nhưng không liệt kê ba nội dung Tam dân.
-party-foundation-congress|none|-|Không có mốc Đại hội VII/1991 xác lập vị trí tư tưởng HCM trong bốn PDF. Trang 3:65 nói Cương lĩnh, không chứng minh sự kiện này.
+party-foundation-congress|none|-|Không có mốc Đại hội VII/1991 xác lập vị trí tư tưởng HCM trong sáu PDF. Trang 3:65 nói Cương lĩnh, không chứng minh sự kiện này.
 subject-of-study|direct|1:3|Trình bày đối tượng môn học cả hệ quan điểm và quá trình hiện thực hóa; đáp án ngân hàng là một phần khái quát.
 indictment-place|context|2:32|Trang có tác phẩm và năm, không xác định nơi xuất bản lần đầu.
 basis-ambiguous|direct|2:2 2:13 2:23|Đối chiếu các nhóm thực tiễn, lý luận, chủ quan; câu gốc thiếu tiêu chí nên không tự chấm một lựa chọn.
@@ -87,20 +87,20 @@ political-independence|direct|3:9|Độc lập thực sự, triệt để trên 
 declaration-year|direct|3:5|Trang ghi Tuyên ngôn 2/9/1945.
 declaration-human-rights|direct|3:2 3:3 3:5|Liên hệ quyền con người, quyền dân tộc với Tuyên ngôn Việt Nam 1945. Nhận xét giá trị văn chương là cách diễn đạt của câu gốc.
 thailand-arrival|direct|2:32|Chặng Thái Lan bắt đầu năm 1928.
-tam-tam-year|none|-|Không có tổ chức Tâm Tâm Xã và mốc thành lập trong bốn PDF.
+tam-tam-year|none|-|Không có tổ chức Tâm Tâm Xã và mốc thành lập trong sáu PDF.
 ly-thuy-name|context|2:32|Có chặng hoạt động Trung Quốc từ 1924, không ghi tên Lý Thụy hoặc tháng 11.
 japan-france-1940|none|-|Trang 3:5 không có câu về mùa thu năm 1940; phải xem toàn văn Tuyên ngôn ngoài slide.
 declaration-colonial-crimes|context|3:5|Đúng tác phẩm nhưng trang không có đoạn dài về tội ác thực dân; cần toàn văn để xác nhận trích dẫn.
 french-motto-school|context|2:29|Có yêu cầu tìm hiểu Tự do, Bình đẳng, Bác ái, không ghi trường ở Vinh và năm 1905.
 three-formative-bases|direct|2:2 2:13 2:23|Các tiêu đề xác định thực tiễn, lý luận và nhân tố chủ quan; cần tổng hợp nhiều trang thay vì đếm một sơ đồ không có.
-many-translations-ambiguous|none|-|Không có tiêu chí hoặc thống kê bản dịch để phân biệt các tác phẩm trong bốn PDF.
-childhood-name|none|-|Không có tên thời thơ ấu Nguyễn Sinh Cung trong phần chữ bốn PDF.
+many-translations-ambiguous|none|-|Không có tiêu chí hoặc thống kê bản dịch để phân biệt các tác phẩm trong sáu PDF.
+childhood-name|none|-|Không có tên thời thơ ấu Nguyễn Sinh Cung trong phần chữ sáu PDF.
 eastern-culture-exception|direct|2:13 2:19|Đối chiếu phương Đông với phương Tây để nhận ra sự gán nhầm thời kỳ Phục Hưng sang phương Đông.
 schools-attended|none|-|Trang 2:29 ghi nơi dạy Dục Thanh, không có đủ hai trường từng học Đông Ba và Quốc học Huế.
 chosen-path|direct|3:62 3:63|Hai trang xác lập quan hệ độc lập dân tộc gắn CNXH.
-official-term-year|none|-|Không có mốc chính thức sử dụng thuật ngữ năm 1991 trong bốn PDF.
+official-term-year|none|-|Không có mốc chính thức sử dụng thuật ngữ năm 1991 trong sáu PDF.
 socialism-builders|direct|3:34|Đặc trưng chủ thể: công trình tập thể của nhân dân, Đảng lãnh đạo.
-socialist-person|context|3:41 3:59|Nêu đào tạo con người, xây con người mới; không có nguyên văn câu muốn xây CNXH cần con người XHCN.
+socialist-person|direct|6:41|Trang ghi rõ muốn xây dựng chủ nghĩa xã hội trước hết cần có những con người xã hội chủ nghĩa.
 wrong-marxist-learning|direct|2:22|Phê phán thuộc sách mà không sống có tình nghĩa, đối chiếu học lý luận với thực hành.
 socialism-general-goal|direct|3:35|Nêu đời sống ăn, mặc, học tập, sức khỏe, vật chất và tinh thần ngày càng tiến bộ.
 democratic-centralism|direct|4:15|Danh sách nguyên tắc có tập trung dân chủ.
@@ -109,30 +109,30 @@ eulogy-document|direct|2:46|Trang trích đúng câu và nêu văn kiện điế
 unesco-description|none|-|Trang 2:52 nói bức tường ở Paris, không có Nghị quyết UNESCO 1987; không dùng làm bằng chứng nghị quyết.
 confucius-merit|direct|2:13|Có nguyên văn ưu điểm Khổng Tử là tu dưỡng đạo đức cá nhân.
 national-question-substance|direct|3:11 3:16|Trọng tâm giải phóng dân tộc và lựa chọn con đường cứu nước.
-unity-mother-point|none|-|Không có câu đoàn kết là điểm mẹ trong bốn PDF; chủ đề đại đoàn kết đầy đủ thuộc chương khác.
+unity-mother-point|context|5:3|Đoàn kết có ý nghĩa chiến lược và quyết định thành công. Không có nguyên văn cụm điểm mẹ.
 long-resistance|context|2:37|Có trường kỳ kháng chiến, không có nguyên văn phần kết khẩu hiệu nhất định thắng lợi.
 thought-scope|direct|1:2|Khái niệm bao quát từ cách mạng dân tộc dân chủ nhân dân đến cách mạng XHCN.
 nothing-precious-year|context|3:7|Có khẩu hiệu nhưng không xác nhận năm 1966; không gán năm 1946 từ ảnh bên cạnh.
 our-strength-quote|direct|3:24|Có nguyên văn toàn quốc đồng bào đem sức ta mà tự giải phóng cho ta.
-individualism-warning|context|3:51|Nêu chủ nghĩa cá nhân là trở lực, không có trọn đoạn hôm qua vĩ đại, hôm nay và ngày mai trong câu hỏi.
+individualism-warning|context|3:51 6:15|Nêu chủ nghĩa cá nhân là trở lực, không có trọn đoạn hôm qua vĩ đại, hôm nay và ngày mai trong câu hỏi.
 resistance-call-date|direct|3:7|Tư liệu Lời kêu gọi toàn quốc kháng chiến có ngày 19/12/1946; không lẫn với khẩu hiệu khác đặt bên cạnh.
 genuine-nationalism|context|2:8 3:22|Có yêu nước và đoàn kết dân tộc; không có trọn luận điểm về chủ nghĩa dân tộc chân chính là động lực lớn.
 empty-theory|context|1:4|Có thống nhất lý luận và thực tiễn nhưng không có nguyên văn cụm lý luận suông.
 imperialist-two-leeches|direct|3:25|Có hình tượng đỉa hai vòi bám chính quốc và thuộc địa.
-human-motivation|direct|3:41 3:44|Trang 41 ghi con người là mục tiêu cao nhất, động lực quyết định nhất; trang 44 minh họa động lực con người.
+human-motivation|direct|3:41 3:44 6:39|Trang 41 ghi con người là mục tiêu cao nhất, động lực quyết định nhất; trang 44 minh họa động lực con người.
 peoples-resources|direct|3:59 3:67|Có đem tài dân, sức dân, của dân làm lợi cho dân, Đảng lãnh đạo.
 party-political-line|context|4:13 4:39|Có vai trò đề ra đường lối và xây Đảng về chính trị, không có cách định mức cốt tử của câu gốc.
 will-unity|direct|4:40|Trích Di chúc có giữ đoàn kết như con ngươi của mắt mình.
-study-golden-book|none|-|Không có sự kiện ghi sổ vàng Trường Nguyễn Ái Quốc Trung ương trong bốn PDF.
+study-golden-book|none|-|Không có sự kiện ghi sổ vàng Trường Nguyễn Ái Quốc Trung ương trong sáu PDF.
 arrogance-cup|context|4:38|Có khuyết điểm kiêu ngạo, nhưng không có đoạn so sánh chén nhỏ, đĩa cạn.
-front-form|context|3:59|Có củng cố mặt trận dân tộc thống nhất, không có trực tiếp định nghĩa hình thức tổ chức của khối đại đoàn kết.
-international-slogan|none|-|Không có nguyên văn khẩu hiệu tập hợp lực lượng này trong bốn PDF.
-four-colours-poem|none|-|Không có bài thơ bốn biển một nhà, các màu da trong bốn PDF.
-party-and-front|context|3:59|Có vai trò Đảng và mặt trận, không có trọn quan hệ vừa thành viên vừa lãnh đạo mặt trận.
-self-reliance-aid|direct|3:24|Phân biệt dựa vào sức mình với coi trọng giúp đỡ nhưng không ỷ lại.
+front-form|direct|5:13|Mặt trận dân tộc thống nhất được xác định là hình thức tổ chức khối đại đoàn kết toàn dân tộc.
+international-slogan|context|5:19 5:20|Có khẩu hiệu và lời kêu gọi đoàn kết, chưa có nguyên văn để phân biệt tác giả.
+four-colours-poem|direct|6:25|Trang trích hai câu thơ, ghi thứ tự vàng, đen, trắng, đỏ.
+party-and-front|context|5:15 5:13|Nêu vai trò lãnh đạo của Đảng nhưng chưa ghi rõ tư cách thành viên.
+self-reliance-aid|direct|5:26 3:24|Phân biệt dựa vào sức mình với coi trọng giúp đỡ nhưng không ỷ lại.
 duong-lectures|context|2:32 3:17|Có tên tác phẩm và năm, không thuyết minh nguồn gốc các bài giảng ở Quảng Châu.
 independent-thinking|direct|2:23|Sơ đồ nêu tư duy độc lập, sáng tạo, nhạy bén; câu hỏi vận dụng vai trò của phẩm chất ấy.
-father-degree|none|-|Không có học vị của Nguyễn Sinh Sắc trong bốn PDF.
+father-degree|none|-|Không có học vị của Nguyễn Sinh Sắc trong sáu PDF.
 party-leadership-condition|direct|3:17|Tiêu đề và trích dẫn xác định vai trò Đảng trong thắng lợi giải phóng dân tộc.
 first-complete-definition-ambiguous|none|-|Không có văn kiện chứng minh đồng thời các tiêu chí lần đầu, hoàn chỉnh và ghi Điều lệ; giữ câu cần đối chiếu.
 essay-subjective|direct|2:23 2:27|Hai nhóm nhân tố chủ quan làm căn cứ phân tích; việc chọn phẩm chất quan trọng cần lập luận, không chấm A/B/C/D.

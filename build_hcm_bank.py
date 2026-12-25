@@ -130,6 +130,8 @@ def build():
     from extend_hcm_past_exam import extend
     from hcm_slide_sources import attach_bank, reviews
     extend(result, reviews())
+    from extend_hcm_final import extend as extend_final
+    extend_final(result)
     attach_bank(result)
     (ROOT/'dist/hcm-bank-data.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps(result['statistics']))

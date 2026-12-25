@@ -28,9 +28,9 @@ NEW={
     'Đáp án B sau khi chuẩn hóa ranh giới giai đoạn thành 29/1/1941–2/9/1969 theo sơ đồ bài học. Nguyễn Ái Quốc dùng tên Hồ Chí Minh khi sang Trung Quốc tháng 8/1942. Bản chép gốc của B bị sai các mốc đầu và cuối; bản gốc vẫn được giữ để đối chiếu.'),
 16:('context',[(2,31),(3,16)],'Có tên luận cương và vai trò đối với con đường cứu nước; không có nguyên văn lời cảm thán trong câu hỏi.',
     'Đáp án B: Luận cương của Lênin về vấn đề dân tộc và thuộc địa. Không nhầm với Chủ nghĩa Tam dân hoặc các bản Tuyên ngôn Độc lập.'),
-21:('none',[],'Không có mốc sang Anh năm 1913 trong bốn PDF.',
+21:('none',[],'Không có mốc sang Anh năm 1913 trong sáu PDF.',
     'Đáp án D: năm 1913. Tiểu sử Bảo tàng Hồ Chí Minh ghi đầu năm 1913 Nguyễn Tất Thành rời Mỹ, trở về Lơ Havơrơ rồi sang Anh; không dùng năm 1917, là mốc từ Anh trở lại Pháp.'),
-30:('none',[],'Không có địa danh nơi sinh chi tiết trong bốn PDF.',
+30:('none',[],'Không có địa danh nơi sinh chi tiết trong sáu PDF.',
     'Đáp án B: làng Chùa, tức Hoàng Trù, quê ngoại. Phân biệt với làng Sen là quê nội. Địa chỉ hành chính được giữ theo cách ghi lịch sử trong đề, không dùng làm địa chỉ hành chính hiện hành.'),
 }
 

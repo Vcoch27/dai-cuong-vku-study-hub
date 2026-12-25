@@ -82,7 +82,7 @@ toàn bộ câu gốc vốn giữ lựa chọn của tài liệu.
 `past-exam-1.txt` là bản nguồn giữ nguyên. `extend_hcm_past_exam.py` nhập 30 vị trí,
 đối chiếu trùng bằng danh sách quyết định cụ thể và giữ thứ tự A–D; không dùng
 độ giống văn bản để tự chọn đáp án. 22 vị trí đã có cùng nội dung trong ngân hàng,
-8 nội dung mới, nên Toàn bộ có 147 mục. Câu 17 và 20 của đề trùng nhau nhưng vẫn
+8 nội dung mới, nâng tổng lên 147 mục trước khi thêm tập cuối kỳ. Câu 17 và 20 của đề trùng nhau nhưng vẫn
 giữ đủ vị trí khi lọc riêng đề. Trong đề có 29 câu chấm và 1 câu cần đối chiếu.
 
 Những thay đổi được ghi ngay trong giao diện và giữ bản chép gốc:
@@ -98,12 +98,18 @@ Những thay đổi được ghi ngay trong giao diện và giữ bản chép g�
 
 `slide-review.txt` ghi kết quả rà riêng của đủ 139 câu cũ. Các vị trí mới kế thừa
 quyết định nếu cùng nội dung hoặc có quyết định riêng trong `extend_hcm_past_exam.py`.
-`audit_hcm_slide_links.py` kiểm tra ID, trang, SHA-256 bốn PDF, kích thước ảnh và
-sinh bảng `slide-review-report.md` đủ 169 bản. Phân loại direct/context/none được
+`audit_hcm_slide_links.py` kiểm tra ID, trang, SHA-256 sáu PDF, kích thước ảnh và
+sinh bảng `slide-review-report.md` đủ 362 bản. Phân loại direct/context/none được
 hiển thị sau đáp án; không có căn cứ thì không tạo ảnh minh họa giả làm nguồn.
 
 Chỉ số trang luôn là thứ tự trang PDF, bắt đầu từ 1. Một số PDF đã có chữ đè và
 lỗi phông trong chính bản gốc; ảnh giữ đúng hình gốc, văn bản đã trích vẫn có để
 đọc cùng. Ảnh nguồn chỉ mở sau câu trả lời hoặc khi chủ động vào chế độ đọc.
+
+## Trắc nghiệm cuối kỳ
+
+[Mở tập cuối kỳ](https://dai-cuong-study-hub.vercel.app/?course=hcm&track=bank&set=final-exam). Giữ 193 vị trí theo trang 2–21 của PDF, kể cả hai lần xuất hiện của câu 237 và 238. Có 172 câu chấm được và 21 câu cần đối chiếu. Dấu in đậm trong PDF là gợi ý ôn tập, không phải khóa chính thức.
+
+`final-exam.txt` lưu bản hiệu đính theo thứ tự trang, không kèm thông tin người tải. Mỗi dòng gồm trang, số in, khóa (dấu hỏi nếu chưa chấm), ID gộp hoặc vị trí trước, trang dẫn chứng, câu hỏi, 3–5 lựa chọn, lời giải. Dùng dấu gạch đứng để tách trường. Ví dụ `6.27` là chương 6 trang 27, tiền tố `~` chỉ trang liên quan và `-` là không có. Giữ thứ tự dòng vì ID tiến trình dựa trên vị trí. Chạy `python build_hcm_bank.py`, `python audit_hcm_bank.py` và `python audit_hcm_slide_links.py` sau khi sửa.
 
 ---
