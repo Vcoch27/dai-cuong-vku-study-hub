@@ -445,6 +445,96 @@ function restoreScroll(view,position,resetEvidence){
 }
 // Keep one copy of the explanation, including the slide viewer controls.
 const inlineExplanation=window.matchMedia?.('(max-width: 860px)');
+// Desktop panel preferences are independent of answers and course progress.
+const layoutKey='dai-cuong-practice-layout-v1';
+let layout={};
+try{layout=JSON.parse(localStorage.getItem(layoutKey))||{};}catch{}
+function saveLayout(){
+ try{localStorage.setItem(layoutKey,JSON.stringify(layout));}catch{}
+}
+function layoutControls(){
+ return `<div class="panel-tools" role="group" aria-label="Bố cục luyện tập">
+  <button data-panel="sidebar" aria-controls="study-menu">Mục lục</button>
+  <button data-panel="evidence" aria-controls="evidence">Giải thích</button>
+  <button data-panel="reset" title="Khôi phục bố cục mặc định" aria-label="Khôi phục bố cục mặc định">↺</button>
+ </div>`;
+}
+function panelHandle(name,label,target){
+ return `<div class="panel-handle" role="separator" tabindex="0" aria-orientation="vertical"
+  data-resize="${name}" aria-controls="${target}" aria-label="Đổi độ rộng ${label}"
+  title="Kéo hoặc dùng phím ← → để chỉnh độ rộng"></div>`;
+}
+function updatePanels(){
+ if(!inlineExplanation||state.mode!=='quiz')return;
+ const app=$('.mode-quiz');
+ if(!app)return;
+ if(inlineExplanation.matches){
+  app.style.removeProperty('grid-template-columns');
+  return;
+ }
+ const width=app.clientWidth;
+ const showMenu=!layout.sidebar;
+ const showEvidence=!layout.evidence&&!$('.evidence-placeholder',app);
+ const clamp=(value,min,max)=>Math.min(max,Math.max(min,value));
+ const maxMenu=width-400-(showEvidence?240:0);
+ const menu=showMenu?clamp(layout.menuWidth*width||Math.min(270,width*.16),174,maxMenu):0;
+ const available=width-menu;
+ const explanation=showEvidence?clamp(available*(layout.split||.45),240,available-400):0;
+ app.style.gridTemplateColumns=`${menu}px ${explanation}px minmax(0,1fr)`;
+ app.classList.toggle('hide-menu',!showMenu);
+ app.classList.toggle('hide-explanation',!showEvidence);
+ for(const button of app.querySelectorAll('[data-panel]')){
+  const name=button.dataset.panel;
+  if(name==='reset')continue;
+  button.setAttribute('aria-pressed',String(!layout[name]));
+  button.title=(layout[name]?'Hiện ':'Ẩn ')+(name==='sidebar'?'mục lục':'giải thích sau khi trả lời');
+  button.onclick=()=>{
+   layout[name]=!layout[name];
+   updatePanels();
+   saveLayout();
+  };
+ }
+ $('[data-panel=reset]',app).onclick=()=>{layout={};updatePanels();saveLayout();};
+ for(const handle of app.querySelectorAll('[data-resize]')){
+  const first=handle.dataset.resize==='sidebar';
+  const min=first?174:240, max=first?maxMenu:available-400;
+  const current=first?menu:explanation;
+  handle.setAttribute('aria-valuemin',min);
+  handle.setAttribute('aria-valuemax',Math.round(max));
+  handle.setAttribute('aria-valuenow',Math.round(current));
+  const resize=value=>{
+   const size=clamp(value,min,max);
+   if(first){
+    layout.menuWidth=size/width;
+    if(showEvidence)layout.split=Math.max(240,menu+explanation-size)/(width-size);
+   }else layout.split=size/available;
+   updatePanels();
+  };
+  handle.onpointerdown=e=>{
+   if(e.button!==0||!e.isPrimary)return;
+   handle.setPointerCapture(e.pointerId);
+   handle.classList.add('dragging');
+   handle.onpointermove=move=>{
+    if(move.pointerId===e.pointerId)resize(current+move.clientX-e.clientX);
+   };
+   handle.onlostpointercapture=()=>{
+    handle.onpointermove=null;
+    handle.classList.remove('dragging');
+    saveLayout();
+   };
+  };
+  handle.onkeydown=e=>{
+   e.stopPropagation();
+   const step=e.shiftKey?48:12;
+   const value={ArrowLeft:current-step,ArrowRight:current+step,Home:min,End:max}[e.key];
+   if(typeof value!=='number')return;
+   e.preventDefault();
+   resize(value);
+   saveLayout();
+  };
+ }
+}
+window.addEventListener?.('resize',updatePanels);
 function placeExplanation(){
  if(!inlineExplanation)return;
  const panel=$('.mode-quiz .evidence');
@@ -511,8 +601,9 @@ function render({position='preserve',resetEvidence=false,keepSearch=false,practi
   }
  }
  const html=`<div class="app mode-${state.mode}"><div id="save-error" role="alert" hidden>Không lưu được tiến độ. Hãy kiểm tra dung lượng trình duyệt.</div>
-  <header class="topbar"><div class="brand-group"><span class="brand"><img class="brand-mark" src="/frog-180.png" alt="" width="46" height="46"><span>Đại cương</span></span><span class="course-name">/ ${escapeHtml(courseName)}</span></div><nav class="course-nav" aria-label="Chọn môn học"><a href="/" ${!isHcm?'aria-current="page"':''}>CNXH khoa học</a><a href="/?course=hcm" ${isHcm?'aria-current="page"':''}>Tư tưởng Hồ Chí Minh</a></nav><div class="header-right"><span>${practiceTotal?`${done}/${practiceTotal} ${isBank?'trắc nghiệm đã làm':'đã làm'}`:'Chờ nội dung'}</span>${practiceTotal?`<span class="top-progress"><span style="width:${done/practiceTotal*100}%"></span></span>`:''}</div></header>
-  <aside class="sidebar"><div class="side-head">Lộ trình học</div><div class="source-row">
+  <header class="topbar"><div class="brand-group"><span class="brand"><img class="brand-mark" src="/frog-180.png" alt="" width="46" height="46"><span>Đại cương</span></span><span class="course-name">/ ${escapeHtml(courseName)}</span></div><nav class="course-nav" aria-label="Chọn môn học"><a href="/" ${!isHcm?'aria-current="page"':''}>CNXH khoa học</a><a href="/?course=hcm" ${isHcm?'aria-current="page"':''}>Tư tưởng Hồ Chí Minh</a></nav>${state.mode==='quiz'?layoutControls():''}<div class="header-right"><span>${practiceTotal?`${done}/${practiceTotal} ${isBank?'trắc nghiệm đã làm':'đã làm'}`:'Chờ nội dung'}</span>${practiceTotal?`<span class="top-progress"><span style="width:${done/practiceTotal*100}%"></span></span>`:''}</div></header>
+  ${state.mode==='quiz'?panelHandle('sidebar','mục lục','study-menu')+panelHandle('evidence','giải thích','evidence'):''}
+  <aside class="sidebar" id="study-menu"><div class="side-head">Lộ trình học</div><div class="source-row">
    ${isBank?`<a class="source-card active" href="/?course=hcm&track=bank"><span><strong>Ngân hàng câu hỏi</strong><small>Sáu tập và đề năm trước</small></span><span class="count">${raw.statistics.uniqueItems}</span></a>`:isHcm?`<button class="source-card ${state.mode!=='exam'?'active':''}" data-source="text"><span><strong>Nội dung bài học</strong><small>${raw.chapters.map(c=>'Chương '+c.id).join(' · ')}</small></span><span class="count">${all.length?`${done}/${all.length}`:'Đang chờ'}</span></button>`:`<button class="source-card ${state.mode!=='exam'&&state.source==='doc'?'active':''}" data-source="doc"><span><strong>01 · Ghi chú</strong><small>Học trước, theo từng ý</small></span><span class="count">${dt.answered}/${dt.all}</span></button>
    <button class="source-card ${state.mode!=='exam'&&state.source==='slide'?'active':''}" data-source="slide"><span><strong>02 · Slide bài giảng</strong><small>Ôn toàn bộ ý chính</small></span><span class="count">${st.answered}/${st.all}</span></button>`}</div>
    ${isBank?renderBankSets():`<div class="side-divider"></div><div class="side-head">Chương</div><div class="chapter-list">
@@ -545,6 +636,7 @@ function render({position='preserve',resetEvidence=false,keepSearch=false,practi
   document.querySelectorAll('.source-card .count').forEach((node,i)=>node.textContent=counts[i].textContent);
  }else $('#app').innerHTML=html;
  placeExplanation();
+ updatePanels();
  bind();
  bindStudy();
  if(focused?.dataset?.bookmark)document.querySelector('[data-bookmark]')?.focus({preventScroll:true});

@@ -171,3 +171,30 @@
  .mode-quiz .answer-box{scroll-margin-top:12px}
  .practice-explanation{font-size:14px}
 }
+
+/* Two draggable boundaries. Keep the quiz available even with both panels closed. */
+.panel-tools,.panel-handle{display:none}
+@media(min-width:861px){
+ .panel-tools{display:flex;align-items:center;gap:4px}
+ .panel-tools button{display:flex;align-items:center;gap:7px;padding:8px 10px;border:1px solid #dae2ee;border-radius:7px;color:#53657a;background:white;font-size:12px;white-space:nowrap;min-height:35px}
+ .panel-tools button[aria-pressed]::before{content:"";width:13px;height:12px;border:1.5px solid currentColor;border-radius:3px;box-shadow:inset 4px 0 currentColor}
+ .panel-tools button[aria-pressed=true]{background:#edf4ff;border-color:#cbdfff;color:#1d56a4}
+ .panel-tools button:hover{border-color:#6392cd}
+ .panel-tools [data-panel=reset]{font-size:18px;line-height:1;padding:5px 9px}
+ .mode-quiz>.sidebar{grid-column:1;grid-row:2;min-width:0}
+ .mode-quiz>.evidence{grid-column:2;grid-row:2;min-width:0}
+ .mode-quiz>.main{grid-column:3;grid-row:2;padding-inline:clamp(12px,1.5vw,30px)}
+ .mode-quiz>.main>*{max-width:100%}
+ .mode-quiz.hide-explanation>.main>*{max-width:1000px}
+ .panel-handle{display:grid;place-items:center;grid-row:2;justify-self:end;width:12px;position:relative;transform:translateX(75%);cursor:col-resize;touch-action:none;user-select:none;z-index:5}
+ .panel-handle[data-resize=sidebar]{grid-column:1}
+ .panel-handle[data-resize=evidence]{grid-column:2}
+ .panel-handle::before{content:"";width:4px;height:48px;border-radius:5px;background:#b8c8dc;box-shadow:0 0 0 2px white}
+ .panel-handle:hover,.panel-handle.dragging,.panel-handle:focus-visible{background:#d6e7ff99}
+ .panel-handle:is(:hover,.dragging,:focus-visible)::before{background:#2057a3}
+ .mode-quiz.hide-menu>.sidebar,.hide-menu>[data-resize=sidebar],.mode-quiz.hide-explanation>.evidence,.hide-explanation>[data-resize=evidence]{display:none}
+ .mode-quiz:has(.dragging){user-select:none;cursor:col-resize}
+}
+@media(min-width:861px) and (max-width:1100px){
+ .mode-quiz .header-right{display:none}
+}
