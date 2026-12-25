@@ -24,7 +24,7 @@ Mở từ ảnh bên phải hoặc nút chương/trang dưới giải thích. C�
 | Phần ôn tập | Nội dung hiện có | Cách học |
 | --- | --- | --- |
 | **Chủ nghĩa xã hội khoa học** | 249 câu: 123 từ ghi chú, 126 từ slide; 8 đề giữa kỳ; 125 trang slide gốc | Học ghi chú trước, sau đó ôn ý chính từ slide chương 1–4 |
-| **Tư tưởng Hồ Chí Minh · Ôn theo slide** | 390 câu · Chương 1 có 30, chương 2 có 90, chương 3 có 120, chương 4 có 90, chương 5 có 60 · 13 đề · 205 trang học liệu | Chọn từng chương, luyện câu hỏi và đối chiếu văn bản, ảnh PDF gốc |
+| **Tư tưởng Hồ Chí Minh · Ôn theo slide** | 480 câu · Chương 1 có 30, chương 2 có 90, chương 3 có 120, chương 4 có 90, chương 5 có 60, chương 6 có 90 · 16 đề · 254 trang học liệu | Chọn từng chương, luyện câu hỏi và đối chiếu văn bản, ảnh PDF gốc |
 | **Tư tưởng Hồ Chí Minh · Ngân hàng riêng** | Sáu tập và **Đề năm trước 1** giữ đủ 30 vị trí câu; mục Toàn bộ có 147 nội dung sau gộp trùng | Ôn theo tập/nhóm hoặc toàn bộ; xem bản câu gốc và các vị trí xuất hiện |
 
 Mỗi đề giữa kỳ có **30 câu trong 15 phút**, tự nộp khi hết giờ. HCM có bốn đề chương 1–2 và bốn đề riêng chương 3.
@@ -57,7 +57,7 @@ Tiến trình lưu bằng **localStorage trên trình duyệt đang dùng**, ch�
 
 ### Hiểu các nhãn đối chiếu
 
-Ảnh HCM được xuất trực tiếp từ năm PDF gốc, tổng **205 trang**. Chương 4 và 5 có bản chữ hiệu đính bên cạnh ảnh gốc. Ngân hàng riêng đối chiếu bốn PDF chương 1–4.
+Ảnh HCM được xuất trực tiếp từ sáu PDF gốc, tổng **254 trang**. Các chương 4–6 có bản chữ hiệu đính bên cạnh ảnh gốc. Ngân hàng riêng đối chiếu bốn PDF chương 1–4.
 
 - **Căn cứ trong slide gốc:** có nội dung hỗ trợ trả lời; ghi rõ chương và trang PDF, đếm từ 1.
 - **Slide liên quan:** cùng chủ đề nhưng thiếu chi tiết cần chấm; cần xem nguồn bổ sung.

@@ -1,4 +1,4 @@
-"""Render the five original PDFs without reconstructing their layouts."""
+"""Render the six original PDFs without reconstructing their layouts."""
 import hashlib
 import json
 from pathlib import Path
@@ -8,10 +8,10 @@ from PIL import Image
 ROOT = Path(__file__).parent
 
 
-def render(append_chapter5=False):
-    pages = json.loads((ROOT/'content/hcm/slide-manifest.json').read_text(encoding='utf-8'))[:175] if append_chapter5 else []
-    for chapter, count in ((1,8),(2,54),(3,69),(4,44),(5,30)):
-        if append_chapter5 and chapter<5: continue
+def render(append_chapter6=False):
+    pages = json.loads((ROOT/'content/hcm/slide-manifest.json').read_text(encoding='utf-8'))[:205] if append_chapter6 else []
+    for chapter, count in ((1,8),(2,54),(3,69),(4,44),(5,30),(6,49)):
+        if append_chapter6 and chapter<6: continue
         files = list((ROOT/'sources/hcm').glob(f'C{chapter}.*.pdf'))
         assert len(files) == 1
         source = files[0]
@@ -30,7 +30,7 @@ def render(append_chapter5=False):
                           'text':page.get_text(),'sourceSha256':digest})
         print(f'Chapter {chapter}: {count} original PDF pages rendered')
     (ROOT/'content/hcm/slide-manifest.json').write_text(json.dumps(pages,ensure_ascii=False,indent=2),encoding='utf-8')
-    assert len(pages)==205
+    assert len(pages)==254
 
 
 if __name__=='__main__':

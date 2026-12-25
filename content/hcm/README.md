@@ -69,7 +69,7 @@ Môn HCM dùng khóa lưu riêng `dai-cuong-hcm-v1`; CNXHKH giữ nguyên khóa 
   vẫn đọc được nhưng không ép thành câu hỏi ghi nhớ hình ảnh.
 - Bốn đề chương 3, 30 câu/900 giây; đủ 120 câu không trùng ID giữa bốn đề.
   Phân bổ xen kẽ các chủ đề, không chia mỗi đề thành một phần đầu/cuối chương.
-- Tổng hiện tại: 390 câu, 205 trang đọc, 13 đề. Chương 1–2, bốn đề cũ,
+- Tổng hiện tại: 480 câu, 254 trang đọc, 16 đề. Chương 1–2, bốn đề cũ,
   ID, thứ tự lựa chọn, phiên bản dữ liệu và khóa tiến trình giữ nguyên.
 - Không thay đổi ngân hàng HCM từ sáu tập; đó là tuyến học riêng.
 
@@ -99,9 +99,15 @@ mới rõ ràng và thêm đề riêng, tránh thay đổi các đề đang có 
 Để nhập lại văn bản chương 3, chạy `python import_hcm_chapter3.py` trước các
 lệnh trên. Không đổi thứ tự các dòng đã xuất bản trong `authored_chapter3.txt`.
 
+## Chương 6
+
+`chapter6-pages.txt` có 49 dòng theo thứ tự trang PDF. Mỗi dòng dùng dấu `|` để tách tiêu đề và nội dung, ` § ` để xuống đoạn và ` • ` để tách ý. Giữ nguyên ảnh gốc để so sánh với bản chữ hiệu đính.
+
+`authored_chapter6.txt` gồm 90 câu cho 47 trang nội dung, trừ bìa và trang chuyển phần 9. Ba đề lấy câu xen kẽ theo thứ tự trang, mỗi đề 30 câu trong 15 phút.
+
 ## Chương 5
 
-Chạy `python import_hcm_chapter3.py` để nhập lại các chương 3–5. Bản đọc chương 5 trong `import_hcm_chapter5.py` sắp xếp lại sơ đồ theo thứ tự đọc và chuẩn hóa Unicode. Ảnh đối chiếu giữ nguyên trang PDF. Trang 1 là bìa, các trang 2–30 đều có câu trong `authored_chapter5.txt`. Mỗi đề có 15 câu về đoàn kết dân tộc và 15 câu về đoàn kết quốc tế, vận dụng.
+Chạy `python import_hcm_chapter3.py` để nhập lại các chương 3–6. Bản đọc chương 5 trong `import_hcm_chapter5.py` sắp xếp lại sơ đồ theo thứ tự đọc và chuẩn hóa Unicode. Ảnh đối chiếu giữ nguyên trang PDF. Trang 1 là bìa, các trang 2–30 đều có câu trong `authored_chapter5.txt`. Mỗi đề có 15 câu về đoàn kết dân tộc và 15 câu về đoàn kết quốc tế, vận dụng.
 
 ## Chương 4
 

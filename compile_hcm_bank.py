@@ -12,7 +12,7 @@ def compile_bank():
     previous_path = DIRECTORY / 'questions.json'
     previous = json.loads(previous_path.read_text(encoding='utf-8-sig')) if previous_path.exists() else {}
     previous_items = {item['id']: item for item in previous.get('questions', [])}
-    authored = '\n'.join((DIRECTORY / name).read_text(encoding='utf-8') for name in ('authored_questions.txt', 'authored_chapter3.txt','authored_chapter4.txt','authored_chapter5.txt'))
+    authored = '\n'.join((DIRECTORY / name).read_text(encoding='utf-8') for name in ('authored_questions.txt', 'authored_chapter3.txt','authored_chapter4.txt','authored_chapter5.txt','authored_chapter6.txt'))
     rows = [line for line in authored.splitlines()
             if line.strip() and not line.startswith('#')]
     slots = [i % 4 for i in range(240)]
@@ -25,6 +25,10 @@ def compile_bank():
     for i,order in enumerate(fifth):
         random.Random(501+i).shuffle(order)
     slots.extend(slot for pair in zip(*fifth) for slot in pair)
+    sixth=[[j%4 for j in range(start,start+30)] for start in (0,2,2)]
+    for i,order in enumerate(sixth):
+        random.Random(601+i).shuffle(order)
+    slots.extend(slot for group in zip(*sixth) for slot in group)
     assert len(rows)==len(slots)
     chapter3_slots = [index % 4 for index in range(120)]
     random.Random(20261023).shuffle(chapter3_slots)
@@ -52,7 +56,7 @@ def compile_bank():
             'question': stem, 'choices': choices, 'answer': slot,
             'explanation': rest[3], 'type': kind, 'difficulty': difficulty,
         })
-    assert counters == {1: 30, 2: 90, 3: 120, 4: 90, 5: 60}
+    assert counters == {1: 30, 2: 90, 3: 120, 4: 90, 5: 60, 6: 90}
     buckets = [[] for _ in range(4)]
     for chapter in (1, 2):
         for index, question in enumerate(q for q in questions if q['id'].startswith(f'hcm-c{chapter}-')):
@@ -84,7 +88,7 @@ def compile_bank():
                       'focus': 'Độc lập dân tộc, giải phóng dân tộc, xây dựng CNXH và thời kỳ quá độ.',
                       'durationSeconds': 900, 'questionIds': ids})
     chapter4 = sorted((q for q in questions if q['id'].startswith('hcm-c4-')),key=lambda q:q['sectionId'])
-    forms = [f for f in forms if not f['id'].startswith(('hcm-chapter4-','hcm-chapter5-'))]
+    forms = [f for f in forms if not f['id'].startswith(('hcm-chapter4-','hcm-chapter5-','hcm-chapter6-'))]
     for i in range(3):
         ids=[q['id'] for q in chapter4[i::3]]
         random.Random(400+i).shuffle(ids)
@@ -97,6 +101,13 @@ def compile_bank():
         random.Random(505+i).shuffle(ids)
         forms.append({'id':f'hcm-chapter5-{i+1}', 'title':f'Chương 5 · Đề {i+1}',
                       'focus':'Đại đoàn kết dân tộc, Mặt trận dân tộc thống nhất, đoàn kết quốc tế và vận dụng trong hội nhập.',
+                      'durationSeconds':900,'questionIds':ids})
+    chapter6=[q['id'] for q in questions if q['id'].startswith('hcm-c6-')]
+    for i in range(3):
+        ids=chapter6[i::3]
+        random.Random(606+i).shuffle(ids)
+        forms.append({'id':f'hcm-chapter6-{i+1}', 'title':f'Chương 6 · Đề {i+1}',
+                      'focus':'Văn hóa, đạo đức cách mạng, xây dựng con người và vận dụng trong đời sống.',
                       'durationSeconds':900,'questionIds':ids})
     (DIRECTORY / 'questions.json').write_text(
         json.dumps({'questions': questions, 'examForms': forms}, ensure_ascii=False, indent=2), encoding='utf-8')

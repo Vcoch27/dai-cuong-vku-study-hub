@@ -42,8 +42,16 @@ def run():
     append_chapter(data)
     from import_hcm_chapter5 import append_chapter as append_fifth
     append_fifth(data)
+    data['chapters'].append(dict(id=6, title='Văn hóa, đạo đức và xây dựng con người',
+        topics=['Văn hóa', 'Đạo đức cách mạng', 'Xây dựng con người', 'Vận dụng trong giai đoạn hiện nay']))
+    lines = (ROOT / 'chapter6-pages.txt').read_text(encoding='utf-8').splitlines()
+    assert len(lines) == 49
+    for n, line in enumerate(lines, 1):
+        title, text = line.split('|')
+        data['sections'].append(dict(id=f'hcm-c6-p{n:02}', chapter=6, page=n, title=title,
+            text=text.replace(' § ', '\n\n').replace(' • ', '\n• ')))
     (ROOT / 'content.json').write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding='utf-8')
-    print('Imported chapters 3–5, including all 143 pages.')
+    print('Imported chapters 3–6, including all 192 pages.')
 
 
 if __name__ == '__main__':

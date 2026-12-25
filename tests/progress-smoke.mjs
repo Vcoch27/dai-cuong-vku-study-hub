@@ -220,7 +220,7 @@ assert.equal(futurePage.memory.get(existingKey),existingWork);
 console.log('PASS: HCM empty states, chapters, course routes, isolated progress and future text-only questions/reader/retries');
 
 const liveHcm=await boot({[existingKey]:existingWork},{course:'hcm',data:hcm});
-assert.equal(liveHcm.api.visibleQuestions().length,390);
+assert.equal(liveHcm.api.visibleQuestions().length,480);
 assert.equal(liveHcm.api.current().chapter,1);
 assert(!liveHcm.html.includes('Chờ nội dung'));
 liveHcm.click('[data-chapter]','2');
@@ -239,9 +239,9 @@ liveHcm.click('[data-mode]','reader');
 assert.equal([...liveHcm.html.matchAll(/class="reader-item"/g)].length,54,'Chapter 2 reader includes all supplied pages');
 liveHcm.click('[data-chapter]','0');
 liveHcm.click('[data-mode]','reader');
-assert.equal([...liveHcm.html.matchAll(/class="reader-item"/g)].length,205,'Reader preserves all supplied text pages through chapter 5');
+assert.equal([...liveHcm.html.matchAll(/class="reader-item"/g)].length,254,'Reader preserves all supplied text pages through chapter 6');
 liveHcm.click('[data-mode]','exam');
-assert.equal(liveHcm.document.querySelectorAll('[data-exam-start]').length,13);
+assert.equal(liveHcm.document.querySelectorAll('[data-exam-start]').length,16);
 const hcmForm=hcm.examForms[0];
 liveHcm.click('[data-exam-start]',hcmForm.id);
 assert(!liveHcm.html.includes('evidence-card focused'),'Unsubmitted HCM exam keeps source hidden');
@@ -254,7 +254,7 @@ liveHcm.click('[data-exam-submit]');liveHcm.click('[data-exam-confirm]');
 assert(liveHcm.html.includes('30/30 câu đúng'));
 assert(liveHcm.html.includes('evidence-card focused'),'Submitted HCM exam reveals its text source');
 assert.equal(liveHcm.memory.get(existingKey),existingWork,'Practice and exams do not alter CNXH progress');
-console.log('PASS: actual HCM bank, chapter filtering, source reveal, wrong-answer retry, all 205 source pages and 30-question grading');
+console.log('PASS: actual HCM bank, chapter filtering, source reveal, wrong-answer retry, all 254 source pages and 30-question grading');
 
 const hcmStorageKey='dai-cuong-hcm-v1';
 const beforeChapter3=JSON.parse(liveHcm.memory.get(hcmStorageKey));
@@ -395,6 +395,29 @@ bankPage.click('[data-mode]','reader');
 assert.equal([...bankPage.html.matchAll(/class="reader-item"/g)].length,30,'Past exam reader preserves all 30 source positions');
 
 const hcmImages=await boot({}, {course:'hcm',data:hcm});
+const c6=await boot({}, {course:'hcm',data:hcm});
+c6.click('[data-chapter]','6');
+assert.equal(c6.api.visibleQuestions().length,90);
+for(const [i,q] of c6.api.visibleQuestions().entries()){
+ c6.click('[data-index]',String(i));
+ assert(!c6.html.includes('data-slide-image'));
+ c6.key(String(q.answer+1));
+ const page=Number(q.source.sectionId.split('-p')[1]);
+ assert(c6.html.includes('Chính xác · Đáp án'));
+ assert(c6.html.includes(q.explanation),q.id);
+ assert(c6.html.includes('Chương 6 · Trang '+page+' ↗'));
+ assert(c6.html.includes('/hcm-slides/chapter-6/page-'+String(page).padStart(3,'0')+'.webp'));
+ assert(c6.html.includes('Bản chữ đã hiệu đính'));
+ if(page===15){
+  c6.click('[data-slide-open]');
+  assert(c6.html.includes('Slide chương 6 · Trang 15/49'));
+  assert(c6.html.includes('Liêm là trong sạch'));
+  c6.click('[data-slide-close]');
+ }
+}
+c6.click('[data-mode]','reader');
+assert.equal(c6.document.querySelectorAll('[data-slide-open]').length,49);
+console.log('PASS: chapter 6 explanations, slide links, reader and corrected text');
 const c5=await boot({}, {course:'hcm',data:hcm});
 c5.click('[data-chapter]','5');
 assert.equal(c5.api.visibleQuestions().length,60);
@@ -442,7 +465,7 @@ assert(hcmImages.html.includes('Chương 1 · Trang 2 ↗'));
 hcmImages.click('[data-practice-retry]','question');
 assert(!hcmImages.html.includes('data-slide-image'));
 hcmImages.click('[data-mode]','reader');
-assert.equal(hcmImages.document.querySelectorAll('[data-slide-open]').length,205,'HCM reader shows all original chapter 1–5 images');
+assert.equal(hcmImages.document.querySelectorAll('[data-slide-open]').length,254,'HCM reader shows all original chapter 1–6 images');
 console.log('PASS: 30 preserved exam positions, 147 deduplicated items, variant-aware progress/bookmarks, direct/context/absent evidence, image privacy, modal navigation and original PDF reader');
 
 for(const [course,data] of [['cnxh',raw],['hcm',hcm],['bank',bank]]){
