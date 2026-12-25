@@ -51,6 +51,11 @@ def compile_bank():
         if old and set(old['choices']) == set(choices):
             choices = old['choices']
             slot = choices.index(key)
+        elif old:
+            # Editorial rewrites keep the published grading index for saved attempts.
+            choices.pop(slot)
+            slot = old['answer']
+            choices.insert(slot, key)
         questions.append({
             'id': qid, 'sectionId': f'hcm-c{chapter}-p{page:02}',
             'question': stem, 'choices': choices, 'answer': slot,

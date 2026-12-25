@@ -8,7 +8,7 @@ marxist-nature|direct|2:21|Sơ đồ nối hệ tư tưởng Mác – Lênin v�
 subjective-factors|direct|2:23 2:27|Hai trang lần lượt trình bày phẩm chất và tài năng hoạt động, tổng kết thực tiễn.
 sacred-rights|direct|3:2|Khẳng định độc lập, tự do là quyền thiêng liêng bất khả xâm phạm và quyền bình đẳng dân tộc.
 departure-baggage|direct|2:29|Giai đoạn trước xuất dương: yêu nước, chí hướng cứu nước; không gán nhận thức Mác – Lênin có từ trước.
-proletarian-path|direct|3:16|Nêu trực tiếp con đường cách mạng vô sản để cứu nước, giải phóng dân tộc.
+proletarian-path|direct|3:16 3:11|Nêu trực tiếp con đường cách mạng vô sản để cứu nước, giải phóng dân tộc.
 duc-thanh-teacher|direct|2:29|Gạch đầu dòng ghi dạy học ở Dục Thanh, Phan Thiết.
 creative-marxism|direct|1:2|Khái niệm ghi vận dụng sáng tạo và phát triển chủ nghĩa Mác – Lênin trong điều kiện nước ta.
 nguyen-ai-quoc-name|context|2:31|Có Nguyễn Ái Quốc và Yêu sách năm 1919; không viết rõ đây là lần đầu dùng tên này.
@@ -23,7 +23,7 @@ lenin-reading-country|context|2:31|Có luận cương đăng báo L’Humanité 
 will-start-year|none|-|Không có mốc bắt đầu viết Di chúc năm 1965; ảnh Di chúc không đủ chứng minh năm.
 departure-year|direct|2:28 2:30|Sơ đồ và tiêu đề gắn xuất dương với giai đoạn từ năm 1911.
 party-foundation|context|2:53 4:15|Trang 2:53 nêu tư tưởng HCM là nền tảng, kim chỉ nam; 4:15 nêu Mác – Lênin, nhưng không có trọn công thức trong một phát biểu.
-colonial-before-metropole|direct|3:24|Tiêu đề nêu có khả năng thắng trước cách mạng vô sản chính quốc.
+colonial-before-metropole|direct|3:24 3:27|Tiêu đề nêu có khả năng thắng trước cách mạng vô sản chính quốc.
 versailles-date|context|2:31|Ghi năm 1919, không ghi ngày 18/6; cần nguồn ngoài slide để xác định ngày tháng.
 hue-family-visits|none|-|Không có số lần gia đình vào Huế hoặc đủ các mốc để suy ra trong sáu PDF.
 colonial-nature-period|direct|2:32 2:34|Trang 32 xác định thời kỳ, trang 34 nêu nội dung nhận thức bản chất chủ nghĩa thực dân của thời kỳ ấy.
@@ -68,7 +68,7 @@ soviet-1923-1924|direct|2:32|Danh sách chặng hoạt động ghi 1923–1924 t
 patriotic-two-trends|direct|2:2|Phân biệt phong trào Cần Vương và xu hướng dân chủ tư sản.
 colonial-union-year|context|2:32|Ghi chặng Pháp 1921–1923 nhưng không ghi năm sáng lập Hội Liên hiệp thuộc địa.
 duong-place|context|2:32|Có chặng Trung Quốc 1924–1927 và tác phẩm 1927; không nói trực tiếp nơi xuất bản.
-armed-uprising-form|context|3:31|Nêu bạo lực của quần chúng và toàn dân vùng dậy; không ghi nguyên văn thuật ngữ khởi nghĩa vũ trang toàn dân.
+armed-uprising-form|context|3:31 3:28|Nêu bạo lực của quần chúng và toàn dân vùng dậy; không ghi nguyên văn thuật ngữ khởi nghĩa vũ trang toàn dân.
 nation-beneficiaries|direct|3:22 3:23|Lực lượng, chủ thể và quyền lợi trong cuộc dân tộc cách mạng là toàn dân tộc.
 colonial-contradiction|direct|2:4|Sơ đồ mâu thuẫn dân tộc giữa dân tộc Việt Nam với thực dân Pháp xâm lược.
 territorial-independence|direct|3:10|Nêu độc lập gắn với thống nhất, toàn vẹn lãnh thổ.
@@ -82,7 +82,7 @@ independence-meaning|direct|3:8|Trích độc lập phải đem tự do, hạnh 
 declaration-writing-place|context|2:36|Có tuyên bố độc lập năm 1945 nhưng không ghi nơi soạn ở Hà Nội.
 violence-methods|direct|3:28 3:31|Nêu kết hợp đấu tranh chính trị và vũ trang tùy tình hình cụ thể.
 revolutions-compared|direct|3:12 3:13|Lần lượt so sánh cách mạng Mỹ, Pháp và cách mạng Nga.
-class-standpoint|context|3:16 3:21|Con đường vô sản và bản chất giai cấp; không có nguyên văn lập trường khi giải quyết vấn đề dân tộc.
+class-standpoint|context|3:16 3:21 2:31|Con đường vô sản và bản chất giai cấp; không có nguyên văn lập trường khi giải quyết vấn đề dân tộc.
 political-independence|direct|3:9|Độc lập thực sự, triệt để trên các lĩnh vực quốc gia thể hiện quyền tự quyết.
 declaration-year|direct|3:5|Trang ghi Tuyên ngôn 2/9/1945.
 declaration-human-rights|direct|3:2 3:3 3:5|Liên hệ quyền con người, quyền dân tộc với Tuyên ngôn Việt Nam 1945. Nhận xét giá trị văn chương là cách diễn đạt của câu gốc.
@@ -110,7 +110,7 @@ unesco-description|none|-|Trang 2:52 nói bức tường ở Paris, không có N
 confucius-merit|direct|2:13|Có nguyên văn ưu điểm Khổng Tử là tu dưỡng đạo đức cá nhân.
 national-question-substance|direct|3:11 3:16|Trọng tâm giải phóng dân tộc và lựa chọn con đường cứu nước.
 unity-mother-point|context|5:3|Đoàn kết có ý nghĩa chiến lược và quyết định thành công. Không có nguyên văn cụm điểm mẹ.
-long-resistance|context|2:37|Có trường kỳ kháng chiến, không có nguyên văn phần kết khẩu hiệu nhất định thắng lợi.
+long-resistance|context|2:37 3:24|Có trường kỳ kháng chiến, không có nguyên văn phần kết khẩu hiệu nhất định thắng lợi.
 thought-scope|direct|1:2|Khái niệm bao quát từ cách mạng dân tộc dân chủ nhân dân đến cách mạng XHCN.
 nothing-precious-year|context|3:7|Có khẩu hiệu nhưng không xác nhận năm 1966; không gán năm 1946 từ ảnh bên cạnh.
 our-strength-quote|direct|3:24|Có nguyên văn toàn quốc đồng bào đem sức ta mà tự giải phóng cho ta.

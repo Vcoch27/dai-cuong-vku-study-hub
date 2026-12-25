@@ -107,7 +107,7 @@
         "Từ phong trào Cần Vương đến các cuộc vận động dân chủ đầu thế kỷ XX"
       ],
       "answer": 0,
-      "explanation": "Khái niệm bao quát tiến trình từ cách mạng dân tộc dân chủ nhân dân đến cách mạng xã hội chủ nghĩa. Phương án cuối đảo chiều tiến trình; hai phương án khác thay đổi nội dung và phạm vi.",
+      "explanation": "Khái niệm bao quát hai giai đoạn, từ cách mạng dân tộc dân chủ nhân dân đến cách mạng xã hội chủ nghĩa. Đảo trình tự này sẽ làm sai tiến trình lịch sử.",
       "type": "phạm vi",
       "difficulty": "phân biệt",
       "chapter": 1,
@@ -195,15 +195,15 @@
     },
     {
       "id": "hcm-c1-q005",
-      "question": "Cặp yếu tố nào được xác định trong khái niệm tư tưởng Hồ Chí Minh khi nói về sự kết tinh văn hóa?",
+      "question": "Trong định nghĩa tư tưởng Hồ Chí Minh, hai thành tố nào được kết tinh cùng với việc vận dụng và phát triển chủ nghĩa Mác – Lênin?",
       "choices": [
         "Tinh hoa dân tộc và trí tuệ thời đại",
-        "Truyền thống gia đình và tri thức quản trị",
-        "Tinh hoa phương Đông và kinh nghiệm chính trị",
-        "Văn hóa Đông–Tây và kinh nghiệm"
+        "Trí tuệ thời đại và kinh nghiệm tổ chức",
+        "Truyền thống dân tộc và thực tiễn quốc tế",
+        "Tinh hoa dân tộc và lý luận về giai cấp"
       ],
       "answer": 0,
-      "explanation": "Khái niệm xác định cặp tinh hoa dân tộc và trí tuệ thời đại. Những cặp khác thu hẹp hoặc thay đổi một trong hai thành tố.",
+      "explanation": "Cụm từ cần nhớ là “tinh hoa dân tộc và trí tuệ thời đại”. Thực tiễn quốc tế là một phần bối cảnh hình thành tư tưởng, không thay cho khái niệm trí tuệ thời đại.",
       "type": "nguồn gốc",
       "difficulty": "phân biệt",
       "chapter": 1,
@@ -259,15 +259,15 @@
     },
     {
       "id": "hcm-c1-q007",
-      "question": "Một nghiên cứu phân tích quan điểm của Hồ Chí Minh nhưng chưa xem xét việc thực hiện chúng còn thiếu phương diện nào?",
+      "question": "Một nhóm đã hệ thống hóa các luận điểm của Hồ Chí Minh về nhà nước. Để nghiên cứu đủ hai phương diện của đối tượng môn học, nhóm cần làm gì tiếp theo?",
       "choices": [
-        "Sự hiện thực hóa tư tưởng trong cách mạng Việt Nam",
-        "Quá trình tiếp nhận văn hóa của các nhà tư tưởng phương Tây",
-        "Niên biểu những chuyến đi của Người ở các nước ngoài Việt Nam",
-        "Nguồn gốc ngôn ngữ của các khái niệm trong tác phẩm của Người"
+        "Xem các luận điểm đi vào thực tiễn ra sao",
+        "Phân loại luận điểm theo thời gian công bố",
+        "Xác định nguồn gốc lý luận của từng quan điểm",
+        "Đối chiếu cách diễn đạt giữa các bản thảo"
       ],
       "answer": 0,
-      "explanation": "Đối tượng môn học có cả lý luận và quá trình hiện thực hóa. Những thông tin về ngôn ngữ, các nhà tư tưởng khác hoặc hành trình cá nhân có thể hỗ trợ nghiên cứu nhưng không phải phương diện còn thiếu được hỏi.",
+      "explanation": "Nghiên cứu di sản lý luận mới giải quyết một phương diện. Cần xem các quan điểm đó đã đi vào hoạt động cách mạng ở Việt Nam như thế nào.",
       "type": "phân biệt",
       "difficulty": "vận dụng",
       "chapter": 1,
@@ -291,15 +291,15 @@
     },
     {
       "id": "hcm-c1-q008",
-      "question": "Cặp chủ đề nào thuộc cùng nội dung nghiên cứu về đoàn kết trong tư tưởng Hồ Chí Minh?",
+      "question": "Khi nghiên cứu cách Hồ Chí Minh tập hợp lực lượng trong nước và tranh thủ sự ủng hộ từ bên ngoài, cặp chủ đề nào bao quát đúng cả hai phạm vi?",
       "choices": [
-        "Liên kết kinh tế vùng và hợp tác chuyên môn quốc tế",
-        "Đoàn kết quốc tế và phân phối thu nhập quốc dân",
+        "Mặt trận dân tộc và liên minh công nông",
+        "Đoàn kết trong Đảng và hợp tác quốc tế",
         "Đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
-        "Đại đoàn kết toàn dân tộc và quản lý hành chính"
+        "Liên minh công nông và quan hệ ngoại giao nhà nước"
       ],
       "answer": 2,
-      "explanation": "Nội dung nghiên cứu ghép đại đoàn kết toàn dân tộc với đoàn kết quốc tế. Các phương án khác đưa thêm chủ đề quản lý, phân phối hoặc liên kết chuyên môn.",
+      "explanation": "Đoàn kết trong Đảng hay liên minh công nông đều hẹp hơn đoàn kết toàn dân. Quan hệ ngoại giao cũng chưa bao quát hết đoàn kết quốc tế.",
       "type": "nội dung",
       "difficulty": "phân biệt",
       "chapter": 1,
@@ -323,15 +323,15 @@
     },
     {
       "id": "hcm-c1-q009",
-      "question": "Nhóm vấn đề nào thuộc nội dung nghiên cứu về đời sống tinh thần và chủ thể xã hội trong tư tưởng Hồ Chí Minh?",
+      "question": "Một chuyên đề đã phân tích văn hóa và đạo đức. Để hoàn chỉnh nhóm nội dung này trong đối tượng nghiên cứu môn học, cần bổ sung vấn đề nào?",
       "choices": [
-        "Pháp luật, thị trường và tiền tệ",
-        "Quân sự, lãnh thổ và ngoại thương",
-        "Văn hóa, con người và đạo đức",
-        "Sản xuất, giá trị và lưu thông"
+        "Xây dựng nhà nước",
+        "Xây dựng khối đoàn kết",
+        "Xây dựng con người",
+        "Xây dựng tổ chức Đảng"
       ],
       "answer": 2,
-      "explanation": "Văn hóa, con người và đạo đức là một nhóm nội dung của môn học. Các nhóm còn lại thuộc những lĩnh vực chuyên biệt khác, không phải bộ ba đang được hỏi.",
+      "explanation": "Văn hóa, con người và đạo đức được nghiên cứu cùng nhau. Nhà nước, Đảng và đoàn kết thuộc những nhóm vấn đề khác.",
       "type": "nội dung",
       "difficulty": "phân biệt",
       "chapter": 1,
@@ -355,17 +355,17 @@
     },
     {
       "id": "hcm-c1-q010",
-      "question": "Yêu cầu phương pháp luận nào đặt tính đảng trong quan hệ với tính khoa học?",
+      "question": "Một sinh viên giữ vững lập trường cách mạng nhưng bỏ qua chứng cứ trái với kết luận ban đầu. Yêu cầu phương pháp luận nào bị vi phạm trực tiếp nhất?",
       "choices": [
-        "Dùng tính khoa học thay cho lập trường nghiên cứu",
-        "Lấy tính đảng làm đối tượng của tính khoa học",
+        "Kết hợp kế thừa với phát triển",
+        "Giữ quan điểm lịch sử cụ thể",
         "Thống nhất tính đảng và tính khoa học",
-        "Kế tiếp tính đảng bằng tính khoa học"
+        "Thống nhất giữa lý luận và thực tiễn cách mạng"
       ],
       "answer": 2,
-      "explanation": "Yêu cầu là thống nhất hai mặt, không chuyển thành kế tiếp, quan hệ đối tượng hoặc sự thay thế lập trường nghiên cứu.",
+      "explanation": "Giữ lập trường thể hiện tính đảng. Việc bỏ qua chứng cứ trái chiều làm mất tính khoa học của nghiên cứu.",
       "type": "phương pháp luận",
-      "difficulty": "cơ bản",
+      "difficulty": "vận dụng",
       "chapter": 1,
       "source": {
         "kind": "text",
@@ -537,11 +537,16 @@
             "chapter": 1,
             "page": 4,
             "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          },
+          {
+            "chapter": 1,
+            "page": 5,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -579,15 +584,15 @@
     },
     {
       "id": "hcm-c1-q017",
-      "question": "Phân tích văn bản của Hồ Chí Minh cần kết hợp với nghiên cứu nội dung nào?",
+      "question": "Khi nghiên cứu một lời kêu gọi của Hồ Chí Minh, tư liệu nào bổ sung trực tiếp phương diện hoạt động cho việc phân tích văn bản?",
       "choices": [
-        "Lịch sử xuất bản của các nhà in",
+        "Các lần tái bản và chú giải văn kiện",
         "Hoạt động thực tiễn của Người",
-        "Tiểu sử của các tác giả cùng thời",
-        "Cấu trúc ngữ pháp của các ngôn ngữ"
+        "Những cách dùng từ trong văn bản cùng thời",
+        "Các bản thảo khác nhau của lời kêu gọi"
       ],
       "answer": 1,
-      "explanation": "Sự kết hợp được nêu là giữa phân tích văn bản và nghiên cứu hoạt động thực tiễn của Hồ Chí Minh. Thông tin ngôn ngữ, tiểu sử người khác hoặc xuất bản không thay thế hoạt động thực tiễn.",
+      "explanation": "Phân tích văn bản giúp xác định nội dung tư tưởng. Việc Người làm cho thấy tư tưởng ấy được thực hiện ra sao.",
       "type": "quan hệ",
       "difficulty": "phân biệt",
       "chapter": 1,
@@ -611,15 +616,15 @@
     },
     {
       "id": "hcm-c1-q018",
-      "question": "Sử dụng kết quả của nhiều ngành để nghiên cứu tư tưởng Hồ Chí Minh thuộc hướng phương pháp nào?",
+      "question": "Một nhóm kết hợp kết quả của sử học, chính trị học và văn hóa học để giải thích cùng một vấn đề. Phương pháp nào thể hiện rõ nhất cách phối hợp đó?",
       "choices": [
-        "Rèn luyện phong cách diễn đạt",
-        "Nghiên cứu chuyên ngành, liên ngành",
-        "Quan điểm kế thừa và phát triển",
-        "Thống nhất tính đảng và tính khoa học"
+        "Phương pháp lịch sử",
+        "Nghiên cứu liên ngành",
+        "Phân tích văn bản",
+        "Nghiên cứu chuyên ngành"
       ],
       "answer": 1,
-      "explanation": "Dấu hiệu nhiều ngành gắn với phương pháp liên ngành, trong nhóm chuyên ngành và liên ngành. Hai phương án giữa thuộc phương pháp luận; phương án cuối thuộc ý nghĩa học tập.",
+      "explanation": "Liên ngành là kết hợp tri thức của nhiều ngành để giải quyết một vấn đề chung. Lịch sử ở đây là một trong các ngành tham gia.",
       "type": "phương pháp",
       "difficulty": "phân biệt",
       "chapter": 1,
@@ -643,15 +648,15 @@
     },
     {
       "id": "hcm-c1-q019",
-      "question": "Nội dung nào KHÔNG thuộc nhóm yêu cầu phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh?",
+      "question": "Nội dung nào thuộc phương pháp nghiên cứu cụ thể, KHÔNG thuộc năm yêu cầu phương pháp luận của môn học?",
       "choices": [
-        "Phân tích văn bản gắn với thực tiễn",
-        "Thống nhất giữa lập trường đảng và tính khoa học",
-        "Xem xét sự tiếp nối đồng thời với sự phát triển",
+        "Phân tích văn bản và hoạt động thực tiễn",
+        "Thống nhất giữa lý luận và thực tiễn cách mạng",
+        "Xem xét sự kế thừa và phát triển của tư tưởng",
         "Xem xét đối tượng trong hoàn cảnh lịch sử cụ thể"
       ],
       "answer": 0,
-      "explanation": "Phân tích văn bản kết hợp nghiên cứu hoạt động thực tiễn thuộc nhóm phương pháp cụ thể. Ba nội dung còn lại diễn đạt các yêu cầu phương pháp luận.",
+      "explanation": "Thống nhất lý luận với thực tiễn là nguyên tắc định hướng. Phân tích văn bản và khảo sát hoạt động thực tiễn của Hồ Chí Minh là cách triển khai nghiên cứu.",
       "type": "ngoại lệ",
       "difficulty": "phân biệt",
       "chapter": 1,
@@ -665,11 +670,16 @@
             "chapter": 1,
             "page": 4,
             "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          },
+          {
+            "chapter": 1,
+            "page": 5,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -707,15 +717,15 @@
     },
     {
       "id": "hcm-c1-q021",
-      "question": "Biểu hiện nào trực tiếp cho thấy người học biết vận dụng tư tưởng Hồ Chí Minh?",
+      "question": "Một nhóm sinh viên học về đoàn kết. Việc nào thể hiện rõ nhất khả năng dùng kiến thức để giải quyết vấn đề trong đời sống?",
       "choices": [
-        "Ghi nhớ đầy đủ các tiêu đề của từng chương học",
-        "Vận dụng kiến thức vào vấn đề cuộc sống",
-        "Sắp xếp đúng các tác phẩm theo thứ tự được xuất bản",
-        "Nhận ra chính xác các tên người trong một văn bản"
+        "Khái quát nguyên tắc tập hợp lực lượng",
+        "Đề xuất cách hòa giải mâu thuẫn",
+        "So sánh các quan niệm về lợi ích chung",
+        "Phân tích một lời kêu gọi đoàn kết"
       ],
       "answer": 1,
-      "explanation": "Vận dụng đòi hỏi đưa tri thức vào giải quyết vấn đề thực tế. Nhớ tác phẩm, tên người hay tiêu đề là hoạt động ghi nhớ, chưa thể hiện trực tiếp yêu cầu vận dụng.",
+      "explanation": "Hòa giải một bất đồng cụ thể đòi hỏi chuyển kiến thức thành cách hành động. So sánh và phân tích giúp hiểu lý luận để chuẩn bị cho bước đó.",
       "type": "ý nghĩa",
       "difficulty": "vận dụng",
       "chapter": 1,
@@ -747,7 +757,7 @@
         "Rèn nếp sinh hoạt và điều chỉnh thói quen giao tiếp cá nhân"
       ],
       "answer": 2,
-      "explanation": "Ba phương án sau đều gần với những ý nghĩa khác của môn học. Củng cố lập trường và phê phán quan điểm sai lệch được đặt trong nội dung nâng cao năng lực tư duy lý luận.",
+      "explanation": "Củng cố lập trường và chủ động phê phán quan điểm sai lệch giúp nâng cao năng lực tư duy lý luận. Rèn thói quen sinh hoạt, tình cảm và cách ứng xử thuộc các mục tiêu học tập khác.",
       "type": "ý nghĩa",
       "difficulty": "phân biệt",
       "chapter": 1,
@@ -761,11 +771,21 @@
             "chapter": 1,
             "page": 6,
             "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          },
+          {
+            "chapter": 1,
+            "page": 7,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          },
+          {
+            "chapter": 1,
+            "page": 8,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -971,7 +991,7 @@
         "Bồi dưỡng lập trường cách mạng và nâng cao năng lực tư duy lý luận"
       ],
       "answer": 1,
-      "explanation": "Tư tưởng về Đảng và nhà nước là nội dung cần nghiên cứu. Bồi dưỡng lập trường là ý nghĩa; hai phương án cuối lần lượt thuộc phương pháp luận và phương pháp cụ thể.",
+      "explanation": "Quan điểm về Đảng và nhà nước là đối tượng cần nghiên cứu. Củng cố lập trường là ý nghĩa học tập. Tính đảng gắn với tính khoa học là yêu cầu phương pháp luận, còn phân tích văn bản là phương pháp cụ thể.",
       "type": "phân biệt",
       "difficulty": "phân biệt",
       "chapter": 1,
@@ -985,25 +1005,40 @@
             "chapter": 1,
             "page": 3,
             "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          },
+          {
+            "chapter": 1,
+            "page": 4,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          },
+          {
+            "chapter": 1,
+            "page": 5,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          },
+          {
+            "chapter": 1,
+            "page": 6,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
     {
       "id": "hcm-c1-q030",
-      "question": "Cách hiểu nào thể hiện đúng đặc trưng “hệ thống quan điểm toàn diện và sâu sắc” của tư tưởng Hồ Chí Minh?",
+      "question": "Vì sao việc sắp xếp các câu nói của Hồ Chí Minh theo năm công bố chưa đủ để làm rõ tính hệ thống của tư tưởng Hồ Chí Minh?",
       "choices": [
-        "Danh mục các chủ trương quản lý được phân theo ngành kinh tế",
-        "Chuỗi sự kiện cá nhân được trình bày theo thời gian hoạt động",
-        "Tập hợp các lời khuyên đạo đức được sắp theo năm công bố",
-        "Các quan điểm liên hệ về vấn đề cơ bản của cách mạng"
+        "Cần thống kê tần suất xuất hiện của khái niệm",
+        "Cần làm rõ thời gian ra đời của từng tác phẩm",
+        "Cần xác định thể loại của từng văn bản",
+        "Cần chỉ ra quan hệ giữa các quan điểm về cách mạng"
       ],
       "answer": 3,
-      "explanation": "Tính hệ thống gắn với các quan điểm liên hệ về vấn đề cơ bản của cách mạng. Tập hợp lời khuyên, tiểu sử hoặc danh mục quản lý thu hẹp và đổi bản chất khái niệm.",
+      "explanation": "Trình tự thời gian giúp theo dõi sự phát triển. Tính hệ thống còn đòi hỏi làm rõ quan hệ giữa các quan điểm về những vấn đề cơ bản của cách mạng Việt Nam.",
       "type": "bản chất",
       "difficulty": "phân biệt",
       "chapter": 1,
@@ -1059,15 +1094,15 @@
     },
     {
       "id": "hcm-c2-q002",
-      "question": "Cuộc khai thác thuộc địa của thực dân Pháp tác động như thế nào đến cơ cấu xã hội Việt Nam?",
+      "question": "Những giai cấp, tầng lớp nào xuất hiện ở Việt Nam trong quá trình phân hóa xã hội dưới tác động của khai thác thuộc địa?",
       "choices": [
-        "Hình thành xã hội gồm công nhân công nghiệp và chủ trang trại",
-        "Củng cố cơ cấu xã hội gồm quý tộc phong kiến và nông nô",
-        "Thay quan hệ thuộc địa bằng quan hệ giữa các quốc gia độc lập",
-        "Thúc đẩy phân hóa xã hội, xuất hiện công nhân, tiểu tư sản, tư sản"
+        "Địa chủ, tư sản và công nhân",
+        "Nông dân, công nhân và tiểu tư sản",
+        "Tiểu tư sản, địa chủ và nông dân",
+        "Công nhân, tiểu tư sản và tư sản"
       ],
       "answer": 3,
-      "explanation": "Khai thác thuộc địa làm xã hội phân hóa và xuất hiện các giai cấp, tầng lớp mới. Hai phương án giữa thay sai cơ cấu; phương án cuối nhầm thay đổi xã hội với thay đổi địa vị dân tộc.",
+      "explanation": "Địa chủ và nông dân đã tồn tại trong xã hội phong kiến. Điểm mới là sự xuất hiện của công nhân, tiểu tư sản và tư sản.",
       "type": "nguyên nhân",
       "difficulty": "phân biệt",
       "chapter": 2,
@@ -1091,15 +1126,15 @@
     },
     {
       "id": "hcm-c2-q003",
-      "question": "Sự xuất hiện công nhân, tiểu tư sản, tư sản đầu thế kỷ XX tạo tiền đề trực tiếp cho nội dung nào?",
+      "question": "Sự xuất hiện của công nhân, tiểu tư sản và tư sản do khai thác thuộc địa tạo tiền đề xã hội trực tiếp cho phong trào nào?",
       "choices": [
-        "Phong trào dân chủ 1936–1939",
-        "Sự ra đời chính đảng vô sản",
-        "Cuộc vận động khởi nghĩa năm 1945",
+        "Phong trào Cần Vương cuối thế kỷ XIX",
+        "Phong trào dân chủ giai đoạn 1936–1939",
+        "Phong trào giải phóng dân tộc 1939–1945",
         "Phong trào yêu nước đầu thế kỷ XX"
       ],
       "answer": 3,
-      "explanation": "Sự xuất hiện các giai cấp, tầng lớp mới tạo tiền đề cho phong trào yêu nước đầu thế kỷ XX. Những sự kiện, phong trào ở giai đoạn sau không phải kết quả trực tiếp được xác định trong mối liên hệ này.",
+      "explanation": "Các lực lượng xã hội mới làm thay đổi cơ sở của phong trào yêu nước đầu thế kỷ XX. Cần Vương thuộc giai đoạn trước, còn hai cuộc vận động từ năm 1936 gắn với những nhiệm vụ cụ thể về sau.",
       "type": "quan hệ",
       "difficulty": "phân biệt",
       "chapter": 2,
@@ -1483,7 +1518,7 @@
         "Yêu nước, kiên cường, bất khuất, nhân nghĩa"
       ],
       "answer": 3,
-      "explanation": "Nhóm yêu nước, kiên cường, bất khuất, nhân nghĩa thuộc truyền thống dân tộc. Các phương án khác lần lượt thuộc chủ nghĩa Mác – Lênin hoặc tinh hoa văn hóa phương Tây.",
+      "explanation": "Yêu nước, kiên cường, bất khuất và nhân nghĩa thuộc truyền thống Việt Nam. Phép biện chứng duy vật thuộc chủ nghĩa Mác – Lênin, còn tư tưởng dân chủ phương Tây thuộc tinh hoa văn hóa nhân loại.",
       "type": "cơ sở lý luận",
       "difficulty": "phân biệt",
       "chapter": 2,
@@ -1497,11 +1532,16 @@
             "chapter": 2,
             "page": 8,
             "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 13,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -1739,7 +1779,7 @@
         "Lòng nhân ái cao cả của tôn giáo"
       ],
       "answer": 0,
-      "explanation": "Điểm phân biệt là chủ nghĩa Mác gắn với phương pháp làm việc biện chứng. Ba nội dung khác lần lượt gắn với Khổng Tử, Jêsu và Tôn Dật Tiên.",
+      "explanation": "Chủ nghĩa Mác gắn với phương pháp làm việc biện chứng. Khổng Tử đề cao tu dưỡng cá nhân, Jêsu nêu lòng nhân ái, còn Tôn Dật Tiên được đánh giá về sự phù hợp của chính sách.",
       "type": "quy thuộc",
       "difficulty": "phân biệt",
       "chapter": 2,
@@ -2115,15 +2155,15 @@
     },
     {
       "id": "hcm-c2-q035",
-      "question": "Thái độ nào phù hợp khi người quân tử có điều nghi hoặc?",
+      "question": "Trong chín tiêu chuẩn của người quân tử, yêu cầu nào ứng với tình huống chưa chắc mình hiểu đúng một sự việc?",
       "choices": [
         "Cẩn trọng khi hành động",
-        "Hỏi han để làm rõ điều nghi hoặc",
-        "Giữ trung thực khi nói",
-        "Kiềm chế khi nóng giận"
+        "Hỏi lại để làm rõ",
+        "Giữ lời nói trung thực",
+        "Giữ thái độ ôn hòa"
       ],
       "answer": 1,
-      "explanation": "Đối với điều nghi hoặc, yêu cầu tương ứng là hỏi để làm rõ. Cẩn trọng, trung thực và kiềm chế là những tiêu chuẩn khác nên cần phân biệt đúng hoàn cảnh.",
+      "explanation": "Khi còn nghi hoặc, người quân tử cần hỏi để làm rõ. Cẩn trọng là chuẩn mực về hành động, trung thực là chuẩn mực về lời nói.",
       "type": "đạo đức",
       "difficulty": "vận dụng",
       "chapter": 2,
@@ -2243,15 +2283,15 @@
     },
     {
       "id": "hcm-c2-q039",
-      "question": "Hồ Chí Minh dùng hình ảnh “kim chỉ nam” để nhấn mạnh vai trò nào của chủ nghĩa Mác – Lênin?",
+      "question": "Khi ví chủ nghĩa Mác – Lênin với “kim chỉ nam”, Hồ Chí Minh nhấn mạnh chức năng nào?",
       "choices": [
-        "Hệ thống hóa tiểu sử những người hoạt động cùng thời",
-        "Lưu giữ các phong tục của xã hội truyền thống Việt Nam",
-        "Định hướng cho hành động cách mạng tiến tới CNXH, CNCS",
-        "Phân loại các tôn giáo theo nghi lễ và phương thức tu dưỡng"
+        "Khái quát quy luật phát triển xã hội",
+        "Giải thích nguồn gốc của áp bức",
+        "Định hướng hành động cách mạng",
+        "Tổng kết kinh nghiệm đấu tranh"
       ],
       "answer": 2,
-      "explanation": "Hình ảnh kim chỉ nam, mặt trời soi sáng nhấn mạnh vai trò định hướng hành động cách mạng. Nó không diễn đạt vai trò lưu giữ phong tục, tiểu sử hoặc phân loại tôn giáo.",
+      "explanation": "Hình ảnh kim chỉ nam nhấn mạnh phương hướng hành động để tiến tới chủ nghĩa xã hội và chủ nghĩa cộng sản.",
       "type": "vai trò",
       "difficulty": "phân biệt",
       "chapter": 2,
@@ -2329,25 +2369,30 @@
             "chapter": 2,
             "page": 23,
             "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 27,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
     {
       "id": "hcm-c2-q042",
-      "question": "Nhóm nào gồm đúng bốn phẩm chất được xác định khi phân tích nhân tố chủ quan Hồ Chí Minh?",
+      "question": "Khi phân tích nhân tố chủ quan hình thành tư tưởng Hồ Chí Minh, bên cạnh hoài bão, tư duy độc lập sáng tạo và tinh thần kiên cường, cần kể đến phẩm chất nào?",
       "choices": [
-        "Hoài bão, tư duy sáng tạo, kiên cường và nhân ái",
-        "Hoài bão, truyền thống, kinh nghiệm, nhân ái",
-        "Kiên cường, sáng tạo, truyền thống và học thuyết",
-        "Hoài bão, văn hóa, kinh nghiệm và thời đại"
+        "Lòng nhân ái",
+        "Tính kỷ luật",
+        "Tinh thần tự phê bình",
+        "Đức tính tiết kiệm"
       ],
       "answer": 0,
-      "explanation": "Bốn phẩm chất được xác định là hoài bão, lý tưởng; tư duy độc lập, sáng tạo, nhạy bén; kiên cường, bất khuất; nhân ái. Các nhóm nhiễu ghép phẩm chất cá nhân với nguồn văn hóa, học thuyết hoặc bối cảnh.",
+      "explanation": "Bốn nhóm phẩm chất trong sơ đồ gồm hoài bão và lý tưởng, tư duy độc lập sáng tạo nhạy bén, tinh thần kiên cường bất khuất và trái tim nhân ái.",
       "type": "tổng hợp",
       "difficulty": "phân biệt",
       "chapter": 2,
@@ -2553,11 +2598,21 @@
             "chapter": 2,
             "page": 27,
             "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 31,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 33,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -2649,11 +2704,16 @@
             "chapter": 2,
             "page": 28,
             "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 35,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -2755,15 +2815,15 @@
     },
     {
       "id": "hcm-c2-q055",
-      "question": "Việc đến nhiều nước và đồng cảm với các dân tộc cùng cảnh ngộ góp phần hình thành điều gì ở Nguyễn Ái Quốc?",
+      "question": "Trong hành trình 1911–1920, việc nhận thấy nhiều dân tộc cùng chịu áp bức đã mở rộng tình cảm yêu nước của Nguyễn Ái Quốc theo hướng nào?",
       "choices": [
-        "Tư tưởng kháng chiến toàn dân",
-        "Nội dung cơ bản của cương lĩnh đầu tiên",
-        "Tình cảm quốc tế với dân tộc cùng cảnh ngộ",
-        "Chuyển hướng chiến lược sau năm 1939"
+        "Gắn bó với phong trào cải cách trong nước",
+        "Đề cao vai trò của giới trí thức yêu nước",
+        "Đồng cảm với dân tộc cùng cảnh ngộ",
+        "Tin vào con đường dân chủ tư sản"
       ],
       "answer": 2,
-      "explanation": "Đến nhiều nước và đồng cảm với các dân tộc cùng cảnh ngộ làm hình thành tình cảm quốc tế. Những nội dung khác gắn với các bước phát triển và nhiệm vụ về sau.",
+      "explanation": "Trải nghiệm ở nhiều nước giúp Nguyễn Ái Quốc nhận ra cảnh ngộ chung của các dân tộc bị áp bức. Sự đồng cảm ấy là biểu hiện của tình cảm quốc tế.",
       "type": "chuyển biến",
       "difficulty": "phân biệt",
       "chapter": 2,
@@ -2809,11 +2869,16 @@
             "chapter": 2,
             "page": 30,
             "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 31,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -2883,7 +2948,7 @@
     },
     {
       "id": "hcm-c2-q059",
-      "question": "Luận cương của Lênin về vấn đề dân tộc và thuộc địa được đăng trên báo L’Humanité mà Nguyễn Ái Quốc tiếp cận vào thời điểm nào?",
+      "question": "Báo L’Humanité đăng Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin vào những ngày nào?",
       "choices": [
         "Ngày 16 và 17 tháng 12 năm 1919",
         "Ngày 16 và 17 tháng 7 năm 1919",
@@ -2937,11 +3002,16 @@
             "chapter": 2,
             "page": 31,
             "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 30,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -3051,7 +3121,7 @@
         "1928–1929"
       ],
       "answer": 1,
-      "explanation": "Chặng Trung Quốc là 1924–1927. Ba khoảng còn lại lần lượt gắn với Pháp, Liên Xô và Thái Lan.",
+      "explanation": "Nguyễn Ái Quốc hoạt động tại Trung Quốc trong chặng 1924–1927. Chặng 1921–1923 ở Pháp, 1923–1924 ở Liên Xô và 1928–1929 ở Thái Lan.",
       "type": "thời điểm",
       "difficulty": "phân biệt",
       "chapter": 2,
@@ -3193,25 +3263,30 @@
             "chapter": 2,
             "page": 33,
             "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 4,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
     {
       "id": "hcm-c2-q069",
-      "question": "Yếu tố nào trực tiếp xác định đường lối trong sự ra đời của Đảng Cộng sản Việt Nam?",
+      "question": "Khi phân biệt sự ra đời của tổ chức lãnh đạo với việc xác lập đường lối cách mạng năm 1930, yếu tố nào trực tiếp thể hiện đường lối?",
       "choices": [
-        "Thành lập các đoàn thể quần chúng",
-        "Cương lĩnh chính trị đúng đắn và sáng tạo",
-        "Lập các cơ sở sản xuất công nghiệp",
-        "Tổ chức chính quyền công nông"
+        "Mạng lưới các chi bộ trong nước",
+        "Cương lĩnh chính trị của Đảng",
+        "Đội ngũ cán bộ được đào tạo",
+        "Sự hợp nhất các tổ chức cộng sản"
       ],
       "answer": 1,
-      "explanation": "Cương lĩnh xác định đường lối chính trị. Các tổ chức chính quyền, đoàn thể và cơ sở sản xuất không thay thế chức năng của cương lĩnh.",
+      "explanation": "Hợp nhất các tổ chức giải quyết vấn đề tổ chức lãnh đạo. Cương lĩnh chính trị xác định đường lối cách mạng.",
       "type": "nguyên nhân",
       "difficulty": "vận dụng",
       "chapter": 2,
@@ -3563,7 +3638,7 @@
         "Toàn dân, toàn diện, trường kỳ, tự lực cánh sinh"
       ],
       "answer": 3,
-      "explanation": "Bốn thành tố là toàn dân, toàn diện, trường kỳ, tự lực cánh sinh. Các phương án nhiễu lần lượt đổi điểm tựa, thu hẹp phạm vi hoặc thu hẹp lực lượng.",
+      "explanation": "Toàn dân nói về lực lượng, toàn diện nói về phạm vi, trường kỳ nói về thời gian. Tự lực cánh sinh xác định điểm tựa là sức mình, dù vẫn tranh thủ sự giúp đỡ quốc tế.",
       "type": "phương châm",
       "difficulty": "phân biệt",
       "chapter": 2,
@@ -3577,11 +3652,16 @@
             "chapter": 2,
             "page": 37,
             "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 24,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -3747,7 +3827,7 @@
     },
     {
       "id": "hcm-c2-q086",
-      "question": "Giá trị của tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam được thể hiện đầy đủ qua nội dung nào?",
+      "question": "Giá trị của tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam thể hiện thế nào khi xét cả nhiệm vụ giành độc lập và nhiệm vụ sau khi giành chính quyền?",
       "choices": [
         "Tập hợp phong trào yêu nước theo mô hình cải cách",
         "Dẫn đường giải phóng dân tộc và xây dựng xã hội mới",
@@ -3929,11 +4009,16 @@
             "chapter": 3,
             "page": 2,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 3,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -4195,15 +4280,15 @@
     },
     {
       "id": "hcm-c3-q010",
-      "question": "Nhóm mục tiêu nào thể hiện khát vọng của Hồ Chí Minh về độc lập và đời sống nhân dân?",
+      "question": "Trong lời bày tỏ nguyện vọng với báo chí nước ngoài đầu năm 1946, Hồ Chí Minh gắn độc lập của nước và tự do của dân với những nhu cầu cụ thể nào?",
       "choices": [
-        "Nước độc lập, kinh tế mạnh, duy trì thứ bậc thuộc địa",
-        "Dân có cơm áo, được học hành, tiếp tục chế độ bảo hộ",
-        "Nước độc lập, dân tự do, mở rộng phạm vi lãnh thổ",
-        "Nước độc lập, dân tự do, có cơm áo và học hành"
+        "Có ruộng đất, vốn và công cụ sản xuất",
+        "Có nhà ở, thuốc men và được nghỉ ngơi",
+        "Có việc làm, nhà ở và được học nghề",
+        "Có cơm ăn, áo mặc và được học hành"
       ],
       "answer": 3,
-      "explanation": "Khát vọng gắn độc lập quốc gia với tự do của dân và đời sống cơm áo, học hành. Các phương án còn lại thêm mục tiêu mở rộng lãnh thổ hoặc giữ quan hệ thuộc địa, bảo hộ.",
+      "explanation": "Điểm cần nhớ trong lời bày tỏ năm 1946 là cơm ăn, áo mặc và học hành. Thuốc men và nghỉ ngơi xuất hiện khi Người mô tả đời sống trong xã hội mới.",
       "type": "tổng hợp",
       "difficulty": "phân biệt",
       "chapter": 3,
@@ -4217,11 +4302,16 @@
             "chapter": 3,
             "page": 8,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 35,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -4377,11 +4467,16 @@
             "chapter": 3,
             "page": 10,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 9,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -4459,7 +4554,7 @@
         "Phan Bội Châu – “cốt cách phong kiến”"
       ],
       "answer": 2,
-      "explanation": "Nhận xét về Phan Chu Trinh là “chẳng khác gì xin giặc rủ lòng thương”. Hai nhận xét còn lại lần lượt gắn với Hoàng Hoa Thám và Phan Bội Châu, không hoán đổi cho nhau.",
+      "explanation": "Phan Châu Trinh gắn với nhận xét “xin giặc rủ lòng thương”. Nhận xét “cốt cách phong kiến” nói về Hoàng Hoa Thám, còn “rước beo cửa sau” nói về Phan Bội Châu.",
       "type": "quy thuộc",
       "difficulty": "phân biệt",
       "chapter": 3,
@@ -4665,11 +4760,16 @@
             "chapter": 3,
             "page": 16,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 31,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -4915,7 +5015,7 @@
         "kind": "text",
         "sectionId": "hcm-c3-p24",
         "label": "Chương 3 · d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc · Trang 24",
-        "evidence": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc\n\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của CM vô sản”. “Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nổ lực tự giải phóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n\n“Kháng chiến trường kỳ gian khổ đồng thời phải tự lực cánh sinh. Trông vào sức mình … Cố nhiên sự giúp đỡ của các nước bạn là quan trọng nhưng không được ỷ lại, không được ngồi mong chờ người khác. Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”.\n\nMinh họa/đối chiếu hình ảnh: Hình ảnh các phong trào đấu tranh cách mạng, quần chúng.",
+        "evidence": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc\n\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của CM vô sản”. “Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nỗ lực tự giải phóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n\n“Kháng chiến trường kỳ gian khổ đồng thời phải tự lực cánh sinh. Trông vào sức mình … Cố nhiên sự giúp đỡ của các nước bạn là quan trọng nhưng không được ỷ lại, không được ngồi mong chờ người khác. Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”.\n\nMinh họa/đối chiếu hình ảnh: Hình ảnh các phong trào đấu tranh cách mạng, quần chúng.",
         "slides": [
           {
             "chapter": 3,
@@ -4947,17 +5047,22 @@
         "kind": "text",
         "sectionId": "hcm-c3-p24",
         "label": "Chương 3 · d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc · Trang 24",
-        "evidence": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc\n\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của CM vô sản”. “Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nổ lực tự giải phóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n\n“Kháng chiến trường kỳ gian khổ đồng thời phải tự lực cánh sinh. Trông vào sức mình … Cố nhiên sự giúp đỡ của các nước bạn là quan trọng nhưng không được ỷ lại, không được ngồi mong chờ người khác. Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”.\n\nMinh họa/đối chiếu hình ảnh: Hình ảnh các phong trào đấu tranh cách mạng, quần chúng.",
+        "evidence": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc\n\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của CM vô sản”. “Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nỗ lực tự giải phóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n\n“Kháng chiến trường kỳ gian khổ đồng thời phải tự lực cánh sinh. Trông vào sức mình … Cố nhiên sự giúp đỡ của các nước bạn là quan trọng nhưng không được ỷ lại, không được ngồi mong chờ người khác. Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”.\n\nMinh họa/đối chiếu hình ảnh: Hình ảnh các phong trào đấu tranh cách mạng, quần chúng.",
         "slides": [
           {
             "chapter": 3,
             "page": 24,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 27,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -4979,7 +5084,7 @@
         "kind": "text",
         "sectionId": "hcm-c3-p24",
         "label": "Chương 3 · d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc · Trang 24",
-        "evidence": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc\n\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của CM vô sản”. “Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nổ lực tự giải phóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n\n“Kháng chiến trường kỳ gian khổ đồng thời phải tự lực cánh sinh. Trông vào sức mình … Cố nhiên sự giúp đỡ của các nước bạn là quan trọng nhưng không được ỷ lại, không được ngồi mong chờ người khác. Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”.\n\nMinh họa/đối chiếu hình ảnh: Hình ảnh các phong trào đấu tranh cách mạng, quần chúng.",
+        "evidence": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc\n\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của CM vô sản”. “Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nỗ lực tự giải phóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n\n“Kháng chiến trường kỳ gian khổ đồng thời phải tự lực cánh sinh. Trông vào sức mình … Cố nhiên sự giúp đỡ của các nước bạn là quan trọng nhưng không được ỷ lại, không được ngồi mong chờ người khác. Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”.\n\nMinh họa/đối chiếu hình ảnh: Hình ảnh các phong trào đấu tranh cách mạng, quần chúng.",
         "slides": [
           {
             "chapter": 3,
@@ -5011,7 +5116,7 @@
         "kind": "text",
         "sectionId": "hcm-c3-p25",
         "label": "Chương 3 · Nội dung trang 25 · Trang 25",
-        "evidence": "“ Chủ nghĩa đế quốc là con đỉa hai vòi, một vòi bám vào giai cấp vô sản ở chính quốc và một cái vòi khác bám vào giai cấp vô sản ở thuộc địa. Nếu người ta muốn giết con vật ấy, người ta đồng thời phải cắt cả hai vòi” ( Hồ Chí Minh toàn tập, t 1, tr 298)\n\n“Độc lập tự do không thể cầu xin mà có được”. “Chủ nghĩa thực dân tự bản thân nó đã là một hành động bạo lực của kẻ mạnh đối với kể yếu”. Hồ Chí Minh\n\nMinh họa/đối chiếu hình ảnh: Ảnh thực dân, lực lượng vũ trang và tranh châm biếm con đỉa hai vòi.",
+        "evidence": "“ Chủ nghĩa đế quốc là con đỉa hai vòi, một vòi bám vào giai cấp vô sản ở chính quốc và một cái vòi khác bám vào giai cấp vô sản ở thuộc địa. Nếu người ta muốn giết con vật ấy, người ta đồng thời phải cắt cả hai vòi” ( Hồ Chí Minh toàn tập, t 1, tr 298)\n\n“Độc lập tự do không thể cầu xin mà có được”. “Chủ nghĩa thực dân tự bản thân nó đã là một hành động bạo lực của kẻ mạnh đối với kẻ yếu”. Hồ Chí Minh\n\nMinh họa/đối chiếu hình ảnh: Ảnh thực dân, lực lượng vũ trang và tranh châm biếm con đỉa hai vòi.",
         "slides": [
           {
             "chapter": 3,
@@ -5081,11 +5186,16 @@
             "chapter": 3,
             "page": 28,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 29,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -5539,15 +5649,15 @@
     },
     {
       "id": "hcm-c3-q052",
-      "question": "Mục tiêu kinh tế phát triển cao được đặt trong quan hệ nào với mục tiêu chính trị?",
+      "question": "Một đề án xây dựng chủ nghĩa xã hội đặt mục tiêu phát triển kinh tế cao. Khi đánh giá đề án về mặt chính trị, cần xem xét quan hệ nào?",
       "choices": [
-        "Hoàn thành trước khi xác định mục tiêu chính trị",
-        "Tách thành lĩnh vực độc lập với chính trị",
-        "Được thay thế bằng mở rộng bộ máy chính trị",
-        "Gắn bó mật thiết với mục tiêu chính trị"
+        "Dân chủ là kết quả tự phát của tăng trưởng kinh tế",
+        "Quyền làm chủ được xác lập sau công nghiệp hóa",
+        "Tăng trưởng kinh tế phụ thuộc vào quy mô bộ máy",
+        "Phát triển kinh tế gắn với quyền làm chủ của dân"
       ],
       "answer": 3,
-      "explanation": "Mục tiêu kinh tế và chính trị gắn bó mật thiết. Không xem chúng là hai lĩnh vực tách rời, không trì hoãn xác định mục tiêu chính trị và không lấy mở rộng bộ máy thay cho phát triển kinh tế.",
+      "explanation": "Mục tiêu kinh tế gắn mật thiết với mục tiêu chính trị. Kinh tế phát triển tạo điều kiện để nhân dân tham gia quản lý nhà nước, chứ tăng trưởng tự nó chưa bảo đảm quyền làm chủ.",
       "type": "quan hệ",
       "difficulty": "phân biệt",
       "chapter": 3,
@@ -5561,11 +5671,21 @@
             "chapter": 3,
             "page": 38,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 37,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 36,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -5913,11 +6033,21 @@
             "chapter": 3,
             "page": 49,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 47,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 48,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -6275,15 +6405,15 @@
     },
     {
       "id": "hcm-c3-q075",
-      "question": "Hai người có mức đóng góp lao động khác nhau nhưng được chia thu nhập như nhau sẽ đặt ra vấn đề gì?",
+      "question": "Một xí nghiệp chia đều phần tiền công theo sản phẩm dù số sản phẩm đạt chuẩn của mỗi người khác nhau, đơn giá như nhau. Nguyên tắc nào bị vi phạm?",
       "choices": [
-        "Chưa chuyển sang phân phối theo nhu cầu",
-        "Chưa sử dụng mức góp vốn làm căn cứ",
-        "Chưa tăng mức bình quân của thu nhập",
-        "Sai nguyên tắc phân phối theo lao động"
+        "Phân phối theo nhu cầu",
+        "Phân phối theo vốn góp",
+        "Phân phối bình quân",
+        "Phân phối theo lao động"
       ],
       "answer": 3,
-      "explanation": "Mức đóng góp khác nhau mà chia bằng nhau không phản ánh phân phối theo lao động. Cần phân biệt với phân phối theo nhu cầu, theo vốn góp hoặc tăng mức bình quân, là những tiêu chí khác.",
+      "explanation": "Với cùng đơn giá, số sản phẩm đạt chuẩn phản ánh mức đóng góp. Chia đều khoản tiền công này là phân phối bình quân, trái với phân phối theo lao động.",
       "type": "phân phối",
       "difficulty": "vận dụng",
       "chapter": 3,
@@ -6457,11 +6587,16 @@
             "chapter": 3,
             "page": 61,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 67,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -6489,11 +6624,16 @@
             "chapter": 3,
             "page": 8,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 9,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -6571,7 +6711,7 @@
         "Không; vì hai cuộc cách mạng phải hoàn thành cùng lúc"
       ],
       "answer": 1,
-      "explanation": "Khả năng thắng trước thể hiện chủ động, không phủ nhận quan hệ mật thiết với cách mạng thế giới. Phương án cuối phủ nhận tách rời nhưng gắn thêm yêu cầu cùng lúc nên cũng không đúng.",
+      "explanation": "Khả năng thắng trước nói về tính chủ động và thời điểm thắng lợi. Hai cuộc cách mạng vẫn tác động qua lại trong đấu tranh chống đế quốc, dù có thể thành công ở hai thời điểm khác nhau.",
       "type": "phân biệt",
       "difficulty": "vận dụng",
       "chapter": 3,
@@ -6579,17 +6719,22 @@
         "kind": "text",
         "sectionId": "hcm-c3-p24",
         "label": "Chương 3 · d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc · Trang 24",
-        "evidence": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc\n\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của CM vô sản”. “Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nổ lực tự giải phóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n\n“Kháng chiến trường kỳ gian khổ đồng thời phải tự lực cánh sinh. Trông vào sức mình … Cố nhiên sự giúp đỡ của các nước bạn là quan trọng nhưng không được ỷ lại, không được ngồi mong chờ người khác. Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”.\n\nMinh họa/đối chiếu hình ảnh: Hình ảnh các phong trào đấu tranh cách mạng, quần chúng.",
+        "evidence": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc\n\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của CM vô sản”. “Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nỗ lực tự giải phóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n\n“Kháng chiến trường kỳ gian khổ đồng thời phải tự lực cánh sinh. Trông vào sức mình … Cố nhiên sự giúp đỡ của các nước bạn là quan trọng nhưng không được ỷ lại, không được ngồi mong chờ người khác. Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”.\n\nMinh họa/đối chiếu hình ảnh: Hình ảnh các phong trào đấu tranh cách mạng, quần chúng.",
         "slides": [
           {
             "chapter": 3,
             "page": 24,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 27,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -6611,17 +6756,22 @@
         "kind": "text",
         "sectionId": "hcm-c3-p25",
         "label": "Chương 3 · Nội dung trang 25 · Trang 25",
-        "evidence": "“ Chủ nghĩa đế quốc là con đỉa hai vòi, một vòi bám vào giai cấp vô sản ở chính quốc và một cái vòi khác bám vào giai cấp vô sản ở thuộc địa. Nếu người ta muốn giết con vật ấy, người ta đồng thời phải cắt cả hai vòi” ( Hồ Chí Minh toàn tập, t 1, tr 298)\n\n“Độc lập tự do không thể cầu xin mà có được”. “Chủ nghĩa thực dân tự bản thân nó đã là một hành động bạo lực của kẻ mạnh đối với kể yếu”. Hồ Chí Minh\n\nMinh họa/đối chiếu hình ảnh: Ảnh thực dân, lực lượng vũ trang và tranh châm biếm con đỉa hai vòi.",
+        "evidence": "“ Chủ nghĩa đế quốc là con đỉa hai vòi, một vòi bám vào giai cấp vô sản ở chính quốc và một cái vòi khác bám vào giai cấp vô sản ở thuộc địa. Nếu người ta muốn giết con vật ấy, người ta đồng thời phải cắt cả hai vòi” ( Hồ Chí Minh toàn tập, t 1, tr 298)\n\n“Độc lập tự do không thể cầu xin mà có được”. “Chủ nghĩa thực dân tự bản thân nó đã là một hành động bạo lực của kẻ mạnh đối với kẻ yếu”. Hồ Chí Minh\n\nMinh họa/đối chiếu hình ảnh: Ảnh thực dân, lực lượng vũ trang và tranh châm biếm con đỉa hai vòi.",
         "slides": [
           {
             "chapter": 3,
             "page": 25,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 27,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -6667,7 +6817,7 @@
         "Đặt đấu tranh chính trị cao hơn mục tiêu giành chính quyền"
       ],
       "answer": 0,
-      "explanation": "Sai ở việc cắt quan hệ giữa lực lượng vũ trang với cơ sở quần chúng và đấu tranh chính trị. Ba phương án khác là những vấn đề khác, không chỉ đúng lỗi của lập luận.",
+      "explanation": "Lập luận bỏ qua vai trò của các đoàn thể và phong trào chính trị trong việc xây dựng lực lượng vũ trang. Lựa chọn hình thức đấu tranh theo tình hình khác với việc bỏ qua cơ sở quần chúng.",
       "type": "phân biệt",
       "difficulty": "vận dụng",
       "chapter": 3,
@@ -6681,11 +6831,16 @@
             "chapter": 3,
             "page": 31,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 28,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -6777,25 +6932,30 @@
             "chapter": 3,
             "page": 41,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 35,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
     {
       "id": "hcm-c3-q091",
-      "question": "Cặp nào phân biệt đúng mục tiêu và động lực của xây dựng CNXH?",
+      "question": "Trong một chương trình xây dựng xã hội mới, đâu là cách phân biệt đúng mục tiêu và động lực?",
       "choices": [
-        "Mục tiêu: kết quả cần đạt; động lực: nhân tố thúc đẩy phát triển",
-        "Mục tiêu là khó khăn cần xử lý; động lực là chỉ tiêu thu nhập",
-        "Mục tiêu là phương tiện huy động; động lực là kết quả hướng tới",
-        "Mục tiêu là nguồn lực quốc tế; động lực là kế hoạch phân phối"
+        "Mục tiêu là kết quả cần đạt, động lực thúc đẩy hành động",
+        "Mục tiêu là nguồn lực hiện có, động lực là mức sống cần đạt",
+        "Mục tiêu là sức thúc đẩy, động lực là kết quả dự kiến",
+        "Mục tiêu là cách huy động, động lực là chỉ tiêu cần đạt"
       ],
       "answer": 0,
-      "explanation": "Mục tiêu chỉ điều muốn đạt; động lực chỉ nhân tố thúc đẩy quá trình đạt mục tiêu. Các phương án khác hoán đổi hai vai trò hoặc thu hẹp chúng thành khó khăn, thu nhập, viện trợ và phân phối.",
+      "explanation": "Nâng cao đời sống là kết quả hướng tới. Những nhân tố thúc đẩy con người hoạt động để đạt kết quả đó là động lực.",
       "type": "phân biệt",
       "difficulty": "phân biệt",
       "chapter": 3,
@@ -6809,11 +6969,16 @@
             "chapter": 3,
             "page": 43,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 36,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -6915,15 +7080,15 @@
     },
     {
       "id": "hcm-c3-q095",
-      "question": "Điểm xuất phát nông nghiệp lạc hậu đặt ra nhiệm vụ xây dựng nào trong quá độ lên CNXH?",
+      "question": "Từ điểm xuất phát nông nghiệp lạc hậu, Việt Nam cần thực hiện nhiệm vụ nào để tạo điều kiện sản xuất cho xã hội mới?",
       "choices": [
-        "Tách phát triển công nghiệp khỏi quá trình cải tạo xã hội",
-        "Duy trì sản xuất cũ để tránh thay đổi quan hệ kinh tế",
-        "Xây nền tảng vật chất – kỹ thuật, tạo các tiền đề mới",
-        "Hoàn tất phát triển tư bản rồi mới xác định mục tiêu xã hội"
+        "Hoàn thành giai đoạn phát triển tư bản chủ nghĩa",
+        "Hoàn tất cải tạo trước khi xây dựng cơ sở mới",
+        "Xây dựng nền tảng vật chất và kỹ thuật",
+        "Lấy thay đổi cơ chế phân phối làm trọng tâm"
       ],
       "answer": 2,
-      "explanation": "Điểm xuất phát thấp gắn với nhiệm vụ xây nền tảng vật chất – kỹ thuật và các tiền đề kinh tế, chính trị, văn hóa, tư tưởng. Không đồng nghĩa giữ sản xuất cũ, đổi đường hướng hoặc tách công nghiệp khỏi cải tạo xã hội.",
+      "explanation": "Xuất phát điểm thấp đặt ra nhiệm vụ xây dựng nền tảng vật chất và kỹ thuật. Cải tạo xã hội cũ diễn ra cùng quá trình xây dựng, trong đó xây dựng giữ vai trò trọng tâm.",
       "type": "quan hệ",
       "difficulty": "phân biệt",
       "chapter": 3,
@@ -6937,11 +7102,16 @@
             "chapter": 3,
             "page": 55,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 56,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -7011,15 +7181,15 @@
     },
     {
       "id": "hcm-c3-q098",
-      "question": "Học kinh nghiệm xây dựng CNXH của nước bạn phải được kết hợp với yêu cầu nào?",
+      "question": "Hai nước cùng xây dựng chủ nghĩa xã hội nhưng có nguồn lực và nhu cầu khác nhau. Khi học kinh nghiệm nước bạn, căn cứ chủ yếu để chọn bước đi là gì?",
       "choices": [
-        "Dùng mô hình nước bạn thay việc phân tích thực tiễn",
-        "Giữ độc lập dân tộc, xuất phát từ thực tế Việt Nam",
-        "Lấy thành tích của nước bạn làm chỉ tiêu cố định cho dân",
-        "Đồng nhất bước đi trong nước với tiến độ của nước bạn"
+        "Quy mô đầu tư ban đầu trong mô hình được tham khảo",
+        "Điều kiện và năng lực thực tế của nhân dân trong nước",
+        "Thời gian nước bạn cần để đạt mục tiêu tương ứng",
+        "Thứ tự các bước đã đem lại kết quả ở nước bạn"
       ],
       "answer": 1,
-      "explanation": "Đoàn kết và học hỏi không phủ nhận độc lập, tự chủ và yêu cầu phù hợp thực tế Việt Nam. Sao chép bước đi, bỏ phân tích hoặc cố định chỉ tiêu theo nước khác đều không phải vận dụng sáng tạo.",
+      "explanation": "Kinh nghiệm nước bạn có giá trị tham khảo. Căn cứ để xác định biện pháp là đặc điểm dân tộc, điều kiện thực tế, nhu cầu và khả năng của nhân dân.",
       "type": "phân biệt",
       "difficulty": "vận dụng",
       "chapter": 3,
@@ -7033,11 +7203,16 @@
             "chapter": 3,
             "page": 61,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 67,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -7075,15 +7250,15 @@
     },
     {
       "id": "hcm-c3-q100",
-      "question": "Mối quan hệ hai chiều giữa độc lập dân tộc và CNXH được khái quát đúng như thế nào?",
+      "question": "Quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội được khái quát đúng nhất như thế nào?",
       "choices": [
-        "Độc lập là cơ sở, tiền đề cho CNXH; CNXH bảo đảm độc lập dân tộc vững chắc",
-        "CNXH tạo tiền đề cho thuộc địa; độc lập thay mục tiêu xã hội mới",
-        "Độc lập là kết quả cuối CNXH; CNXH chờ hoàn tất dân chủ tư sản",
-        "Độc lập là nhiệm vụ đối ngoại; CNXH là nhiệm vụ tách khỏi dân tộc"
+        "Độc lập tạo tiền đề cho CNXH, CNXH củng cố nền độc lập",
+        "CNXH tạo tiền đề giành độc lập, độc lập củng cố CNXH",
+        "Độc lập và CNXH là hai kết quả của cùng một giai đoạn",
+        "Độc lập là mục tiêu lâu dài, CNXH là nhiệm vụ trước mắt"
       ],
       "answer": 0,
-      "explanation": "Hai chiều là độc lập dân tộc làm cơ sở, tiền đề tiến lên CNXH và CNXH bảo đảm độc lập vững chắc. Các phương án khác đảo trình tự, thay mục tiêu hoặc tách hai mặt của con đường cách mạng.",
+      "explanation": "Giành độc lập tạo cơ sở để tiến lên chủ nghĩa xã hội. Theo chiều ngược lại, xây dựng chủ nghĩa xã hội bảo đảm nền độc lập thực sự và vững chắc.",
       "type": "quan hệ",
       "difficulty": "phân biệt",
       "chapter": 3,
@@ -7097,25 +7272,30 @@
             "chapter": 3,
             "page": 63,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 62,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
     {
       "id": "hcm-c3-q101",
-      "question": "Nền tảng đại đoàn kết trong hệ điều kiện gắn độc lập dân tộc với CNXH khác cách diễn đạt “công nông là gốc” ở điểm nào?",
+      "question": "Khi chuyển từ luận điểm “công nông là gốc cách mệnh” sang điều kiện bảo đảm độc lập dân tộc gắn liền với CNXH, lực lượng nào được nêu thêm trong liên minh nền tảng?",
       "choices": [
-        "Chuyển vai trò công nhân sang vai trò giới chủ",
-        "Đổi chủ thể nhân dân thành bộ máy chuyên môn của Nhà nước",
-        "Nêu rõ thêm trí thức trong khối liên minh nền tảng",
-        "Thay liên minh giai cấp bằng hợp tác giữa các quốc gia"
+        "Tầng lớp tiểu thương",
+        "Tư sản dân tộc",
+        "Đội ngũ trí thức",
+        "Giới công thương"
       ],
       "answer": 2,
-      "explanation": "Hệ điều kiện ở đây nêu liên minh công nhân, nông dân và trí thức; cách diễn đạt lực lượng giải phóng dân tộc nhấn mạnh công – nông là gốc. Khác biệt không phải chuyển sang giới chủ, quốc gia hay bộ máy chuyên môn.",
+      "explanation": "Trong giải phóng dân tộc, công nhân và nông dân là nền tảng của lực lượng toàn dân. Khi xét điều kiện gắn độc lập dân tộc với CNXH, liên minh nền tảng được xác định gồm công nhân, nông dân và trí thức.",
       "type": "phân biệt",
       "difficulty": "phân biệt",
       "chapter": 3,
@@ -7129,11 +7309,16 @@
             "chapter": 3,
             "page": 64,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 22,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -7203,15 +7388,15 @@
     },
     {
       "id": "hcm-c3-q104",
-      "question": "Quan liêu, tham nhũng, nhũng nhiễu nhân dân đe dọa trực tiếp mối liên hệ nào cần giữ khi xây dựng CNXH?",
+      "question": "Cán bộ nhũng nhiễu khiến người dân bất bình và ngại phản ánh sai phạm. Hệ quả nào liên quan trực tiếp nhất đến yêu cầu giữ vững vai trò lãnh đạo của Đảng?",
       "choices": [
-        "Quan hệ gắn bó giữa Đảng với nhân dân, lòng tin của dân đối với Đảng",
-        "Quan hệ phân chia địa giới giữa các đơn vị hành chính",
-        "Quan hệ giữa công nghệ sản xuất và cơ cấu xuất khẩu",
-        "Quan hệ giữa các loại tiền tệ trong trao đổi hàng hóa"
+        "Suy giảm lòng tin của nhân dân đối với Đảng",
+        "Thu hẹp thẩm quyền của cơ quan kiểm tra",
+        "Thay đổi cơ chế phân công trong bộ máy",
+        "Suy giảm năng lực phối hợp giữa các cấp ủy"
       ],
       "answer": 0,
-      "explanation": "Các biểu hiện suy thoái làm dân bất bình, lo lắng, tổn hại lòng tin và quan hệ Đảng – dân; đối chiếu thêm yêu cầu Đảng không quan liêu, xa dân ở trang 59. Ba phương án khác không phản ánh tác hại chính trị trực tiếp ấy.",
+      "explanation": "Nhũng nhiễu gây bất bình, làm cán bộ xa dân và tổn hại lòng tin của nhân dân. Tình huống chưa cho thấy có thay đổi về thẩm quyền hay phân công.",
       "type": "quan hệ",
       "difficulty": "vận dụng",
       "chapter": 3,
@@ -7225,11 +7410,16 @@
             "chapter": 3,
             "page": 69,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 59,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -7275,7 +7465,7 @@
         "Cải lương thuộc địa → duy trì nền kinh tế bảo hộ"
       ],
       "answer": 2,
-      "explanation": "Trình tự là cách mạng dân tộc dân chủ nhân dân rồi cách mạng XHCN. Phương án thứ hai đảo chiều; hai phương án khác thay nội dung giai đoạn bằng con đường không được lựa chọn.",
+      "explanation": "Cách mạng dân tộc dân chủ nhân dân giải quyết nhiệm vụ giải phóng dân tộc trước mắt, tạo tiền đề để chuyển sang cách mạng xã hội chủ nghĩa.",
       "type": "trình tự",
       "difficulty": "phân biệt",
       "chapter": 3,
@@ -7385,11 +7575,16 @@
             "chapter": 3,
             "page": 63,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 62,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -7523,7 +7718,7 @@
     },
     {
       "id": "hcm-c3-q114",
-      "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ được Đại hội nào thông qua trong chuỗi vận dụng tư tưởng độc lập dân tộc gắn CNXH?",
+      "question": "Đại hội nào của Đảng đã thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội lần đầu tiên?",
       "choices": [
         "Đại hội IX của Đảng",
         "Đại hội IV của Đảng",
@@ -7651,15 +7846,15 @@
     },
     {
       "id": "hcm-c3-q118",
-      "question": "“Đem tài dân, sức dân, của dân làm lợi cho dân” kết hợp những phương diện nào?",
+      "question": "Trong luận điểm “Đem tài dân, sức dân, của dân làm lợi cho dân”, nhân dân được đặt ở những vị trí nào?",
       "choices": [
-        "Nguồn lực từ nhân dân và lợi ích cho nhóm quản lý",
-        "Nguồn lực từ giới chủ và quyền quyết định theo tài sản",
-        "Nguồn lực từ viện trợ và mục đích thay thế nội lực",
-        "Huy động nguồn lực trong nhân dân nhằm đem lại lợi ích cho nhân dân"
+        "Chủ thể đóng góp nguồn lực và cơ quan điều phối",
+        "Lực lượng thực hiện và bộ phận quản lý ngân sách",
+        "Đối tượng được hỗ trợ và cơ quan phân bổ vốn",
+        "Chủ thể đóng góp nguồn lực và người hưởng lợi"
       ],
       "answer": 3,
-      "explanation": "Phát huy nguồn lực của dân phải nhằm lợi ích của dân, trong sự nghiệp toàn dân do Đảng lãnh đạo. Không chuyển lợi ích sang nhóm quản lý hoặc thay nội lực bằng viện trợ, quyền tài sản của giới chủ.",
+      "explanation": "Tài, sức và của cho thấy nhân dân là chủ thể đóng góp. Làm lợi cho dân xác định chính nhân dân là người thụ hưởng thành quả.",
       "type": "nguồn lực",
       "difficulty": "phân biệt",
       "chapter": 3,
@@ -7673,11 +7868,16 @@
             "chapter": 3,
             "page": 67,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 59,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Trang PDF gốc tương ứng chính xác với đoạn văn bản đã dùng biên soạn câu hỏi."
+          "reason": "Đối chiếu các trang dưới đây để kiểm tra từng ý trong lời giải."
         }
       }
     },
@@ -16595,14 +16795,14 @@
       "chapter": 3,
       "page": 18,
       "title": "Đảng Cộng sản Việt Nam là người lãnh đạo duy nhất.",
-      "text": "Đảng Cộng sản Việt Nam là người lãnh đạo duy nhất.\n\nSlide giới thiệu hình Trịnh Đình Cửu, người dự Hội nghị hợp nhất các tổ chức cộng sản Việt Nam tại Ma Cao, Trung Quốc, ngày 3–2–1930, do Nguyễn Ái Quốc triệu tập và chủ trì; kèm tư liệu “Điều lệ vắn tắt của Đảng Cộng sản Việt Nam” (ảnh chụp tài liệu)."
+      "text": "Đảng Cộng sản Việt Nam là người lãnh đạo duy nhất.\n\nSlide giới thiệu hình Trịnh Đình Cửu, người dự Hội nghị hợp nhất các tổ chức cộng sản Việt Nam tại Cửu Long, Hồng Kông (Trung Quốc), ngày 3–2–1930, do Nguyễn Ái Quốc triệu tập và chủ trì; kèm tư liệu “Điều lệ vắn tắt của Đảng Cộng sản Việt Nam” (ảnh chụp tài liệu).\n\nĐính chính địa danh theo Bảo tàng Hồ Chí Minh. Hội nghị hợp nhất diễn ra tại Cửu Long, Hồng Kông. Bản chép ghi nhầm Ma Cao."
     },
     {
       "id": "hcm-c3-p19",
       "chapter": 3,
       "page": 19,
       "title": "Tư liệu “Sách lược vắn tắt của Đảng”.",
-      "text": "Tư liệu “Sách lược vắn tắt của Đảng”.\n\n- Ảnh chân dung Lê Hồng Sơn, một trong những người dự Hội nghị hợp nhất thành lập Đảng Cộng sản Việt Nam tại Ma Cao, Trung Quốc, năm 1930 do Nguyễn Ái Quốc triệu tập và chủ trì.\n- Slide chụp lại phần văn bản “Sách lược vắn tắt của Đảng”, thể hiện một số định hướng về đấu tranh giai cấp, phong trào công nhân, nông dân và quan hệ với các giai cấp, tổ chức khác.\n\nVì đây là ảnh chụp một trang tài liệu chữ nhỏ, xin xem ảnh gốc để đọc nguyên văn các điều khoản; không tự điền phần chữ bị mờ."
+      "text": "Tư liệu “Sách lược vắn tắt của Đảng”.\n\n- Ảnh chân dung Lê Hồng Sơn, một trong những người dự Hội nghị hợp nhất thành lập Đảng Cộng sản Việt Nam tại Cửu Long, Hồng Kông (Trung Quốc), năm 1930 do Nguyễn Ái Quốc triệu tập và chủ trì.\n- Slide chụp lại phần văn bản “Sách lược vắn tắt của Đảng”, thể hiện một số định hướng về đấu tranh giai cấp, phong trào công nhân, nông dân và quan hệ với các giai cấp, tổ chức khác.\n\nVì đây là ảnh chụp một trang tài liệu chữ nhỏ, xin xem ảnh gốc để đọc nguyên văn các điều khoản; không tự điền phần chữ bị mờ.\n\nĐính chính địa danh theo Bảo tàng Hồ Chí Minh. Hội nghị hợp nhất diễn ra tại Cửu Long, Hồng Kông. Bản chép ghi nhầm Ma Cao."
     },
     {
       "id": "hcm-c3-p20",
@@ -16637,14 +16837,14 @@
       "chapter": 3,
       "page": 24,
       "title": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc",
-      "text": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc\n\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của CM vô sản”. “Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nổ lực tự giải phóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n\n“Kháng chiến trường kỳ gian khổ đồng thời phải tự lực cánh sinh. Trông vào sức mình … Cố nhiên sự giúp đỡ của các nước bạn là quan trọng nhưng không được ỷ lại, không được ngồi mong chờ người khác. Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”.\n\nMinh họa/đối chiếu hình ảnh: Hình ảnh các phong trào đấu tranh cách mạng, quần chúng."
+      "text": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc\n\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của CM vô sản”. “Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nỗ lực tự giải phóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n\n“Kháng chiến trường kỳ gian khổ đồng thời phải tự lực cánh sinh. Trông vào sức mình … Cố nhiên sự giúp đỡ của các nước bạn là quan trọng nhưng không được ỷ lại, không được ngồi mong chờ người khác. Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”.\n\nMinh họa/đối chiếu hình ảnh: Hình ảnh các phong trào đấu tranh cách mạng, quần chúng."
     },
     {
       "id": "hcm-c3-p25",
       "chapter": 3,
       "page": 25,
       "title": "Nội dung trang 25",
-      "text": "“ Chủ nghĩa đế quốc là con đỉa hai vòi, một vòi bám vào giai cấp vô sản ở chính quốc và một cái vòi khác bám vào giai cấp vô sản ở thuộc địa. Nếu người ta muốn giết con vật ấy, người ta đồng thời phải cắt cả hai vòi” ( Hồ Chí Minh toàn tập, t 1, tr 298)\n\n“Độc lập tự do không thể cầu xin mà có được”. “Chủ nghĩa thực dân tự bản thân nó đã là một hành động bạo lực của kẻ mạnh đối với kể yếu”. Hồ Chí Minh\n\nMinh họa/đối chiếu hình ảnh: Ảnh thực dân, lực lượng vũ trang và tranh châm biếm con đỉa hai vòi."
+      "text": "“ Chủ nghĩa đế quốc là con đỉa hai vòi, một vòi bám vào giai cấp vô sản ở chính quốc và một cái vòi khác bám vào giai cấp vô sản ở thuộc địa. Nếu người ta muốn giết con vật ấy, người ta đồng thời phải cắt cả hai vòi” ( Hồ Chí Minh toàn tập, t 1, tr 298)\n\n“Độc lập tự do không thể cầu xin mà có được”. “Chủ nghĩa thực dân tự bản thân nó đã là một hành động bạo lực của kẻ mạnh đối với kẻ yếu”. Hồ Chí Minh\n\nMinh họa/đối chiếu hình ảnh: Ảnh thực dân, lực lượng vũ trang và tranh châm biếm con đỉa hai vòi."
     },
     {
       "id": "hcm-c3-p26",
@@ -18615,8 +18815,9 @@
       "image": "/hcm-slides/chapter-3/page-018.webp",
       "imageWidth": 1600,
       "imageHeight": 900,
-      "text": "Đảng Cộng sản Việt Nam là người lãnh đạo duy nhất\n",
-      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08"
+      "text": "Đảng Cộng sản Việt Nam là người lãnh đạo duy nhất.\n\nSlide giới thiệu hình Trịnh Đình Cửu, người dự Hội nghị hợp nhất các tổ chức cộng sản Việt Nam tại Cửu Long, Hồng Kông (Trung Quốc), ngày 3–2–1930, do Nguyễn Ái Quốc triệu tập và chủ trì; kèm tư liệu “Điều lệ vắn tắt của Đảng Cộng sản Việt Nam” (ảnh chụp tài liệu).\n\nĐính chính địa danh theo Bảo tàng Hồ Chí Minh. Hội nghị hợp nhất diễn ra tại Cửu Long, Hồng Kông. Bản chép ghi nhầm Ma Cao.",
+      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08",
+      "corrected": true
     },
     {
       "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf",
@@ -18625,8 +18826,9 @@
       "image": "/hcm-slides/chapter-3/page-019.webp",
       "imageWidth": 1600,
       "imageHeight": 900,
-      "text": "",
-      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08"
+      "text": "Tư liệu “Sách lược vắn tắt của Đảng”.\n\n- Ảnh chân dung Lê Hồng Sơn, một trong những người dự Hội nghị hợp nhất thành lập Đảng Cộng sản Việt Nam tại Cửu Long, Hồng Kông (Trung Quốc), năm 1930 do Nguyễn Ái Quốc triệu tập và chủ trì.\n- Slide chụp lại phần văn bản “Sách lược vắn tắt của Đảng”, thể hiện một số định hướng về đấu tranh giai cấp, phong trào công nhân, nông dân và quan hệ với các giai cấp, tổ chức khác.\n\nVì đây là ảnh chụp một trang tài liệu chữ nhỏ, xin xem ảnh gốc để đọc nguyên văn các điều khoản; không tự điền phần chữ bị mờ.\n\nĐính chính địa danh theo Bảo tàng Hồ Chí Minh. Hội nghị hợp nhất diễn ra tại Cửu Long, Hồng Kông. Bản chép ghi nhầm Ma Cao.",
+      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08",
+      "corrected": true
     },
     {
       "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf",
@@ -18675,8 +18877,9 @@
       "image": "/hcm-slides/chapter-3/page-024.webp",
       "imageWidth": 1600,
       "imageHeight": 900,
-      "text": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành \nthắng lợi trước cách mạng vô sản ở chính quốc\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn \nkết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một \ntrong những cái cánh của CM vô sản”.\n“Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nổ lực tự giải \nphóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n“Kháng chiến trường kỳ gian khổ đồng thời phải \ntự lực cánh sinh. Trông vào sức mình … Cố \nnhiên sự giúp đỡ của các nước bạn là quan trọng \nnhưng không được ỷ lại, không được ngồi mong \nchờ người khác. Một dân tộc không tự lực cánh \nsinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì \nkhông xứng đáng được độc lập”.\n",
-      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08"
+      "text": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc\n\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của CM vô sản”. “Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nỗ lực tự giải phóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n\n“Kháng chiến trường kỳ gian khổ đồng thời phải tự lực cánh sinh. Trông vào sức mình … Cố nhiên sự giúp đỡ của các nước bạn là quan trọng nhưng không được ỷ lại, không được ngồi mong chờ người khác. Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”.\n\nMinh họa/đối chiếu hình ảnh: Hình ảnh các phong trào đấu tranh cách mạng, quần chúng.",
+      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08",
+      "corrected": true
     },
     {
       "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf",
@@ -18685,8 +18888,9 @@
       "image": "/hcm-slides/chapter-3/page-025.webp",
       "imageWidth": 1600,
       "imageHeight": 900,
-      "text": "“ Chủ nghĩa đế quốc là con đỉa hai vòi, một vòi bám vào giai cấp vô sản ở chính \nquốc và một cái vòi khác bám vào giai cấp vô sản ở thuộc địa. Nếu người ta muốn \ngiết con vật ấy, người ta đồng thời phải cắt cả hai vòi”\n( Hồ Chí Minh toàn tập, t 1, tr 298)\n“Độc lập tự do không thể cầu xin mà có được”.\n“Chủ nghĩa thực dân tự bản thân nó đã là một hành động bạo lực của kẻ mạnh đối với kể yếu”.\n                                                            Hồ Chí Minh\n",
-      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08"
+      "text": "“ Chủ nghĩa đế quốc là con đỉa hai vòi, một vòi bám vào giai cấp vô sản ở chính quốc và một cái vòi khác bám vào giai cấp vô sản ở thuộc địa. Nếu người ta muốn giết con vật ấy, người ta đồng thời phải cắt cả hai vòi” ( Hồ Chí Minh toàn tập, t 1, tr 298)\n\n“Độc lập tự do không thể cầu xin mà có được”. “Chủ nghĩa thực dân tự bản thân nó đã là một hành động bạo lực của kẻ mạnh đối với kẻ yếu”. Hồ Chí Minh\n\nMinh họa/đối chiếu hình ảnh: Ảnh thực dân, lực lượng vũ trang và tranh châm biếm con đỉa hai vòi.",
+      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08",
+      "corrected": true
     },
     {
       "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf",

@@ -1448,6 +1448,11 @@
             "chapter": 3,
             "page": 16,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 11,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
@@ -3342,6 +3347,11 @@
           {
             "chapter": 3,
             "page": 24,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 27,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
@@ -7445,6 +7455,11 @@
             "chapter": 3,
             "page": 31,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 28,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
@@ -8393,6 +8408,11 @@
             "chapter": 3,
             "page": 21,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 31,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
           }
         ],
         "slideMatch": {
@@ -10324,6 +10344,11 @@
             "chapter": 2,
             "page": 37,
             "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 24,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
@@ -12672,6 +12697,11 @@
           {
             "chapter": 3,
             "page": 24,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 27,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
@@ -15936,7 +15966,12 @@
           },
           {
             "chapter": 3,
-            "page": 40,
+            "page": 39,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 63,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
@@ -16220,7 +16255,7 @@
         "Năm 1960"
       ],
       "answer": 3,
-      "explanation": "Con đường đi từ yêu nước đến chủ nghĩa Lênin gắn với bài viết năm 1960. Trang không xác nhận năm của nguyên văn câu hỏi.",
+      "explanation": "Chương 2 trang 7 có nguyên văn luận điểm về giải phóng các dân tộc bị áp bức. Năm 1917 là mốc Cách mạng Tháng Mười, không phải năm viết bài. Mốc 1960 lấy từ đề, chưa được hai trang này xác nhận.",
       "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
@@ -16255,19 +16290,19 @@
         "references": [],
         "slides": [
           {
-            "chapter": 5,
-            "page": 20,
-            "file": "C5. Dai doan ket dan toc va doan ket quoc te.pdf"
+            "chapter": 2,
+            "page": 7,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
           },
           {
-            "chapter": 2,
-            "page": 21,
-            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+            "chapter": 3,
+            "page": 63,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           }
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Con đường đi từ yêu nước đến chủ nghĩa Lênin gắn với bài viết năm 1960. Trang không xác nhận năm của nguyên văn câu hỏi."
+          "reason": "Chương 2 trang 7 có nguyên văn luận điểm về giải phóng các dân tộc bị áp bức. Năm 1917 là mốc Cách mạng Tháng Mười, không phải năm viết bài. Mốc 1960 lấy từ đề, chưa được hai trang này xác nhận."
         }
       },
       "editorialNote": ""
@@ -16286,7 +16321,7 @@
         "Năm 1941"
       ],
       "answer": 3,
-      "explanation": "Đặt giải phóng dân tộc lên trước gắn với Hội nghị Trung ương 8 năm 1941. Trang giải thích thứ tự ưu tiên, thiếu niên đại.",
+      "explanation": "Đặt giải phóng dân tộc lên trước gắn với Hội nghị Trung ương 8 năm 1941. Chương 2 ghi việc chuyển hướng từ 1939 và hoàn chỉnh năm 1941, không trích nguyên văn nghị quyết.",
       "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
@@ -16324,11 +16359,16 @@
             "chapter": 3,
             "page": 62,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 35,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
           }
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Đặt giải phóng dân tộc lên trước gắn với Hội nghị Trung ương 8 năm 1941. Trang giải thích thứ tự ưu tiên, thiếu niên đại."
+          "reason": "Đặt giải phóng dân tộc lên trước gắn với Hội nghị Trung ương 8 năm 1941. Chương 2 ghi việc chuyển hướng từ 1939 và hoàn chỉnh năm 1941, không trích nguyên văn nghị quyết."
         }
       },
       "editorialNote": ""
@@ -17221,6 +17261,11 @@
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           },
           {
+            "chapter": 3,
+            "page": 34,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
             "chapter": 4,
             "page": 17,
             "file": "C4. DCSVN va Nha nuoc cua ND, do ND va vi ND.pdf"
@@ -17345,6 +17390,11 @@
           {
             "chapter": 3,
             "page": 55,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 52,
             "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           },
           {
@@ -17474,6 +17524,11 @@
         "evidence": "Sức mạnh kỳ diệu của nhân dân trong xây dựng chủ nghĩa xã hội chỉ được phát huy khi:\nNhân dân biết làm chủ xã hội\nNhân dân là chủ xã hội\nNhân dân là chủ và biết làm chủ xã hội\nNhân dân biết làm chủ và thực sự là chủ xã hội.",
         "references": [],
         "slides": [
+          {
+            "chapter": 3,
+            "page": 66,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
           {
             "chapter": 4,
             "page": 18,
@@ -23214,9 +23269,9 @@
         "references": [],
         "slides": [
           {
-            "chapter": 5,
-            "page": 9,
-            "file": "C5. Dai doan ket dan toc va doan ket quoc te.pdf"
+            "chapter": 3,
+            "page": 32,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
           },
           {
             "chapter": 6,
@@ -28570,8 +28625,9 @@
       "image": "/hcm-slides/chapter-3/page-018.webp",
       "imageWidth": 1600,
       "imageHeight": 900,
-      "text": "Đảng Cộng sản Việt Nam là người lãnh đạo duy nhất\n",
-      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08"
+      "text": "Đảng Cộng sản Việt Nam là người lãnh đạo duy nhất.\n\nSlide giới thiệu hình Trịnh Đình Cửu, người dự Hội nghị hợp nhất các tổ chức cộng sản Việt Nam tại Cửu Long, Hồng Kông (Trung Quốc), ngày 3–2–1930, do Nguyễn Ái Quốc triệu tập và chủ trì; kèm tư liệu “Điều lệ vắn tắt của Đảng Cộng sản Việt Nam” (ảnh chụp tài liệu).\n\nĐính chính địa danh theo Bảo tàng Hồ Chí Minh. Hội nghị hợp nhất diễn ra tại Cửu Long, Hồng Kông. Bản chép ghi nhầm Ma Cao.",
+      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08",
+      "corrected": true
     },
     {
       "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf",
@@ -28580,8 +28636,9 @@
       "image": "/hcm-slides/chapter-3/page-019.webp",
       "imageWidth": 1600,
       "imageHeight": 900,
-      "text": "",
-      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08"
+      "text": "Tư liệu “Sách lược vắn tắt của Đảng”.\n\n- Ảnh chân dung Lê Hồng Sơn, một trong những người dự Hội nghị hợp nhất thành lập Đảng Cộng sản Việt Nam tại Cửu Long, Hồng Kông (Trung Quốc), năm 1930 do Nguyễn Ái Quốc triệu tập và chủ trì.\n- Slide chụp lại phần văn bản “Sách lược vắn tắt của Đảng”, thể hiện một số định hướng về đấu tranh giai cấp, phong trào công nhân, nông dân và quan hệ với các giai cấp, tổ chức khác.\n\nVì đây là ảnh chụp một trang tài liệu chữ nhỏ, xin xem ảnh gốc để đọc nguyên văn các điều khoản; không tự điền phần chữ bị mờ.\n\nĐính chính địa danh theo Bảo tàng Hồ Chí Minh. Hội nghị hợp nhất diễn ra tại Cửu Long, Hồng Kông. Bản chép ghi nhầm Ma Cao.",
+      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08",
+      "corrected": true
     },
     {
       "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf",
@@ -28630,8 +28687,9 @@
       "image": "/hcm-slides/chapter-3/page-024.webp",
       "imageWidth": 1600,
       "imageHeight": 900,
-      "text": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành \nthắng lợi trước cách mạng vô sản ở chính quốc\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn \nkết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một \ntrong những cái cánh của CM vô sản”.\n“Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nổ lực tự giải \nphóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n“Kháng chiến trường kỳ gian khổ đồng thời phải \ntự lực cánh sinh. Trông vào sức mình … Cố \nnhiên sự giúp đỡ của các nước bạn là quan trọng \nnhưng không được ỷ lại, không được ngồi mong \nchờ người khác. Một dân tộc không tự lực cánh \nsinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì \nkhông xứng đáng được độc lập”.\n",
-      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08"
+      "text": "d, CMGPDT cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc\n\n“Làm cho dân tộc thuộc địa, từ trước đến nay vẫn cách biệt nhau, hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên minh phương Đông tương lai, khối liên minh này sẽ là một trong những cái cánh của CM vô sản”. “Công cuộc giải phóng nhân dân thuộc địa chỉ có thể thực hiện được bằng sự nỗ lực tự giải phóng”. “Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta”.\n\n“Kháng chiến trường kỳ gian khổ đồng thời phải tự lực cánh sinh. Trông vào sức mình … Cố nhiên sự giúp đỡ của các nước bạn là quan trọng nhưng không được ỷ lại, không được ngồi mong chờ người khác. Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập”.\n\nMinh họa/đối chiếu hình ảnh: Hình ảnh các phong trào đấu tranh cách mạng, quần chúng.",
+      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08",
+      "corrected": true
     },
     {
       "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf",
@@ -28640,8 +28698,9 @@
       "image": "/hcm-slides/chapter-3/page-025.webp",
       "imageWidth": 1600,
       "imageHeight": 900,
-      "text": "“ Chủ nghĩa đế quốc là con đỉa hai vòi, một vòi bám vào giai cấp vô sản ở chính \nquốc và một cái vòi khác bám vào giai cấp vô sản ở thuộc địa. Nếu người ta muốn \ngiết con vật ấy, người ta đồng thời phải cắt cả hai vòi”\n( Hồ Chí Minh toàn tập, t 1, tr 298)\n“Độc lập tự do không thể cầu xin mà có được”.\n“Chủ nghĩa thực dân tự bản thân nó đã là một hành động bạo lực của kẻ mạnh đối với kể yếu”.\n                                                            Hồ Chí Minh\n",
-      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08"
+      "text": "“ Chủ nghĩa đế quốc là con đỉa hai vòi, một vòi bám vào giai cấp vô sản ở chính quốc và một cái vòi khác bám vào giai cấp vô sản ở thuộc địa. Nếu người ta muốn giết con vật ấy, người ta đồng thời phải cắt cả hai vòi” ( Hồ Chí Minh toàn tập, t 1, tr 298)\n\n“Độc lập tự do không thể cầu xin mà có được”. “Chủ nghĩa thực dân tự bản thân nó đã là một hành động bạo lực của kẻ mạnh đối với kẻ yếu”. Hồ Chí Minh\n\nMinh họa/đối chiếu hình ảnh: Ảnh thực dân, lực lượng vũ trang và tranh châm biếm con đỉa hai vòi.",
+      "sourceSha256": "a7b13662608f236af7d329bee6b057e2c280a7c8f2d0df7fc42f61250ac30c08",
+      "corrected": true
     },
     {
       "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf",

@@ -220,6 +220,23 @@ assert(futurePage.html.includes('Nội dung gốc &lt;fixture&gt; &amp; đối c
 assert.equal(futurePage.memory.get(existingKey),existingWork);
 console.log('PASS: HCM empty states, chapters, course routes, isolated progress and future text-only questions/reader/retries');
 
+const reviewed=await boot({}, {course:'hcm',data:hcm});
+for(const chapter of [1,2,3]){
+ reviewed.click('[data-chapter]',String(chapter));
+ const items=reviewed.api.visibleQuestions();
+ assert.equal(items.length,[0,30,90,120][chapter]);
+ for(const [i,q] of items.entries()){
+  reviewed.click('[data-index]',String(i));
+  assert(!reviewed.html.includes('data-slide-image'));
+  reviewed.click('[data-answer]',String(q.answer));
+  assert(reviewed.html.includes('Chính xác · Đáp án'),q.id);
+  for(const ref of q.source.slides){
+   assert(reviewed.html.includes('Chương '+ref.chapter+' · Trang '+ref.page+' ↗'),q.id);
+   assert(reviewed.html.includes('/hcm-slides/chapter-'+ref.chapter+'/page-'+String(ref.page).padStart(3,'0')+'.webp'),q.id);
+  }
+ }
+}
+console.log('PASS: 240 questions in chapters 1–3, including secondary slide references');
 const liveHcm=await boot({[existingKey]:existingWork},{course:'hcm',data:hcm});
 assert.equal(liveHcm.api.visibleQuestions().length,480);
 assert.equal(liveHcm.api.current().chapter,1);

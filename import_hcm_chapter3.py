@@ -21,6 +21,10 @@ def run():
         # Markdown becomes plain text in the existing reader and evidence pane.
         text = re.sub(r'^#{1,6}\s*|^>\s?', '', text, flags=re.M)
         text = text.replace('**', '').replace('*', '')
+        if page in (18,19):
+            text = text.replace('Ma Cao, Trung Quốc', 'Cửu Long, Hồng Kông (Trung Quốc)')
+            text += '\n\nĐính chính địa danh theo Bảo tàng Hồ Chí Minh. Hội nghị hợp nhất diễn ra tại Cửu Long, Hồng Kông. Bản chép ghi nhầm Ma Cao.'
+        text = text.replace('sự nổ lực', 'sự nỗ lực').replace('đối với kể yếu','đối với kẻ yếu')
         text = re.sub(r'\n{3,}', '\n\n', text).strip()
         title = text.splitlines()[0]
         if len(title) > 125:

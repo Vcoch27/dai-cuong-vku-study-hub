@@ -99,6 +99,12 @@ mới rõ ràng và thêm đề riêng, tránh thay đổi các đề đang có 
 Để nhập lại văn bản chương 3, chạy `python import_hcm_chapter3.py` trước các
 lệnh trên. Không đổi thứ tự các dòng đã xuất bản trong `authored_chapter3.txt`.
 
+## Rà soát chương 1–3
+
+Các câu cần đối chiếu nhiều ý giữ trang chính theo `sectionId`. Trang bổ sung nằm trong `hcm_slide_sources.py`. Khi biên tập, dùng tên khái niệm trong lời giải vì vị trí lựa chọn sẽ thay đổi khi luyện lại.
+
+Chương 3 trang 18–19 giữ ảnh gốc và đính chính địa điểm hội nghị hợp nhất trong bản đọc theo [Bảo tàng Hồ Chí Minh](https://baotanghochiminh.vn/chinh-don-lai-dang-theo-loi-dan-cua-nguoi-sang-lap-dang.htm). Trang 24–25 sửa chính tả trong bản đọc.
+
 ## Chương 6
 
 `chapter6-pages.txt` có 49 dòng theo thứ tự trang PDF. Mỗi dòng dùng dấu `|` để tách tiêu đề và nội dung, ` § ` để xuống đoạn và ` • ` để tách ý. Giữ nguyên ảnh gốc để so sánh với bản chữ hiệu đính.

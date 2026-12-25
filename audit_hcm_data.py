@@ -24,6 +24,11 @@ def audit():
         assert question['source']['kind'] == 'text'
         assert question['source']['evidence'] == section['text']
         assert question['explanation'].strip()
+        if question['chapter'] <= 3:
+            assert not any(term in question['explanation'].lower() for term in
+                           ('phương án cuối','phương án giữa','phương án sau','phương án thứ','lần lượt'))
+            refs = question['source']['slides']
+            assert len(refs) == len({(r['chapter'],r['page']) for r in refs})
         assert len(question['choices']) == len(set(question['choices'])) == 4
         assert question['difficulty'] in {'cơ bản', 'phân biệt', 'vận dụng'}
     used = []
@@ -55,6 +60,11 @@ def audit():
         used.extend(ids)
     assert len(used) == len(set(used)) == len(questions)
     result = metrics(questions)
+    for chapter in (1,2):
+        stats = metrics([q for q in questions if q['chapter']==chapter])
+        for cue in ('pick_longest_accuracy_percent','pick_shortest_accuracy_percent'):
+            assert 20 <= stats[cue] <= 30
+        result[f'chapter{chapter}'] = stats
     sixth = [q for q in questions if q['chapter']==6]
     assert {q['source']['slides'][0]['page'] for q in sixth} == set(range(2,50))-{9}
     result['chapter6'] = metrics(sixth)
