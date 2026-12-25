@@ -1,4 +1,4 @@
-"""Import only chapter 3 from the supplied Markdown; retain every text page."""
+"""Import chapters 3 and 4 from the supplied Markdown; retain every text page."""
 import json
 import re
 from pathlib import Path
@@ -29,17 +29,19 @@ def run():
                          'page': page, 'title': title, 'text': text})
     assert [s['page'] for s in sections] == list(range(1, 70))
     data = json.loads((ROOT / 'content.json').read_text(encoding='utf-8-sig'))
-    data['chapters'] = [c for c in data['chapters'] if c['id'] != 3] + [{
+    data['chapters'] = [c for c in data['chapters'] if c['id'] < 3] + [{
         'id': 3, 'title': 'Độc lập dân tộc và chủ nghĩa xã hội',
         'topics': ['Độc lập dân tộc và cách mạng giải phóng dân tộc',
                    'Chủ nghĩa xã hội và xây dựng chủ nghĩa xã hội ở Việt Nam',
                    'Thời kỳ quá độ lên chủ nghĩa xã hội',
                    'Quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội',
                    'Vận dụng trong sự nghiệp cách mạng Việt Nam']}]
-    data['sections'] = [s for s in data['sections'] if s['chapter'] != 3] + sections
+    data['sections'] = [s for s in data['sections'] if s['chapter'] < 3] + sections
     assert len(data['sections']) == 131
+    from import_hcm_chapter4 import append_chapter
+    append_chapter(data)
     (ROOT / 'content.json').write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding='utf-8')
-    print('Imported chapter 3: all 69 text pages. Chapter 4 excluded.')
+    print('Imported chapters 3 and 4, including all 113 pages.')
 
 
 if __name__ == '__main__':

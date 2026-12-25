@@ -62,14 +62,14 @@ Môn HCM dùng khóa lưu riêng `dai-cuong-hcm-v1`; CNXHKH giữ nguyên khóa 
 ### Bổ sung chương 3
 
 - Nguồn đợt mới: `source-chapters-3-4.md` giữ nguyên tệp nhận từ người học;
-  trình nhập `import_hcm_chapter3.py` chỉ lấy chương 3, bỏ chương 4 khỏi dữ liệu học.
+  trình nhập `import_hcm_chapter3.py` nhập chương 3 và gọi `import_hcm_chapter4.py` để chuẩn hóa chương 4.
 - Giữ đủ 69 trang chương 3 trong phần đọc, kể cả trang minh họa hoặc có chữ mờ.
 - `authored_chapter3.txt`: 120 câu, có nguồn đối chiếu từ 53 trang lý thuyết;
   14 cơ bản, 90 phân biệt, 16 vận dụng. Những trang minh họa hoặc nội dung lặp
   vẫn đọc được nhưng không ép thành câu hỏi ghi nhớ hình ảnh.
 - Bốn đề chương 3, 30 câu/900 giây; đủ 120 câu không trùng ID giữa bốn đề.
   Phân bổ xen kẽ các chủ đề, không chia mỗi đề thành một phần đầu/cuối chương.
-- Tổng hiện tại: 240 câu, 131 trang đọc, tám đề. Chương 1–2, bốn đề cũ,
+- Tổng hiện tại: 330 câu, 175 trang đọc, 11 đề. Chương 1–2, bốn đề cũ,
   ID, thứ tự lựa chọn, phiên bản dữ liệu và khóa tiến trình giữ nguyên.
 - Không thay đổi ngân hàng HCM từ sáu tập; đó là tuyến học riêng.
 
@@ -98,3 +98,10 @@ mới rõ ràng và thêm đề riêng, tránh thay đổi các đề đang có 
 
 Để nhập lại văn bản chương 3, chạy `python import_hcm_chapter3.py` trước các
 lệnh trên. Không đổi thứ tự các dòng đã xuất bản trong `authored_chapter3.txt`.
+
+## Chương 4
+
+`authored_chapter4.txt` gồm 90 câu, chia ba đề. Mỗi câu gắn với một trang PDF. Trang 1 là bìa, trang 10 là ảnh chân dung không đủ chú thích để chấm. Phần đọc giữ cả 44 trang.
+
+- Trang 5 dùng tháng 3/1929 trên bia, khớp với [Sở Văn hóa và Thể thao Hà Nội](https://sovhtt.hanoi.gov.vn/di-tich-nha-5d-ham-long-don-nhieu-doan-khach-dang-huong-nhan-ky-niem-96-nam-ngay-thanh-lap-dang-bo-thanh-pho-ha-noi/).
+- Trang 33 dùng [kết quả 333 đại biểu do Quốc hội công bố](https://quochoi.vn/pages/tim-kiem.aspx?ItemID=55411). Ảnh gốc được giữ lại để so sánh.

@@ -220,7 +220,7 @@ assert.equal(futurePage.memory.get(existingKey),existingWork);
 console.log('PASS: HCM empty states, chapters, course routes, isolated progress and future text-only questions/reader/retries');
 
 const liveHcm=await boot({[existingKey]:existingWork},{course:'hcm',data:hcm});
-assert.equal(liveHcm.api.visibleQuestions().length,240);
+assert.equal(liveHcm.api.visibleQuestions().length,330);
 assert.equal(liveHcm.api.current().chapter,1);
 assert(!liveHcm.html.includes('Chờ nội dung'));
 liveHcm.click('[data-chapter]','2');
@@ -239,9 +239,9 @@ liveHcm.click('[data-mode]','reader');
 assert.equal([...liveHcm.html.matchAll(/class="reader-item"/g)].length,54,'Chapter 2 reader includes all supplied pages');
 liveHcm.click('[data-chapter]','0');
 liveHcm.click('[data-mode]','reader');
-assert.equal([...liveHcm.html.matchAll(/class="reader-item"/g)].length,131,'Reader preserves all supplied text pages through chapter 3');
+assert.equal([...liveHcm.html.matchAll(/class="reader-item"/g)].length,175,'Reader preserves all supplied text pages through chapter 4');
 liveHcm.click('[data-mode]','exam');
-assert.equal(liveHcm.document.querySelectorAll('[data-exam-start]').length,8);
+assert.equal(liveHcm.document.querySelectorAll('[data-exam-start]').length,11);
 const hcmForm=hcm.examForms[0];
 liveHcm.click('[data-exam-start]',hcmForm.id);
 assert(!liveHcm.html.includes('evidence-card focused'),'Unsubmitted HCM exam keeps source hidden');
@@ -254,7 +254,7 @@ liveHcm.click('[data-exam-submit]');liveHcm.click('[data-exam-confirm]');
 assert(liveHcm.html.includes('30/30 câu đúng'));
 assert(liveHcm.html.includes('evidence-card focused'),'Submitted HCM exam reveals its text source');
 assert.equal(liveHcm.memory.get(existingKey),existingWork,'Practice and exams do not alter CNXH progress');
-console.log('PASS: actual HCM bank, chapter filtering, source reveal, wrong-answer retry, all 131 source pages and 30-question grading');
+console.log('PASS: actual HCM bank, chapter filtering, source reveal, wrong-answer retry, all 175 source pages and 30-question grading');
 
 const hcmStorageKey='dai-cuong-hcm-v1';
 const beforeChapter3=JSON.parse(liveHcm.memory.get(hcmStorageKey));
@@ -273,7 +273,7 @@ liveHcm.click('[data-answer]',String(chapter3Question.answer));
 assert.equal(liveHcm.api.state.answers[chapter3Question.id],chapter3Question.answer);
 liveHcm.click('[data-mode]','reader');
 assert.equal([...liveHcm.html.matchAll(/class="reader-item"/g)].length,69);
-assert(!liveHcm.html.includes('Chương 4'));
+assert(!liveHcm.html.includes('Chương 4 · Trang 1'));
 for(const [id,value] of Object.entries(beforeChapter3.answers))assert.equal(liveHcm.api.state.answers[id],value);
 assert.equal(JSON.stringify(liveHcm.api.state.examHistory),JSON.stringify(beforeChapter3.examHistory));
 assert.equal(JSON.stringify(liveHcm.api.state.examAttempts[hcmForm.id]),JSON.stringify(beforeChapter3.examAttempts[hcmForm.id]));
@@ -291,7 +291,7 @@ assert(liveHcm.html.includes('30/30 câu đúng'));
 assert(liveHcm.html.includes('evidence-card focused'));
 assert.equal(JSON.stringify(liveHcm.api.state.examHistory[hcmForm.id]),JSON.stringify(beforeChapter3.examHistory[hcmForm.id]));
 assert.equal(JSON.stringify(liveHcm.api.state.examAttempts[hcmForm.id]),JSON.stringify(beforeChapter3.examAttempts[hcmForm.id]));
-console.log('PASS: chapter 3 filter, retries, all 69 pages, 30-question grading, chapter 4 excluded and prior progress/exam history preserved');
+console.log('PASS: chapter 3 filter, retries, all 69 pages, 30-question grading, chapter filter isolated and prior progress/exam history preserved');
 
 const bank=JSON.parse(await fs.readFile(new URL('../dist/hcm-bank-data.json',import.meta.url),'utf8'));
 const slideProgress=JSON.stringify({answers:{[hcm.questions[0].id]:hcm.questions[0].answer},bookmarks:[hcm.questions[0].id]});
@@ -395,6 +395,23 @@ bankPage.click('[data-mode]','reader');
 assert.equal([...bankPage.html.matchAll(/class="reader-item"/g)].length,30,'Past exam reader preserves all 30 source positions');
 
 const hcmImages=await boot({}, {course:'hcm',data:hcm});
+const c4=await boot({}, {course:'hcm',data:hcm});
+c4.click('[data-chapter]','4');
+assert.equal(c4.api.visibleQuestions().length,90);
+for(const [i,q] of c4.api.visibleQuestions().entries()){
+ c4.click('[data-index]',String(i));
+ assert(!c4.html.includes('data-slide-image'));
+ c4.click('[data-answer]',String(q.answer));
+ const page=Number(q.source.sectionId.split('-p')[1]);
+ assert(c4.html.includes('Chính xác · Đáp án'));
+ assert(c4.html.includes('Chương 4 · Trang '+page+' ↗'));
+ assert(c4.html.includes('/hcm-slides/chapter-4/page-'+String(page).padStart(3,'0')+'.webp'));
+ assert(c4.html.includes('Bản chữ đã hiệu đính'));
+ if(page===33)assert(c4.html.includes('333 đại biểu'));
+}
+c4.click('[data-mode]','reader');
+assert.equal(c4.document.querySelectorAll('[data-slide-open]').length,44);
+console.log('PASS: chapter 4 answers, source links, image paths, corrected transcripts and reader');
 assert(!hcmImages.html.includes('data-slide-image'));
 hcmImages.click('[data-answer]',String(hcmImages.api.current().answer));
 assert(hcmImages.html.includes('/hcm-slides/chapter-1/page-002.webp'));
@@ -402,7 +419,7 @@ assert(hcmImages.html.includes('Chương 1 · Trang 2 ↗'));
 hcmImages.click('[data-practice-retry]','question');
 assert(!hcmImages.html.includes('data-slide-image'));
 hcmImages.click('[data-mode]','reader');
-assert.equal(hcmImages.document.querySelectorAll('[data-slide-open]').length,131,'HCM reader shows all original chapter 1–3 images');
+assert.equal(hcmImages.document.querySelectorAll('[data-slide-open]').length,175,'HCM reader shows all original chapter 1–4 images');
 console.log('PASS: 30 preserved exam positions, 147 deduplicated items, variant-aware progress/bookmarks, direct/context/absent evidence, image privacy, modal navigation and original PDF reader');
 
 for(const [course,data] of [['cnxh',raw],['hcm',hcm],['bank',bank]]){

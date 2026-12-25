@@ -3599,6 +3599,1356 @@
       "explanation": "Yêu cầu là xây dựng, chỉnh đốn Đảng, ngăn suy thoái và các tệ quan liêu, tham nhũng, lãng phí, nhũng nhiễu. Các phương án khác củng cố đặc quyền, giảm giám sát hoặc chạy theo hình thức.",
       "type": "vận dụng",
       "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q001",
+      "sectionId": "hcm-c4-p02",
+      "question": "Đảng Cộng sản Việt Nam được thành lập vào ngày nào?",
+      "choices": [
+        "17/6/1929",
+        "3/2/1929",
+        "6/1/1930",
+        "3/2/1930"
+      ],
+      "answer": 3,
+      "explanation": "Ngày 3/2/1930 đánh dấu sự ra đời của Đảng Cộng sản Việt Nam. Tháng 6/1929 gắn với Đông Dương Cộng sản Đảng.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q002",
+      "sectionId": "hcm-c4-p03",
+      "question": "Phong trào nào có cội nguồn từ lịch sử lâu đời của dân tộc trước khi giai cấp công nhân Việt Nam xuất hiện?",
+      "choices": [
+        "Phong trào công nhân",
+        "Phong trào yêu nước",
+        "Phong trào công đoàn",
+        "Phong trào cộng sản"
+      ],
+      "answer": 1,
+      "explanation": "Lòng yêu nước đã quy tụ các cuộc đấu tranh qua nhiều thời kỳ, trước khi có phong trào công nhân hiện đại.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q003",
+      "sectionId": "hcm-c4-p04",
+      "question": "Tên tuổi Tôn Đức Thắng gắn với việc sáng lập tổ chức nào của công nhân?",
+      "choices": [
+        "Công hội đỏ",
+        "Tâm Tâm xã",
+        "Hội Duy Tân",
+        "Hội Phục Việt"
+      ],
+      "answer": 0,
+      "explanation": "Công hội đỏ gắn với hoạt động tổ chức công nhân của Tôn Đức Thắng. Các hội yêu nước cùng thời có nguồn gốc khác.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q004",
+      "sectionId": "hcm-c4-p05",
+      "question": "Địa điểm nào gắn với việc thành lập chi bộ cộng sản đầu tiên của Việt Nam?",
+      "choices": [
+        "Khách sạn Tân Hoà, Sài Gòn",
+        "Phong Cảnh khách lầu, Sài Gòn",
+        "Số 5D Hàm Long, Hà Nội",
+        "Số 312 Khâm Thiên, Hà Nội"
+      ],
+      "answer": 2,
+      "explanation": "Cần phân biệt chi bộ ở Hàm Long với tổ chức Đảng được thành lập sau đó ở Khâm Thiên.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q005",
+      "sectionId": "hcm-c4-p05",
+      "question": "Nam Đồng thư xã là tiền thân của tổ chức chính trị nào?",
+      "choices": [
+        "An Nam Cộng sản Đảng",
+        "Đông Dương Cộng sản Đảng",
+        "Việt Nam Quốc dân Đảng",
+        "Tân Việt Cách mạng Đảng"
+      ],
+      "answer": 2,
+      "explanation": "Nam Đồng thư xã gắn với sự hình thành Việt Nam Quốc dân Đảng. Tên gọi dễ nhầm với Tân Việt Cách mạng Đảng.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q006",
+      "sectionId": "hcm-c4-p06",
+      "question": "Sự kiện nào diễn ra tại khách sạn Tân Hoà ở Sài Gòn năm 1928?",
+      "choices": [
+        "Đại hội toàn quốc của Hội Việt Nam Cách mạng Thanh niên",
+        "Đại hội Kỳ bộ Hội Việt Nam Cách mạng Thanh niên Nam Kỳ",
+        "Hội nghị thành lập tổ chức An Nam Cộng sản Đảng",
+        "Hội nghị hợp nhất các tổ chức cộng sản ở Việt Nam"
+      ],
+      "answer": 1,
+      "explanation": "Đây là đại hội cấp Kỳ bộ ở Nam Kỳ. Phạm vi tổ chức phân biệt sự kiện này với đại hội toàn quốc.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q007",
+      "sectionId": "hcm-c4-p07",
+      "question": "Tổ chức nào ra đời tại số 312 Khâm Thiên ngày 17/6/1929?",
+      "choices": [
+        "Đông Dương Cộng sản Đảng",
+        "An Nam Cộng sản Đảng",
+        "Đông Dương Cộng sản Liên đoàn",
+        "Hội Việt Nam Cách mạng Thanh niên"
+      ],
+      "answer": 0,
+      "explanation": "Đông Dương Cộng sản Đảng ra đời ở Bắc Kỳ. An Nam Cộng sản Đảng gắn với Nam Kỳ.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q008",
+      "sectionId": "hcm-c4-p08",
+      "question": "Từ sự phân hóa của Tân Việt, tổ chức cộng sản nào đã hình thành?",
+      "choices": [
+        "Hội Việt Nam Cách mạng Thanh niên",
+        "An Nam Cộng sản Đảng",
+        "Đông Dương Cộng sản Đảng",
+        "Đông Dương Cộng sản Liên đoàn"
+      ],
+      "answer": 3,
+      "explanation": "Nhánh Tân Việt dẫn tới Đông Dương Cộng sản Liên đoàn. Hai tổ chức cộng sản kia xuất phát từ Hội Thanh niên.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q009",
+      "sectionId": "hcm-c4-p08",
+      "question": "Hai tổ chức nào cùng có nguồn gốc từ Hội Việt Nam Cách mạng Thanh niên?",
+      "choices": [
+        "An Nam Cộng sản Đảng và Đông Dương Cộng sản Liên đoàn",
+        "Đông Dương Cộng sản Đảng và Đông Dương Cộng sản Liên đoàn",
+        "Tân Việt Cách mạng Đảng và Đông Dương Cộng sản Liên đoàn",
+        "Đông Dương Cộng sản Đảng và An Nam Cộng sản Đảng"
+      ],
+      "answer": 3,
+      "explanation": "Hội Thanh niên phân hóa thành hai nhánh ở Bắc Kỳ và Nam Kỳ. Liên đoàn thuộc nhánh Tân Việt.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q010",
+      "sectionId": "hcm-c4-p09",
+      "question": "Theo quy luật chung về sự ra đời của đảng cộng sản, chủ nghĩa Mác – Lênin kết hợp với phong trào nào?",
+      "choices": [
+        "Phong trào công nhân",
+        "Phong trào dân chủ",
+        "Phong trào yêu nước",
+        "Phong trào nông dân"
+      ],
+      "answer": 0,
+      "explanation": "Quy luật chung nêu phong trào công nhân. Yếu tố yêu nước thể hiện nét đặc thù khi xét trường hợp Việt Nam.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q011",
+      "sectionId": "hcm-c4-p11",
+      "question": "Cơ sở nào giúp phong trào công nhân Việt Nam kết hợp với phong trào yêu nước?",
+      "choices": [
+        "Có cùng thời điểm hình thành",
+        "Có chung mục tiêu đấu tranh",
+        "Có chung nguồn gốc giai cấp",
+        "Có cùng hình thức tổ chức"
+      ],
+      "answer": 1,
+      "explanation": "Điểm gặp nhau nằm ở mục tiêu. Thành phần xã hội và thời điểm hình thành của hai phong trào khác nhau.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q012",
+      "sectionId": "hcm-c4-p11",
+      "question": "Phong trào yêu nước của tầng lớp nào có vai trò thúc đẩy sự kết hợp các yếu tố làm ra đời Đảng?",
+      "choices": [
+        "Công nhân Việt Nam",
+        "Tiểu thương Việt Nam",
+        "Nông dân Việt Nam",
+        "Trí thức Việt Nam"
+      ],
+      "answer": 3,
+      "explanation": "Trí thức yêu nước có vai trò thúc đẩy sự kết hợp. Công nhân là lực lượng của một trong các phong trào được kết hợp.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q013",
+      "sectionId": "hcm-c4-p11",
+      "question": "Khi lý giải sự ra đời của Đảng, Hồ Chí Minh nhấn mạnh phong trào công nhân kết hợp với phong trào của giai cấp nào ở nông thôn?",
+      "choices": [
+        "Giới chủ đồn điền",
+        "Giai cấp nông dân",
+        "Giới buôn nông sản",
+        "Tầng lớp địa chủ"
+      ],
+      "answer": 1,
+      "explanation": "Sự kết hợp giữa phong trào công nhân và phong trào nông dân là một căn cứ giải thích nét đặc thù ở Việt Nam.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q014",
+      "sectionId": "hcm-c4-p12",
+      "question": "Yếu tố nào làm nên nét đặc thù trong quy luật ra đời của Đảng Cộng sản Việt Nam so với quy luật chung?",
+      "choices": [
+        "Phong trào yêu nước Việt Nam",
+        "Phong trào nông dân Việt Nam",
+        "Học thuyết của Mác và Lênin",
+        "Phong trào công nhân Việt Nam"
+      ],
+      "answer": 0,
+      "explanation": "Yếu tố bổ sung là phong trào yêu nước. Phong trào nông dân có vai trò quan trọng nhưng không thay thế phạm trù rộng hơn này.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q015",
+      "sectionId": "hcm-c4-p13",
+      "question": "Trong việc định hướng cách mạng, Đảng đảm nhiệm cụ thể công việc nào?",
+      "choices": [
+        "Tổ chức xét xử và bảo vệ quyền công dân",
+        "Xác định mục tiêu, đường lối và phương pháp",
+        "Ban hành hiến pháp, luật và các pháp lệnh",
+        "Điều hành ngân sách và tổ chức thi hành luật"
+      ],
+      "answer": 1,
+      "explanation": "Đảng định hướng bằng mục tiêu, đường lối và phương pháp. Việc ban hành luật thuộc chức năng cơ quan nhà nước.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q016",
+      "sectionId": "hcm-c4-p13",
+      "question": "Khi tập hợp lực lượng toàn dân tộc, Đảng cần kết hợp hai nguồn sức mạnh nào?",
+      "choices": [
+        "Sức mạnh kinh tế và sức mạnh văn hóa",
+        "Sức mạnh chính trị và sức mạnh quân sự",
+        "Sức mạnh dân tộc và sức mạnh thời đại",
+        "Sức mạnh vật chất và sức mạnh tinh thần"
+      ],
+      "answer": 2,
+      "explanation": "Cặp dân tộc và thời đại thể hiện quan hệ giữa nội lực dân tộc và xu thế quốc tế. Chính trị và quân sự là cách chia theo lĩnh vực.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q017",
+      "sectionId": "hcm-c4-p14",
+      "question": "Điền hai phẩm chất trong lời Hồ Chí Minh “Đảng ta là …, là …”.",
+      "choices": [
+        "đạo đức – tiến bộ",
+        "hòa bình – ấm no",
+        "đạo đức – văn minh",
+        "thống nhất – độc lập"
+      ],
+      "answer": 2,
+      "explanation": "“Đạo đức, là văn minh” là lời khái quát về Đảng. Thống nhất, độc lập và hòa bình, ấm no xuất hiện ở câu thơ kế tiếp.",
+      "type": "điền khuyết",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q018",
+      "sectionId": "hcm-c4-p15",
+      "question": "Học thuyết nào giữ vai trò nền tảng tư tưởng và kim chỉ nam trong hoạt động của Đảng theo Hồ Chí Minh?",
+      "choices": [
+        "Chủ nghĩa nhân đạo",
+        "Chủ nghĩa dân tộc",
+        "Chủ nghĩa Mác – Lênin",
+        "Chủ nghĩa Tam dân"
+      ],
+      "answer": 2,
+      "explanation": "Chủ nghĩa Mác – Lênin định hướng hoạt động của Đảng. Cần phân biệt nền tảng lý luận với những giá trị văn hóa được tiếp thu.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q019",
+      "sectionId": "hcm-c4-p15",
+      "question": "Nguyên tắc nào kết hợp việc phát huy ý kiến của đảng viên với thống nhất hành động sau khi có quyết định?",
+      "choices": [
+        "Tự chỉnh đốn Đảng",
+        "Đoàn kết quốc tế",
+        "Tự phê bình và phê bình",
+        "Tập trung dân chủ"
+      ],
+      "answer": 3,
+      "explanation": "Dân chủ giúp phát huy ý kiến, tập trung bảo đảm thực hiện quyết định chung. Phê bình hướng vào phát hiện và sửa khuyết điểm.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q020",
+      "sectionId": "hcm-c4-p15",
+      "question": "Cặp yêu cầu nào diễn đạt đúng tính chất kỷ luật của Đảng?",
+      "choices": [
+        "Thống nhất và công khai",
+        "Chặt chẽ và linh hoạt",
+        "Tự nguyện và hiệp thương",
+        "Nghiêm minh và tự giác"
+      ],
+      "answer": 3,
+      "explanation": "Nghiêm minh nói đến hiệu lực của kỷ luật, tự giác nói đến ý thức chấp hành của đảng viên.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q021",
+      "sectionId": "hcm-c4-p15",
+      "question": "Phát biểu nào SAI về nguyên tắc hoạt động của Đảng trong tư tưởng Hồ Chí Minh?",
+      "choices": [
+        "Việc chỉnh đốn Đảng gắn riêng với kỳ đại hội",
+        "Đảng coi trọng đoàn kết, nhất trí trong nội bộ",
+        "Đảng giữ mối liên hệ mật thiết với nhân dân",
+        "Đoàn kết quốc tế là một nguyên tắc hoạt động"
+      ],
+      "answer": 0,
+      "explanation": "Chỉnh đốn là công việc thường xuyên. Giới hạn công việc này vào kỳ đại hội làm sai yêu cầu về thời gian.",
+      "type": "chọn sai",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q022",
+      "sectionId": "hcm-c4-p16",
+      "question": "Một cán bộ thực hiện nghị quyết ở địa phương có điều kiện đặc thù. Cách làm nào kết hợp đúng trách nhiệm và sáng tạo?",
+      "choices": [
+        "Điều chỉnh mục tiêu nghị quyết theo ý kiến cá nhân",
+        "Chọn cách làm phù hợp với địa bàn và nghị quyết",
+        "Chờ cấp trên quyết định từng biện pháp tại địa bàn",
+        "Giao việc lựa chọn phương án cho nơi khác thực hiện"
+      ],
+      "answer": 1,
+      "explanation": "Cán bộ vừa nghiêm chỉnh thực hiện nghị quyết vừa năng động, chịu trách nhiệm về cách làm. Sáng tạo trong thực hiện khác với tự đổi mục tiêu.",
+      "type": "tình huống",
+      "difficulty": "vận dụng"
+    },
+    {
+      "id": "hcm-c4-q023",
+      "sectionId": "hcm-c4-p16",
+      "question": "Ngoài trung thành với Đảng và chấp hành đường lối, yêu cầu nào gắn trực tiếp với phẩm chất đạo đức của cán bộ?",
+      "choices": [
+        "Nắm chắc quy trình và phân cấp quản lý cán bộ",
+        "Đổi mới phương pháp và kỹ thuật điều hành",
+        "Mở rộng phạm vi và thẩm quyền ra quyết định",
+        "Thường xuyên tu dưỡng và phòng chống tiêu cực"
+      ],
+      "answer": 3,
+      "explanation": "Tu dưỡng đi cùng chủ động phòng và chống tiêu cực. Kỹ năng điều hành thuộc năng lực công tác.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q024",
+      "sectionId": "hcm-c4-p17",
+      "question": "Bản chất giai cấp công nhân của Nhà nước Việt Nam biểu hiện ở định hướng phát triển nào?",
+      "choices": [
+        "Hoàn thành quá trình công nghiệp hóa quốc gia",
+        "Mở rộng quan hệ hợp tác kinh tế quốc tế",
+        "Đưa đất nước quá độ lên chủ nghĩa xã hội",
+        "Xây dựng nền kinh tế có nhiều thành phần"
+      ],
+      "answer": 2,
+      "explanation": "Định hướng quá độ lên chủ nghĩa xã hội nói rõ đích phát triển. Công nghiệp hóa là một nhiệm vụ trên con đường ấy.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q025",
+      "sectionId": "hcm-c4-p17",
+      "question": "Đảng thực hiện vai trò lãnh đạo Nhà nước thông qua đường lối và cơ chế nào?",
+      "choices": [
+        "Thông qua quyền phê chuẩn từng bản án của tòa án",
+        "Thông qua việc trực tiếp ban hành luật tại Quốc hội",
+        "Thông qua thẩm quyền hành chính của các bộ, ngành",
+        "Thông qua tổ chức Đảng trong các cơ quan nhà nước"
+      ],
+      "answer": 3,
+      "explanation": "Tổ chức Đảng trong Quốc hội, Chính phủ và các cấp là kênh lãnh đạo. Quyền lập pháp vẫn thuộc Quốc hội.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q026",
+      "sectionId": "hcm-c4-p17",
+      "question": "Nguyên tắc tổ chức cơ bản nào thể hiện bản chất giai cấp công nhân của Nhà nước Việt Nam?",
+      "choices": [
+        "Đồng thuận xã hội",
+        "Tập trung dân chủ",
+        "Tự quản cộng đồng",
+        "Hiệp thương dân chủ"
+      ],
+      "answer": 1,
+      "explanation": "Tập trung dân chủ là nguyên tắc tổ chức nhà nước. Hiệp thương dân chủ đặc trưng cho hoạt động của Mặt trận.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q027",
+      "sectionId": "hcm-c4-p18",
+      "question": "Trong ví dụ dân chủ là của quý và chuyên chính là cái khóa, chức năng của “cái khóa” là gì?",
+      "choices": [
+        "Mở rộng quyền tự quản ở cơ sở",
+        "Phân chia quyền lực giữa các cấp",
+        "Bảo vệ nền dân chủ của nhân dân",
+        "Tổ chức nhân dân bầu ra đại biểu"
+      ],
+      "answer": 2,
+      "explanation": "Khóa dùng để giữ của quý. Phép ví von nêu chức năng giữ gìn dân chủ của chuyên chính.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q028",
+      "sectionId": "hcm-c4-p18",
+      "question": "Vì sao Nhà nước vừa phát huy dân chủ cao độ vừa cần sự tập trung cao độ?",
+      "choices": [
+        "Huy động sức dân và thống nhất sự lãnh đạo",
+        "Phân công cán bộ và chuyên môn hóa bộ máy",
+        "Phân cấp quản lý và tách các quyền nhà nước",
+        "Tăng số đại biểu và mở rộng cấp hành chính"
+      ],
+      "answer": 0,
+      "explanation": "Dân chủ động viên lực lượng nhân dân. Tập trung giúp thống nhất lãnh đạo xây dựng chủ nghĩa xã hội.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q029",
+      "sectionId": "hcm-c4-p19",
+      "question": "Căn cứ nào về lợi ích cho thấy bản chất công nhân thống nhất với tính nhân dân và tính dân tộc của Nhà nước?",
+      "choices": [
+        "Bảo vệ lợi ích dân tộc, lấy lợi ích từng ngành làm nền tảng",
+        "Bảo vệ lợi ích nhân dân, lấy lợi ích dân tộc làm nền tảng",
+        "Bảo vệ lợi ích cộng đồng, lấy lợi ích bộ máy làm nền tảng",
+        "Bảo vệ lợi ích ngành nghề, lấy lợi ích địa phương làm nền tảng"
+      ],
+      "answer": 1,
+      "explanation": "Nhân dân là đối tượng được bảo vệ và lợi ích dân tộc là nền tảng. Lợi ích ngành không thể thay cho nền tảng chung.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q030",
+      "sectionId": "hcm-c4-p20",
+      "question": "Nhiệm vụ lịch sử nào đặt ra ngay sau khi Nhà nước mới ra đời để giữ thành quả cách mạng?",
+      "choices": [
+        "Tổ chức kháng chiến toàn dân, toàn diện",
+        "Tiến hành thống nhất nhà nước sau chiến tranh",
+        "Thực hiện kế hoạch phát triển kinh tế năm năm",
+        "Triển khai cải tạo xã hội chủ nghĩa ở miền Bắc"
+      ],
+      "answer": 0,
+      "explanation": "Bảo vệ thành quả vừa giành được đòi hỏi kháng chiến toàn dân, toàn diện. Các nhiệm vụ xây dựng sau chiến tranh thuộc giai đoạn khác.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q031",
+      "sectionId": "hcm-c4-p21",
+      "question": "Cụm từ “Nhà nước của nhân dân” trực tiếp trả lời câu hỏi nào?",
+      "choices": [
+        "Ai trực tiếp soạn thảo các đạo luật?",
+        "Ai đảm nhiệm việc quản lý hành chính?",
+        "Ai tổ chức thực hiện các chính sách?",
+        "Ai là chủ sở hữu quyền lực nhà nước?"
+      ],
+      "answer": 3,
+      "explanation": "Chữ “của” xác định nhân dân làm chủ. Người thực thi công vụ có thể là đại biểu hoặc cán bộ được giao nhiệm vụ.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q032",
+      "sectionId": "hcm-c4-p22",
+      "question": "Nhân dân bầu ra đại biểu thay mặt mình thi hành chính quyền. Địa vị của đại biểu được hiểu thế nào?",
+      "choices": [
+        "Người trao quyền làm chủ cho nhân dân",
+        "Chủ thể tiếp nhận quyền làm chủ từ cử tri",
+        "Người thực thi quyền lực do dân ủy thác",
+        "Chủ thể quyết định nguồn gốc quyền lực"
+      ],
+      "answer": 2,
+      "explanation": "Đại biểu thay mặt dân thi hành quyền lực. Việc ủy thác không làm chuyển địa vị người chủ từ dân sang đại biểu.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q033",
+      "sectionId": "hcm-c4-p23",
+      "question": "Trong lời kêu gọi về bầu cử, cụm “hễ là công dân” được Hồ Chí Minh gắn trực tiếp với quyền nào?",
+      "choices": [
+        "Quyền đi bầu cử",
+        "Quyền ra ứng cử",
+        "Quyền bãi nhiệm",
+        "Quyền phúc quyết"
+      ],
+      "answer": 0,
+      "explanation": "Vế nói về công dân gắn với đi bầu. Vế nói về người muốn lo việc nước gắn với ứng cử.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q034",
+      "sectionId": "hcm-c4-p24",
+      "question": "Trong việc nâng cao đời sống vật chất và tinh thần, Nhà nước dân chủ nhân dân chăm lo trước hết cho ai?",
+      "choices": [
+        "Đội ngũ công chức",
+        "Đội ngũ trí thức",
+        "Nhân dân lao động",
+        "Lực lượng vũ trang"
+      ],
+      "answer": 2,
+      "explanation": "Phạm vi ưu tiên là nhân dân lao động. Từng nhóm nghề nghiệp nêu riêng không bao quát được phạm vi ấy.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q035",
+      "sectionId": "hcm-c4-p25",
+      "question": "Điều 1 Hiến pháp năm 1946 xác định tất cả quyền bính trong nước thuộc về ai?",
+      "choices": [
+        "Chính phủ Việt Nam Dân chủ Cộng hòa",
+        "Các đại biểu Quốc hội khóa I",
+        "Toàn thể nhân dân Việt Nam",
+        "Cử tri tham gia tổng tuyển cử"
+      ],
+      "answer": 2,
+      "explanation": "Quyền bính thuộc toàn thể nhân dân Việt Nam. Cử tri tham gia một cuộc bầu cử là phạm vi hẹp hơn.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q036",
+      "sectionId": "hcm-c4-p25",
+      "question": "Hiến pháp năm 1946 quy định đưa những việc quan hệ đến vận mệnh quốc gia ra nhân dân phán quyết tại điều nào?",
+      "choices": [
+        "Điều 12",
+        "Điều 22",
+        "Điều 32",
+        "Điều 1"
+      ],
+      "answer": 2,
+      "explanation": "Điều 32 nói về quyền phán quyết. Điều 1 xác lập nguyên tắc quyền bính thuộc toàn dân.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q037",
+      "sectionId": "hcm-c4-p25",
+      "question": "Việc đưa vấn đề hệ trọng của đất nước ra để người dân trực tiếp phán quyết thể hiện hình thức nào?",
+      "choices": [
+        "Giám sát nội bộ",
+        "Dân chủ trực tiếp",
+        "Dân chủ đại diện",
+        "Ủy quyền lập pháp"
+      ],
+      "answer": 1,
+      "explanation": "Người dân tự quyết định vấn đề được đưa ra. Trong dân chủ đại diện, đại biểu thay mặt cử tri thực hiện quyền lực.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q038",
+      "sectionId": "hcm-c4-p26",
+      "question": "Cuộc Tổng tuyển cử đầu tiên bầu Quốc hội Việt Nam diễn ra vào ngày nào?",
+      "choices": [
+        "6/1/1946",
+        "2/9/1945",
+        "2/3/1946",
+        "9/11/1946"
+      ],
+      "answer": 0,
+      "explanation": "Ngày 6/1 là ngày cử tri bỏ phiếu. Ngày 2/3/1946 là phiên họp đầu tiên của Quốc hội khóa I.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q039",
+      "sectionId": "hcm-c4-p26",
+      "question": "Nội dung nào thể hiện rõ nhất việc nhân dân tham gia xây dựng Nhà nước sau khi đã bầu đại biểu?",
+      "choices": [
+        "Được bảo vệ quyền và lợi ích khi xảy ra tranh chấp",
+        "Thụ hưởng chính sách chăm lo đời sống của chính quyền",
+        "Được bảo đảm lợi ích chính đáng khi dùng dịch vụ công",
+        "Đóng thuế, góp ý và phê bình hoạt động của chính quyền"
+      ],
+      "answer": 3,
+      "explanation": "Đóng góp và phê bình thể hiện vai trò chủ động xây dựng Nhà nước do dân. Các quyền lợi được bảo đảm nghiêng về mục đích vì dân.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q040",
+      "sectionId": "hcm-c4-p26",
+      "question": "Trong Tổng tuyển cử năm 1946, công dân nam và nữ được tham gia bầu cử từ độ tuổi nào?",
+      "choices": [
+        "Đủ 21 tuổi",
+        "Đủ 18 tuổi",
+        "Đủ 23 tuổi",
+        "Đủ 20 tuổi"
+      ],
+      "answer": 1,
+      "explanation": "Mốc tuổi bầu cử là từ đủ 18 tuổi, áp dụng cho cả nam và nữ.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q041",
+      "sectionId": "hcm-c4-p27",
+      "question": "Hình ảnh người dân bỏ phiếu bầu đại biểu Quốc hội minh họa trực tiếp nhất cho khâu nào trong xây dựng chính quyền?",
+      "choices": [
+        "Lựa chọn người đại diện cho mình",
+        "Giám sát việc thi hành bản án",
+        "Phê chuẩn nội dung một đạo luật",
+        "Quyết định phương án chi ngân sách"
+      ],
+      "answer": 0,
+      "explanation": "Lá phiếu bầu đại biểu xác lập sự đại diện. Phán quyết về nội dung một vấn đề là một hoạt động dân chủ khác.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q042",
+      "sectionId": "hcm-c4-p28",
+      "question": "Điền từ vào lời Hồ Chí Minh viết trong tác phẩm Dân vận “Bao nhiêu lợi ích đều … dân. Bao nhiêu quyền hạn đều … dân”.",
+      "choices": [
+        "do – vì",
+        "của – vì",
+        "vì – của",
+        "của – do"
+      ],
+      "answer": 2,
+      "explanation": "Lợi ích nói đến mục đích phục vụ nên dùng “vì”. Quyền hạn nói đến người làm chủ nên dùng “của”.",
+      "type": "điền khuyết",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q043",
+      "sectionId": "hcm-c4-p28",
+      "question": "Bài báo Dân vận với luận điểm “quyền hành và lực lượng đều ở nơi dân” được công bố năm nào?",
+      "choices": [
+        "Năm 1949",
+        "Năm 1959",
+        "Năm 1946",
+        "Năm 1945"
+      ],
+      "answer": 0,
+      "explanation": "Bài Dân vận ra đời năm 1949. Năm 1946 và 1959 là hai mốc gắn với Hiến pháp.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q044",
+      "sectionId": "hcm-c4-p29",
+      "question": "Ngày 31/12/1959 gắn với hoạt động nào của Chủ tịch Hồ Chí Minh?",
+      "choices": [
+        "Báo cáo tại kỳ họp thứ năm Quốc hội khóa I",
+        "Ký sắc lệnh công bố Hiến pháp mới",
+        "Báo cáo tại kỳ họp đầu Quốc hội khóa I",
+        "Dự kỳ họp thứ tư Quốc hội khóa III"
+      ],
+      "answer": 1,
+      "explanation": "Mốc cuối năm 1959 gắn với việc công bố Hiến pháp. Hai kỳ họp khóa I được minh họa vào năm 1946 và 1955.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q045",
+      "sectionId": "hcm-c4-p30",
+      "question": "Một thủ tục gây bất tiện nhỏ cho người dân nhưng giúp cán bộ dễ tổng hợp báo cáo. Cách xử lý nào sát nhất với quan điểm Nhà nước vì dân?",
+      "choices": [
+        "Ưu tiên phương án ít tốn công cho cơ quan",
+        "Giữ thủ tục vì thuận tiện cho việc lập báo cáo",
+        "Chờ thiệt hại tăng đến ngưỡng mới điều chỉnh",
+        "Sửa thủ tục để tránh cả thiệt thòi nhỏ cho dân"
+      ],
+      "answer": 3,
+      "explanation": "Tiêu chí là điều lợi và điều hại đối với dân. Mức thiệt hại nhỏ vẫn cần được xem xét để tránh.",
+      "type": "tình huống",
+      "difficulty": "vận dụng"
+    },
+    {
+      "id": "hcm-c4-q046",
+      "sectionId": "hcm-c4-p30",
+      "question": "Bên cạnh ăn, mặc và chỗ ở, nhu cầu nào được Hồ Chí Minh nêu trực tiếp khi nói về trách nhiệm chăm lo cho dân?",
+      "choices": [
+        "Được nghỉ ngơi",
+        "Được học hành",
+        "Được giải trí",
+        "Được đi lại"
+      ],
+      "answer": 1,
+      "explanation": "Học hành hoàn thành nhóm bốn nhu cầu được nêu. Các nhu cầu khác có ý nghĩa nhưng không nằm trong phép liệt kê này.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q047",
+      "sectionId": "hcm-c4-p31",
+      "question": "Cách hiểu nào phù hợp nhất với hình ảnh cán bộ là “công bộc của dân”?",
+      "choices": [
+        "Người nhận trách nhiệm phục vụ nhân dân",
+        "Người giữ quyền lực riêng theo chức vụ",
+        "Người nhân danh dân để ban phát quyền lợi",
+        "Người thay dân xác lập quyền làm chủ"
+      ],
+      "answer": 0,
+      "explanation": "Công bộc là người phục vụ. Chức vụ giao trách nhiệm với dân chứ không tạo đặc quyền ban phát.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q048",
+      "sectionId": "hcm-c4-p32",
+      "question": "Sắc lệnh số 34 ngày 20/9/1945 của Chủ tịch Hồ Chí Minh nhằm thực hiện công việc nào?",
+      "choices": [
+        "Ấn định ngày bỏ phiếu trên cả nước",
+        "Công bố bản Hiến pháp đầu tiên",
+        "Triệu tập kỳ họp Quốc hội khóa I",
+        "Thành lập Ủy ban dự thảo Hiến pháp"
+      ],
+      "answer": 3,
+      "explanation": "Ủy ban được lập để chuẩn bị dự thảo Hiến pháp. Khâu chuẩn bị khác với thông qua và công bố văn bản.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q049",
+      "sectionId": "hcm-c4-p32",
+      "question": "Để có một Hiến pháp dân chủ, Hồ Chí Minh đề nghị sớm tổ chức tổng tuyển cử theo chế độ nào?",
+      "choices": [
+        "Phổ thông đầu phiếu",
+        "Đại diện theo nghề nghiệp",
+        "Đề cử theo địa phương",
+        "Đại cử tri gián tiếp"
+      ],
+      "answer": 0,
+      "explanation": "Phổ thông đầu phiếu mở rộng quyền tham gia của cử tri và tạo cơ sở cho chính quyền do dân bầu.",
+      "type": "Nhà nước pháp quyền",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q050",
+      "sectionId": "hcm-c4-p33",
+      "question": "Cặp địa bàn và trở ngại nào phản ánh đúng bối cảnh Tổng tuyển cử đầu năm 1946?",
+      "choices": [
+        "Nam Bộ chống Pháp, Bắc Bộ đối phó quân Tưởng",
+        "Nam Bộ chống Nhật, Bắc Bộ đối phó quân Tưởng",
+        "Nam Bộ chống Pháp, Bắc Bộ đối phó quân Nhật",
+        "Nam Bộ chống Tưởng, Bắc Bộ đối phó quân Pháp"
+      ],
+      "answer": 0,
+      "explanation": "Nam Bộ phải chống Pháp gây hấn, trong khi ở Bắc Bộ quân Tưởng gây rối. Đảo địa bàn làm sai bối cảnh.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q051",
+      "sectionId": "hcm-c4-p33",
+      "question": "Tại phiên họp đầu tiên ngày 2/3/1946, số ghế bổ sung cho Việt Quốc và Việt Cách lần lượt là bao nhiêu?",
+      "choices": [
+        "40 và 30 ghế",
+        "50 và 20 ghế",
+        "20 và 50 ghế",
+        "30 và 40 ghế"
+      ],
+      "answer": 1,
+      "explanation": "Việt Nam Quốc dân Đảng được bổ sung 50 ghế và Việt Nam Cách mạng Đồng minh Hội 20 ghế. Tổng số 70 chưa đủ để xác định đúng từng nhóm.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q052",
+      "sectionId": "hcm-c4-p34",
+      "question": "Quan hệ nào giữa pháp luật và dân chủ phù hợp với một nhà nước thượng tôn pháp luật?",
+      "choices": [
+        "Dân chủ thay thế pháp luật khi có sự đồng thuận",
+        "Pháp luật thay cho quyền quyết định của dân",
+        "Pháp luật tạo khuôn khổ để thực hành dân chủ",
+        "Dân chủ tách khỏi việc thực hiện pháp luật"
+      ],
+      "answer": 2,
+      "explanation": "Pháp luật tạo điều kiện và khuôn khổ bảo đảm dân chủ. Sự đồng thuận không làm mất đi khuôn khổ ấy.",
+      "type": "Nhà nước pháp quyền",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q053",
+      "sectionId": "hcm-c4-p35",
+      "question": "Sau khi hoàn thiện hệ thống pháp luật, cần làm gì để dân biết sử dụng quyền dân chủ của mình?",
+      "choices": [
+        "Giao cơ quan chuyên môn rà soát văn bản định kỳ",
+        "Tổ chức tập huấn pháp luật cho đội ngũ công chức",
+        "Lấy ý kiến chuyên gia trước khi xây dựng luật",
+        "Phổ biến Hiến pháp và pháp luật cho nhân dân"
+      ],
+      "answer": 3,
+      "explanation": "Người dân cần biết quyền của mình để dám nói, dám làm. Có thêm văn bản nội bộ chưa bảo đảm dân biết cách thực hiện quyền.",
+      "type": "Nhà nước pháp quyền",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q054",
+      "sectionId": "hcm-c4-p36",
+      "question": "Hai nội dung nào thể hiện đầy đủ nhất tính nhân nghĩa của pháp quyền Hồ Chí Minh?",
+      "choices": [
+        "Bảo đảm quyền con người và đề cao tính khuyến thiện",
+        "Bảo đảm kỷ cương và tập trung quyền điều hành",
+        "Hoàn thiện bộ máy và đẩy mạnh phân cấp hành chính",
+        "Đề cao trách nhiệm và chuẩn hóa thủ tục công vụ"
+      ],
+      "answer": 0,
+      "explanation": "Pháp quyền nhân nghĩa chăm lo quyền lợi của người dân và hướng con người đến điều thiện. Hiệu quả thủ tục là tiêu chí quản trị.",
+      "type": "Nhà nước pháp quyền",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q055",
+      "sectionId": "hcm-c4-p37",
+      "question": "Một người phụ trách gạt đề xuất đúng của người có năng lực vì không thân quen. Vấn đề nào cần xử lý trực tiếp?",
+      "choices": [
+        "Lãng phí trong quản lý tài sản",
+        "Chậm trễ trong ban hành chính sách",
+        "Thiên vị trong sử dụng quyền lực",
+        "Chồng chéo trong phân cấp quản lý"
+      ],
+      "answer": 2,
+      "explanation": "Dấu hiệu quyết định là lấy quan hệ thân sơ thay cho năng lực và lẽ phải. Đây là biểu hiện cần kiểm soát khi dùng quyền.",
+      "type": "tình huống",
+      "difficulty": "vận dụng"
+    },
+    {
+      "id": "hcm-c4-q056",
+      "sectionId": "hcm-c4-p38",
+      "question": "Cán bộ dựa vào chức vụ để đòi được ưu tiên giải quyết việc riêng. Hành vi này thể hiện rõ nhất nhóm tiêu cực nào?",
+      "choices": [
+        "Chia rẽ nội bộ",
+        "Đặc quyền, đặc lợi",
+        "Xa rời thực tiễn",
+        "Lãng phí công quỹ"
+      ],
+      "answer": 1,
+      "explanation": "Đòi ưu tiên riêng từ vị trí công tác là đặc quyền. Lãng phí công quỹ đòi hỏi dấu hiệu sử dụng nguồn lực bất hợp lý.",
+      "type": "tình huống",
+      "difficulty": "vận dụng"
+    },
+    {
+      "id": "hcm-c4-q057",
+      "sectionId": "hcm-c4-p38",
+      "question": "Bộ ba nào được Hồ Chí Minh ví như những thứ “giặc” làm tổn hại đạo đức cách mạng khi bàn về quản lý của công?",
+      "choices": [
+        "Tư túng, chia rẽ, kiêu ngạo",
+        "Quan liêu, đặc quyền, kiêu ngạo",
+        "Tham ô, lãng phí, quan liêu",
+        "Tham ô, tư túng, chia rẽ"
+      ],
+      "answer": 2,
+      "explanation": "Tham ô, lãng phí và quan liêu được nêu thành một nhóm. Tư túng, chia rẽ, kiêu ngạo là nhóm tiêu cực khác.",
+      "type": "Nhà nước pháp quyền",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q058",
+      "sectionId": "hcm-c4-p39",
+      "question": "Ngoài tư tưởng và lý luận, chính trị, tổ chức và cán bộ, xây dựng Đảng trong sạch còn có mặt nào được nêu riêng?",
+      "choices": [
+        "Xây dựng Đảng về bộ máy",
+        "Xây dựng Đảng về đường lối",
+        "Xây dựng Đảng về đạo đức",
+        "Xây dựng Đảng về nhân sự"
+      ],
+      "answer": 2,
+      "explanation": "Đạo đức là một mặt riêng. Bộ máy và nhân sự nằm trong công tác tổ chức, cán bộ.",
+      "type": "xây dựng Đảng và Nhà nước",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q059",
+      "sectionId": "hcm-c4-p40",
+      "question": "Trong Di chúc, Hồ Chí Minh ví việc giữ gìn sự đoàn kết nhất trí trong Đảng với giữ gìn điều gì?",
+      "choices": [
+        "Danh dự của bản thân",
+        "Con ngươi của mắt mình",
+        "Sinh mệnh của chính mình",
+        "Lời hứa của mình"
+      ],
+      "answer": 1,
+      "explanation": "Hình ảnh con ngươi nhấn mạnh giá trị đặc biệt của đoàn kết, từ Trung ương đến các chi bộ.",
+      "type": "xây dựng Đảng và Nhà nước",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q060",
+      "sectionId": "hcm-c4-p40",
+      "question": "Biện pháp nào được Di chúc nêu để củng cố và phát triển sự thống nhất trong Đảng?",
+      "choices": [
+        "Mở rộng tổ chức cơ sở, chú trọng phát triển đảng viên mới",
+        "Thực hành dân chủ rộng rãi, nghiêm chỉnh tự phê bình và phê bình",
+        "Phân công công tác cụ thể, định kỳ luân chuyển đội ngũ cán bộ",
+        "Duy trì chế độ báo cáo, tăng cường kiểm tra theo chuyên đề"
+      ],
+      "answer": 1,
+      "explanation": "Dân chủ đi cùng tự phê bình và phê bình thường xuyên, trên tình đồng chí thương yêu lẫn nhau. Kiểm tra định kỳ không thay thế được quá trình này.",
+      "type": "xây dựng Đảng và Nhà nước",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q061",
+      "sectionId": "hcm-c4-p40",
+      "question": "Theo Di chúc, Đảng cầm quyền phải xứng đáng với hai tư cách nào trước nhân dân?",
+      "choices": [
+        "Người lãnh đạo và người đầy tớ trung thành",
+        "Người tổ chức và người ban hành pháp luật",
+        "Người quản lý và người giám sát công vụ",
+        "Người đại diện và người phân xử tranh chấp"
+      ],
+      "answer": 0,
+      "explanation": "Hồ Chí Minh đặt trách nhiệm lãnh đạo song hành với nghĩa vụ tận tụy phục vụ nhân dân.",
+      "type": "xây dựng Đảng và Nhà nước",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q062",
+      "sectionId": "hcm-c4-p41",
+      "question": "Biện pháp nào biến quyền làm chủ của người dân thành những quyền và thủ tục được pháp luật bảo đảm?",
+      "choices": [
+        "Kiện toàn tổ chức phụ trách tiếp công dân",
+        "Tăng số đợt tuyên truyền về quyền làm chủ",
+        "Mở thêm hội nghị trao đổi kinh nghiệm quản lý",
+        "Thể chế hóa các quyền dân chủ bằng pháp luật"
+      ],
+      "answer": 3,
+      "explanation": "Thể chế hóa tạo căn cứ pháp lý để thực hiện quyền. Tuyên truyền giúp nhận biết quyền đã có.",
+      "type": "xây dựng Đảng và Nhà nước",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q063",
+      "sectionId": "hcm-c4-p41",
+      "question": "Hành vi nào trái với lời căn dặn không được lên mặt “quan cách mạng”?",
+      "choices": [
+        "Giải thích căn cứ bác đơn khiếu nại",
+        "Dùng chức vụ để ra oai khi tiếp dân",
+        "Xử lý nghiêm hành vi vi phạm luật",
+        "Yêu cầu bổ sung hồ sơ theo quy định"
+      ],
+      "answer": 1,
+      "explanation": "Ra oai phủ nhận địa vị làm chủ của dân. Thực thi đúng pháp luật và giải thích quyết định vẫn là trách nhiệm công vụ.",
+      "type": "xây dựng Đảng và Nhà nước",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q064",
+      "sectionId": "hcm-c4-p42",
+      "question": "Vì sao phải xây dựng nền hành chính mạnh, có hiệu lực ngay cả khi hệ thống pháp luật đã tương đối đầy đủ?",
+      "choices": [
+        "Để chính sách và pháp luật đi vào đời sống",
+        "Để chuyển quyền lập pháp sang cơ quan hành chính",
+        "Để thống nhất các chức năng lập pháp và xét xử",
+        "Để thay hoạt động giám sát bằng điều hành"
+      ],
+      "answer": 0,
+      "explanation": "Nền hành chính đảm nhiệm khâu thực hiện. Hoàn thiện văn bản chưa tự bảo đảm chính sách được thi hành.",
+      "type": "xây dựng Đảng và Nhà nước",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q065",
+      "sectionId": "hcm-c4-p43",
+      "question": "Đơn của người dân liên tục được chuyển qua lại giữa các cơ quan. Yêu cầu nào cần áp dụng trực tiếp nhất?",
+      "choices": [
+        "Tinh giản biên chế ở các cấp trung gian",
+        "Sắp xếp công chức theo đúng chức danh",
+        "Đề cao trách nhiệm giải quyết khiếu kiện",
+        "Hoàn thiện quy định về tuyển dụng công chức"
+      ],
+      "answer": 2,
+      "explanation": "Điểm vướng là đùn đẩy trách nhiệm. Sắp xếp nhân sự có thể hỗ trợ nhưng chưa xác định ai phải xử lý đơn.",
+      "type": "tình huống",
+      "difficulty": "vận dụng"
+    },
+    {
+      "id": "hcm-c4-q066",
+      "sectionId": "hcm-c4-p43",
+      "question": "Nhóm biện pháp nào trực tiếp điều chỉnh cơ cấu nhân sự trong bộ máy hành chính?",
+      "choices": [
+        "Hoàn thiện chế độ công vụ và phổ biến luật",
+        "Cải tiến thủ tục và tiếp nhận kiến nghị",
+        "Chống tham nhũng và giải quyết khiếu kiện",
+        "Bố trí đúng chức danh và tinh giản biên chế"
+      ],
+      "answer": 3,
+      "explanation": "Bố trí và tinh giản tác động vào vị trí và số lượng công chức. Cải tiến thủ tục tác động vào quy trình.",
+      "type": "xây dựng Đảng và Nhà nước",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q067",
+      "sectionId": "hcm-c4-p44",
+      "question": "Theo Hồ Chí Minh, muốn chỉnh đốn bộ máy Nhà nước, Đảng cầm quyền trước hết cần làm gì?",
+      "choices": [
+        "Kiện toàn các cơ quan đại diện dân cử",
+        "Tự chỉnh đốn, xây dựng Đảng trong sạch",
+        "Đổi mới cơ chế giám sát công chức",
+        "Mở rộng thẩm quyền của cơ quan hành chính"
+      ],
+      "answer": 1,
+      "explanation": "Chất lượng lãnh đạo của Đảng tác động trực tiếp tới hiệu quả bộ máy. Vì vậy chỉnh đốn Đảng là điều kiện của cải cách nhà nước.",
+      "type": "xây dựng Đảng và Nhà nước",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q068",
+      "sectionId": "hcm-c4-p44",
+      "question": "Giữa các yếu tố tác động đến bộ máy Nhà nước, yếu tố nào có ý nghĩa quyết định chất lượng và hiệu quả hoạt động theo Hồ Chí Minh?",
+      "choices": [
+        "Quy mô đội ngũ công chức",
+        "Sự lãnh đạo của Đảng",
+        "Mức độ phân cấp quản lý",
+        "Số lượng cơ quan chuyên môn"
+      ],
+      "answer": 1,
+      "explanation": "Sự lãnh đạo của Đảng định hướng hoạt động của bộ máy. Quy mô nhân sự là yếu tố tổ chức, không tự quyết định hiệu quả.",
+      "type": "xây dựng Đảng và Nhà nước",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q069",
+      "sectionId": "hcm-c4-p02",
+      "question": "Điền cụm từ còn thiếu trong nhận định “Đảng là đội tiên phong của …”.",
+      "choices": [
+        "các đoàn thể dân chủ",
+        "dân tộc thuộc địa",
+        "toàn thể quốc dân",
+        "vô sản giai cấp"
+      ],
+      "answer": 3,
+      "explanation": "Cách dùng từ thời kỳ này đặt “vô sản” trước “giai cấp”, tương ứng với cách nói giai cấp vô sản ngày nay.",
+      "type": "điền khuyết",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q070",
+      "sectionId": "hcm-c4-p07",
+      "question": "Phong Cảnh khách lầu ở Nam Kỳ gắn với sự thành lập tổ chức nào?",
+      "choices": [
+        "An Nam Cộng sản Đảng",
+        "Đông Dương Cộng sản Liên đoàn",
+        "Việt Nam Quốc dân Đảng",
+        "Đông Dương Cộng sản Đảng"
+      ],
+      "answer": 0,
+      "explanation": "Phong Cảnh khách lầu gắn với An Nam Cộng sản Đảng. Đông Dương Cộng sản Đảng ra đời ở Bắc Kỳ.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q071",
+      "sectionId": "hcm-c4-p08",
+      "question": "Trong năm 1929, thứ tự hình thành ba tổ chức cộng sản được trình bày như thế nào?",
+      "choices": [
+        "Đông Dương Cộng sản Đảng → An Nam Cộng sản Đảng → Đông Dương Cộng sản Liên đoàn",
+        "Đông Dương Cộng sản Liên đoàn → An Nam Cộng sản Đảng → Đông Dương Cộng sản Đảng",
+        "Đông Dương Cộng sản Đảng → Đông Dương Cộng sản Liên đoàn → An Nam Cộng sản Đảng",
+        "An Nam Cộng sản Đảng → Đông Dương Cộng sản Đảng → Đông Dương Cộng sản Liên đoàn"
+      ],
+      "answer": 0,
+      "explanation": "Đông Dương Cộng sản Đảng gắn với tháng 6, An Nam Cộng sản Đảng với tháng 8 và Liên đoàn với tháng 9. Hai tên mở đầu bằng Đông Dương dễ bị đảo.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q072",
+      "sectionId": "hcm-c4-p12",
+      "question": "Nếu thay phong trào công nhân bằng phong trào yêu nước trong quy luật chung để giải thích trường hợp Việt Nam thì sai ở đâu?",
+      "choices": [
+        "Đã nhầm thời điểm truyền bá chủ nghĩa Mác",
+        "Đã đồng nhất hai tổ chức cộng sản đầu tiên",
+        "Đã thêm một yếu tố về nền tảng lý luận",
+        "Đã bỏ mất một yếu tố của quy luật chung"
+      ],
+      "answer": 3,
+      "explanation": "Trường hợp Việt Nam vẫn có phong trào công nhân. Phong trào yêu nước được bổ sung vào sự kết hợp này.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q073",
+      "sectionId": "hcm-c4-p13",
+      "question": "Hoạt động nào thể hiện rõ nhất vai trò quy tụ lực lượng của Đảng?",
+      "choices": [
+        "Xây dựng đường lối cho giai đoạn tiếp theo",
+        "Phân tích tình hình để lựa chọn mục tiêu",
+        "Xác định phương pháp cho từng bước cách mạng",
+        "Tập hợp các tầng lớp cùng tham gia cách mạng"
+      ],
+      "answer": 3,
+      "explanation": "Câu hỏi nhắm tới việc đoàn kết con người. Ba công việc về mục tiêu, phương pháp và đường lối thuộc vai trò định hướng.",
+      "type": "Đảng Cộng sản Việt Nam",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q074",
+      "sectionId": "hcm-c4-p15",
+      "question": "Một chi bộ yêu cầu từng thành viên nhìn lại khuyết điểm của mình rồi góp ý cho đồng chí. Nguyên tắc nào được thực hiện trực tiếp?",
+      "choices": [
+        "Kỷ luật nghiêm minh, tự giác",
+        "Liên hệ mật thiết với dân",
+        "Tự phê bình và phê bình",
+        "Đoàn kết và nhất trí"
+      ],
+      "answer": 2,
+      "explanation": "Tự xem xét mình và góp ý cho người khác là hai chiều của phê bình. Đoàn kết là kết quả hướng tới.",
+      "type": "tình huống",
+      "difficulty": "vận dụng"
+    },
+    {
+      "id": "hcm-c4-q075",
+      "sectionId": "hcm-c4-p16",
+      "question": "Cán bộ thường xuyên gặp người dân để hiểu khó khăn trong thực hiện nghị quyết. Việc này thể hiện rõ nhất yêu cầu nào?",
+      "choices": [
+        "Liên hệ mật thiết với nhân dân",
+        "Trung thành với tổ chức Đảng",
+        "Rèn luyện năng lực chuyên môn",
+        "Tuân thủ chế độ sinh hoạt chi bộ"
+      ],
+      "answer": 0,
+      "explanation": "Dấu hiệu nổi bật là trực tiếp lắng nghe đời sống của dân. Việc thực hiện nghị quyết là bối cảnh của hoạt động đó.",
+      "type": "tình huống",
+      "difficulty": "vận dụng"
+    },
+    {
+      "id": "hcm-c4-q076",
+      "sectionId": "hcm-c4-p19",
+      "question": "Xét về nguồn gốc lịch sử, căn cứ nào giải thích tính nhân dân và tính dân tộc của Nhà nước Việt Nam?",
+      "choices": [
+        "Kết quả phân công giữa các cơ quan quyền lực",
+        "Thành quả đấu tranh và hy sinh của nhiều thế hệ",
+        "Quá trình hoàn thiện hệ thống tổ chức công vụ",
+        "Kết quả cải cách thủ tục hành chính địa phương"
+      ],
+      "answer": 1,
+      "explanation": "Nhà nước ra đời từ cuộc đấu tranh lâu dài của nhiều thế hệ. Tổ chức công vụ là công việc diễn ra khi bộ máy đã hình thành.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q077",
+      "sectionId": "hcm-c4-p20",
+      "question": "Trong kháng chiến chống Pháp và Mỹ, khối đại đoàn kết dân tộc được phát huy trên cơ sở liên minh nào dưới sự lãnh đạo của Đảng?",
+      "choices": [
+        "Công nhân và nông dân",
+        "Công nhân và tiểu thương",
+        "Nông dân và tư sản dân tộc",
+        "Trí thức và công chức"
+      ],
+      "answer": 0,
+      "explanation": "Liên minh công nông là cơ sở được nhấn mạnh khi lý giải sức mạnh kháng chiến. Phạm vi toàn khối đoàn kết rộng hơn liên minh này.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q078",
+      "sectionId": "hcm-c4-p22",
+      "question": "Khi khẳng định dân là gốc, Hồ Chí Minh xem việc kháng chiến, kiến quốc thuộc trách nhiệm của ai?",
+      "choices": [
+        "Cán bộ trong chính phủ",
+        "Quần chúng nhân dân",
+        "Lực lượng vũ trang",
+        "Đội ngũ đại biểu dân cử"
+      ],
+      "answer": 1,
+      "explanation": "Dân vừa làm chủ vừa có trách nhiệm xây dựng và bảo vệ đất nước. Đại biểu và cán bộ thực hiện những nhiệm vụ cụ thể trong sự nghiệp chung.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q079",
+      "sectionId": "hcm-c4-p23",
+      "question": "Việc không phân biệt giàu nghèo, giới tính, đảng phái khi xác định quyền đi bầu nhấn mạnh đặc điểm nào?",
+      "choices": [
+        "Tính bí mật của việc lựa chọn",
+        "Tính định kỳ của cuộc bầu cử",
+        "Tính trực tiếp của việc bỏ phiếu",
+        "Tính phổ thông của quyền bầu cử"
+      ],
+      "answer": 3,
+      "explanation": "Phổ thông trả lời ai được tham gia. Trực tiếp và bỏ phiếu kín nói về cách tham gia.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q080",
+      "sectionId": "hcm-c4-p24",
+      "question": "Phương án nào phản ánh đủ hai phương diện tiến bộ trong đời sống nhân dân mà Nhà nước cần chăm lo?",
+      "choices": [
+        "Thu nhập và việc làm",
+        "Sản xuất và tiêu dùng",
+        "Vật chất và tinh thần",
+        "Học vấn và văn nghệ"
+      ],
+      "answer": 2,
+      "explanation": "Vật chất và tinh thần là hai phương diện bao quát. Thu nhập và việc làm mới phản ánh một phần đời sống vật chất.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q081",
+      "sectionId": "hcm-c4-p25",
+      "question": "Ngoài việc xác định quyền lực thuộc về nhân dân, quyền nào giúp dân theo dõi cách bộ máy sử dụng quyền lực được giao?",
+      "choices": [
+        "Thành lập cơ quan xét xử",
+        "Ban hành nghị định",
+        "Phân bổ biên chế",
+        "Kiểm soát Nhà nước"
+      ],
+      "answer": 3,
+      "explanation": "Quyền kiểm soát giúp nhân dân theo dõi hoạt động của bộ máy. Ban hành nghị định là thẩm quyền quản lý cụ thể.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q082",
+      "sectionId": "hcm-c4-p26",
+      "question": "Một sinh viên cho rằng vai trò của người dân kết thúc sau ngày bầu cử. Dẫn chứng nào bác bỏ trực tiếp nhận định đó?",
+      "choices": [
+        "Người dân chọn đại biểu qua lá phiếu của mình",
+        "Cử tri được biết danh sách người ứng cử",
+        "Nam và nữ có quyền tham gia cuộc bầu cử",
+        "Người dân tiếp tục đóng góp, phê bình chính quyền"
+      ],
+      "answer": 3,
+      "explanation": "Phê bình và giúp đỡ chính quyền diễn ra cả sau bầu cử. Các quyền gắn với bỏ phiếu chưa trả lời vấn đề thời gian.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q083",
+      "sectionId": "hcm-c4-p28",
+      "question": "Tiêu chí nào phân biệt trực tiếp Nhà nước “vì dân” với câu hỏi về cách hình thành Nhà nước “do dân”?",
+      "choices": [
+        "Lợi ích chính đáng mà Nhà nước hướng tới",
+        "Cách lựa chọn đại biểu vào cơ quan quyền lực",
+        "Sự đóng góp của dân vào ngân sách công",
+        "Sự tham gia của dân xây dựng chính quyền"
+      ],
+      "answer": 0,
+      "explanation": "“Vì dân” xác định đích phục vụ. Bầu đại biểu, đóng góp và xây dựng chính quyền giải thích vai trò tạo lập của người dân.",
+      "type": "Nhà nước dân chủ",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q084",
+      "sectionId": "hcm-c4-p29",
+      "question": "Trong các hoạt động tại Quốc hội của Chủ tịch Hồ Chí Minh, sự kiện nào diễn ra ngày 20/9/1955?",
+      "choices": [
+        "Báo cáo tại kỳ họp thứ nhất Quốc hội khóa I",
+        "Ký sắc lệnh công bố bản Hiến pháp mới",
+        "Tham dự kỳ họp thứ tư Quốc hội khóa III",
+        "Báo cáo tại kỳ họp thứ năm Quốc hội khóa I"
+      ],
+      "answer": 3,
+      "explanation": "Cùng thuộc khóa I nhưng kỳ họp thứ nhất diễn ra năm 1946, kỳ họp thứ năm diễn ra năm 1955.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q085",
+      "sectionId": "hcm-c4-p32",
+      "question": "Căn cứ nào trực tiếp xác lập tính chính danh dân chủ của bộ máy nhà nước sau khi nước Việt Nam mới giành độc lập?",
+      "choices": [
+        "Chính quyền cải cách chế độ công vụ",
+        "Chính quyền kiện toàn các bộ ngành",
+        "Chính quyền được nhân dân bầu ra",
+        "Chính quyền lập ban dự thảo luật"
+      ],
+      "answer": 2,
+      "explanation": "Bầu cử xác lập cơ sở quyền lực từ nhân dân. Lập ban dự thảo là bước chuẩn bị văn bản hiến pháp.",
+      "type": "Nhà nước pháp quyền",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q086",
+      "sectionId": "hcm-c4-p33",
+      "question": "Sự kiện ngày 2/3/1946 thuộc bước nào trong quá trình xây dựng chính quyền dân chủ?",
+      "choices": [
+        "Quốc hội thông qua Hiến pháp đầu tiên",
+        "Quốc hội khóa I họp phiên đầu tiên",
+        "Ủy ban dự thảo Hiến pháp được lập",
+        "Cử tri cả nước đi bầu Quốc hội khóa I"
+      ],
+      "answer": 1,
+      "explanation": "Phiên họp đầu diễn ra sau ngày bỏ phiếu 6/1/1946. Cần tách ngày bầu cơ quan đại diện với ngày cơ quan đó họp.",
+      "type": "sự kiện",
+      "difficulty": "cơ bản"
+    },
+    {
+      "id": "hcm-c4-q087",
+      "sectionId": "hcm-c4-p36",
+      "question": "Một quy định vừa bảo vệ quyền con người vừa tạo cơ hội cho người vi phạm sửa chữa sai lầm. Khía cạnh nào thể hiện rõ nhất ở vế sau?",
+      "choices": [
+        "Tính thống nhất của quyền lực",
+        "Tính hợp hiến của bộ máy",
+        "Tính khuyến thiện của pháp luật",
+        "Tính phổ thông của bầu cử"
+      ],
+      "answer": 2,
+      "explanation": "Tạo cơ hội sửa sai thể hiện sự hướng thiện và tính nhân văn. Tính hợp hiến xét một tiêu chí khác.",
+      "type": "tình huống",
+      "difficulty": "vận dụng"
+    },
+    {
+      "id": "hcm-c4-q088",
+      "sectionId": "hcm-c4-p38",
+      "question": "Hồ Chí Minh trực tiếp cảnh báo tác hại nào của tham ô, lãng phí, quan liêu đối với quá trình tu dưỡng cán bộ?",
+      "choices": [
+        "Làm giảm khả năng phối hợp công tác giữa các cấp",
+        "Làm mai một kỹ năng vận động quần chúng",
+        "Làm suy giảm sự trong sạch và ý chí khắc khổ",
+        "Làm suy giảm tính chủ động trong đổi mới cách làm"
+      ],
+      "answer": 2,
+      "explanation": "Hậu quả được nhấn mạnh là phá hoại đạo đức cách mạng, làm mất tinh thần trong sạch và ý chí khắc khổ.",
+      "type": "Nhà nước pháp quyền",
+      "difficulty": "phân biệt"
+    },
+    {
+      "id": "hcm-c4-q089",
+      "sectionId": "hcm-c4-p39",
+      "question": "Khi sắp xếp lại bộ máy và đào tạo đội ngũ cán bộ, tổ chức Đảng đang tập trung vào mặt xây dựng nào?",
+      "choices": [
+        "Tổ chức và công tác cán bộ",
+        "Tư tưởng và công tác lý luận",
+        "Chính trị và đường lối chung",
+        "Đạo đức và lối sống cá nhân"
+      ],
+      "answer": 0,
+      "explanation": "Bộ máy và đội ngũ thuộc mặt tổ chức. Giáo dục lý luận có thể là một nội dung đào tạo nhưng không bao gồm sắp xếp bộ máy.",
+      "type": "tình huống",
+      "difficulty": "vận dụng"
+    },
+    {
+      "id": "hcm-c4-q090",
+      "sectionId": "hcm-c4-p40",
+      "question": "Điền cụm từ kết thúc lời căn dặn về quan hệ trong Đảng ở Di chúc “Phải có tình đồng chí …”.",
+      "choices": [
+        "gắn bó với nhân dân",
+        "thương yêu lẫn nhau",
+        "đoàn kết một lòng",
+        "giúp đỡ nhau tiến bộ"
+      ],
+      "answer": 1,
+      "explanation": "Cụm “thương yêu lẫn nhau” nêu thái độ giữa đồng chí khi thực hành dân chủ, tự phê bình và phê bình.",
+      "type": "điền khuyết",
+      "difficulty": "cơ bản"
     }
   ],
   "examForms": [
@@ -3904,6 +5254,120 @@
         "hcm-c3-q032",
         "hcm-c3-q104",
         "hcm-c3-q016"
+      ]
+    },
+    {
+      "id": "hcm-chapter4-1",
+      "title": "Chương 4 · Đề 1",
+      "focus": "Đảng Cộng sản Việt Nam, Nhà nước của dân, do dân, vì dân và vận dụng trong xây dựng bộ máy.",
+      "durationSeconds": 900,
+      "questionIds": [
+        "hcm-c4-q013",
+        "hcm-c4-q017",
+        "hcm-c4-q087",
+        "hcm-c4-q083",
+        "hcm-c4-q003",
+        "hcm-c4-q010",
+        "hcm-c4-q076",
+        "hcm-c4-q045",
+        "hcm-c4-q037",
+        "hcm-c4-q008",
+        "hcm-c4-q001",
+        "hcm-c4-q027",
+        "hcm-c4-q089",
+        "hcm-c4-q052",
+        "hcm-c4-q024",
+        "hcm-c4-q015",
+        "hcm-c4-q050",
+        "hcm-c4-q066",
+        "hcm-c4-q061",
+        "hcm-c4-q063",
+        "hcm-c4-q048",
+        "hcm-c4-q031",
+        "hcm-c4-q033",
+        "hcm-c4-q080",
+        "hcm-c4-q041",
+        "hcm-c4-q006",
+        "hcm-c4-q057",
+        "hcm-c4-q020",
+        "hcm-c4-q039",
+        "hcm-c4-q022"
+      ]
+    },
+    {
+      "id": "hcm-chapter4-2",
+      "title": "Chương 4 · Đề 2",
+      "focus": "Đảng Cộng sản Việt Nam, Nhà nước của dân, do dân, vì dân và vận dụng trong xây dựng bộ máy.",
+      "durationSeconds": 900,
+      "questionIds": [
+        "hcm-c4-q016",
+        "hcm-c4-q090",
+        "hcm-c4-q081",
+        "hcm-c4-q055",
+        "hcm-c4-q040",
+        "hcm-c4-q044",
+        "hcm-c4-q051",
+        "hcm-c4-q028",
+        "hcm-c4-q018",
+        "hcm-c4-q069",
+        "hcm-c4-q088",
+        "hcm-c4-q004",
+        "hcm-c4-q049",
+        "hcm-c4-q011",
+        "hcm-c4-q053",
+        "hcm-c4-q007",
+        "hcm-c4-q064",
+        "hcm-c4-q046",
+        "hcm-c4-q079",
+        "hcm-c4-q023",
+        "hcm-c4-q014",
+        "hcm-c4-q025",
+        "hcm-c4-q067",
+        "hcm-c4-q030",
+        "hcm-c4-q042",
+        "hcm-c4-q021",
+        "hcm-c4-q059",
+        "hcm-c4-q032",
+        "hcm-c4-q009",
+        "hcm-c4-q035"
+      ]
+    },
+    {
+      "id": "hcm-chapter4-3",
+      "title": "Chương 4 · Đề 3",
+      "focus": "Đảng Cộng sản Việt Nam, Nhà nước của dân, do dân, vì dân và vận dụng trong xây dựng bộ máy.",
+      "durationSeconds": 900,
+      "questionIds": [
+        "hcm-c4-q038",
+        "hcm-c4-q058",
+        "hcm-c4-q073",
+        "hcm-c4-q062",
+        "hcm-c4-q074",
+        "hcm-c4-q005",
+        "hcm-c4-q065",
+        "hcm-c4-q029",
+        "hcm-c4-q012",
+        "hcm-c4-q026",
+        "hcm-c4-q070",
+        "hcm-c4-q084",
+        "hcm-c4-q068",
+        "hcm-c4-q019",
+        "hcm-c4-q085",
+        "hcm-c4-q002",
+        "hcm-c4-q072",
+        "hcm-c4-q054",
+        "hcm-c4-q043",
+        "hcm-c4-q056",
+        "hcm-c4-q034",
+        "hcm-c4-q082",
+        "hcm-c4-q075",
+        "hcm-c4-q077",
+        "hcm-c4-q078",
+        "hcm-c4-q047",
+        "hcm-c4-q086",
+        "hcm-c4-q071",
+        "hcm-c4-q036",
+        "hcm-c4-q060"
       ]
     }
   ]

@@ -35,7 +35,12 @@ def attach(question, review, pages):
 
 
 def attach_course(data):
-    pages=[p for p in manifest() if p['chapter']<=3]
+    pages=manifest()
+    for page,section in zip(pages,data['studySections'],strict=True):
+        assert (page['chapter'],page['slide'])==(section['chapter'],section['page'])
+        if page['chapter']==4:
+            page['text']=section['text']
+            page['corrected']=page['slide'] in (2,4,5,6,7,9,11,12,27,28,29,31,33)
     data['slidePages']=pages
     for q in data['questions']:
         section_id=q['source']['sectionId']
