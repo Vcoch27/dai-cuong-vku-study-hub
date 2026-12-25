@@ -559,7 +559,35 @@ function selectBankScope(scope){
 
 }
 function renderBankSets(){
- return `<div class="side-divider"></div><div class="side-head">Theo tập</div><div class="bank-set-list"><button class="chapter-btn ${state.bankScope==='all'?'active':''}" data-bank-set="all"><span>Toàn bộ · Không lặp</span><span>${raw.statistics.uniqueItems}</span></button>${raw.sets.map(set=>`<div class="bank-set"><button class="chapter-btn ${state.bankScope===set.id?'active':''}" data-bank-set="${set.id}"><span><strong>${escapeHtml(set.title)}</strong><small>${escapeHtml(set.description)}</small></span><span>${set.uniqueCount}</span></button>${set.groups.map(group=>`<button class="chapter-btn bank-subgroup ${state.bankScope===group.id?'active':''}" data-bank-set="${group.id}"><span>${escapeHtml(group.title)}</span><span>${all.filter(q=>q.groupIds.includes(group.id)).length}</span></button>`).join('')}</div>`).join('')}</div><label class="bank-set-mobile">Chọn tập<select class="bank-set-select" aria-label="Chọn tập câu hỏi"><option value="all" ${state.bankScope==='all'?'selected':''}>Toàn bộ · Không lặp (${raw.statistics.uniqueItems})</option>${raw.sets.map(set=>`<option value="${set.id}" ${state.bankScope===set.id?'selected':''}>${escapeHtml(set.title)} (${set.uniqueCount})</option>${set.groups.map(group=>`<option value="${group.id}" ${state.bankScope===group.id?'selected':''}>${escapeHtml(set.title+' · '+group.title)}</option>`).join('')}`).join('')}</select></label>`;
+ const finals=raw.sets.filter(set=>set.id==='final-exam');
+ const midterms=raw.sets.filter(set=>set.id!=='final-exam');
+ const active=id=>state.bankScope===id;
+ const inMidterms=midterms.some(set=>active(set.id)||set.groups.some(group=>active(group.id)));
+ const button=(id,title,count,description='',subgroup=false)=>`
+  <button class="chapter-btn ${subgroup?'bank-subgroup':''} ${active(id)?'active':''}" data-bank-set="${id}" aria-pressed="${active(id)}">
+   <span>${description?`<strong>${escapeHtml(title)}</strong><small>${escapeHtml(description)}</small>`:escapeHtml(title)}</span>
+   <span>${count}</span>
+  </button>`;
+ const card=set=>`<div class="bank-set">
+  ${button(set.id,set.title,set.uniqueCount,set.description)}
+  ${set.groups.map(group=>button(group.id,group.title,all.filter(q=>q.groupIds.includes(group.id)).length,'',true)).join('')}
+ </div>`;
+ const option=(id,title)=>`<option value="${id}" ${active(id)?'selected':''}>${escapeHtml(title)}</option>`;
+ const options=set=>option(set.id,set.title+' ('+set.uniqueCount+')')+
+  set.groups.map(group=>option(group.id,set.title+' · '+group.title)).join('');
+ return `<div class="bank-set-list">
+  ${finals.map(card).join('')}
+  <details class="bank-midterms" ${inMidterms?'open':''}>
+   <summary>Giữa kỳ</summary>
+   ${midterms.map(card).join('')}
+  </details>
+  ${button('all','Toàn bộ · Không lặp',raw.statistics.uniqueItems)}
+ </div>
+ <label class="bank-set-mobile">Chọn tập<select class="bank-set-select" aria-label="Chọn tập câu hỏi">
+  ${finals.map(options).join('')}
+  <optgroup label="Giữa kỳ">${midterms.map(options).join('')}</optgroup>
+  ${option('all','Toàn bộ · Không lặp ('+raw.statistics.uniqueItems+')')}
+ </select></label>`;
 }
 function renderBankSummary(){
  const items=bankScopedItems();

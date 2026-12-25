@@ -143,3 +143,9 @@
 
 .start-repair{width:100%;margin-bottom:10px;min-height:44px}
 @media(max-width:720px){.answer-heading button{padding-inline:7px;font-size:12px}}
+
+.bank-midterms{border-block:1px solid #e2e7ee;padding-block:4px}
+.bank-midterms summary{cursor:pointer;padding:13px 12px;border-radius:8px;color:#243448;font-size:13px;font-weight:600}
+.bank-midterms summary:hover,.bank-midterms[open] summary{background:#edf3fa;color:#174d8c}
+.bank-midterms summary::marker{color:#537397}
+.bank-midterms .bank-set{margin-left:6px;border-left:1px solid #dce3eb;padding-left:4px}
