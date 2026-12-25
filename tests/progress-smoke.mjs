@@ -523,3 +523,103 @@ for(const [course,data] of [['cnxh',raw],['hcm',hcm],['bank',bank]]){
  }
 }
 console.log('PASS: retry shuffles all three tracks, moves correct position, preserves progress/reload and grades visible keyboard choices correctly');
+
+// A full pass, repeated repairs, and another independent pass.
+const studyBoot=memory=>boot(memory,{course:'hcm',data:hcm});
+let session=await studyBoot({});
+session.click('[data-chapter]','1');
+session.click('[data-bookmark]');
+const originalIds=Array.from(session.api.visibleQuestions(),q=>q.id);
+const answerCurrent=(ui,wrong=false)=>{
+ const q=ui.api.current();
+ ui.click('[data-answer]',String(wrong?(q.answer+1)%q.choices.length:q.answer));
+};
+const reloadSession=async ui=>studyBoot(Object.fromEntries(ui.memory));
+for(const [size,misses] of [[30,8],[8,3],[3,1],[1,0]]){
+ const ids=Array.from(session.api.visibleQuestions(),q=>q.id);
+ assert.equal(ids.length,size);
+ for(let i=0;i<size;i++){
+  assert.equal(session.api.current().id,ids[i]);
+  answerCurrent(session,i<misses);
+  if(i+1<size)session.click('[data-nav]','1');
+ }
+ assert(session.html.includes('class="round-result"'));
+ assert.equal(session.api.state.study.history[0].correct,size-misses);
+ if(!misses)break;
+ session.click('[data-study]','repair');
+ const next=Array.from(session.api.visibleQuestions(),q=>q.id);
+ assert.deepEqual(next.slice().sort(),ids.slice(0,misses).sort());
+ assert(!session.html.includes('answer-box error'));
+ session=await reloadSession(session);
+ assert.deepEqual(Array.from(session.api.visibleQuestions(),q=>q.id),next);
+ assert.equal(session.api.state.practiceAnswers[next[0]],undefined);
+}
+assert(session.html.includes('Đã sửa hết câu sai'));
+assert.deepEqual(Array.from(session.api.state.study.history,h=>h.correct),[1,2,5,22]);
+session.click('[data-study]','mixed');
+const mixedIds=Array.from(session.api.visibleQuestions(),q=>q.id);
+assert.notDeepEqual(mixedIds,originalIds);
+assert.deepEqual(mixedIds.slice().sort(),originalIds.slice().sort());
+assert.equal(session.api.overall(),30);
+assert.equal(session.api.state.bookmarks[0],originalIds[0]);
+assert(mixedIds.every(id=>session.api.state.practiceAnswers[id]===undefined));
+session.click('[data-index]','29');
+answerCurrent(session);
+session.click('[data-study]','missing');
+assert.equal(session.api.current().id,mixedIds[0]);
+session.click('[data-index]','11');
+session.click('[data-review]','saved');
+session.click('[data-review]','all');
+assert.equal(session.api.current().id,mixedIds[11]);
+session.click('[data-study]','quick');
+assert.equal(session.api.visibleQuestions().length,10);
+session=await reloadSession(session);
+session.click('[data-study]','resume');
+assert.equal(session.api.current().id,mixedIds[11]);
+assert.equal(session.api.state.practiceAnswers[mixedIds[29]],hcmById[mixedIds[29]].answer);
+assert.equal(session.api.state.study.history.at(-1).correct,22);
+console.log('PASS: 30 → 8 → 3 → 1 → 0, immutable first score, shuffled restart, skipped questions, saved filter and resumed quick practice');
+
+const legacyIds=originalIds.slice(0,8);
+const legacyAnswers=Object.fromEntries(originalIds.map(id=>[id,hcmById[id].answer]));
+for(const id of legacyIds)legacyAnswers[id]=(legacyAnswers[id]+1)%4;
+let migrated=await studyBoot({[session.api.storageKey]:JSON.stringify({chapter:1,answers:legacyAnswers,
+ practiceAnswers:Object.fromEntries(originalIds.slice(8).map(id=>[id,legacyAnswers[id]])),
+ review:'wrong',reviewIds:legacyIds,bookmarks:[originalIds[9]]})});
+assert.equal(migrated.api.visibleQuestions().length,8);
+assert.equal(migrated.api.overall(),30);
+assert(migrated.html.includes('Sửa sai · Vòng 1 · 0/8'));
+migrated.click('[data-practice-retry]','visible');
+assert.equal(migrated.api.visibleQuestions().length,30);
+assert.equal(migrated.api.state.study.history.length,0);
+assert.equal(migrated.api.state.bookmarks[0],originalIds[9]);
+assert.deepEqual({...migrated.api.state.study.legacy},legacyAnswers);
+console.log('PASS: legacy partial repair migration preserves prior answers, completion and bookmarks');
+
+const repeated=await studyBoot({});
+repeated.click('[data-chapter]','1');
+repeated.click('[data-study]','quick');
+for(let i=0;i<10;i++){
+ answerCurrent(repeated,i===0);
+ if(i<9)repeated.click('[data-nav]','1');
+}
+repeated.click('[data-study]','repair');
+const repeatedId=repeated.api.current().id;
+answerCurrent(repeated,true);
+repeated.click('[data-study]','repair');
+assert.equal(repeated.api.current().id,repeatedId);
+assert.equal(repeated.api.state.practiceAnswers[repeatedId],undefined);
+answerCurrent(repeated);
+assert(repeated.html.includes('Đã sửa hết câu sai'));
+assert.equal(repeated.api.state.study.cards[repeatedId].misses,2);
+repeated.api.state.study.cards[repeatedId].due=Date.now()-1;
+repeated.click('[data-study]','resume');
+repeated.click('[data-study]','due');
+assert.equal(repeated.api.current().id,repeatedId);
+answerCurrent(repeated);
+assert.equal(repeated.api.state.study.cards[repeatedId].step,1);
+repeated.click('[data-mode]','reader');
+repeated.click('[data-chapter]','3');
+assert.equal(repeated.api.state.mode,'reader');
+assert.equal((await reloadSession(repeated)).api.state.mode,'reader');
+console.log('PASS: one persistent mistake, due review, spaced interval and reader mode across chapters');
