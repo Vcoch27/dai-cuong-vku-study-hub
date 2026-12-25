@@ -474,7 +474,7 @@ function updatePanels(){
  }
  const width=app.clientWidth;
  const showMenu=!layout.sidebar;
- const showEvidence=!layout.evidence&&!$('.evidence-placeholder',app);
+ const showEvidence=!layout.evidence;
  const clamp=(value,min,max)=>Math.min(max,Math.max(min,value));
  const maxMenu=width-400-(showEvidence?240:0);
  const menu=showMenu?clamp(layout.menuWidth*width||Math.min(270,width*.16),174,maxMenu):0;

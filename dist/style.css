@@ -35,7 +35,7 @@
 /* Practice, review and saved sessions */
 .mobile-chapter,.main>.intro,.main>.eyebrow,.main>.page-title,.practice-grid:not(.expanded),
 .study-dialog:not(.show-history) .history,.study-dialog.show-history .setup,.mode-exam .sidebar,
-.mode-quiz .evidence:has(.evidence-placeholder),.mode-reader .evidence,.mode-exam .evidence:has(.evidence-placeholder),
+.mode-reader .evidence,.mode-exam .evidence:has(.evidence-placeholder),
 .sidebar .source-row:has(>:only-child),.sidebar:has(.source-row>:only-child)>.side-head:first-child{display:none}
 #save-error{position:fixed;top:0;left:0;right:0;z-index:20;background:#fff0eb;color:#992700;padding:12px;text-align:center}
 .main{padding-top:14px}
@@ -44,7 +44,7 @@
 .main .study-track-nav{margin-bottom:12px}
 .app.mode-exam{grid-template-columns:minmax(0,1fr) minmax(265px,30%)}
 .mode-exam:has(.evidence-placeholder){grid-template-columns:minmax(0,1fr)}
-.mode-reader,.mode-quiz:has(.evidence-placeholder){grid-template-columns:clamp(210px,21vw,285px) minmax(0,1fr)}
+.mode-reader{grid-template-columns:clamp(210px,21vw,285px) minmax(0,1fr)}
 .filters{margin-left:auto;position:relative;z-index:4;font-size:13px}
 .filters summary{cursor:pointer;padding:9px;color:#224573}
 .filters>div{position:absolute;right:0;top:100%;display:grid;gap:5px;padding:8px;border:1px solid #dce3ed;border-radius:10px;background:white;min-width:150px;box-shadow:0 6px 18px #17294b17}
@@ -111,8 +111,6 @@
 
 .setup select{margin-left:auto;min-height:38px;border:1px solid #dce3ed;border-radius:6px;background:white;padding:6px 10px;color:#224573}
 .choose-chapters summary{padding:10px 0;cursor:pointer}
-.mode-quiz:has(.options):not(:has(.practice-explanation)){grid-template-columns:clamp(210px,21vw,285px) minmax(0,1fr)}
-.mode-quiz:has(.options) .evidence:not(:has(.practice-explanation)){display:none}
 .mode-quiz .main{padding-bottom:0}
 .mode-quiz .practice-body{padding-bottom:24px}
 .practice-tools button,.question-meta button,.toolbar button{touch-action:manipulation}
@@ -161,12 +159,11 @@
 .hcm-slide-reference>.source-slide-link{margin-bottom:8px}
 .practice-explanation~.hcm-slide-evidence .source-caption{font-size:12px;color:#526783;margin:6px 0 12px}
 @media(min-width:861px){
- .app.mode-quiz:has(.practice-explanation){grid-template-columns:clamp(178px,16vw,270px) minmax(0,1fr) minmax(410px,46vw)}
- .mode-quiz:has(.practice-explanation)>.evidence{grid-column:2;grid-row:2;padding:22px clamp(14px,1.6vw,32px);border-left:0;border-right:1px solid #e2e7ee}
- .mode-quiz:has(.practice-explanation)>.main{grid-column:3;grid-row:2;padding-inline:clamp(12px,1.5vw,30px)}
+ .mode-quiz>.evidence{padding:22px clamp(14px,1.6vw,32px);border-left:0;border-right:1px solid #e2e7ee}
 }
 @media(max-width:860px){
- .mode-quiz:has(.practice-explanation){grid-template-columns:210px minmax(0,1fr)}
+ .mode-quiz{grid-template-columns:210px minmax(0,1fr)}
+ .mode-quiz .evidence:has(.evidence-placeholder),.mode-quiz:has(.options) .evidence:not(:has(.practice-explanation)){display:none}
  .question-card>.evidence{padding:16px 0 0;margin-top:12px;overflow:visible;max-height:none}
  .mode-quiz .answer-box{scroll-margin-top:12px}
  .practice-explanation{font-size:14px}
