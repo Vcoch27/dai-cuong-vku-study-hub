@@ -511,6 +511,8 @@ assert(!hcmImages.html.includes('data-slide-image'));
 hcmImages.click('[data-answer]',String(hcmImages.api.current().answer));
 assert(hcmImages.html.includes('/hcm-slides/chapter-1/page-002.webp'));
 assert(hcmImages.html.includes('Chương 1 · Trang 2 ↗'));
+assert(hcmImages.html.includes('class="practice-explanation"'));
+assert(!hcmImages.html.includes('data-study="evidence"'),'No separate click to reveal the explanation');
 hcmImages.click('[data-practice-retry]','question');
 assert(!hcmImages.html.includes('data-slide-image'));
 hcmImages.click('[data-mode]','reader');

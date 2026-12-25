@@ -111,8 +111,8 @@
 
 .setup select{margin-left:auto;min-height:38px;border:1px solid #dce3ed;border-radius:6px;background:white;padding:6px 10px;color:#224573}
 .choose-chapters summary{padding:10px 0;cursor:pointer}
-.mode-quiz:not(:has(.evidence.expanded)):has(.options){grid-template-columns:clamp(210px,21vw,285px) minmax(0,1fr)}
-.mode-quiz:has(.options) .evidence:not(.expanded){display:none}
+.mode-quiz:has(.options):not(:has(.practice-explanation)){grid-template-columns:clamp(210px,21vw,285px) minmax(0,1fr)}
+.mode-quiz:has(.options) .evidence:not(:has(.practice-explanation)){display:none}
 .mode-quiz .main{padding-bottom:0}
 .mode-quiz .practice-body{padding-bottom:24px}
 .practice-tools button,.question-meta button,.toolbar button{touch-action:manipulation}
@@ -149,3 +149,25 @@
 .bank-midterms summary:hover,.bank-midterms[open] summary{background:#edf3fa;color:#174d8c}
 .bank-midterms summary::marker{color:#537397}
 .bank-midterms .bank-set{margin-left:6px;border-left:1px solid #dce3eb;padding-left:4px}
+
+/* Answer feedback sits beside the quiz on wide screens, inline on phones. */
+.mode-quiz .answer-box:has(.answer-heading){padding:10px 14px}
+.mode-quiz .answer-heading{margin:0}
+.mode-quiz .evidence:has(.practice-explanation){min-width:0;overflow-wrap:anywhere}
+.evidence:has(.practice-explanation) .evidence-head{display:none}
+.practice-explanation{font-size:15px;line-height:1.7;color:#243954;margin-bottom:18px}
+.practice-explanation h2{font-size:17px;color:#164f99;margin-bottom:8px}
+.practice-explanation+.hcm-slide-evidence{padding-top:14px;border-top:1px solid #dce4ec}
+.hcm-slide-reference>.source-slide-link{margin-bottom:8px}
+.practice-explanation~.hcm-slide-evidence .source-caption{font-size:12px;color:#526783;margin:6px 0 12px}
+@media(min-width:861px){
+ .app.mode-quiz:has(.practice-explanation){grid-template-columns:clamp(178px,16vw,270px) minmax(0,1fr) minmax(410px,46vw)}
+ .mode-quiz:has(.practice-explanation)>.evidence{grid-column:2;grid-row:2;padding:22px clamp(14px,1.6vw,32px);border-left:0;border-right:1px solid #e2e7ee}
+ .mode-quiz:has(.practice-explanation)>.main{grid-column:3;grid-row:2;padding-inline:clamp(12px,1.5vw,30px)}
+}
+@media(max-width:860px){
+ .mode-quiz:has(.practice-explanation){grid-template-columns:210px minmax(0,1fr)}
+ .question-card>.evidence{padding:16px 0 0;margin-top:12px;overflow:visible;max-height:none}
+ .mode-quiz .answer-box{scroll-margin-top:12px}
+ .practice-explanation{font-size:14px}
+}

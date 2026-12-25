@@ -246,12 +246,6 @@ function studyAction(action,el){
   return;
  }
  if(action==='close'){dialog.close();return;}
- if(action==='evidence'){
-  const panel=$('.evidence');
-  panel.classList.toggle('expanded');
-  if(panel.classList.contains('expanded'))panel.scrollIntoView({block:'nearest'});
-  return;
- }
  if(action==='grid'){
   const grid=$('.grid-section');
   grid.classList.toggle('expanded');
@@ -449,8 +443,21 @@ function restoreScroll(view,position,resetEvidence){
  }
  if(resetEvidence&&$('.evidence'))$('.evidence').scrollTop=0;
 }
+// Keep one copy of the explanation, including the slide viewer controls.
+const inlineExplanation=window.matchMedia?.('(max-width: 860px)');
+function placeExplanation(){
+ if(!inlineExplanation)return;
+ const panel=$('.mode-quiz .evidence');
+ const answer=$('.mode-quiz .answer-heading');
+ if(!panel||!answer)return;
+ if(inlineExplanation.matches)answer.closest('.answer-box').after(panel);
+ else if(panel.parentElement!==$('.app'))$('.app').append(panel);
+}
+inlineExplanation?.addEventListener('change',placeExplanation);
+
 function answerPractice(choice){const q=current();if(!q||!Number.isInteger(q.answer)||state.practiceAnswers[q.id]!==undefined)return;recordChoice(q,choice);state.practiceAnswers[q.id]=choice;state.answers[q.id]=choice;if(isBank)(state.bankResults??={})[canonicalId(q)]=choice===q.answer;rememberScore(visibleQuestions());render({resetEvidence:true,practiceOnly:true});
- if(document.createElement&&$('.round-result'))$('.round-result').scrollIntoView({block:'nearest'});
+ if(inlineExplanation?.matches)$('.answer-box')?.scrollIntoView({block:'start'});
+ else if(document.createElement&&$('.round-result'))$('.round-result').scrollIntoView({block:'nearest'});
 }
 function retryPractice(kind){
  const qs=visibleQuestions(),s=slot();
@@ -487,7 +494,6 @@ function navigateExam(index){const attempt=activeAttempt();if(!attempt)return;at
 function answerExam(choice){const q=examCurrent(),attempt=activeAttempt();if(!q||!attempt||attempt.submittedAt)return;if(timeLeft(activeForm(),attempt)===0){submitExam('time');return;}attempt.answers[q.id]=choice;render();}
 function render({position='preserve',resetEvidence=false,keepSearch=false,practiceOnly=false}={}){
  const view=captureScroll();
- const expanded=document.createElement&&$('.evidence.expanded')&&(!resetEvidence||slideViewer);
  const input=keepSearch?$('.search'):null;
  const focused=document.activeElement;
  const readerSearch=study.readers[scopeKey()]?.search||'';
@@ -524,10 +530,11 @@ function render({position='preserve',resetEvidence=false,keepSearch=false,practi
    ${state.mode==='quiz'?`<div class="practice-body">${state.review==='saved'&&study.undo?'<button class="outline-button" data-study="undo">Đã bỏ lưu · Hoàn tác</button>':''}${renderQuiz(q,qs)}</div>`:state.mode==='reader'?renderReader():renderExam()}
   </main>
   <aside class="evidence" id="evidence"><div class="evidence-head"><h2>Đối chiếu học liệu</h2><span class="muted" style="font-size:11px">${state.mode==='exam'&&attempt&&!attempt.submittedAt?'Sau khi nộp bài':q&&state.mode==='quiz'?'Nguồn gốc':''}</span></div>
-   ${isHcm&&!all.length?'<div class="evidence-placeholder"><strong>Nội dung gốc sẽ hiện tại đây</strong><p>Khi chọn đáp án, bạn sẽ thấy giải thích và đúng đoạn nội dung dùng để biên soạn câu hỏi.</p></div>':state.mode==='exam'?eq&&attempt?.submittedAt?renderEvidence(eq,true):'<div class="evidence-placeholder">Trong lúc làm đề, nội dung nguồn được ẩn. Nộp bài để xem đáp án và đối chiếu từng câu.</div>':state.mode==='quiz'&&q?renderEvidence(q):'<div class="evidence-placeholder">Chọn một câu hỏi để xem đoạn kiến thức tương ứng tại đây.</div>'}
+   ${isHcm&&!all.length?'<div class="evidence-placeholder"><strong>Nội dung gốc sẽ hiện tại đây</strong><p>Khi chọn đáp án, bạn sẽ thấy giải thích và đúng đoạn nội dung dùng để biên soạn câu hỏi.</p></div>':state.mode==='exam'?eq&&attempt?.submittedAt?renderEvidence(eq,true):'<div class="evidence-placeholder">Trong lúc làm đề, nội dung nguồn được ẩn. Nộp bài để xem đáp án và đối chiếu từng câu.</div>':state.mode==='quiz'&&q?renderPracticeEvidence(q):'<div class="evidence-placeholder">Chọn một câu hỏi để xem đoạn kiến thức tương ứng tại đây.</div>'}
   </aside></div>${renderSlideViewer()}`;
  // Keep the active input, scroll container and unrelated navigation intact.
  if((input||practiceOnly)&&$('.mode-quiz')&&document.createElement){
+  if($('.practice-body .evidence'))$('.app').append($('.evidence'));
   const template=document.createElement('template');
   template.innerHTML=html;
   const updated=template.content;
@@ -537,7 +544,7 @@ function render({position='preserve',resetEvidence=false,keepSearch=false,practi
   const counts=updated.querySelectorAll('.source-card .count');
   document.querySelectorAll('.source-card .count').forEach((node,i)=>node.textContent=counts[i].textContent);
  }else $('#app').innerHTML=html;
- if(expanded)$('.evidence').classList.add('expanded');
+ placeExplanation();
  bind();
  bindStudy();
  if(focused?.dataset?.bookmark)document.querySelector('[data-bookmark]')?.focus({preventScroll:true});
@@ -622,9 +629,14 @@ function renderQuiz(q,qs){
  return `<article class="question-card">${renderStudyTools(qs)}
  <div class="question-meta"><div class="meta-left"><span class="badge">Câu ${state.index+1} / ${qs.length}</span><span class="badge neutral">${isBank?`${q.setIds.length} tập có câu này`:`Chương ${q.chapter}`}</span><span class="badge neutral">${sourceLabel(q)}</span></div><button class="outline-button ${isBookmarked(q)?'saved':''}" data-bookmark="${q.id}" aria-label="${isBookmarked(q)?'Bỏ lưu':'Lưu'} câu hỏi">${isBookmarked(q)?'★ Đã lưu':'☆ Lưu câu'}</button></div>
   <h2 class="question-title">${escapeHtml(q.question)}</h2><div class="options">${practiceOrder(q).map((i,position)=>`<button class="option ${answered?(i===q.answer?'correct':i===selected?'wrong':'dim'):''}" data-answer="${i}" ${answered?'disabled':''}><span class="option-letter">${letters[position]}</span><span>${escapeHtml(practiceChoice(q,i))}</span></button>`).join('')}</div>
-  ${answered?`<div class="answer-box ${selected===q.answer?'':'error'}"><div class="answer-heading"><strong>${selected===q.answer?'Chính xác':'Chưa đúng'} · Đáp án ${letters[practiceOrder(q).indexOf(q.answer)]}</strong><button class="outline-button" data-study="evidence">Đối chiếu</button><button class="outline-button" data-study="unsure" aria-pressed="${!!study.cards[canonicalId(q)]?.unsure}">${study.cards[canonicalId(q)]?.unsure?'✓ ':''}Chưa chắc</button><button class="outline-button" data-practice-retry="question">Làm lại câu này</button></div>${escapeHtml(q.explanation)}${state.mode==='quiz'&&study.cards[canonicalId(q)]?.misses>=3?`<p>Bạn đã sai câu này ${study.cards[canonicalId(q)].misses} lần. Hãy đối chiếu với học liệu trước khi làm lại.</p>`:''}${renderExplanationSlideLinks(q)}</div>`:''}
+  ${answered?`<div class="answer-box ${selected===q.answer?'':'error'}"><div class="answer-heading"><strong>${selected===q.answer?'Chính xác':'Chưa đúng'} · Đáp án ${letters[practiceOrder(q).indexOf(q.answer)]}</strong><button class="outline-button" data-study="unsure" aria-pressed="${!!study.cards[canonicalId(q)]?.unsure}">${study.cards[canonicalId(q)]?.unsure?'✓ ':''}Chưa chắc</button><button class="outline-button" data-practice-retry="question">Làm lại câu này</button></div></div>`:''}
   ${roundFooter(qs,q)}
  </article><section class="grid-section practice-grid"><div class="grid-heading"><span>Danh sách câu hỏi</span><span>${roundInfo(qs).done}/${roundInfo(qs).total} trong lượt này</span></div><div class="number-grid">${qs.map((item,i)=>`<button data-index="${i}" class="${i===state.index?'current':''} ${state.practiceAnswers[item.id]===undefined?'':state.practiceAnswers[item.id]===item.answer?'done':'failed'}" aria-label="Câu ${i+1}">${i+1}</button>`).join('')}</div></section>`;
+}
+function renderPracticeEvidence(q){
+ if(!graded(q)||state.practiceAnswers[q.id]===undefined)return renderEvidence(q);
+ return `<section class="practice-explanation"><h2>Giải thích</h2><div>${escapeHtml(q.explanation)}${state.mode==='quiz'&&study.cards[canonicalId(q)]?.misses>=3?`<p>Bạn đã sai câu này ${study.cards[canonicalId(q)].misses} lần. Hãy đối chiếu với học liệu trước khi làm lại.</p>`:''}</div>
+ </section>${renderEvidence(q)}`;
 }
 function renderEvidence(q,examReview=false){
  if(isBank)return renderBankEvidence(q);
@@ -643,7 +655,7 @@ function renderExplanationSlideLinks(q){
 function renderHcmSlideEvidence(q){
  const match=q.source.slideMatch,refs=q.source.slides||[];
  if(!match)return '';
- return `<section class="hcm-slide-evidence"><strong class="slide-match-status">${match.status==='direct'?'Căn cứ trong slide gốc':q.rechecked&&match.status==='context'?'Slide liên quan':match.status==='context'?'Slide liên quan · Không đủ chi tiết để chấm':'Không có căn cứ trực tiếp trong sáu PDF'}</strong><p class="source-caption">${escapeHtml(q.rechecked?'Xem lời giải và căn cứ chọn đáp án sau khi hiệu đính.':q.finalExam?(match.status==='direct'?'Nội dung đối chiếu nằm ở trang dưới đây.':match.status==='context'?'Xem giới hạn của dẫn chứng trong lời giải.':'Chưa tìm thấy trang phù hợp trong sáu chương.'):match.reason)}</p>${refs.map((ref,index)=>{const page=slidesByKey[slideKey(ref.file,ref.page)];if(!page)return '';return `<div class="hcm-slide-reference"><span class="evidence-label">Slide chương ${ref.chapter} · Trang ${ref.page}</span>${index===0?renderSlidePreview(page):`<details class="source-transcript"><summary>Xem thêm slide chương ${ref.chapter} · Trang ${ref.page}</summary>${renderSlidePreview(page)}</details>`}</div>`;}).join('')}</section>`;
+ return `<section class="hcm-slide-evidence"><strong class="slide-match-status">${match.status==='direct'?'Căn cứ trong slide gốc':q.rechecked&&match.status==='context'?'Slide liên quan':match.status==='context'?'Slide liên quan · Không đủ chi tiết để chấm':'Không có căn cứ trực tiếp trong sáu PDF'}</strong><p class="source-caption">${escapeHtml(q.rechecked?'Xem lời giải và căn cứ chọn đáp án sau khi hiệu đính.':q.finalExam?(match.status==='direct'?'Nội dung đối chiếu nằm ở trang dưới đây.':match.status==='context'?'Xem giới hạn của dẫn chứng trong lời giải.':'Chưa tìm thấy trang phù hợp trong sáu chương.'):match.reason)}</p>${refs.map((ref,index)=>{const page=slidesByKey[slideKey(ref.file,ref.page)];if(!page)return '';return `<div class="hcm-slide-reference">${state.mode==='quiz'&&graded(q)?`<button class="source-slide-link" data-slide-open="${escapeHtml(slideKey(ref.file,ref.page))}">Chương ${ref.chapter} · Trang ${ref.page} ↗</button>`:`<span class="evidence-label">Slide chương ${ref.chapter} · Trang ${ref.page}</span>`}${index===0||state.mode==='quiz'?renderSlidePreview(page):`<details class="source-transcript"><summary>Xem thêm slide chương ${ref.chapter} · Trang ${ref.page}</summary>${renderSlidePreview(page)}</details>`}</div>`;}).join('')}</section>`;
 }
 function renderHcmReaderSlide(section){const page=raw.slidePages.find(p=>p.chapter===section.chapter&&p.slide===section.page);return page?renderSlidePreview(page):'';}
 function renderSlidePreview(page){return `<button class="slide-preview" data-slide-open="${escapeHtml(slideKey(page.file,page.slide))}" aria-label="Phóng to slide chương ${page.chapter}, trang ${page.slide}"><img data-slide-image src="${escapeHtml(page.image)}" width="${page.imageWidth}" height="${page.imageHeight}" loading="lazy" decoding="async" alt="Slide gốc chương ${page.chapter}, trang ${page.slide}"><span>Phóng to slide ↗</span></button>`;}
