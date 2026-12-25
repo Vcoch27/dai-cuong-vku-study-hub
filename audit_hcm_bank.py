@@ -15,7 +15,7 @@ def audit():
     canonical = [q for q in questions if not q.get('duplicateOf')]
     final = [q for q in questions if q.get('finalExam')]
     assert len(final) == 193
-    assert Counter(q['kind'] for q in final) == {'mcq':172,'pending':21}
+    assert Counter(q['kind'] for q in final) == {'mcq':193}
     assert Counter(len(q['choices']) for q in final) == {3:2,4:189,5:2}
     assert Counter(q['source']['slideMatch']['status'] for q in final) == {'direct':75,'context':102,'none':16}
     assert {r['chapter'] for q in final for r in q['source']['slides']} == set(range(1,7))
@@ -46,8 +46,8 @@ def audit():
             assert q['choices'][q['answer']] == q['occurrences'][0]['providedAnswer'].rstrip('.')
         for ref in q['source']['references']:
             assert ref.get('url','https://local').startswith('https://')
-    assert Counter(q['kind'] for q in canonical) == {'mcq':291,'pending':25,'essay':2}
-    assert Counter(q['kind'] for q in past) == {'mcq':29,'pending':1}
+    assert Counter(q['kind'] for q in canonical) == {'mcq':316,'essay':2}
+    assert Counter(q['kind'] for q in past) == {'mcq':30}
     added = [q for q in questions if q['generatedDistractors']]
     assert len(added) == 23
     result = metrics(added)

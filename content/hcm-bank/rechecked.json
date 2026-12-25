@@ -1,0 +1,212 @@
+{
+  "bank-happiness-quote-ambiguous": {
+    "key": "C",
+    "question": "Nếu đất nước đã độc lập mà người dân vẫn chưa được hưởng tự do, hạnh phúc, theo Hồ Chí Minh, điều gì chưa đạt được ý nghĩa thực chất?",
+    "explanation": "Độc lập dân tộc phải gắn với tự do, hạnh phúc của nhân dân. Luận điểm này xác định tiêu chuẩn của một nền độc lập thực chất, chưa bàn đến con đường tiến lên chủ nghĩa xã hội.",
+    "choices": {
+      "0": "Mục tiêu xây dựng nền văn hóa mới",
+      "1": "Sự thống nhất giữa các giai cấp",
+      "2": "Nền độc lập của dân tộc",
+      "3": "Quá trình phát triển kinh tế"
+    },
+    "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/tu-tuong-ho-chi-minh-ve-con-nguoi-voi-viec-xay-dung-va-phat-huy-nhan-to-con-nguoi-de-phat-trien-dat-nuoc-phon-12012"
+  },
+  "bank-basis-ambiguous": {
+    "key": "D",
+    "question": "Yếu tố nào thuộc cơ sở lý luận của tư tưởng Hồ Chí Minh được kế thừa từ lịch sử và văn hóa Việt Nam?",
+    "explanation": "Chủ nghĩa yêu nước, nhân nghĩa và tinh thần đoàn kết là các giá trị truyền thống của dân tộc. Các phong trào đấu tranh là cơ sở thực tiễn.",
+    "choices": {
+      "0": "Phong trào cộng sản và công nhân thế giới"
+    }
+  },
+  "bank-many-translations-ambiguous": {
+    "key": "C",
+    "question": "Tác phẩm nào của Hồ Chí Minh được viết bằng chữ Hán trong thời gian bị giam ở Quảng Tây và về sau được dịch ra nhiều thứ tiếng?",
+    "explanation": "Ngục trung nhật ký, tức Nhật ký trong tù, được sáng tác trong thời gian bị giam ở Quảng Tây năm 1942–1943. Riêng dấu hiệu được dịch ra nhiều thứ tiếng có thể ứng với nhiều tác phẩm.",
+    "url": "https://dsvh.gov.vn/tac-pham-nguc-trung-nhat-ky-3023"
+  },
+  "bank-first-complete-definition-ambiguous": {
+    "key": "C",
+    "question": "Sau khi Đảng xác lập nền tảng tư tưởng tại Đại hội VII, đại hội nào lần đầu trình bày tư tưởng Hồ Chí Minh như một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam?",
+    "explanation": "Đại hội IX năm 2001 trình bày khái niệm theo cách này. Đại hội XI năm 2011 tiếp tục bổ sung, phát triển khái niệm. Câu gốc gộp cả tiêu chí ghi vào Điều lệ nên dễ lẫn mốc.",
+    "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/tu-tuong-ho-chi-minh-ve-nguoi-cao-tuoi-7534"
+  },
+  "bank-final-007": {
+    "key": "D",
+    "question": "Đại hội nào lần đầu khẳng định Đảng lấy chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động?",
+    "explanation": "Đại hội VII năm 1991 xác lập đồng thời hai thành tố. Bản đề thiếu cụm “và tư tưởng Hồ Chí Minh”, làm mất dấu hiệu phân biệt mốc này.",
+    "url": "https://hochiminh.vn/tin-tuc/tu-tuong-ho-chi-minh-ngon-co-dan-dat-dat-nuoc-phat-trien-phon-vinh-hanh-phuc-6593"
+  },
+  "bank-final-044": {
+    "key": "D",
+    "question": "Trong thời kỳ quá độ, Hồ Chí Minh chủ trương ưu tiên phát triển thành phần kinh tế nào để tạo nền tảng vật chất cho chủ nghĩa xã hội?",
+    "explanation": "Kinh tế quốc doanh giữ vai trò lãnh đạo và được ưu tiên phát triển. Kinh tế hợp tác xã được khuyến khích phát triển theo nguyên tắc tự nguyện. Bản PDF đánh dấu hợp tác xã.",
+    "url": "https://khcn.tdmu.edu.vn/Data/files/Tap%201%20-%20Ky%20yeu%20Giang%20vien%281%29.pdf#page=239"
+  },
+  "bank-final-046": {
+    "key": "C",
+    "question": "Tại Hội nghị Văn hóa toàn quốc năm 1946, Hồ Chí Minh dùng hình ảnh nào để diễn đạt vai trò định hướng của văn hóa?",
+    "explanation": "Hình ảnh văn hóa soi đường cho quốc dân đi nói lên vai trò định hướng. Xây dựng đời sống và con người văn hóa là những nhiệm vụ cụ thể.",
+    "url": "https://hochiminh.vn/tin-tuc/chu-tich-ho-chi-minh-va-nhung-tu-tuong-soi-duong-ve-van-hoa-7784"
+  },
+  "bank-final-047": {
+    "key": "C",
+    "question": "Điều kiện nào kết hợp cả địa vị chính trị và năng lực thực hành dân chủ của nhân dân trong xây dựng chủ nghĩa xã hội?",
+    "explanation": "Dân là chủ nói về địa vị và quyền lực. Dân làm chủ nói về việc thực hiện quyền và nghĩa vụ ấy trong đời sống. Hai phương án cuối của bản gốc gần như đồng nghĩa.",
+    "choices": {
+      "3": "Nhân dân ủy quyền quản lý xã hội cho các cơ quan đại diện"
+    }
+  },
+  "bank-final-052": {
+    "key": "D",
+    "question": "Hồ Chí Minh xác định vị trí của đại đoàn kết dân tộc đối với thắng lợi của cách mạng Việt Nam như thế nào?",
+    "explanation": "Đại đoàn kết là vấn đề chiến lược, quyết định thành công của cách mạng. Các từ bổ sung như “nhất” tạo ra sự xếp hạng mà luận điểm này không đặt ra.",
+    "choices": {
+      "0": "Là vấn đề sách lược, quyết định kết quả từng cuộc vận động",
+      "1": "Là mục tiêu của giai đoạn giành chính quyền, tạo tiền đề cho xây dựng đất nước",
+      "2": "Là phương thức tập hợp lực lượng, thay đổi theo từng nhiệm vụ trước mắt"
+    },
+    "url": "https://hochiminh.vn/upload/3000001/20251024/bc064cc42d090e28c320ae048b98fa81Chi_thi_05.pdf#page=170"
+  },
+  "bank-final-071": {
+    "key": "D",
+    "question": "Vì sao đông đảo nhân dân Việt Nam coi Đảng Cộng sản Việt Nam là Đảng của mình?",
+    "explanation": "Điều tạo nên sự gắn bó là Đảng phụng sự Tổ quốc và nhân dân, đại diện cho lợi ích của họ. Vị trí lãnh đạo mô tả vai trò chính trị, chưa lý giải sự tin tưởng ấy.",
+    "choices": {
+      "0": "Vì Đảng ra đời từ phong trào công nhân",
+      "2": "Vì Đảng thống nhất các tổ chức cộng sản"
+    }
+  },
+  "bank-final-072": {
+    "key": "C",
+    "question": "Trong Di chúc, Hồ Chí Minh dùng thuật ngữ nào khi nhắc nhở đảng viên giữ gìn đạo đức sau khi Đảng đã giành được chính quyền?",
+    "explanation": "Người viết “Đảng ta là một Đảng cầm quyền”. Câu hỏi yêu cầu đúng thuật ngữ trong Di chúc, dù các cách nói khác cũng có thể mô tả vai trò lãnh đạo.",
+    "choices": {
+      "3": "Đảng lãnh đạo xã hội"
+    },
+    "url": "https://hochiminh.vn/book/cuoc-doi-su-nghiep/bien-nien-tieu-su-ho-chi-minh/ho-chi-minh-tieu-su-bao-tang-ho-chi-minh-nxb-chinh-tri-quoc-gia-ha-noi-nam-2008-20?categoryId=102001151"
+  },
+  "bank-final-079": {
+    "key": "B",
+    "question": "Khi giải thích đại đoàn kết trước hết là đoàn kết đại đa số nhân dân, Hồ Chí Minh nêu cụ thể những lực lượng nào?",
+    "explanation": "Ngoài công nhân và nông dân, Người còn nêu các tầng lớp nhân dân lao động khác. Đây là cách xác định đại đa số nhân dân trong lời giải thích ấy.",
+    "choices": {
+      "0": "Công nhân, nông dân và đội ngũ cán bộ trong bộ máy nhà nước",
+      "1": "Công nhân, nông dân và các tầng lớp nhân dân lao động khác",
+      "2": "Công nhân, nông dân và các thành viên của tổ chức chính trị",
+      "3": "Công nhân, nông dân và các tầng lớp doanh nhân yêu nước"
+    },
+    "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/thuc-hien-loi-day-cua-chu-tich-ho-chi-minh-ve-dai-doan-ket-dan-toc-2579"
+  },
+  "bank-final-086": {
+    "key": "B",
+    "question": "Nhận định nào khái quát đầy đủ nhất vị trí của cách mạng Việt Nam trong tiến trình cách mạng quốc tế?",
+    "explanation": "Cách mạng Việt Nam là một bộ phận của cách mạng thế giới. Từng phong trào riêng lẻ có phạm vi hẹp hơn. Bản gốc lặp hai lựa chọn nên đã sửa phương án để phân biệt phạm vi.",
+    "choices": {
+      "1": "Một bộ phận của cách mạng thế giới",
+      "3": "Một phong trào phát triển tách biệt với cách mạng thế giới"
+    },
+    "url": "https://hochiminh.vn/tin-tuc/de-cuong-tuyen-truyen-50-nam-thuc-hien-di-chuc-cua-chu-tich-ho-chi-minh-1727"
+  },
+  "bank-final-100": {
+    "key": "A",
+    "question": "Xét mục tiêu phục vụ lợi ích chính đáng của người dân, phương án nào thể hiện đầy đủ nhất trách nhiệm của Nhà nước vì dân?",
+    "explanation": "Chăm lo mọi mặt đời sống của nhân dân là trách nhiệm bao quát. Hướng dẫn người dân là một biện pháp. Làm thay hoặc đáp ứng mọi nhu cầu đều vượt quá ý nghĩa của việc phục vụ lợi ích chính đáng."
+  },
+  "bank-final-109": {
+    "key": "D",
+    "question": "Văn kiện nào nêu chủ trương “Dựng ra chính phủ công nông binh” trong chương trình chính trị của cách mạng Việt Nam?",
+    "explanation": "Chánh cương vắn tắt thuộc Cương lĩnh chính trị đầu tiên năm 1930 nêu chủ trương này. Phân biệt đề xuất về chính quyền với việc phê phán chế độ thực dân trong tác phẩm năm 1925.",
+    "url": "https://truongchinhtri.quangngai.gov.vn/i2579-tu-tuong-ho-chi-minh-ve-nha-nuoc-kieu-moi-o-viet-nam.aspx"
+  },
+  "bank-final-114": {
+    "key": "C",
+    "question": "Bằng việc trực tiếp bỏ phiếu bầu đại biểu Quốc hội ngày 6/1/1946, cử tri Việt Nam đã thể hiện điều gì về quyền làm chủ đất nước?",
+    "explanation": "Lá phiếu là hành vi thực hiện quyền làm chủ. Cử tri bầu đại biểu Quốc hội, quyền bầu cử không giới hạn trong hai giai cấp công nhân và nông dân.",
+    "choices": {
+      "1": "Nhân dân Việt Nam trực tiếp bầu ra Chính phủ",
+      "3": "Nhân dân Việt Nam trực tiếp biểu quyết thông qua Hiến pháp"
+    },
+    "url": "https://quochoi.vn/tintuc/Pages/tin-hoat-dong-cua-quoc-hoi.aspx/tin-hoat-dong-cua-quoc-hoi.aspx?ItemID=30834"
+  },
+  "bank-final-121": {
+    "key": "C",
+    "question": "Ai viết lời căn dặn “Học để làm việc, làm người, làm cán bộ” trong sổ vàng Trường Nguyễn Ái Quốc Trung ương tháng 9/1949?",
+    "explanation": "Hồ Chí Minh viết lời căn dặn này khi đến thăm trường. Phần tiếp theo nói về mục đích phụng sự đoàn thể, giai cấp và nhân dân, Tổ quốc và nhân loại.",
+    "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/hoc-tap-va-lam-theo-phuong-phap-luan-ho-chi-minh-trong-cong-cuoc-doi-moi-phat-trien-dat-nuoc-4077"
+  },
+  "bank-final-130": {
+    "key": "A",
+    "question": "Xét trách nhiệm bảo đảm đời sống vật chất và tinh thần, hiếu với dân đòi hỏi cán bộ thực hiện điều gì?",
+    "explanation": "Chăm lo đời sống nhân dân trực tiếp đáp ứng yêu cầu này. Gần dân và giúp dân hiểu quyền làm chủ cũng thể hiện hiếu với dân ở các phương diện khác.",
+    "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/noi-dung-tu-tuong-dao-duc/tu-tuong-ho-chi-minh-ve-dao-duc-27"
+  },
+  "bank-final-134": {
+    "key": "A",
+    "question": "Hồ Chí Minh diễn đạt yêu cầu nêu gương của cán bộ bằng lời nào sau cụm “Muốn hướng dẫn nhân dân, mình phải…”?",
+    "explanation": "Cụm từ “làm mực thước cho người ta bắt chước” nhấn mạnh tư cách và hành động thường ngày của cán bộ. Bản gốc còn một phương án diễn ý gần giống.",
+    "choices": {
+      "1": "Làm mẫu trong các buổi tuyên truyền"
+    },
+    "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/muon-huong-dan-nhan-dan-minh-phai-muc-thuoc-cho-nguoi-ta-bat-chuoc-2692"
+  },
+  "bank-final-159": {
+    "key": "A",
+    "question": "Trong bài viết về chữ Liêm, Hồ Chí Minh dẫn lời ai khi viết “Người mà không Liêm, không bằng súc vật”?",
+    "explanation": "Ngay trước lời dẫn, Hồ Chí Minh ghi “Cụ Khổng Tử nói”. Cần phân biệt người được dẫn lời với tác giả bài viết.",
+    "choices": {
+      "3": "Tuân Tử"
+    },
+    "url": "https://btllang.mod.gov.vn/tin-tuc/tin-tong-hop/6285-mot-so-bai-viet-bai-noi-cua-chu-tich-ho-chi-minh-ve-phong-cach-lam-viec-cua-can-bo-lanh-dao-quan-ly-phan-7.html"
+  },
+  "bank-final-161": {
+    "key": "B",
+    "question": "Hồ Chí Minh xác định mối quan hệ giữa phát triển kinh tế và văn hóa khi tiến lên chủ nghĩa xã hội như thế nào?",
+    "explanation": "Kinh tế và văn hóa cùng phải phát triển để nâng cao đời sống vật chất và tinh thần. Đề gốc in hai phương án giống nhau, nay đã tách rõ các quan điểm về thứ tự phát triển.",
+    "choices": {
+      "0": "Hoàn thành phát triển kinh tế rồi mới xây dựng văn hóa",
+      "2": "Phát triển văn hóa trước để chuẩn bị cho tăng trưởng kinh tế",
+      "3": "Để văn hóa phát triển tự phát theo đà tăng trưởng kinh tế"
+    },
+    "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/mot-so-quan-diem-cua-chu-tich-ho-chi-minh-ve-van-hoa-va-nang-tam-van-hoa-viet-nam-7895"
+  },
+  "bank-final-164": {
+    "key": "D",
+    "question": "Trong tác phẩm nào Hồ Chí Minh giải thích cách mạng là việc giai cấp tiến bộ đánh đổ giai cấp phản tiến bộ?",
+    "explanation": "Hội đồng Lý luận Trung ương dẫn định nghĩa này trong Thường thức chính trị năm 1953. Dân vận năm 1949 bàn về công tác vận động nhân dân.",
+    "url": "https://hdll.vn/vi/nghien-cuu---trao-doi/thuong-thuc-chinh-tri---tac-pham-ly-luan-lon-ve-cach-mang-viet-nam.html"
+  },
+  "bank-final-168": {
+    "key": "C",
+    "question": "Theo gợi ý của đề cuối kỳ, tác phẩm Đạo đức cách mạng của Hồ Chí Minh dài bao nhiêu từ?",
+    "explanation": "Đề đánh dấu 5.760 từ. Bản toàn văn tham khảo không công bố số từ và đề không nêu ấn bản hay cách đếm. Đây là gợi ý của đề, chưa được xác minh độc lập.",
+    "url": "https://vietnamnet.vn/dao-duc-cach-mang-772245.html"
+  },
+  "bank-final-184": {
+    "key": "C",
+    "question": "Nguyễn Ái Quốc kết thúc truyền đơn cổ động mua báo Le Paria bằng khẩu hiệu nào?",
+    "explanation": "Bảo tàng Hồ Chí Minh ghi lại lời kết kêu gọi lao động tất cả các nước đoàn kết. Từ mở đầu là “Lao động”, khác với các khẩu hiệu mở đầu bằng “Vô sản”.",
+    "choices": {
+      "3": "Nhân dân các nước thuộc địa, đoàn kết lại"
+    },
+    "url": "https://baotanghochiminh.vn/nguyen-ai-quoc-da-viet-truyen-don-co-dong-ho-hao-moi-nguoi-mua-bao-le-paria.htm"
+  },
+  "bank-final-190": {
+    "key": "A",
+    "question": "Tại Hội nghị đại biểu Mặt trận Liên Việt toàn quốc tháng 1/1955, Hồ Chí Minh nói về những người trước đây từng chống ta nhưng nay tán thành hòa bình, thống nhất, độc lập, dân chủ. Điền cụm từ đúng vào lời Người “bây giờ chúng ta cũng … đoàn kết với họ”.",
+    "explanation": "Hồ Chí Minh Toàn tập, tập 9, trang 244 ghi “cũng thật thà đoàn kết với họ”. Người nhấn mạnh sự chân thực trong thái độ đoàn kết của cả hai phía.",
+    "url": "https://hochiminh.vn/upload/3000001/20251024/76482ff84eaa210c1480acd63f4c4c05HO_CHI_MINH_TOAN_TAP_-_TAP_9.pdf#page=12"
+  },
+  "bank-past1-q01": {
+    "key": "B",
+    "question": "Nếu đất nước đã độc lập mà người dân vẫn chưa được hưởng tự do, hạnh phúc, theo Hồ Chí Minh, điều gì chưa đạt được ý nghĩa thực chất?",
+    "explanation": "Độc lập dân tộc phải gắn với tự do, hạnh phúc của nhân dân. Luận điểm này xác định tiêu chuẩn của một nền độc lập thực chất, chưa bàn đến con đường tiến lên chủ nghĩa xã hội.",
+    "choices": {
+      "0": "Quá trình phát triển kinh tế",
+      "1": "Nền độc lập của dân tộc",
+      "2": "Mục tiêu xây dựng nền văn hóa mới",
+      "3": "Sự thống nhất giữa các giai cấp"
+    },
+    "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/tu-tuong-ho-chi-minh-ve-con-nguoi-voi-viec-xay-dung-va-phat-huy-nhan-to-con-nguoi-de-phat-trien-dat-nuoc-phon-12012"
+  }
+}

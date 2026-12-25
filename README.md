@@ -62,9 +62,9 @@ Tiến trình lưu bằng **localStorage trên trình duyệt đang dùng**, ch�
 - **Căn cứ trong slide gốc:** có nội dung hỗ trợ trả lời; ghi rõ chương và trang PDF, đếm từ 1.
 - **Slide liên quan:** cùng chủ đề nhưng thiếu chi tiết cần chấm; cần xem nguồn bổ sung.
 - **Không có căn cứ trực tiếp trong sáu PDF:** chi tiết không có trong bộ slide đã nhận.
-- **Cần đối chiếu / Tự luận:** không tự chấm A–D khi chưa xác định được một đáp án duy nhất hoặc câu yêu cầu phân tích.
+- **Đã đối chiếu** giúp luyện riêng những câu vừa được hiệu đính. Hai câu tự luận có gợi ý và không tính điểm.
 
-Ngân hàng HCM có 141 mục trắc nghiệm chấm điểm, 4 mục cần đối chiếu và 2 mục tự luận ở chế độ Toàn bộ. Đề năm trước 1 giữ đủ 30 vị trí; câu 1 chưa chấm do phương án chồng lấn. Các câu phục dựng và hiệu đính có ghi chú để kiểm tra.
+Ngân hàng HCM có 316 câu trắc nghiệm và 2 mục tự luận sau gộp trùng. Đề năm trước 1 chấm đủ 30 câu, đề cuối kỳ chấm đủ 193 câu. Riêng câu 369 dùng gợi ý của bản đề vì chưa xác minh được số từ.
 
 ## Đóng góp dữ liệu
 

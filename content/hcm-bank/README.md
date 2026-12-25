@@ -108,7 +108,7 @@ lỗi phông trong chính bản gốc; ảnh giữ đúng hình gốc, văn bả
 
 ## Trắc nghiệm cuối kỳ
 
-[Mở tập cuối kỳ](https://dai-cuong-study-hub.vercel.app/?course=hcm&track=bank&set=final-exam). Giữ 193 vị trí theo trang 2–21 của PDF, kể cả hai lần xuất hiện của câu 237 và 238. Có 172 câu chấm được và 21 câu cần đối chiếu. Dấu in đậm trong PDF là gợi ý ôn tập, không phải khóa chính thức.
+[Mở tập cuối kỳ](https://dai-cuong-study-hub.vercel.app/?course=hcm&track=bank&set=final-exam). Giữ 193 vị trí theo trang 2–21 của PDF, kể cả hai lần xuất hiện của câu 237 và 238. Cả 193 câu đều chấm được sau khi áp dụng [bản hiệu đính](rechecked.json) cho 21 câu cuối kỳ và 4 câu khác trong ngân hàng. Riêng câu 369 chấm theo gợi ý in đậm, chưa xác minh được số từ. Dấu in đậm trong PDF là gợi ý ôn tập, không phải khóa chính thức.
 
 `final-exam.txt` lưu bản hiệu đính theo thứ tự trang, không kèm thông tin người tải. Mỗi dòng gồm trang, số in, khóa (dấu hỏi nếu chưa chấm), ID gộp hoặc vị trí trước, trang dẫn chứng, câu hỏi, 3–5 lựa chọn, lời giải. Dùng dấu gạch đứng để tách trường. Ví dụ `6.27` là chương 6 trang 27, tiền tố `~` chỉ trang liên quan và `-` là không có. Giữ thứ tự dòng vì ID tiến trình dựa trên vị trí. Chạy `python build_hcm_bank.py`, `python audit_hcm_bank.py` và `python audit_hcm_slide_links.py` sau khi sửa.
 

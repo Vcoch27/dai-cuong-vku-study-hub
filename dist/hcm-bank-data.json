@@ -4993,20 +4993,20 @@
     },
     {
       "id": "bank-happiness-quote-ambiguous",
-      "kind": "pending",
+      "kind": "mcq",
       "chapter": 0,
-      "question": "Câu nói: \"Nếu nước được độc lập rồi mà dân không được hưởng quyền tự do, hạnh phúc thì nên độc lập ây chăng có ý nghĩa gì\" của Hồ Chí Minh nhăm chỉ:",
+      "question": "Nếu đất nước đã độc lập mà người dân vẫn chưa được hưởng tự do, hạnh phúc, theo Hồ Chí Minh, điều gì chưa đạt được ý nghĩa thực chất?",
       "choices": [
-        "Hạnh phúc của nhân dân phải là mục tiêu cao cả của sự nghiệp cách mạng",
-        "Tư tưởng về độc lập dân tộc gắn liền với chủ nghĩa xã hội",
-        "Tư tưởng về độc lập dân tộc",
-        "Vai trò của quyền tự do, hạnh phúc"
+        "Mục tiêu xây dựng nền văn hóa mới",
+        "Sự thống nhất giữa các giai cấp",
+        "Nền độc lập của dân tộc",
+        "Quá trình phát triển kinh tế"
       ],
-      "answer": null,
-      "explanation": "Câu hỏi không nêu tiêu chí chọn: hạnh phúc nhân dân, nội dung độc lập dân tộc và quan hệ độc lập–CNXH đều có thể được liên hệ từ đoạn trích. Cần đáp án hoặc tiêu chí chấm của đề gốc.",
-      "keyOrigin": "pending",
+      "answer": 2,
+      "explanation": "Độc lập dân tộc phải gắn với tự do, hạnh phúc của nhân dân. Luận điểm này xác định tiêu chuẩn của một nền độc lập thực chất, chưa bàn đến con đường tiến lên chủ nghĩa xã hội.",
+      "keyOrigin": "reviewed",
       "generatedDistractors": false,
-      "editorialNote": "Nhiều phương án có thể đúng theo các mức khái quát; không gán một đáp án để chấm tự động.",
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
       "setIds": [
         "tap-1",
         "tap-3",
@@ -5081,7 +5081,12 @@
         "kind": "bank",
         "label": "Tập 1 · Câu 17",
         "evidence": "Câu nói: \"Nếu nước được độc lập rồi mà dân không được hưởng quyền tự do, hạnh phúc thì nên độc lập ây chăng có ý nghĩa gì\" của Hồ Chí Minh nhăm chỉ:\nA. Hạnh phúc của nhân dân phải là mục tiêu cao cả của sự nghiệp cách mạng\nB. Tư tưởng về độc lập dân tộc gắn liền với chủ nghĩa xã hội\nC. Tư tưởng về độc lập dân tộc\nD. Vai trò của quyền tự do, hạnh phúc",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/tu-tuong-ho-chi-minh-ve-con-nguoi-voi-viec-xay-dung-va-phat-huy-nhan-to-con-nguoi-de-phat-trien-dat-nuoc-phon-12012"
+          }
+        ],
         "slides": [
           {
             "chapter": 3,
@@ -5091,9 +5096,10 @@
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Có nguyên văn độc lập phải gắn tự do, hạnh phúc; vẫn không giải quyết được các đáp án chồng lấn của câu hỏi gốc."
+          "reason": "Độc lập dân tộc phải gắn với tự do, hạnh phúc của nhân dân. Luận điểm này xác định tiêu chuẩn của một nền độc lập thực chất, chưa bàn đến con đường tiến lên chủ nghĩa xã hội."
         }
-      }
+      },
+      "rechecked": true
     },
     {
       "id": "bank-definition-fill",
@@ -6779,20 +6785,20 @@
     },
     {
       "id": "bank-basis-ambiguous",
-      "kind": "pending",
+      "kind": "mcq",
       "chapter": 0,
-      "question": "Tư tưởng Hồ Chí Minh được hình thành từ cơ sở nào?",
+      "question": "Yếu tố nào thuộc cơ sở lý luận của tư tưởng Hồ Chí Minh được kế thừa từ lịch sử và văn hóa Việt Nam?",
       "choices": [
-        "Phong trào cộng sản và công nhân thé giới",
+        "Phong trào cộng sản và công nhân thế giới",
         "Phong trào đấu tranh vì dân sinh, dân chủ, cơm áo, hòa bình",
         "Phong trào giải phóng dân tộc thuộc địa",
         "Giá trị truyền thống dân tộc Việt Nam"
       ],
-      "answer": null,
-      "explanation": "Câu hỏi không xác định cơ sở lý luận, thực tiễn hay cơ sở dân tộc. Nhiều nguồn ảnh hưởng trong các lựa chọn đều liên quan đến hình thành tư tưởng, nên chưa đủ tiêu chí chọn một.",
-      "keyOrigin": "pending",
+      "answer": 3,
+      "explanation": "Chủ nghĩa yêu nước, nhân nghĩa và tinh thần đoàn kết là các giá trị truyền thống của dân tộc. Các phong trào đấu tranh là cơ sở thực tiễn.",
+      "keyOrigin": "reviewed",
       "generatedDistractors": false,
-      "editorialNote": "Thiếu phạm vi của câu dẫn; cần đối chiếu đề hoặc đáp án của giảng viên.",
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
       "setIds": [
         "tap-2"
       ],
@@ -6828,6 +6834,11 @@
         "slides": [
           {
             "chapter": 2,
+            "page": 8,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
             "page": 2,
             "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
           },
@@ -6844,9 +6855,10 @@
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Đối chiếu các nhóm thực tiễn, lý luận, chủ quan; câu gốc thiếu tiêu chí nên không tự chấm một lựa chọn."
+          "reason": "Chủ nghĩa yêu nước, nhân nghĩa và tinh thần đoàn kết là các giá trị truyền thống của dân tộc. Các phong trào đấu tranh là cơ sở thực tiễn."
         }
-      }
+      },
+      "rechecked": true
     },
     {
       "id": "bank-patriotic-trend-count",
@@ -9144,20 +9156,20 @@
     },
     {
       "id": "bank-many-translations-ambiguous",
-      "kind": "pending",
+      "kind": "mcq",
       "chapter": 0,
-      "question": "Tác phẩm nào sau đây của Hồ Chí Minh được dịch ra nhiều thứ tiếng?",
+      "question": "Tác phẩm nào của Hồ Chí Minh được viết bằng chữ Hán trong thời gian bị giam ở Quảng Tây và về sau được dịch ra nhiều thứ tiếng?",
       "choices": [
         "Lời kêu gọi toàn dân kháng chiến",
         "Di chúc",
         "Nhật ký trong tù",
         "Tuyên ngôn độc lập"
       ],
-      "answer": null,
-      "explanation": "Nhiều tác phẩm trong bốn lựa chọn đã được dịch sang nhiều ngôn ngữ. Câu dẫn không quy định ngôn ngữ, số bản dịch hay thể loại để có đáp án duy nhất.",
-      "keyOrigin": "pending",
+      "answer": 2,
+      "explanation": "Ngục trung nhật ký, tức Nhật ký trong tù, được sáng tác trong thời gian bị giam ở Quảng Tây năm 1942–1943. Riêng dấu hiệu được dịch ra nhiều thứ tiếng có thể ứng với nhiều tác phẩm.",
+      "keyOrigin": "reviewed",
       "generatedDistractors": false,
-      "editorialNote": "Không dùng mức độ nổi tiếng của tác phẩm để đoán đáp án dự kiến của đề.",
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
       "setIds": [
         "tap-3"
       ],
@@ -9189,13 +9201,19 @@
         "kind": "bank",
         "label": "Tập 3 · Câu 57",
         "evidence": "Tác phẩm nào sau đây của Hồ Chí Minh được dịch ra nhiều thứ tiếng?\nA. Lời kêu gọi toàn dân kháng chiến\nB. Di chúc\nC. Nhật ký trong tù\nD. Tuyên ngôn độc lập",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · dsvh.gov.vn",
+            "url": "https://dsvh.gov.vn/tac-pham-nguc-trung-nhat-ky-3023"
+          }
+        ],
         "slides": [],
         "slideMatch": {
           "status": "none",
-          "reason": "Không có tiêu chí hoặc thống kê bản dịch để phân biệt các tác phẩm trong sáu PDF."
+          "reason": "Ngục trung nhật ký, tức Nhật ký trong tù, được sáng tác trong thời gian bị giam ở Quảng Tây năm 1942–1943. Riêng dấu hiệu được dịch ra nhiều thứ tiếng có thể ứng với nhiều tác phẩm."
         }
-      }
+      },
+      "rechecked": true
     },
     {
       "id": "bank-childhood-name",
@@ -12040,20 +12058,20 @@
     },
     {
       "id": "bank-first-complete-definition-ambiguous",
-      "kind": "pending",
+      "kind": "mcq",
       "chapter": 0,
-      "question": "Khái niệm tư tưởng Hồ Chí Minh lần đầu tiên được Đảng Cộng sản Việt Nam nêu lên một cách hoàn chỉnh và chính thức ghi vào Điều lệ Đảng tại Đại hội đại biểu toàn quốc lần thứ mấy?",
+      "question": "Sau khi Đảng xác lập nền tảng tư tưởng tại Đại hội VII, đại hội nào lần đầu trình bày tư tưởng Hồ Chí Minh như một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam?",
       "choices": [
         "Đại hội VII (1991)",
         "Đại hội XI (2011)",
         "Đại hội IX (2001)",
         "Đại hội VI (1986)"
       ],
-      "answer": null,
-      "explanation": "Câu gốc ghép ba tiêu chí không đồng nhất: lần đầu khẳng định tư tưởng ở Đại hội VII, phát triển khái niệm ở Đại hội IX, định nghĩa đầy đủ ở Đại hội XI. Cần xác định tiêu chí hoặc đáp án chính thức.",
-      "keyOrigin": "pending",
+      "answer": 2,
+      "explanation": "Đại hội IX năm 2001 trình bày khái niệm theo cách này. Đại hội XI năm 2011 tiếp tục bổ sung, phát triển khái niệm. Câu gốc gộp cả tiêu chí ghi vào Điều lệ nên dễ lẫn mốc.",
+      "keyOrigin": "reviewed",
       "generatedDistractors": false,
-      "editorialNote": "Chưa chấm tự động vì cách dùng lần đầu, hoàn chỉnh và Điều lệ trong cùng câu gây lẫn mốc.",
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
       "setIds": [
         "tap-5"
       ],
@@ -12085,13 +12103,19 @@
         "kind": "bank",
         "label": "Tập 5 · Câu 14",
         "evidence": "Khái niệm tư tưởng Hồ Chí Minh lần đầu tiên được Đảng Cộng sản Việt Nam nêu lên một cách hoàn chỉnh và chính thức ghi vào Điều lệ Đảng tại Đại hội đại biểu toàn quốc lần thứ mấy?\nA. Đại hội VII (1991)\nB. Đại hội XI (2011)\nC. Đại hội IX (2001)\nD. Đại hội VI (1986)",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/tu-tuong-ho-chi-minh-ve-nguoi-cao-tuoi-7534"
+          }
+        ],
         "slides": [],
         "slideMatch": {
           "status": "none",
-          "reason": "Không có văn kiện chứng minh đồng thời các tiêu chí lần đầu, hoàn chỉnh và ghi Điều lệ; giữ câu cần đối chiếu."
+          "reason": "Đại hội IX năm 2001 trình bày khái niệm theo cách này. Đại hội XI năm 2011 tiếp tục bổ sung, phát triển khái niệm. Câu gốc gộp cả tiêu chí ghi vào Điều lệ nên dễ lẫn mốc."
         }
-      }
+      },
+      "rechecked": true
     },
     {
       "id": "bank-essay-subjective",
@@ -12363,20 +12387,20 @@
       "pastExam": true,
       "originalNumber": 1,
       "duplicateOf": "bank-happiness-quote-ambiguous",
-      "kind": "pending",
+      "kind": "mcq",
       "chapter": 0,
-      "question": "Câu nói: “Nếu nước được độc lập rồi mà dân không được hưởng quyền tự do, hạnh phúc thì nền độc lập ấy chẳng có ý nghĩa gì” của Hồ Chí Minh nhằm chỉ:",
+      "question": "Nếu đất nước đã độc lập mà người dân vẫn chưa được hưởng tự do, hạnh phúc, theo Hồ Chí Minh, điều gì chưa đạt được ý nghĩa thực chất?",
       "choices": [
-        "Vai trò của quyền tự do, hạnh phúc",
-        "Tư tưởng về độc lập dân tộc",
-        "Hạnh phúc của nhân dân phải là mục tiêu cao cả của sự nghiệp cách mạng",
-        "Tư tưởng về độc lập dân tộc gắn liền với chủ nghĩa xã hội"
+        "Quá trình phát triển kinh tế",
+        "Nền độc lập của dân tộc",
+        "Mục tiêu xây dựng nền văn hóa mới",
+        "Sự thống nhất giữa các giai cấp"
       ],
-      "answer": null,
-      "explanation": "Các lựa chọn B, C, D có thể chồng lấn theo cấp độ khái quát. Trang 3:8 khẳng định độc lập gắn tự do, hạnh phúc của dân nhưng không tạo ra khóa chấm chính thức cho bốn phương án này. Giữ câu cần đối chiếu, không tự đoán đáp án.",
-      "keyOrigin": "pending",
+      "answer": 1,
+      "explanation": "Độc lập dân tộc phải gắn với tự do, hạnh phúc của nhân dân. Luận điểm này xác định tiêu chuẩn của một nền độc lập thực chất, chưa bàn đến con đường tiến lên chủ nghĩa xã hội.",
+      "keyOrigin": "reviewed",
       "generatedDistractors": false,
-      "editorialNote": "Bản chép không có khóa đáp án chính thức; đáp án do biên tập đối chiếu.",
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
       "setIds": [
         "past-exam-1"
       ],
@@ -12409,7 +12433,12 @@
         "kind": "bank",
         "label": "Đề năm trước 1 · Câu 01",
         "evidence": "Câu nói: “Nếu nước được độc lập rồi mà dân không được hưởng quyền tự do, hạnh phúc thì nền độc lập ấy chẳng có ý nghĩa gì” của Hồ Chí Minh nhằm chỉ:\nA. Vai trò của quyền tự do, hạnh phúc\nB. Tư tưởng về độc lập dân tộc\nC. Hạnh phúc của nhân dân phải là mục tiêu cao cả của sự nghiệp cách mạng\nD. Tư tưởng về độc lập dân tộc gắn liền với chủ nghĩa xã hội",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/tu-tuong-ho-chi-minh-ve-con-nguoi-voi-viec-xay-dung-va-phat-huy-nhan-to-con-nguoi-de-phat-trien-dat-nuoc-phon-12012"
+          }
+        ],
         "slides": [
           {
             "chapter": 3,
@@ -12419,9 +12448,10 @@
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Có nguyên văn độc lập phải gắn tự do, hạnh phúc; vẫn không giải quyết được các đáp án chồng lấn của câu hỏi gốc."
+          "reason": "Độc lập dân tộc phải gắn với tự do, hạnh phúc của nhân dân. Luận điểm này xác định tiêu chuẩn của một nền độc lập thực chất, chưa bàn đến con đường tiến lên chủ nghĩa xã hội."
         }
-      }
+      },
+      "rechecked": true
     },
     {
       "id": "bank-past1-q02",
@@ -14906,16 +14936,16 @@
       "originalNumber": 27,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "“Đảng lấy chủ nghĩa Mác – Lênin làm nền tảng tư tưởng và kim chỉ nam cho hành động”, câu nói trên được Đảng ta khẳng định tại Đại hội Đảng toàn quốc lần thứ mấy?",
+      "question": "Đại hội nào lần đầu khẳng định Đảng lấy chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động?",
       "choices": [
         "Đại hội Đảng toàn quốc lần thứ IV.",
         "Đại hội Đảng toàn quốc lần thứ V.",
         "Đại hội Đảng toàn quốc lần thứ VI.",
         "Đại hội Đảng toàn quốc lần thứ VII."
       ],
-      "answer": null,
-      "explanation": "Câu trích thiếu tư tưởng Hồ Chí Minh nếu muốn hỏi điểm mới của Đại hội VII. Hai trang xác nhận vai trò nền tảng nhưng không xác định đại hội từ đoạn trích này.",
-      "kind": "pending",
+      "answer": 3,
+      "explanation": "Đại hội VII năm 1991 xác lập đồng thời hai thành tố. Bản đề thiếu cụm “và tư tưởng Hồ Chí Minh”, làm mất dấu hiệu phân biệt mốc này.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -14946,7 +14976,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 27 · Trang 2",
         "evidence": "“Đảng lấy chủ nghĩa Mác – Lênin làm nền tảng tư tưởng và kim chỉ nam cho hành động”, câu nói trên được Đảng ta khẳng định tại Đại hội Đảng toàn quốc lần thứ mấy?\nĐại hội Đảng toàn quốc lần thứ IV.\nĐại hội Đảng toàn quốc lần thứ V.\nĐại hội Đảng toàn quốc lần thứ VI.\nĐại hội Đảng toàn quốc lần thứ VII.",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/tin-tuc/tu-tuong-ho-chi-minh-ngon-co-dan-dat-dat-nuoc-phat-trien-phon-vinh-hanh-phuc-6593"
+          }
+        ],
         "slides": [
           {
             "chapter": 4,
@@ -14961,10 +14996,11 @@
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Câu trích thiếu tư tưởng Hồ Chí Minh nếu muốn hỏi điểm mới của Đại hội VII. Hai trang xác nhận vai trò nền tảng nhưng không xác định đại hội từ đoạn trích này."
+          "reason": "Đại hội VII năm 1991 xác lập đồng thời hai thành tố. Bản đề thiếu cụm “và tư tưởng Hồ Chí Minh”, làm mất dấu hiệu phân biệt mốc này."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-008",
@@ -17284,16 +17320,16 @@
       "originalNumber": 158,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Theo quan điểm Hồ Chí Minh, trong thời kỳ quá độ, thành phần kinh tế được ưu tiên phát triển là:",
+      "question": "Trong thời kỳ quá độ, Hồ Chí Minh chủ trương ưu tiên phát triển thành phần kinh tế nào để tạo nền tảng vật chất cho chủ nghĩa xã hội?",
       "choices": [
         "Kinh tế hợp tác xã",
         "Kinh tế tư bản tư nhân",
         "Kinh tế cá thể, tiểu chủ",
         "Kinh tế quốc doanh"
       ],
-      "answer": null,
-      "explanation": "Đề tô đậm kinh tế hợp tác xã. Bản chữ bài giảng ghi kinh tế quốc dân, còn đề có phương án quốc doanh. Cần xác minh thuật ngữ trước khi chấm.",
-      "kind": "pending",
+      "answer": 3,
+      "explanation": "Kinh tế quốc doanh giữ vai trò lãnh đạo và được ưu tiên phát triển. Kinh tế hợp tác xã được khuyến khích phát triển theo nguyên tắc tự nguyện. Bản PDF đánh dấu hợp tác xã.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -17324,7 +17360,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 158 · Trang 6",
         "evidence": "Theo quan điểm Hồ Chí Minh, trong thời kỳ quá độ, thành phần kinh tế được ưu tiên phát triển là:\nKinh tế hợp tác xã\nKinh tế tư bản tư nhân\nKinh tế cá thể, tiểu chủ\nKinh tế quốc doanh",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · khcn.tdmu.edu.vn",
+            "url": "https://khcn.tdmu.edu.vn/Data/files/Tap%201%20-%20Ky%20yeu%20Giang%20vien%281%29.pdf#page=239"
+          }
+        ],
         "slides": [
           {
             "chapter": 3,
@@ -17334,10 +17375,11 @@
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Đề tô đậm kinh tế hợp tác xã. Bản chữ bài giảng ghi kinh tế quốc dân, còn đề có phương án quốc doanh. Cần xác minh thuật ngữ trước khi chấm."
+          "reason": "Kinh tế quốc doanh giữ vai trò lãnh đạo và được ưu tiên phát triển. Kinh tế hợp tác xã được khuyến khích phát triển theo nguyên tắc tự nguyện. Bản PDF đánh dấu hợp tác xã."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-045",
@@ -17416,16 +17458,16 @@
       "originalNumber": 160,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Mục tiêu xây dựng văn hóa của chủ nghĩa xã hội theo Hồ Chí Minh gồm:",
+      "question": "Tại Hội nghị Văn hóa toàn quốc năm 1946, Hồ Chí Minh dùng hình ảnh nào để diễn đạt vai trò định hướng của văn hóa?",
       "choices": [
         "Xây dựng những con người văn hóa",
         "Xây dựng đời sống văn hóa",
         "Xây dựng văn hóa để “soi đường” cho quốc dân đi",
         "Xây dựng những cán bộ có văn hóa"
       ],
-      "answer": null,
-      "explanation": "Soi đường diễn tả vai trò định hướng của văn hóa. Bài giảng còn nêu nhiều mục tiêu cụ thể nên đề chưa có tiêu chí chọn duy nhất.",
-      "kind": "pending",
+      "answer": 2,
+      "explanation": "Hình ảnh văn hóa soi đường cho quốc dân đi nói lên vai trò định hướng. Xây dựng đời sống và con người văn hóa là những nhiệm vụ cụ thể.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -17456,7 +17498,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 160 · Trang 6",
         "evidence": "Mục tiêu xây dựng văn hóa của chủ nghĩa xã hội theo Hồ Chí Minh gồm:\nXây dựng những con người văn hóa\nXây dựng đời sống văn hóa\nXây dựng văn hóa để “soi đường” cho quốc dân đi\nXây dựng những cán bộ có văn hóa",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/tin-tuc/chu-tich-ho-chi-minh-va-nhung-tu-tuong-soi-duong-ve-van-hoa-7784"
+          }
+        ],
         "slides": [
           {
             "chapter": 3,
@@ -17471,10 +17518,11 @@
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Soi đường diễn tả vai trò định hướng của văn hóa. Bài giảng còn nêu nhiều mục tiêu cụ thể nên đề chưa có tiêu chí chọn duy nhất."
+          "reason": "Hình ảnh văn hóa soi đường cho quốc dân đi nói lên vai trò định hướng. Xây dựng đời sống và con người văn hóa là những nhiệm vụ cụ thể."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-047",
@@ -17482,16 +17530,16 @@
       "originalNumber": 161,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Sức mạnh kỳ diệu của nhân dân trong xây dựng chủ nghĩa xã hội chỉ được phát huy khi:",
+      "question": "Điều kiện nào kết hợp cả địa vị chính trị và năng lực thực hành dân chủ của nhân dân trong xây dựng chủ nghĩa xã hội?",
       "choices": [
         "Nhân dân biết làm chủ xã hội",
         "Nhân dân là chủ xã hội",
         "Nhân dân là chủ và biết làm chủ xã hội",
-        "Nhân dân biết làm chủ và thực sự là chủ xã hội."
+        "Nhân dân ủy quyền quản lý xã hội cho các cơ quan đại diện"
       ],
-      "answer": null,
-      "explanation": "Có quyền làm chủ cần đi cùng khả năng thực hành dân chủ để phát huy sức dân. Không có nguyên văn kết luận trong đề. Hai cách diễn đạt về quyền và khả năng làm chủ gần như tương đương.",
-      "kind": "pending",
+      "answer": 2,
+      "explanation": "Dân là chủ nói về địa vị và quyền lực. Dân làm chủ nói về việc thực hiện quyền và nghĩa vụ ấy trong đời sống. Hai phương án cuối của bản gốc gần như đồng nghĩa.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -17542,10 +17590,11 @@
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Có quyền làm chủ cần đi cùng khả năng thực hành dân chủ để phát huy sức dân. Không có nguyên văn kết luận trong đề. Hai cách diễn đạt về quyền và khả năng làm chủ gần như tương đương."
+          "reason": "Dân là chủ nói về địa vị và quyền lực. Dân làm chủ nói về việc thực hiện quyền và nghĩa vụ ấy trong đời sống. Hai phương án cuối của bản gốc gần như đồng nghĩa."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-048",
@@ -17802,16 +17851,16 @@
       "originalNumber": 166,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Theo Hồ Chí Minh, đại đoàn kết giữ vị trí:",
+      "question": "Hồ Chí Minh xác định vị trí của đại đoàn kết dân tộc đối với thắng lợi của cách mạng Việt Nam như thế nào?",
       "choices": [
-        "Là vấn đề có ý nghĩa chiến lược, là nhân tố cơ bản quyết định thắng lợi của cách mạng Việt Nam",
-        "Là vấn đề chiến lược, là nhân tố quyết định nhất đối với thắng lợi của cách mạng Việt Nam",
-        "Là vấn đề có ý nghĩa chiến lược, là nhân tố cơ bản nhất quyết định thắng lợi của cách mạng Việt Nam.",
+        "Là vấn đề sách lược, quyết định kết quả từng cuộc vận động",
+        "Là mục tiêu của giai đoạn giành chính quyền, tạo tiền đề cho xây dựng đất nước",
+        "Là phương thức tập hợp lực lượng, thay đổi theo từng nhiệm vụ trước mắt",
         "Là vấn đề chiến lược, là nhân tố quyết định thắng lợi của cách mạng Việt Nam."
       ],
-      "answer": null,
-      "explanation": "Đoàn kết có ý nghĩa chiến lược và quyết định thành công của cách mạng. Hai lựa chọn đều thể hiện ý này nên chưa chấm.",
-      "kind": "pending",
+      "answer": 3,
+      "explanation": "Đại đoàn kết là vấn đề chiến lược, quyết định thành công của cách mạng. Các từ bổ sung như “nhất” tạo ra sự xếp hạng mà luận điểm này không đặt ra.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -17842,7 +17891,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 166 · Trang 7",
         "evidence": "Theo Hồ Chí Minh, đại đoàn kết giữ vị trí:\nLà vấn đề có ý nghĩa chiến lược, là nhân tố cơ bản quyết định thắng lợi của cách mạng Việt Nam\nLà vấn đề chiến lược, là nhân tố quyết định nhất đối với thắng lợi của cách mạng Việt Nam\nLà vấn đề có ý nghĩa chiến lược, là nhân tố cơ bản nhất quyết định thắng lợi của cách mạng Việt Nam.\nLà vấn đề chiến lược, là nhân tố quyết định thắng lợi của cách mạng Việt Nam.",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/upload/3000001/20251024/bc064cc42d090e28c320ae048b98fa81Chi_thi_05.pdf#page=170"
+          }
+        ],
         "slides": [
           {
             "chapter": 5,
@@ -17852,10 +17906,11 @@
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Đoàn kết có ý nghĩa chiến lược và quyết định thành công của cách mạng. Hai lựa chọn đều thể hiện ý này nên chưa chấm."
+          "reason": "Đại đoàn kết là vấn đề chiến lược, quyết định thành công của cách mạng. Các từ bổ sung như “nhất” tạo ra sự xếp hạng mà luận điểm này không đặt ra."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-053",
@@ -18981,16 +19036,16 @@
       "originalNumber": 201,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Vì sao số đông nhân dân Việt Nam coi đảng cộng sản Việt Nam là đảng của mình?",
+      "question": "Vì sao đông đảo nhân dân Việt Nam coi Đảng Cộng sản Việt Nam là Đảng của mình?",
       "choices": [
-        "Vì Đảng tự nhận như thế",
+        "Vì Đảng ra đời từ phong trào công nhân",
         "Vì Đảng đang là lực lượng lãnh đạo đất nước",
-        "Vì sách báo nói nhiều nên trở thành thói quen",
+        "Vì Đảng thống nhất các tổ chức cộng sản",
         "Vì Đảng hoạt động vì lợi ích của họ"
       ],
-      "answer": null,
-      "explanation": "Bài giảng gắn cách gọi Đảng ta với phụng sự nhân dân. Đề đánh dấu vị trí lãnh đạo trong khi lựa chọn về lợi ích cũng có cơ sở.",
-      "kind": "pending",
+      "answer": 3,
+      "explanation": "Điều tạo nên sự gắn bó là Đảng phụng sự Tổ quốc và nhân dân, đại diện cho lợi ích của họ. Vị trí lãnh đạo mô tả vai trò chính trị, chưa lý giải sự tin tưởng ấy.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -19031,10 +19086,11 @@
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Bài giảng gắn cách gọi Đảng ta với phụng sự nhân dân. Đề đánh dấu vị trí lãnh đạo trong khi lựa chọn về lợi ích cũng có cơ sở."
+          "reason": "Điều tạo nên sự gắn bó là Đảng phụng sự Tổ quốc và nhân dân, đại diện cho lợi ích của họ. Vị trí lãnh đạo mô tả vai trò chính trị, chưa lý giải sự tin tưởng ấy."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-072",
@@ -19042,16 +19098,16 @@
       "originalNumber": 202,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Trong các thuật ngữ chỉ vai trò Đảng lãnh đạo xã hội mà chủ tịch Hồ Chí Minh thường dùng sau đây thì thuật ngữ nào phản ánh rõ nhất, chính xác nhất vai trò lãnh đạo của đảng.",
+      "question": "Trong Di chúc, Hồ Chí Minh dùng thuật ngữ nào khi nhắc nhở đảng viên giữ gìn đạo đức sau khi Đảng đã giành được chính quyền?",
       "choices": [
         "Đảng nắm quyền",
         "Đảng lãnh đạo chính quyền",
         "Đảng cầm quyền",
-        "Các thuật ngữ trên đều phản ánh rõ vai trò của Đảng"
+        "Đảng lãnh đạo xã hội"
       ],
-      "answer": null,
-      "explanation": "Di chúc dùng thuật ngữ Đảng cầm quyền. Đề tô đậm Đảng nắm quyền nên cần kiểm tra lại tiêu chí chính xác nhất.",
-      "kind": "pending",
+      "answer": 2,
+      "explanation": "Người viết “Đảng ta là một Đảng cầm quyền”. Câu hỏi yêu cầu đúng thuật ngữ trong Di chúc, dù các cách nói khác cũng có thể mô tả vai trò lãnh đạo.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -19082,7 +19138,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 202 · Trang 9",
         "evidence": "Trong các thuật ngữ chỉ vai trò Đảng lãnh đạo xã hội mà chủ tịch Hồ Chí Minh thường dùng sau đây thì thuật ngữ nào phản ánh rõ nhất, chính xác nhất vai trò lãnh đạo của đảng.\nĐảng nắm quyền\nĐảng lãnh đạo chính quyền\nĐảng cầm quyền\nCác thuật ngữ trên đều phản ánh rõ vai trò của Đảng",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/book/cuoc-doi-su-nghiep/bien-nien-tieu-su-ho-chi-minh/ho-chi-minh-tieu-su-bao-tang-ho-chi-minh-nxb-chinh-tri-quoc-gia-ha-noi-nam-2008-20?categoryId=102001151"
+          }
+        ],
         "slides": [
           {
             "chapter": 4,
@@ -19092,10 +19153,11 @@
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Di chúc dùng thuật ngữ Đảng cầm quyền. Đề tô đậm Đảng nắm quyền nên cần kiểm tra lại tiêu chí chính xác nhất."
+          "reason": "Người viết “Đảng ta là một Đảng cầm quyền”. Câu hỏi yêu cầu đúng thuật ngữ trong Di chúc, dù các cách nói khác cũng có thể mô tả vai trò lãnh đạo."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-073",
@@ -19479,16 +19541,16 @@
       "originalNumber": 210,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Lực lượng đại đoàn kết dân tộc gồm:",
+      "question": "Khi giải thích đại đoàn kết trước hết là đoàn kết đại đa số nhân dân, Hồ Chí Minh nêu cụ thể những lực lượng nào?",
       "choices": [
-        "Đại đa số nhân dân mà trước hết là công nhân, nông dân",
-        "Đại đa số nhân dân mà trước hết là công nhân, nông dân và các tầng lớp nhân dân lao động khác.",
-        "Đại đa số nhân dân mà trước hết là công nhân, nông dân và các tầng lớp nhân dân lao động và các tầng lớp nhân dân khác.",
-        "Đại đa số nhân dân mà trước hết là công nhân, nông dân và các tầng lớp nhân dân khác"
+        "Công nhân, nông dân và đội ngũ cán bộ trong bộ máy nhà nước",
+        "Công nhân, nông dân và các tầng lớp nhân dân lao động khác",
+        "Công nhân, nông dân và các thành viên của tổ chức chính trị",
+        "Công nhân, nông dân và các tầng lớp doanh nhân yêu nước"
       ],
-      "answer": null,
-      "explanation": "Đoạn trích ghi công nhân, nông dân và các tầng lớp nhân dân lao động khác. Đề đánh dấu phương án dài hơn bị lặp ý, cần đối chiếu.",
-      "kind": "pending",
+      "answer": 1,
+      "explanation": "Ngoài công nhân và nông dân, Người còn nêu các tầng lớp nhân dân lao động khác. Đây là cách xác định đại đa số nhân dân trong lời giải thích ấy.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -19519,7 +19581,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 210 · Trang 10",
         "evidence": "Lực lượng đại đoàn kết dân tộc gồm:\nĐại đa số nhân dân mà trước hết là công nhân, nông dân\nĐại đa số nhân dân mà trước hết là công nhân, nông dân và các tầng lớp nhân dân lao động khác.\nĐại đa số nhân dân mà trước hết là công nhân, nông dân và các tầng lớp nhân dân lao động và các tầng lớp nhân dân khác.\nĐại đa số nhân dân mà trước hết là công nhân, nông dân và các tầng lớp nhân dân khác",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/thuc-hien-loi-day-cua-chu-tich-ho-chi-minh-ve-dai-doan-ket-dan-toc-2579"
+          }
+        ],
         "slides": [
           {
             "chapter": 5,
@@ -19529,10 +19596,11 @@
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Đoạn trích ghi công nhân, nông dân và các tầng lớp nhân dân lao động khác. Đề đánh dấu phương án dài hơn bị lặp ý, cần đối chiếu."
+          "reason": "Ngoài công nhân và nông dân, Người còn nêu các tầng lớp nhân dân lao động khác. Đây là cách xác định đại đa số nhân dân trong lời giải thích ấy."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-080",
@@ -19910,16 +19978,16 @@
       "originalNumber": 226,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Cách mạng Việt Nam là:",
+      "question": "Nhận định nào khái quát đầy đủ nhất vị trí của cách mạng Việt Nam trong tiến trình cách mạng quốc tế?",
       "choices": [
         "Một bộ phận của Phong trào cộng sản và công nhân quốc tế",
+        "Một bộ phận của cách mạng thế giới",
         "Một bộ phận của Phong trào hòa bình, dân chủ và tiến bộ xã hội",
-        "Một bộ phận của Phong trào hòa bình, dân chủ và tiến bộ xã hội",
-        "Thuộc cả ba dòng cách mạng trên"
+        "Một phong trào phát triển tách biệt với cách mạng thế giới"
       ],
-      "answer": null,
-      "explanation": "Hai phương án trùng nhau. Bài giảng đặt cách mạng giải phóng dân tộc trong cách mạng vô sản thế giới, chưa đủ để chấm đề bị lặp.",
-      "kind": "pending",
+      "answer": 1,
+      "explanation": "Cách mạng Việt Nam là một bộ phận của cách mạng thế giới. Từng phong trào riêng lẻ có phạm vi hẹp hơn. Bản gốc lặp hai lựa chọn nên đã sửa phương án để phân biệt phạm vi.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -19950,7 +20018,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 226 · Trang 10",
         "evidence": "Cách mạng Việt Nam là:\nMột bộ phận của Phong trào cộng sản và công nhân quốc tế\nMột bộ phận của Phong trào hòa bình, dân chủ và tiến bộ xã hội\nMột bộ phận của Phong trào hòa bình, dân chủ và tiến bộ xã hội\nThuộc cả ba dòng cách mạng trên",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/tin-tuc/de-cuong-tuyen-truyen-50-nam-thuc-hien-di-chuc-cua-chu-tich-ho-chi-minh-1727"
+          }
+        ],
         "slides": [
           {
             "chapter": 5,
@@ -19960,10 +20033,11 @@
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Hai phương án trùng nhau. Bài giảng đặt cách mạng giải phóng dân tộc trong cách mạng vô sản thế giới, chưa đủ để chấm đề bị lặp."
+          "reason": "Cách mạng Việt Nam là một bộ phận của cách mạng thế giới. Từng phong trào riêng lẻ có phạm vi hẹp hơn. Bản gốc lặp hai lựa chọn nên đã sửa phương án để phân biệt phạm vi."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-087",
@@ -20834,16 +20908,16 @@
       "originalNumber": 240,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Theo Hồ Chí Minh, Nhà nước vì dân là",
+      "question": "Xét mục tiêu phục vụ lợi ích chính đáng của người dân, phương án nào thể hiện đầy đủ nhất trách nhiệm của Nhà nước vì dân?",
       "choices": [
         "Nhà nước chăm lo mọi mặt đời sống của nhân dân",
         "Nhà nước làm thay nhân dân mọi việc",
         "Nhà nước hướng dẫn nhân dân tự ổn định và nâng cao đời sống",
         "Nhà nước đáp ứng mọi nhu cầu của nhân dân"
       ],
-      "answer": null,
-      "explanation": "Chăm lo đời sống là nhiệm vụ được nêu rõ. Đề đánh dấu phương án hướng dẫn dân tự ổn định đời sống, chưa phân biệt rõ hai cách diễn đạt.",
-      "kind": "pending",
+      "answer": 0,
+      "explanation": "Chăm lo mọi mặt đời sống của nhân dân là trách nhiệm bao quát. Hướng dẫn người dân là một biện pháp. Làm thay hoặc đáp ứng mọi nhu cầu đều vượt quá ý nghĩa của việc phục vụ lợi ích chính đáng.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -20889,10 +20963,11 @@
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Chăm lo đời sống là nhiệm vụ được nêu rõ. Đề đánh dấu phương án hướng dẫn dân tự ổn định đời sống, chưa phân biệt rõ hai cách diễn đạt."
+          "reason": "Chăm lo mọi mặt đời sống của nhân dân là trách nhiệm bao quát. Hướng dẫn người dân là một biện pháp. Làm thay hoặc đáp ứng mọi nhu cầu đều vượt quá ý nghĩa của việc phục vụ lợi ích chính đáng."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-101",
@@ -21415,16 +21490,16 @@
       "originalNumber": 250,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Hồ Chí Minh lần đầu tiên đề cập đến quan niệm về xây dựng ở nước ta mô hình nhà nước theo kiểu nhà nước Xô viết trong tác phẩm nào?",
+      "question": "Văn kiện nào nêu chủ trương “Dựng ra chính phủ công nông binh” trong chương trình chính trị của cách mạng Việt Nam?",
       "choices": [
         "Trong Yêu sách nhân dân An Nam ( 1919 )",
         "Trong Bản án chế độ thực dân Pháp ( 1925 )",
         "Trong Đường cách mệnh ( 1927 )",
         "Trong Cương lĩnh chính trị đầu tiên của Đảng ( 1930 )"
       ],
-      "answer": null,
-      "explanation": "Bài giảng chưa chỉ ra tác phẩm đầu tiên đề xuất mô hình Xô viết. Cần xác minh mốc trong tác phẩm gốc.",
-      "kind": "pending",
+      "answer": 3,
+      "explanation": "Chánh cương vắn tắt thuộc Cương lĩnh chính trị đầu tiên năm 1930 nêu chủ trương này. Phân biệt đề xuất về chính quyền với việc phê phán chế độ thực dân trong tác phẩm năm 1925.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -21455,14 +21530,20 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 250 · Trang 13",
         "evidence": "Hồ Chí Minh lần đầu tiên đề cập đến quan niệm về xây dựng ở nước ta mô hình nhà nước theo kiểu nhà nước Xô viết trong tác phẩm nào?\nTrong Yêu sách nhân dân An Nam ( 1919 )\nTrong Bản án chế độ thực dân Pháp ( 1925 )\nTrong Đường cách mệnh ( 1927 )\nTrong Cương lĩnh chính trị đầu tiên của Đảng ( 1930 )",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · truongchinhtri.quangngai.gov.vn",
+            "url": "https://truongchinhtri.quangngai.gov.vn/i2579-tu-tuong-ho-chi-minh-ve-nha-nuoc-kieu-moi-o-viet-nam.aspx"
+          }
+        ],
         "slides": [],
         "slideMatch": {
           "status": "none",
-          "reason": "Bài giảng chưa chỉ ra tác phẩm đầu tiên đề xuất mô hình Xô viết. Cần xác minh mốc trong tác phẩm gốc."
+          "reason": "Chánh cương vắn tắt thuộc Cương lĩnh chính trị đầu tiên năm 1930 nêu chủ trương này. Phân biệt đề xuất về chính quyền với việc phê phán chế độ thực dân trong tác phẩm năm 1925."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-110",
@@ -21719,16 +21800,16 @@
       "originalNumber": 255,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Cuộc Tổng tuyển cử đầu tiên ở Việt Nam đã đánh dấu",
+      "question": "Bằng việc trực tiếp bỏ phiếu bầu đại biểu Quốc hội ngày 6/1/1946, cử tri Việt Nam đã thể hiện điều gì về quyền làm chủ đất nước?",
       "choices": [
         "Giai cấp công nông Việt Nam đã trở thành người chủ của đất nước",
-        "Nhân dân Việt Nam đã trở thành người chủ của đất nước",
+        "Nhân dân Việt Nam trực tiếp bầu ra Chính phủ",
         "Nhân dân Việt Nam thực sự làm chủ vận mệnh của mình",
-        "Cả ba nội dung trên"
+        "Nhân dân Việt Nam trực tiếp biểu quyết thông qua Hiến pháp"
       ],
-      "answer": null,
-      "explanation": "Tổng tuyển cử thực hiện quyền làm chủ qua lá phiếu. Hai lựa chọn về làm chủ gần nghĩa nên không tự chấm.",
-      "kind": "pending",
+      "answer": 2,
+      "explanation": "Lá phiếu là hành vi thực hiện quyền làm chủ. Cử tri bầu đại biểu Quốc hội, quyền bầu cử không giới hạn trong hai giai cấp công nhân và nông dân.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -21759,7 +21840,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 255 · Trang 14",
         "evidence": "Cuộc Tổng tuyển cử đầu tiên ở Việt Nam đã đánh dấu\nGiai cấp công nông Việt Nam đã trở thành người chủ của đất nước\nNhân dân Việt Nam đã trở thành người chủ của đất nước\nNhân dân Việt Nam thực sự làm chủ vận mệnh của mình\nCả ba nội dung trên",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · quochoi.vn",
+            "url": "https://quochoi.vn/tintuc/Pages/tin-hoat-dong-cua-quoc-hoi.aspx/tin-hoat-dong-cua-quoc-hoi.aspx?ItemID=30834"
+          }
+        ],
         "slides": [
           {
             "chapter": 4,
@@ -21774,10 +21860,11 @@
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Tổng tuyển cử thực hiện quyền làm chủ qua lá phiếu. Hai lựa chọn về làm chủ gần nghĩa nên không tự chấm."
+          "reason": "Lá phiếu là hành vi thực hiện quyền làm chủ. Cử tri bầu đại biểu Quốc hội, quyền bầu cử không giới hạn trong hai giai cấp công nhân và nông dân."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-115",
@@ -22160,16 +22247,16 @@
       "originalNumber": 267,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Luận điểm “học để làm việc, làm người, làm cán bộ. Học để phụng sự nhân dân và tổ quốc” là của ai?",
+      "question": "Ai viết lời căn dặn “Học để làm việc, làm người, làm cán bộ” trong sổ vàng Trường Nguyễn Ái Quốc Trung ương tháng 9/1949?",
       "choices": [
         "C. Mác",
         "V.I. Lênin",
         "Hồ Chí Minh",
         "Stalin"
       ],
-      "answer": null,
-      "explanation": "Trang nêu mục đích học tập nhưng không ghi nguyên văn lời đề sổ vàng. Đề đánh dấu Lênin, khác câu ghi trong ngân hàng cũ về Hồ Chí Minh.",
-      "kind": "pending",
+      "answer": 2,
+      "explanation": "Hồ Chí Minh viết lời căn dặn này khi đến thăm trường. Phần tiếp theo nói về mục đích phụng sự đoàn thể, giai cấp và nhân dân, Tổ quốc và nhân loại.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -22200,7 +22287,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 267 · Trang 14",
         "evidence": "Luận điểm “học để làm việc, làm người, làm cán bộ. Học để phụng sự nhân dân và tổ quốc” là của ai?\nC. Mác\nV.I. Lênin\nHồ Chí Minh\nStalin",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/hoc-tap-va-lam-theo-phuong-phap-luan-ho-chi-minh-trong-cong-cuoc-doi-moi-phat-trien-dat-nuoc-4077"
+          }
+        ],
         "slides": [
           {
             "chapter": 6,
@@ -22210,10 +22302,11 @@
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Trang nêu mục đích học tập nhưng không ghi nguyên văn lời đề sổ vàng. Đề đánh dấu Lênin, khác câu ghi trong ngân hàng cũ về Hồ Chí Minh."
+          "reason": "Hồ Chí Minh viết lời căn dặn này khi đến thăm trường. Phần tiếp theo nói về mục đích phụng sự đoàn thể, giai cấp và nhân dân, Tổ quốc và nhân loại."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-122",
@@ -22728,16 +22821,16 @@
       "originalNumber": 290,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Hiếu với dân theo Hồ Chí Minh có nghĩa là:",
+      "question": "Xét trách nhiệm bảo đảm đời sống vật chất và tinh thần, hiếu với dân đòi hỏi cán bộ thực hiện điều gì?",
       "choices": [
         "Chăm lo đời sống cho nhân dân",
         "Vận động nhân dân thực hiện theo sự lãnh đạo của Đảng",
         "Làm cho dân hiểu quyền và trách nhiệm của người chủ",
         "Hòa mình và gắn bó với nhân dân"
       ],
-      "answer": null,
-      "explanation": "Việc chăm lo đời sống được nêu rõ, trong khi đề đánh dấu việc làm cho dân hiểu quyền và trách nhiệm. Câu hỏi thiếu tiêu chí phân biệt.",
-      "kind": "pending",
+      "answer": 0,
+      "explanation": "Chăm lo đời sống nhân dân trực tiếp đáp ứng yêu cầu này. Gần dân và giúp dân hiểu quyền làm chủ cũng thể hiện hiếu với dân ở các phương diện khác.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -22768,7 +22861,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 290 · Trang 15",
         "evidence": "Hiếu với dân theo Hồ Chí Minh có nghĩa là:\nChăm lo đời sống cho nhân dân\nVận động nhân dân thực hiện theo sự lãnh đạo của Đảng\nLàm cho dân hiểu quyền và trách nhiệm của người chủ\nHòa mình và gắn bó với nhân dân",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/noi-dung-tu-tuong-dao-duc/tu-tuong-ho-chi-minh-ve-dao-duc-27"
+          }
+        ],
         "slides": [
           {
             "chapter": 6,
@@ -22778,10 +22876,11 @@
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Việc chăm lo đời sống được nêu rõ, trong khi đề đánh dấu việc làm cho dân hiểu quyền và trách nhiệm. Câu hỏi thiếu tiêu chí phân biệt."
+          "reason": "Chăm lo đời sống nhân dân trực tiếp đáp ứng yêu cầu này. Gần dân và giúp dân hiểu quyền làm chủ cũng thể hiện hiếu với dân ở các phương diện khác."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-131",
@@ -22972,16 +23071,16 @@
       "originalNumber": 301,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Theo Hồ Chí Minh, để vận động nhân dân thực hiện chủ trương, đường lối của Đảng thì cán bộ, đảng viên phải:",
+      "question": "Hồ Chí Minh diễn đạt yêu cầu nêu gương của cán bộ bằng lời nào sau cụm “Muốn hướng dẫn nhân dân, mình phải…”?",
       "choices": [
         "Làm mực thước cho người ta bắt chước",
-        "Làm mẫu cho nhân dân noi theo",
+        "Làm mẫu trong các buổi tuyên truyền",
         "Tận tình hướng dẫn nhân dân thực hiện",
         "Học hỏi từ nhân dân rồi nhân rộng điển hình"
       ],
-      "answer": null,
-      "explanation": "Làm mực thước và làm mẫu đều chỉ nêu gương. Trang không phân biệt hai phương án gần như đồng nghĩa.",
-      "kind": "pending",
+      "answer": 0,
+      "explanation": "Cụm từ “làm mực thước cho người ta bắt chước” nhấn mạnh tư cách và hành động thường ngày của cán bộ. Bản gốc còn một phương án diễn ý gần giống.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -23012,7 +23111,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 301 · Trang 16",
         "evidence": "Theo Hồ Chí Minh, để vận động nhân dân thực hiện chủ trương, đường lối của Đảng thì cán bộ, đảng viên phải:\nLàm mực thước cho người ta bắt chước\nLàm mẫu cho nhân dân noi theo\nTận tình hướng dẫn nhân dân thực hiện\nHọc hỏi từ nhân dân rồi nhân rộng điển hình",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/muon-huong-dan-nhan-dan-minh-phai-muc-thuoc-cho-nguoi-ta-bat-chuoc-2692"
+          }
+        ],
         "slides": [
           {
             "chapter": 6,
@@ -23022,10 +23126,11 @@
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Làm mực thước và làm mẫu đều chỉ nêu gương. Trang không phân biệt hai phương án gần như đồng nghĩa."
+          "reason": "Cụm từ “làm mực thước cho người ta bắt chước” nhấn mạnh tư cách và hành động thường ngày của cán bộ. Bản gốc còn một phương án diễn ý gần giống."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-135",
@@ -24578,16 +24683,16 @@
       "originalNumber": 339,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Câu nói sau đây của ai? “Người mà không liêm. Không bằng súc vật”",
+      "question": "Trong bài viết về chữ Liêm, Hồ Chí Minh dẫn lời ai khi viết “Người mà không Liêm, không bằng súc vật”?",
       "choices": [
         "Khổng Tử",
         "Mạnh Tử",
         "Hồ Chí Minh",
-        "Cả a, b, c đều sai"
+        "Tuân Tử"
       ],
-      "answer": null,
-      "explanation": "Trang giải thích chữ liêm nhưng không xác nhận tác giả của câu trích. Cần đối chiếu nguyên văn trước khi chấm.",
-      "kind": "pending",
+      "answer": 0,
+      "explanation": "Ngay trước lời dẫn, Hồ Chí Minh ghi “Cụ Khổng Tử nói”. Cần phân biệt người được dẫn lời với tác giả bài viết.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -24618,7 +24723,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 339 · Trang 18",
         "evidence": "Câu nói sau đây của ai? “Người mà không liêm. Không bằng súc vật”\nKhổng Tử\nMạnh Tử\nHồ Chí Minh\nCả a, b, c đều sai",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · btllang.mod.gov.vn",
+            "url": "https://btllang.mod.gov.vn/tin-tuc/tin-tong-hop/6285-mot-so-bai-viet-bai-noi-cua-chu-tich-ho-chi-minh-ve-phong-cach-lam-viec-cua-can-bo-lanh-dao-quan-ly-phan-7.html"
+          }
+        ],
         "slides": [
           {
             "chapter": 6,
@@ -24628,10 +24738,11 @@
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Trang giải thích chữ liêm nhưng không xác nhận tác giả của câu trích. Cần đối chiếu nguyên văn trước khi chấm."
+          "reason": "Ngay trước lời dẫn, Hồ Chí Minh ghi “Cụ Khổng Tử nói”. Cần phân biệt người được dẫn lời với tác giả bài viết."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-160",
@@ -24700,16 +24811,16 @@
       "originalNumber": 346,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Chọn luận điểm đúng với tư tưởng Hồ Chí Minh",
+      "question": "Hồ Chí Minh xác định mối quan hệ giữa phát triển kinh tế và văn hóa khi tiến lên chủ nghĩa xã hội như thế nào?",
       "choices": [
+        "Hoàn thành phát triển kinh tế rồi mới xây dựng văn hóa",
         "Muốn tiến lên CNXH thì phải phát triển kinh tế và văn hóa",
-        "Muốn tiến lên CNXH thì phải phát triển kinh tế và văn hóa",
-        "Muốn tiến lên CNXH thì phải phát triển chỉ kinh tế",
-        "Cả a, b, c đều sai"
+        "Phát triển văn hóa trước để chuẩn bị cho tăng trưởng kinh tế",
+        "Để văn hóa phát triển tự phát theo đà tăng trưởng kinh tế"
       ],
-      "answer": null,
-      "explanation": "Hai lựa chọn giống hệt nhau và đều đề cập phát triển kinh tế cùng văn hóa. Có căn cứ về kiến thức nhưng không có một đáp án duy nhất.",
-      "kind": "pending",
+      "answer": 1,
+      "explanation": "Kinh tế và văn hóa cùng phải phát triển để nâng cao đời sống vật chất và tinh thần. Đề gốc in hai phương án giống nhau, nay đã tách rõ các quan điểm về thứ tự phát triển.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -24740,7 +24851,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 346 · Trang 18",
         "evidence": "Chọn luận điểm đúng với tư tưởng Hồ Chí Minh\nMuốn tiến lên CNXH thì phải phát triển kinh tế và văn hóa\nMuốn tiến lên CNXH thì phải phát triển kinh tế và văn hóa\nMuốn tiến lên CNXH thì phải phát triển chỉ kinh tế\nCả a, b, c đều sai",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/mot-so-quan-diem-cua-chu-tich-ho-chi-minh-ve-van-hoa-va-nang-tam-van-hoa-viet-nam-7895"
+          }
+        ],
         "slides": [
           {
             "chapter": 3,
@@ -24755,10 +24871,11 @@
         ],
         "slideMatch": {
           "status": "direct",
-          "reason": "Hai lựa chọn giống hệt nhau và đều đề cập phát triển kinh tế cùng văn hóa. Có căn cứ về kiến thức nhưng không có một đáp án duy nhất."
+          "reason": "Kinh tế và văn hóa cùng phải phát triển để nâng cao đời sống vật chất và tinh thần. Đề gốc in hai phương án giống nhau, nay đã tách rõ các quan điểm về thứ tự phát triển."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-162",
@@ -24882,16 +24999,16 @@
       "originalNumber": 363,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Câu: “Cách mạng là giai cấp tiến bộ đánh đổ giai cấp phản tiến bộ” trích từ tác phẩm nào của Hồ Chí Minh?",
+      "question": "Trong tác phẩm nào Hồ Chí Minh giải thích cách mạng là việc giai cấp tiến bộ đánh đổ giai cấp phản tiến bộ?",
       "choices": [
         "Đường cách mệnh",
         "Đạo đức cách mệnh",
         "Dân vận",
         "Thường thức chính trị"
       ],
-      "answer": null,
-      "explanation": "Chưa có nguyên văn kèm xuất xứ trong bài giảng để xác nhận tên tác phẩm được tô đậm.",
-      "kind": "pending",
+      "answer": 3,
+      "explanation": "Hội đồng Lý luận Trung ương dẫn định nghĩa này trong Thường thức chính trị năm 1953. Dân vận năm 1949 bàn về công tác vận động nhân dân.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -24922,14 +25039,20 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 363 · Trang 18",
         "evidence": "Câu: “Cách mạng là giai cấp tiến bộ đánh đổ giai cấp phản tiến bộ” trích từ tác phẩm nào của Hồ Chí Minh?\nĐường cách mệnh\nĐạo đức cách mệnh\nDân vận\nThường thức chính trị",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hdll.vn",
+            "url": "https://hdll.vn/vi/nghien-cuu---trao-doi/thuong-thuc-chinh-tri---tac-pham-ly-luan-lon-ve-cach-mang-viet-nam.html"
+          }
+        ],
         "slides": [],
         "slideMatch": {
           "status": "none",
-          "reason": "Chưa có nguyên văn kèm xuất xứ trong bài giảng để xác nhận tên tác phẩm được tô đậm."
+          "reason": "Hội đồng Lý luận Trung ương dẫn định nghĩa này trong Thường thức chính trị năm 1953. Dân vận năm 1949 bàn về công tác vận động nhân dân."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-165",
@@ -25108,17 +25231,17 @@
       "originalNumber": 369,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Tác phẩm “Đạo đức cách mạng” của Hồ Chí Minh là 1 văn kiện dài, có tất cả bao nhiêu từ?",
+      "question": "Theo gợi ý của đề cuối kỳ, tác phẩm Đạo đức cách mạng của Hồ Chí Minh dài bao nhiêu từ?",
       "choices": [
         "5000 từ",
         "5700 từ",
         "5760 từ",
         "5766 từ"
       ],
-      "answer": null,
-      "explanation": "Số từ phụ thuộc bản văn và cách đếm. Không có thống kê để phân biệt các con số gần nhau.",
-      "kind": "pending",
-      "keyOrigin": "reviewed",
+      "answer": 2,
+      "explanation": "Đề đánh dấu 5.760 từ. Bản toàn văn tham khảo không công bố số từ và đề không nêu ấn bản hay cách đếm. Đây là gợi ý của đề, chưa được xác minh độc lập.",
+      "kind": "mcq",
+      "keyOrigin": "pdf-hint",
       "generatedDistractors": false,
       "setIds": [
         "final-exam"
@@ -25148,14 +25271,20 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 369 · Trang 19",
         "evidence": "Tác phẩm “Đạo đức cách mạng” của Hồ Chí Minh là 1 văn kiện dài, có tất cả bao nhiêu từ?\n5000 từ\n5700 từ\n5760 từ\n5766 từ",
-        "references": [],
+        "references": [
+          {
+            "title": "Bản đọc tham khảo · vietnamnet.vn",
+            "url": "https://vietnamnet.vn/dao-duc-cach-mang-772245.html"
+          }
+        ],
         "slides": [],
         "slideMatch": {
           "status": "none",
-          "reason": "Số từ phụ thuộc bản văn và cách đếm. Không có thống kê để phân biệt các con số gần nhau."
+          "reason": "Đề đánh dấu 5.760 từ. Bản toàn văn tham khảo không công bố số từ và đề không nêu ấn bản hay cách đếm. Đây là gợi ý của đề, chưa được xác minh độc lập."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Chấm theo dấu in đậm của đề, chưa xác minh được số từ.",
+      "rechecked": true
     },
     {
       "id": "bank-final-169",
@@ -26106,16 +26235,16 @@
       "originalNumber": 404,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Luận điểm nào sau đây là của Hồ Chí Minh?",
+      "question": "Nguyễn Ái Quốc kết thúc truyền đơn cổ động mua báo Le Paria bằng khẩu hiệu nào?",
       "choices": [
         "Vô sản tất cả các nước, đoàn kết lại",
         "Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại",
         "Lao động tất cả các nước đoàn kết lại",
-        "Cả a, b, c"
+        "Nhân dân các nước thuộc địa, đoàn kết lại"
       ],
-      "answer": null,
-      "explanation": "Khẩu hiệu trong ảnh và lời kêu gọi người bị bóc lột có nội dung gần nhau, chưa đủ xác nhận nguyên văn của từng tác giả.",
-      "kind": "pending",
+      "answer": 2,
+      "explanation": "Bảo tàng Hồ Chí Minh ghi lại lời kết kêu gọi lao động tất cả các nước đoàn kết. Từ mở đầu là “Lao động”, khác với các khẩu hiệu mở đầu bằng “Vô sản”.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -26146,7 +26275,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 404 · Trang 20",
         "evidence": "Luận điểm nào sau đây là của Hồ Chí Minh?\nVô sản tất cả các nước, đoàn kết lại\nVô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại\nLao động tất cả các nước đoàn kết lại\nCả a, b, c",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · baotanghochiminh.vn",
+            "url": "https://baotanghochiminh.vn/nguyen-ai-quoc-da-viet-truyen-don-co-dong-ho-hao-moi-nguoi-mua-bao-le-paria.htm"
+          }
+        ],
         "slides": [
           {
             "chapter": 5,
@@ -26161,10 +26295,11 @@
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Khẩu hiệu trong ảnh và lời kêu gọi người bị bóc lột có nội dung gần nhau, chưa đủ xác nhận nguyên văn của từng tác giả."
+          "reason": "Bảo tàng Hồ Chí Minh ghi lại lời kết kêu gọi lao động tất cả các nước đoàn kết. Từ mở đầu là “Lao động”, khác với các khẩu hiệu mở đầu bằng “Vô sản”."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-185",
@@ -26492,16 +26627,16 @@
       "originalNumber": 423,
       "chapter": 0,
       "duplicateOf": null,
-      "question": "Luận điểm sau đây của Hồ Chí Minh về đại đoàn kết bị chép thiếu 2 từ: “Bất kỳ ai mà thật thà tán thành hòa bình, thống nhất, độc lập, dân chủ thì dù những người đó trước đây chống chúng ta, bây giờ chúng ta cũng…đoàn kết với họ”. Hãy chọn một trong các cụm từ sau để điền vào thành một câu hoàn chỉnh và đúng:",
+      "question": "Tại Hội nghị đại biểu Mặt trận Liên Việt toàn quốc tháng 1/1955, Hồ Chí Minh nói về những người trước đây từng chống ta nhưng nay tán thành hòa bình, thống nhất, độc lập, dân chủ. Điền cụm từ đúng vào lời Người “bây giờ chúng ta cũng … đoàn kết với họ”.",
       "choices": [
         "thật thà",
         "chân thành",
         "sẵn sàng",
         "nhất trí"
       ],
-      "answer": null,
-      "explanation": "Khoan dung với người từng có ý kiến khác là cơ sở đoàn kết. Chưa có câu trích nguyên văn để xác nhận hai từ bị khuyết.",
-      "kind": "pending",
+      "answer": 0,
+      "explanation": "Hồ Chí Minh Toàn tập, tập 9, trang 244 ghi “cũng thật thà đoàn kết với họ”. Người nhấn mạnh sự chân thực trong thái độ đoàn kết của cả hai phía.",
+      "kind": "mcq",
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
@@ -26532,7 +26667,12 @@
         "kind": "bank",
         "label": "Trắc nghiệm cuối kỳ · Câu 423 · Trang 21",
         "evidence": "Luận điểm sau đây của Hồ Chí Minh về đại đoàn kết bị chép thiếu 2 từ: “Bất kỳ ai mà thật thà tán thành hòa bình, thống nhất, độc lập, dân chủ thì dù những người đó trước đây chống chúng ta, bây giờ chúng ta cũng…đoàn kết với họ”. Hãy chọn một trong các cụm từ sau để điền vào thành một câu hoàn chỉnh và đúng:\nthật thà\nchân thành\nsẵn sàng\nnhất trí",
-        "references": [],
+        "references": [
+          {
+            "title": "Nguồn đối chiếu · hochiminh.vn",
+            "url": "https://hochiminh.vn/upload/3000001/20251024/76482ff84eaa210c1480acd63f4c4c05HO_CHI_MINH_TOAN_TAP_-_TAP_9.pdf#page=12"
+          }
+        ],
         "slides": [
           {
             "chapter": 5,
@@ -26547,10 +26687,11 @@
         ],
         "slideMatch": {
           "status": "context",
-          "reason": "Khoan dung với người từng có ý kiến khác là cơ sở đoàn kết. Chưa có câu trích nguyên văn để xác nhận hai từ bị khuyết."
+          "reason": "Hồ Chí Minh Toàn tập, tập 9, trang 244 ghi “cũng thật thà đoàn kết với họ”. Người nhấn mạnh sự chân thực trong thái độ đoàn kết của cả hai phía."
         }
       },
-      "editorialNote": "Câu này cần đối chiếu thêm, không tính điểm."
+      "editorialNote": "Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.",
+      "rechecked": true
     },
     {
       "id": "bank-final-191",
@@ -27817,8 +27958,8 @@
     "sourceOccurrences": 484,
     "uniqueItems": 318,
     "duplicateOccurrencesRemoved": 166,
-    "gradable": 291,
-    "pending": 25,
+    "gradable": 316,
+    "pending": 0,
     "essays": 2,
     "generatedDistractorItems": 23,
     "displayItems": 362

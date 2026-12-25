@@ -133,9 +133,38 @@ def build():
     from extend_hcm_final import extend as extend_final
     extend_final(result)
     attach_bank(result)
+    apply_review(result)
     (ROOT/'dist/hcm-bank-data.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps(result['statistics']))
     return result
+
+
+def apply_review(data):
+    """Apply reviewed variants after import, keeping the original occurrences intact."""
+    from urllib.parse import urlparse
+    reviews = json.loads((ROOT/'content/hcm-bank/rechecked.json').read_text(encoding='utf-8'))
+    pending = {q['id']: q for q in data['questions'] if q['kind']=='pending'}
+    assert reviews.keys() == pending.keys()
+    for uid, edit in reviews.items():
+        q = pending[uid]
+        choices = list(q['choices'])
+        for index, value in edit.get('choices', {}).items():
+            choices[int(index)] = value
+        hint = uid == 'bank-final-168'
+        q.update(kind='mcq', rechecked=True, answer='ABCDE'.index(edit['key']),
+                 choices=choices, question=edit['question'], explanation=edit['explanation'],
+                 keyOrigin='pdf-hint' if hint else 'reviewed',
+                 editorialNote='Chấm theo dấu in đậm của đề, chưa xác minh được số từ.' if hint else
+                 'Câu luyện tập đã được hiệu đính. Xem bản gốc bên dưới để so sánh.')
+        source = q['source']
+        if uid == 'bank-basis-ambiguous':
+            source['slides'].insert(0, dict(chapter=2, page=8, file=source['slides'][0]['file']))
+        source['slideMatch']['reason'] = edit['explanation']
+        if url := edit.get('url'):
+            title = 'Bản đọc tham khảo' if hint else 'Nguồn đối chiếu'
+            source['references'].append(dict(title=f'{title} · {urlparse(url).hostname}', url=url))
+    canonical = [q for q in data['questions'] if not q.get('duplicateOf')]
+    data['statistics'].update(gradable=sum(q['kind']=='mcq' for q in canonical), pending=0)
 
 
 if __name__ == '__main__':
