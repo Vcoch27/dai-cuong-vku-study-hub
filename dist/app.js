@@ -136,7 +136,7 @@ function switchScope(change){
  render({position:state.mode==='quiz'?'question':'top',resetEvidence:true});
 }
 function mainQuestions(){return slot().ids?.map(id=>byId[id]).filter(Boolean)??scopeQuestions();}
-function beginRound(ids,{repair=false,mix=false,options=true,temporary=false}={}){
+function beginRound(ids,{repair=false,mix=false,options=false,temporary=false}={}){
  if(!ids.length)return;
  const s=slot(),base=mainQuestions(),info=roundInfo(base);
  const continuing=repair&&info.complete&&!browsing()&&!temporary;
@@ -178,7 +178,7 @@ function quickPool(sort=true){
   const card=study.cards[canonicalId(q)];
   return card?.due<=Date.now()?0:isWrong(q)||card?.misses?1:card?.unsure?2:latestAnswer(q)===undefined?3:4;
  };
- return shuffled([...unique.values()]).sort((a,b)=>priority(a)-priority(b));
+ return [...unique.values()].sort((a,b)=>priority(a)-priority(b));
 }
 function renderStudyTools(qs){
  const s=slot(),r=roundInfo(qs),quick=quickPool(false);
@@ -200,8 +200,8 @@ function renderStudyTools(qs){
    </select></label>
    <label>Số câu <select name="size"><option value="0">Tất cả</option>${[10,20,30].filter(n=>n<pool.length).map(n=>`<option>${n}</option>`).join('')}</select></label>
    ${!isBank&&!state.chapter&&!browsing()?`<details class="choose-chapters"><summary>Chọn nhiều chương</summary>${Object.keys(chapterNames).map(k=>`<label><input type="checkbox" name="include" value="${k}" checked>Chương ${k}</label>`).join('')}</details>`:''}
-   <label><input type="checkbox" name="mix" checked> Trộn câu hỏi</label>
-   <label><input type="checkbox" name="options" checked> Đảo vị trí đáp án</label>
+   <label><input type="checkbox" name="mix"> Trộn thứ tự câu hỏi</label>
+   <label><input type="checkbox" name="options"> Đảo vị trí đáp án</label>
    <p>Lưu lượt đang làm dở và giữ lịch sử trên thiết bị này.</p>
    <button class="nav-button primary" data-practice-retry="visible">Luyện lại từ đầu · ${pool.length} câu</button>
    ${!s.round||browsing()?`<button class="outline-button" data-practice-retry="wrong" ${qs.some(isWrong)?'':'disabled'}>Luyện lại câu sai (${qs.filter(isWrong).length})</button>`:'<button class="outline-button" data-practice-retry="wrong" disabled>Đang sửa sai</button>'}
@@ -227,10 +227,9 @@ function roundFooter(qs,q){
   const title=wrong?(s.round?'Còn '+wrong+' câu cần ôn':'Hoàn thành lượt học'):s.round?'Đã sửa hết câu sai':'Đúng cả '+r.total+' câu';
   summary=`<section class="round-result" role="status"><strong>${title}</strong>
    <span>${s.round?`Lần đầu ${s.initial===undefined?'chưa có điểm':s.initial+'/'+s.original.length} · ${r.correct}/${r.total} đã sửa đúng${s.initial!==undefined&&!wrong?' · Đã sửa hết '+(s.original.length-s.initial)+' câu':''}`:`${r.correct} đúng · ${wrong} sai`}</span>
-   ${wrong?'<button class="outline-button" data-study="history">Xem kết quả</button>':'<button class="outline-button" data-study="open">Luyện lại từ đầu</button>'}
-   ${!wrong&&(s.paused.length||!isBank&&state.chapter&&chapterNames[state.chapter+1])?'<button class="outline-button" data-study="mixed">Luyện trộn</button>':''}
+   ${wrong?'<button class="outline-button" data-study="history">Xem kết quả</button>':'<button class="outline-button" data-study="mixed">Luyện trộn</button>'}
    <button class="outline-button" data-study="rest">Nghỉ tại đây</button></section>`;
-  next=wrong?`<button class="nav-button primary" data-study="repair">Ôn lại ${wrong} câu sai →</button>`:s.paused.length?'<button class="nav-button primary" data-study="resume">Về lượt dở →</button>':!isBank&&state.chapter&&chapterNames[state.chapter+1]?'<button class="nav-button primary" data-study="chapter">Chương tiếp →</button>':'<button class="nav-button primary" data-study="mixed">Luyện trộn →</button>';
+  next=wrong?`<button class="nav-button primary" data-study="repair">Ôn lại ${wrong} câu sai →</button>`:s.paused.length?'<button class="nav-button primary" data-study="resume">Về lượt dở →</button>':!isBank&&state.chapter&&chapterNames[state.chapter+1]?'<button class="nav-button primary" data-study="chapter">Chương tiếp →</button>':'<button class="nav-button primary" data-study="open">Luyện lại từ đầu →</button>';
  }else if(last&&r.missing.length&&state.practiceAnswers[q.id]!==undefined){
   next=`<button class="nav-button primary" data-study="missing">Làm tiếp ${r.missing.length} câu →</button>`;
  }else if(last&&r.complete&&!browsing())next='<button class="nav-button primary" data-study="result">Xem tổng kết</button>';
@@ -273,18 +272,21 @@ function studyAction(action,el){
   el.setAttribute('aria-pressed',String(card.unsure));
   save();return;
  }
- if(action==='direct-wrong')return beginRound(scopeQuestions().filter(isWrong).map(x=>x.id),{repair:true,mix:true,temporary:true});
- if(action==='wrong-filter')return beginRound(qs.filter(isWrong).map(x=>x.id),{repair:true,mix:true,temporary:true});
+ if(action==='direct-wrong')return beginRound(scopeQuestions().filter(isWrong).map(x=>x.id),{repair:true,temporary:true});
+ if(action==='wrong-filter')return beginRound(qs.filter(isWrong).map(x=>x.id),{repair:true,temporary:true});
  if(action==='repair'){
   const r=roundInfo(qs);
-  if(r.complete)beginRound(r.wrong.map(x=>x.id),{repair:true,mix:true});
+  if(r.complete){
+   const wrongIds=new Set(r.wrong.map(q=>q.id));
+   beginRound(scopeQuestions().filter(q=>wrongIds.has(q.id)).map(q=>q.id),{repair:true});
+  }
   return;
  }
  if(action==='mixed')return beginRound(s.original||qs.filter(graded).map(x=>x.id),{mix:true});
  if(action==='due'||action==='quick'){
   const pool=quickPool();
   const items=action==='due'?pool.filter(x=>study.cards[canonicalId(x)]?.due<=Date.now()):pool.slice(0,10);
-  beginRound(items.map(x=>x.id),{mix:true,temporary:true});
+  beginRound(items.map(x=>x.id),{temporary:true});
  }
 }
 function reviewFilter(review){
@@ -556,13 +558,12 @@ function retryPractice(kind){
   if(!q)return;
   s.first[q.id]??=state.practiceAnswers[q.id];
   delete state.practiceAnswers[q.id];
-  shufflePractice(q);
   render({position:'question',resetEvidence:true});
   return;
  }
  const dialog=$('.study-dialog');
  const mix=dialog?.querySelector?.('[name=mix]')?.checked??false;
- const options=dialog?.querySelector?.('[name=options]')?.checked??true;
+ const options=dialog?.querySelector?.('[name=options]')?.checked??false;
  if(kind==='wrong')return beginRound(qs.filter(isWrong).map(q=>q.id),{repair:true,mix,options,temporary:browsing()});
  const ids=customIds();
  const size=Number(dialog?.querySelector?.('[name=size]')?.value)||ids.length;

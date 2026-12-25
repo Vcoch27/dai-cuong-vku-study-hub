@@ -9,7 +9,7 @@ const app=await fs.readFile(new URL('../dist/app.js',import.meta.url),'utf8');
 const oldKey='dai-cuong-cnxh-v1';
 const byId=Object.fromEntries(raw.questions.map(q=>[q.id,q]));
 
-async function boot(initial={}, {mobile=false,course='cnxh',data=raw,query=''}={}){
+async function boot(initial={}, {mobile=false,course='cnxh',data=raw,query='',shuffleOptions=false}={}){
  const memory=new Map(Object.entries(initial));
  let html='',buttons=[],panels={};
  const events={};
@@ -32,6 +32,7 @@ async function boot(initial={}, {mobile=false,course='cnxh',data=raw,query=''}={
   querySelector(selector){
    if(selector==='#app')return root;
    if(selector==='.search')return null;
+   if(selector==='.study-dialog')return {...inert,querySelector(name){return name==='[name=options]'?{checked:shuffleOptions}:null;}};
    if(panels[selector])return panels[selector];
    if(selector==='.question-card')return html.includes('class="question-card')?{...inert,getBoundingClientRect(){return {top:mobile?1064-window.scrollY:364-panels['.main'].scrollTop};}}:null;
    if(selector==='.exam-top')return html.includes('class="exam-top"')?{offsetHeight:58,getBoundingClientRect(){return {top:92,bottom:150};}}:null;
@@ -435,7 +436,7 @@ for(const [i,q] of finalItems.entries()){
  }
  if(q.originalNumber===244){
   finals.click('[data-practice-retry]','question');
-  const order=finals.api.state.practiceOrders[q.id];
+  const order=finals.api.state.practiceOrders[q.id]??[0,1,2,3,4];
   assert(finals.html.includes('Các phương án '+order.flatMap((v,j)=>v===4?[]:['ABCDE'[j]]).join(', ')));
   finals.key(String(order.indexOf(4)+1));
   assert(finals.html.includes('Chính xác · Đáp án'));
@@ -520,11 +521,11 @@ assert.equal(hcmImages.document.querySelectorAll('[data-slide-open]').length,254
 console.log('PASS: 30 preserved exam positions, 318 deduplicated items, variant-aware progress/bookmarks, direct/context/absent evidence, image privacy, modal navigation and original PDF reader');
 
 for(const [course,data] of [['cnxh',raw],['hcm',hcm],['bank',bank]]){
- const retry=await boot({}, {course,data});
+ const retry=await boot({}, {course,data,shuffleOptions:true});
  const q=retry.api.current(),key=retry.api.storageKey;
  retry.click('[data-answer]',String((q.answer+1)%4));
  let oldPosition=q.answer;
- for(let round=0;round<8;round++){
+ for(let round=0;round<2;round++){
   retry.click('[data-practice-retry]',round===0?'wrong':round===1?'visible':'question');
   const order=[...retry.api.state.practiceOrders[q.id]],position=order.indexOf(q.answer);
   assert.deepEqual(order.slice().sort(),[0,1,2,3]);
@@ -538,8 +539,11 @@ for(const [course,data] of [['cnxh',raw],['hcm',hcm],['bank',bank]]){
   assert(retry.html.includes(`Chính xác · Đáp án ${'ABCD'[position]}`));
   oldPosition=position;
  }
+ const order=Array.from(retry.api.state.practiceOrders[q.id]);
+ retry.click('[data-practice-retry]','question');
+ assert.deepEqual(Array.from(retry.api.state.practiceOrders[q.id]),order,'Single retry keeps the current ordering');
 }
-console.log('PASS: retry shuffles all three tracks, moves correct position, preserves progress/reload and grades visible keyboard choices correctly');
+console.log('PASS: opt-in answer shuffle across all tracks, saved ordering, and keyboard grading');
 
 // A full pass, repeated repairs, and another independent pass.
 const studyBoot=memory=>boot(memory,{course:'hcm',data:hcm});
