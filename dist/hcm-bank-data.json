@@ -337,13 +337,15 @@
         "tap-1",
         "tap-2",
         "tap-3",
-        "tap-6"
+        "tap-6",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-1-short",
         "tap-2-g1",
         "tap-3-mcq",
-        "tap-6-mcq"
+        "tap-6-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -415,6 +417,22 @@
           ],
           "providedAnswer": null,
           "page": 4,
+          "notes": []
+        },
+        {
+          "id": "bank-mock1-029",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 29,
+          "page": 9,
+          "question": "Cụ Nguyễn Sinh Sắc, thân phụ của Hồ Chí Minh, thi đậu Phó bảng vào năm nào?",
+          "choices": [
+            "1906",
+            "1910",
+            "1890",
+            "1901"
+          ],
           "notes": []
         }
       ],
@@ -574,14 +592,16 @@
         "tap-2",
         "tap-3",
         "tap-5",
-        "tap-6"
+        "tap-6",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-1-short",
         "tap-2-g1",
         "tap-3-mcq",
         "tap-5-mcq",
-        "tap-6-mcq"
+        "tap-6-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -673,6 +693,24 @@
           "providedAnswer": null,
           "page": 4,
           "notes": []
+        },
+        {
+          "id": "bank-mock1-022",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 22,
+          "page": 7,
+          "question": "Quê ngoại của Chủ tịch Hồ Chí Minh là ở đâu theo địa danh lịch sử?",
+          "choices": [
+            "Làng Đỏ, xã Hưng Dũng",
+            "Làng Đình, xã Nghĩa Đàn",
+            "Làng Sen, xã Kim Liên",
+            "Làng Chùa, xã Kim Liên"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: V"
+          ]
         }
       ],
       "source": {
@@ -713,14 +751,16 @@
         "tap-2",
         "tap-3",
         "tap-5",
-        "tap-6"
+        "tap-6",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-1-short",
         "tap-2-g1",
         "tap-3-mcq",
         "tap-5-mcq",
-        "tap-6-mcq"
+        "tap-6-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -812,6 +852,42 @@
           "providedAnswer": null,
           "page": 3,
           "notes": []
+        },
+        {
+          "id": "bank-mock1-001",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 1,
+          "page": 2,
+          "question": "Yếu tố nào đóng vai trò quyết định bản chất thế giới quan khoa học và phương pháp luận của tư tưởng Hồ Chí Minh?",
+          "choices": [
+            "Tinh hoa văn hóa nhân loại",
+            "Phẩm chất cá nhân của Hồ Chí Minh",
+            "Văn hóa truyền thống dân tộc Việt Nam",
+            "Chủ nghĩa Mác – Lênin"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: A"
+          ]
+        },
+        {
+          "id": "bank-mock1-025",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 25,
+          "page": 8,
+          "question": "Điền cụm từ còn thiếu. Chủ nghĩa … là cơ sở thế giới quan và phương pháp luận của tư tưởng Hồ Chí Minh.",
+          "choices": [
+            "Mác – Lênin",
+            "Yêu nước",
+            "Xã hội",
+            "Nhân đạo"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: Y"
+          ]
         }
       ],
       "source": {
@@ -1169,13 +1245,15 @@
         "tap-1",
         "tap-2",
         "tap-3",
-        "tap-6"
+        "tap-6",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-1-short",
         "tap-2-g1",
         "tap-3-mcq",
-        "tap-6-mcq"
+        "tap-6-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -1248,6 +1326,22 @@
           "providedAnswer": null,
           "page": 4,
           "notes": []
+        },
+        {
+          "id": "bank-mock1-038",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 38,
+          "page": 11,
+          "question": "Trước khi ra đi tìm đường cứu nước, hành trang tinh thần quan trọng nhất của Nguyễn Tất Thành là gì?",
+          "choices": [
+            "Kinh nghiệm đấu tranh giai cấp",
+            "Chủ nghĩa yêu nước và truyền thống dân tộc",
+            "Lý luận cách mạng vô sản",
+            "Kiến thức về văn minh phương Tây"
+          ],
+          "notes": []
         }
       ],
       "source": {
@@ -1295,7 +1389,8 @@
         "tap-3",
         "tap-5",
         "tap-6",
-        "final-exam"
+        "final-exam",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-1-short",
@@ -1304,7 +1399,8 @@
         "tap-3-mcq",
         "tap-5-mcq",
         "tap-6-mcq",
-        "final-exam-pdf"
+        "final-exam-pdf",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -1431,6 +1527,22 @@
             "Con đường cách mạng vô sản."
           ],
           "notes": []
+        },
+        {
+          "id": "bank-mock1-035",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 35,
+          "page": 10,
+          "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường nào?",
+          "choices": [
+            "Cách mạng tư sản",
+            "Cách mạng dân chủ",
+            "Cách mạng phong kiến",
+            "Cách mạng vô sản"
+          ],
+          "notes": []
         }
       ],
       "source": {
@@ -1481,13 +1593,15 @@
         "tap-1",
         "tap-2",
         "tap-3",
-        "tap-6"
+        "tap-6",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-1-short",
         "tap-2-g1",
         "tap-3-mcq",
-        "tap-6-mcq"
+        "tap-6-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -1559,6 +1673,22 @@
           ],
           "providedAnswer": null,
           "page": 3,
+          "notes": []
+        },
+        {
+          "id": "bank-mock1-045",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 45,
+          "page": 13,
+          "question": "Nguyễn Tất Thành từng dạy học ở ngôi trường nào vào năm 1910?",
+          "choices": [
+            "Trường Quốc học Huế",
+            "Trường Đông Kinh Nghĩa Thục",
+            "Trường Dục Thanh ở Phan Thiết",
+            "Trường tiểu học Pháp – Việt ở Vinh"
+          ],
           "notes": []
         }
       ],
@@ -1769,7 +1899,8 @@
         "tap-3",
         "tap-4",
         "tap-5",
-        "tap-6"
+        "tap-6",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-1-short",
@@ -1777,7 +1908,8 @@
         "tap-3-mcq",
         "tap-4-mcq",
         "tap-5-mcq",
-        "tap-6-mcq"
+        "tap-6-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -1887,6 +2019,22 @@
           ],
           "providedAnswer": null,
           "page": 1,
+          "notes": []
+        },
+        {
+          "id": "bank-mock1-031",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 31,
+          "page": 9,
+          "question": "Tên Nguyễn Ái Quốc lần đầu xuất hiện công khai gắn với sự kiện nào?",
+          "choices": [
+            "Khi lên tàu Amiral Latouche-Tréville năm 1911",
+            "Khi thành lập Đảng năm 1930",
+            "Khi tham dự Đại hội Tua năm 1920",
+            "Khi gửi Bản yêu sách của nhân dân An Nam năm 1919"
+          ],
           "notes": []
         }
       ],
@@ -2087,12 +2235,14 @@
       "setIds": [
         "tap-1",
         "tap-2",
-        "final-exam"
+        "final-exam",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-1-short",
         "tap-2-g2",
-        "final-exam-pdf"
+        "final-exam-pdf",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -2143,6 +2293,24 @@
             "Bỏ phiếu tán thành Đảng Xã hội Pháp tham gia Quốc tế thứ ba và bỏ phiếu tán thành thành lập Đảng Cộng sản Pháp"
           ],
           "notes": []
+        },
+        {
+          "id": "bank-mock1-011",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 11,
+          "page": 4,
+          "question": "Sự kiện nào đánh dấu bước ngoặt về chất trong tư tưởng của Nguyễn Ái Quốc, từ chủ nghĩa yêu nước đến với chủ nghĩa cộng sản?",
+          "choices": [
+            "Tham gia sáng lập Đảng Cộng sản Pháp tại Đại hội Tua (12/1920)",
+            "Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin (1920)",
+            "Gửi Bản yêu sách của nhân dân An Nam tới Hội nghị Véc-xây (1919)",
+            "Thành lập Hội Việt Nam Cách mạng Thanh niên (1925)"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: K"
+          ]
         }
       ],
       "source": {
@@ -2478,7 +2646,8 @@
         "tap-3",
         "tap-4",
         "tap-5",
-        "tap-6"
+        "tap-6",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-1-short",
@@ -2486,7 +2655,8 @@
         "tap-3-mcq",
         "tap-4-mcq",
         "tap-5-mcq",
-        "tap-6-mcq"
+        "tap-6-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -2597,6 +2767,22 @@
           "providedAnswer": null,
           "page": 6,
           "notes": []
+        },
+        {
+          "id": "bank-mock1-030",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 30,
+          "page": 9,
+          "question": "Thời kỳ 1921–1930 trong quá trình phát triển tư tưởng Hồ Chí Minh được gọi là gì?",
+          "choices": [
+            "Thời kỳ hình thành cơ bản tư tưởng về cách mạng Việt Nam",
+            "Thời kỳ tìm thấy con đường cứu nước",
+            "Thời kỳ tư tưởng tiếp tục phát triển và hoàn thiện",
+            "Thời kỳ hình thành tư tưởng yêu nước"
+          ],
+          "notes": []
         }
       ],
       "source": {
@@ -2651,13 +2837,15 @@
         "tap-1",
         "tap-2",
         "tap-3",
-        "tap-6"
+        "tap-6",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-1-short",
         "tap-2-g1",
         "tap-3-mcq",
-        "tap-6-mcq"
+        "tap-6-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -2730,6 +2918,24 @@
           "providedAnswer": null,
           "page": 5,
           "notes": []
+        },
+        {
+          "id": "bank-mock1-006",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 6,
+          "page": 3,
+          "question": "Giai đoạn tìm thấy con đường cứu nước, giải phóng dân tộc của Hồ Chí Minh được xác định trong khoảng thời gian nào?",
+          "choices": [
+            "1911–1920",
+            "1930–1945",
+            "1920–1930",
+            "1890–1911"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: F"
+          ]
         }
       ],
       "source": {
@@ -2774,12 +2980,14 @@
       "setIds": [
         "tap-1",
         "tap-4",
-        "tap-5"
+        "tap-5",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-1-short",
         "tap-4-mcq",
-        "tap-5-mcq"
+        "tap-5-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -2833,6 +3041,24 @@
           "providedAnswer": null,
           "page": 5,
           "notes": []
+        },
+        {
+          "id": "bank-mock1-002",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 2,
+          "page": 2,
+          "question": "Trong các giá trị truyền thống tốt đẹp của dân tộc Việt Nam, yếu tố nào giữ vai trò hàng đầu trong việc hình thành tư tưởng Hồ Chí Minh?",
+          "choices": [
+            "Tinh thần hiếu học",
+            "Lòng nhân ái, bao dung",
+            "Cần cù lao động",
+            "Chủ nghĩa yêu nước"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: B"
+          ]
         }
       ],
       "source": {
@@ -3000,12 +3226,14 @@
       "setIds": [
         "tap-1",
         "tap-4",
-        "tap-5"
+        "tap-5",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-1-short",
         "tap-4-mcq",
-        "tap-5-mcq"
+        "tap-5-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -3058,6 +3286,22 @@
           ],
           "providedAnswer": null,
           "page": 5,
+          "notes": []
+        },
+        {
+          "id": "bank-mock1-028",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 28,
+          "page": 9,
+          "question": "Hồ Chí Minh bắt đầu viết bản Di chúc lịch sử vào năm nào?",
+          "choices": [
+            "1965",
+            "1968",
+            "1960",
+            "1969"
+          ],
           "notes": []
         }
       ],
@@ -4755,13 +4999,15 @@
         "tap-1",
         "tap-2",
         "tap-3",
-        "tap-6"
+        "tap-6",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-1-mcq",
         "tap-2-g1",
         "tap-3-mcq",
-        "tap-6-mcq"
+        "tap-6-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -4857,6 +5103,22 @@
           ],
           "providedAnswer": null,
           "page": 4,
+          "notes": []
+        },
+        {
+          "id": "bank-mock1-034",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 34,
+          "page": 10,
+          "question": "Ai là người đọc Điếu văn trong lễ truy điệu Chủ tịch Hồ Chí Minh năm 1969?",
+          "choices": [
+            "Trường Chinh",
+            "Võ Nguyên Giáp",
+            "Lê Duẩn",
+            "Phạm Văn Đồng"
+          ],
           "notes": []
         }
       ],
@@ -5737,12 +5999,14 @@
       "setIds": [
         "tap-2",
         "tap-3",
-        "tap-6"
+        "tap-6",
+        "mock-final-1"
       ],
       "groupIds": [
         "tap-2-g1",
         "tap-3-mcq",
-        "tap-6-mcq"
+        "tap-6-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -5801,6 +6065,24 @@
           "providedAnswer": null,
           "page": 5,
           "notes": []
+        },
+        {
+          "id": "bank-mock1-005",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 5,
+          "page": 3,
+          "question": "Định nghĩa tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam hoàn thiện và nêu rõ trong văn kiện đại hội đại biểu toàn quốc lần thứ mấy?",
+          "choices": [
+            "Đại hội VII",
+            "Đại hội VI",
+            "Đại hội XI",
+            "Đại hội IX"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: E"
+          ]
         }
       ],
       "source": {
@@ -5914,10 +6196,12 @@
       "generatedDistractors": false,
       "editorialNote": null,
       "setIds": [
-        "tap-2"
+        "tap-2",
+        "mock-final-1"
       ],
       "groupIds": [
-        "tap-2-g2"
+        "tap-2-g2",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -5938,6 +6222,24 @@
           "providedAnswer": null,
           "page": 8,
           "notes": []
+        },
+        {
+          "id": "bank-mock1-013",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 13,
+          "page": 5,
+          "question": "Nguyên tắc phương pháp luận quan trọng hàng đầu trong nghiên cứu tư tưởng Hồ Chí Minh là gì?",
+          "choices": [
+            "Quan điểm thực tiễn",
+            "Thống nhất giữa tính Đảng và tính khoa học",
+            "Quan điểm lịch sử – cụ thể",
+            "Quan điểm toàn diện và hệ thống"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: M"
+          ]
         }
       ],
       "source": {
@@ -6484,10 +6786,12 @@
       "generatedDistractors": false,
       "editorialNote": null,
       "setIds": [
-        "tap-2"
+        "tap-2",
+        "mock-final-1"
       ],
       "groupIds": [
-        "tap-2-g2"
+        "tap-2-g2",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -6507,6 +6811,22 @@
           ],
           "providedAnswer": null,
           "page": 9,
+          "notes": []
+        },
+        {
+          "id": "bank-mock1-037",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 37,
+          "page": 11,
+          "question": "“Dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc” là nội dung của học thuyết nào?",
+          "choices": [
+            "Chủ nghĩa Tam dân",
+            "Chủ nghĩa Mác – Lênin",
+            "Phật giáo",
+            "Nho giáo"
+          ],
           "notes": []
         }
       ],
@@ -10105,10 +10425,12 @@
       "generatedDistractors": false,
       "editorialNote": null,
       "setIds": [
-        "tap-4"
+        "tap-4",
+        "mock-final-1"
       ],
       "groupIds": [
-        "tap-4-mcq"
+        "tap-4-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -10129,6 +10451,24 @@
           "providedAnswer": null,
           "page": 4,
           "notes": []
+        },
+        {
+          "id": "bank-mock1-010",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 10,
+          "page": 4,
+          "question": "Theo Hồ Chí Minh, ưu điểm nổi bật của học thuyết Khổng Tử là gì?",
+          "choices": [
+            "Sự tu dưỡng đạo đức cá nhân",
+            "Quản lý xã hội bằng pháp luật",
+            "Tư tưởng đại đồng",
+            "Tinh thần hiếu học"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: J"
+          ]
         }
       ],
       "source": {
@@ -11859,10 +12199,12 @@
       "generatedDistractors": false,
       "editorialNote": null,
       "setIds": [
-        "tap-5"
+        "tap-5",
+        "mock-final-1"
       ],
       "groupIds": [
-        "tap-5-mcq"
+        "tap-5-mcq",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -11883,6 +12225,24 @@
           "providedAnswer": null,
           "page": 4,
           "notes": []
+        },
+        {
+          "id": "bank-mock1-007",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 7,
+          "page": 3,
+          "question": "Yếu tố nào thuộc về nhân tố chủ quan trong sự hình thành tư tưởng Hồ Chí Minh?",
+          "choices": [
+            "Tư duy độc lập, sáng tạo và lòng yêu nước thương dân thiết tha",
+            "Sự ra đời của chủ nghĩa Mác – Lênin",
+            "Phong trào giải phóng dân tộc trên thế giới",
+            "Bối cảnh lịch sử dân tộc"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: G"
+          ]
         }
       ],
       "source": {
@@ -14576,10 +14936,12 @@
       "keyOrigin": "reviewed",
       "generatedDistractors": false,
       "setIds": [
-        "final-exam"
+        "final-exam",
+        "mock-final-1"
       ],
       "groupIds": [
-        "final-exam-pdf"
+        "final-exam-pdf",
+        "mock-final-1-pdf"
       ],
       "occurrences": [
         {
@@ -14595,6 +14957,22 @@
             "Là bộ phận quan trọng trong hệ thống tư tưởng của Đảng",
             "Là bộ phận rất quan trọng trong hệ thống tư tưởng của Đảng.",
             "Là bộ phận nền tảng, kim chỉ nam cho hành động của Đảng"
+          ],
+          "notes": []
+        },
+        {
+          "id": "bank-mock1-032",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 32,
+          "page": 10,
+          "question": "Cùng với chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh có vị trí như thế nào đối với Đảng Cộng sản Việt Nam?",
+          "choices": [
+            "Là nền tảng tư tưởng và kim chỉ nam cho hành động",
+            "Là một bộ phận quan trọng",
+            "Là kim chỉ nam cho hành động",
+            "Là tư tưởng chủ đạo duy nhất"
           ],
           "notes": []
         }
@@ -26890,6 +27268,3328 @@
         }
       },
       "editorialNote": ""
+    },
+    {
+      "id": "bank-mock1-001",
+      "finalExam": true,
+      "originalNumber": 1,
+      "chapter": 0,
+      "duplicateOf": "bank-marxist-nature",
+      "question": "Yếu tố nào đóng vai trò quyết định bản chất thế giới quan khoa học và phương pháp luận của tư tưởng Hồ Chí Minh?",
+      "choices": [
+        "Tinh hoa văn hóa nhân loại",
+        "Phẩm chất cá nhân của Hồ Chí Minh",
+        "Văn hóa truyền thống dân tộc Việt Nam",
+        "Chủ nghĩa Mác – Lênin"
+      ],
+      "answer": 3,
+      "explanation": "Chủ nghĩa Mác – Lênin cung cấp thế giới quan khoa học và phương pháp biện chứng để phân tích và giải quyết các vấn đề của cách mạng.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-001",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 1,
+          "page": 2,
+          "question": "Yếu tố nào đóng vai trò quyết định bản chất thế giới quan khoa học và phương pháp luận của tư tưởng Hồ Chí Minh?",
+          "choices": [
+            "Tinh hoa văn hóa nhân loại",
+            "Phẩm chất cá nhân của Hồ Chí Minh",
+            "Văn hóa truyền thống dân tộc Việt Nam",
+            "Chủ nghĩa Mác – Lênin"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: A"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 1 · Trang 2",
+        "evidence": "Yếu tố nào đóng vai trò quyết định bản chất thế giới quan khoa học và phương pháp luận của tư tưởng Hồ Chí Minh?\nTinh hoa văn hóa nhân loại\nPhẩm chất cá nhân của Hồ Chí Minh\nVăn hóa truyền thống dân tộc Việt Nam\nChủ nghĩa Mác – Lênin",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 21,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 22,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Chủ nghĩa Mác – Lênin cung cấp thế giới quan khoa học và phương pháp biện chứng để phân tích và giải quyết các vấn đề của cách mạng."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-002",
+      "finalExam": true,
+      "originalNumber": 2,
+      "chapter": 0,
+      "duplicateOf": "bank-patriotism-first",
+      "question": "Trong các giá trị truyền thống tốt đẹp của dân tộc Việt Nam, yếu tố nào giữ vai trò hàng đầu trong việc hình thành tư tưởng Hồ Chí Minh?",
+      "choices": [
+        "Tinh thần hiếu học",
+        "Lòng nhân ái, bao dung",
+        "Cần cù lao động",
+        "Chủ nghĩa yêu nước"
+      ],
+      "answer": 3,
+      "explanation": "Chính lòng yêu nước thúc đẩy Nguyễn Tất Thành đi tìm con đường cứu nước, từ đó tiếp thu các nguồn tư tưởng khác.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-002",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 2,
+          "page": 2,
+          "question": "Trong các giá trị truyền thống tốt đẹp của dân tộc Việt Nam, yếu tố nào giữ vai trò hàng đầu trong việc hình thành tư tưởng Hồ Chí Minh?",
+          "choices": [
+            "Tinh thần hiếu học",
+            "Lòng nhân ái, bao dung",
+            "Cần cù lao động",
+            "Chủ nghĩa yêu nước"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: B"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 2 · Trang 2",
+        "evidence": "Trong các giá trị truyền thống tốt đẹp của dân tộc Việt Nam, yếu tố nào giữ vai trò hàng đầu trong việc hình thành tư tưởng Hồ Chí Minh?\nTinh thần hiếu học\nLòng nhân ái, bao dung\nCần cù lao động\nChủ nghĩa yêu nước",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 8,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Chính lòng yêu nước thúc đẩy Nguyễn Tất Thành đi tìm con đường cứu nước, từ đó tiếp thu các nguồn tư tưởng khác."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-003",
+      "finalExam": true,
+      "originalNumber": 3,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Vai trò của chủ nghĩa Mác – Lênin đối với tư tưởng Hồ Chí Minh được thể hiện như thế nào?",
+      "choices": [
+        "Là cơ sở lý luận, kim chỉ nam cho hành động",
+        "Cả ba nhận định còn lại đều đúng",
+        "Là thành tố quan trọng nhất quyết định bản chất tư tưởng",
+        "Là một trong những nguồn gốc hình thành"
+      ],
+      "answer": 1,
+      "explanation": "Ba nhận định lần lượt nói về chức năng, vai trò quyết định và vị trí trong các nguồn gốc lý luận. Các mặt này bổ sung cho nhau.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-003",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 3,
+          "page": 2,
+          "question": "Vai trò của chủ nghĩa Mác – Lênin đối với tư tưởng Hồ Chí Minh được thể hiện như thế nào?",
+          "choices": [
+            "Là cơ sở lý luận, kim chỉ nam cho hành động",
+            "Tất cả các phương án trên",
+            "Là thành tố quan trọng nhất quyết định bản chất tư tưởng",
+            "Là một trong những nguồn gốc hình thành"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: C"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 3 · Trang 2",
+        "evidence": "Vai trò của chủ nghĩa Mác – Lênin đối với tư tưởng Hồ Chí Minh được thể hiện như thế nào?\nLà cơ sở lý luận, kim chỉ nam cho hành động\nCả ba nhận định còn lại đều đúng\nLà thành tố quan trọng nhất quyết định bản chất tư tưởng\nLà một trong những nguồn gốc hình thành",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 21,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 22,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Ba nhận định lần lượt nói về chức năng, vai trò quyết định và vị trí trong các nguồn gốc lý luận. Các mặt này bổ sung cho nhau."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-004",
+      "finalExam": true,
+      "originalNumber": 4,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Tác phẩm nào của Hồ Chí Minh được coi là sự chuẩn bị về mặt tư tưởng và tổ chức cho sự ra đời của Đảng Cộng sản Việt Nam?",
+      "choices": [
+        "Tuyên ngôn Độc lập",
+        "Lời kêu gọi toàn quốc kháng chiến",
+        "Đường cách mệnh",
+        "Bản án chế độ thực dân Pháp"
+      ],
+      "answer": 2,
+      "explanation": "Đường cách mệnh tập hợp các bài giảng huấn luyện cán bộ tại Quảng Châu, nêu sự cần thiết của đảng cách mạng và cách tổ chức lực lượng.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-004",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 4,
+          "page": 3,
+          "question": "Tác phẩm nào của Hồ Chí Minh được coi là sự chuẩn bị về mặt tư tưởng và tổ chức cho sự ra đời của Đảng Cộng sản Việt Nam?",
+          "choices": [
+            "Tuyên ngôn Độc lập",
+            "Lời kêu gọi toàn quốc kháng chiến",
+            "Đường cách mệnh",
+            "Bản án chế độ thực dân Pháp"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: D"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 4 · Trang 3",
+        "evidence": "Tác phẩm nào của Hồ Chí Minh được coi là sự chuẩn bị về mặt tư tưởng và tổ chức cho sự ra đời của Đảng Cộng sản Việt Nam?\nTuyên ngôn Độc lập\nLời kêu gọi toàn quốc kháng chiến\nĐường cách mệnh\nBản án chế độ thực dân Pháp",
+        "references": [
+          {
+            "title": "Tham khảo · hochiminh.vn",
+            "url": "https://hochiminh.vn/book/cuoc-doi-su-nghiep/bien-nien-tieu-su-ho-chi-minh/ho-chi-minh-bien-nien-tieu-su-tap-1-19-5-1890-1929-21?categoryId=102001151"
+          }
+        ],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 32,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 33,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Đường cách mệnh tập hợp các bài giảng huấn luyện cán bộ tại Quảng Châu, nêu sự cần thiết của đảng cách mạng và cách tổ chức lực lượng."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-005",
+      "finalExam": true,
+      "originalNumber": 5,
+      "chapter": 0,
+      "duplicateOf": "bank-definition-congress-xi",
+      "question": "Đại hội nào hoàn thiện định nghĩa tư tưởng Hồ Chí Minh, nhấn mạnh đây là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc?",
+      "choices": [
+        "Đại hội VII",
+        "Đại hội VI",
+        "Đại hội XI",
+        "Đại hội IX"
+      ],
+      "answer": 2,
+      "explanation": "Đại hội IX nêu khái niệm năm 2001. Đại hội XI năm 2011 bổ sung, phát triển định nghĩa, nhấn mạnh giá trị tài sản tinh thần của Đảng và dân tộc.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-005",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 5,
+          "page": 3,
+          "question": "Định nghĩa tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam hoàn thiện và nêu rõ trong văn kiện đại hội đại biểu toàn quốc lần thứ mấy?",
+          "choices": [
+            "Đại hội VII",
+            "Đại hội VI",
+            "Đại hội XI",
+            "Đại hội IX"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: E"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 5 · Trang 3",
+        "evidence": "Đại hội nào hoàn thiện định nghĩa tư tưởng Hồ Chí Minh, nhấn mạnh đây là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc?\nĐại hội VII\nĐại hội VI\nĐại hội XI\nĐại hội IX",
+        "references": [
+          {
+            "title": "Tham khảo · hochiminh.vn",
+            "url": "https://hochiminh.vn/tin-tuc/tu-tuong-ho-chi-minh-ngon-co-dan-dat-dat-nuoc-phat-trien-phon-vinh-hanh-phuc-6593"
+          }
+        ],
+        "slides": [
+          {
+            "chapter": 1,
+            "page": 2,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Đại hội IX nêu khái niệm năm 2001. Đại hội XI năm 2011 bổ sung, phát triển định nghĩa, nhấn mạnh giá trị tài sản tinh thần của Đảng và dân tộc."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-006",
+      "finalExam": true,
+      "originalNumber": 6,
+      "chapter": 0,
+      "duplicateOf": "bank-period-1911-1920",
+      "question": "Giai đoạn tìm thấy con đường cứu nước, giải phóng dân tộc của Hồ Chí Minh được xác định trong khoảng thời gian nào?",
+      "choices": [
+        "1911–1920",
+        "1930–1945",
+        "1920–1930",
+        "1890–1911"
+      ],
+      "answer": 0,
+      "explanation": "Từ khi ra đi năm 1911 đến khi tiếp cận Luận cương của Lênin năm 1920, Nguyễn Ái Quốc tìm thấy con đường cách mạng vô sản.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-006",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 6,
+          "page": 3,
+          "question": "Giai đoạn tìm thấy con đường cứu nước, giải phóng dân tộc của Hồ Chí Minh được xác định trong khoảng thời gian nào?",
+          "choices": [
+            "1911–1920",
+            "1930–1945",
+            "1920–1930",
+            "1890–1911"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: F"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 6 · Trang 3",
+        "evidence": "Giai đoạn tìm thấy con đường cứu nước, giải phóng dân tộc của Hồ Chí Minh được xác định trong khoảng thời gian nào?\n1911–1920\n1930–1945\n1920–1930\n1890–1911",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 30,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 31,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Từ khi ra đi năm 1911 đến khi tiếp cận Luận cương của Lênin năm 1920, Nguyễn Ái Quốc tìm thấy con đường cách mạng vô sản."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-007",
+      "finalExam": true,
+      "originalNumber": 7,
+      "chapter": 0,
+      "duplicateOf": "bank-independent-thinking",
+      "question": "Yếu tố nào thuộc về nhân tố chủ quan trong sự hình thành tư tưởng Hồ Chí Minh?",
+      "choices": [
+        "Tư duy độc lập, sáng tạo và lòng yêu nước thương dân thiết tha",
+        "Sự ra đời của chủ nghĩa Mác – Lênin",
+        "Phong trào giải phóng dân tộc trên thế giới",
+        "Bối cảnh lịch sử dân tộc"
+      ],
+      "answer": 0,
+      "explanation": "Nhân tố chủ quan nằm ở phẩm chất và năng lực của bản thân Hồ Chí Minh. Các phong trào và điều kiện lịch sử thuộc về hoàn cảnh khách quan.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-007",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 7,
+          "page": 3,
+          "question": "Yếu tố nào thuộc về nhân tố chủ quan trong sự hình thành tư tưởng Hồ Chí Minh?",
+          "choices": [
+            "Tư duy độc lập, sáng tạo và lòng yêu nước thương dân thiết tha",
+            "Sự ra đời của chủ nghĩa Mác – Lênin",
+            "Phong trào giải phóng dân tộc trên thế giới",
+            "Bối cảnh lịch sử dân tộc"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: G"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 7 · Trang 3",
+        "evidence": "Yếu tố nào thuộc về nhân tố chủ quan trong sự hình thành tư tưởng Hồ Chí Minh?\nTư duy độc lập, sáng tạo và lòng yêu nước thương dân thiết tha\nSự ra đời của chủ nghĩa Mác – Lênin\nPhong trào giải phóng dân tộc trên thế giới\nBối cảnh lịch sử dân tộc",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 23,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 25,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Nhân tố chủ quan nằm ở phẩm chất và năng lực của bản thân Hồ Chí Minh. Các phong trào và điều kiện lịch sử thuộc về hoàn cảnh khách quan."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-008",
+      "finalExam": true,
+      "originalNumber": 8,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Hồ Chí Minh đã tiếp thu giá trị tích cực nào từ Nho giáo?",
+      "choices": [
+        "Tư tưởng trọng nam khinh nữ",
+        "Triết lý hành đạo, giúp đời, tu thân dưỡng tính",
+        "Sự khinh miệt đối với lao động chân tay",
+        "Tư tưởng thứ bậc quân thần nghiêm ngặt"
+      ],
+      "answer": 1,
+      "explanation": "Tu dưỡng bản thân gắn với hành động giúp đời là mặt tích cực được kế thừa có chọn lọc từ Nho giáo.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-008",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 8,
+          "page": 4,
+          "question": "Hồ Chí Minh đã tiếp thu giá trị tích cực nào từ Nho giáo?",
+          "choices": [
+            "Tư tưởng trọng nam khinh nữ",
+            "Triết lý hành đạo, giúp đời, tu thân dưỡng tính",
+            "Sự khinh miệt đối với lao động chân tay",
+            "Tư tưởng thứ bậc quân thần nghiêm ngặt"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: H"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 8 · Trang 4",
+        "evidence": "Hồ Chí Minh đã tiếp thu giá trị tích cực nào từ Nho giáo?\nTư tưởng trọng nam khinh nữ\nTriết lý hành đạo, giúp đời, tu thân dưỡng tính\nSự khinh miệt đối với lao động chân tay\nTư tưởng thứ bậc quân thần nghiêm ngặt",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 13,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 16,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Tu dưỡng bản thân gắn với hành động giúp đời là mặt tích cực được kế thừa có chọn lọc từ Nho giáo."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-009",
+      "finalExam": true,
+      "originalNumber": 9,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Hồ Chí Minh đã tiếp thu những mặt tích cực nào của Phật giáo?",
+      "choices": [
+        "Tư tưởng từ bi, hỷ xả, cứu khổ cứu nạn",
+        "Lòng thương người như thể thương thân",
+        "Tinh thần bình đẳng, dân chủ",
+        "Cả ba nội dung còn lại"
+      ],
+      "answer": 3,
+      "explanation": "Từ bi và cứu khổ thể hiện lòng thương người. Tinh thần bình đẳng thể hiện ở việc chống phân biệt đẳng cấp. Các giá trị này cũng có thể gặp trong truyền thống Việt Nam.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-009",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 9,
+          "page": 4,
+          "question": "Hồ Chí Minh đã tiếp thu những mặt tích cực nào của Phật giáo?",
+          "choices": [
+            "Tư tưởng từ bi, hỷ xả, cứu khổ cứu nạn",
+            "Lòng thương người như thể thương thân",
+            "Tinh thần bình đẳng, dân chủ",
+            "Tất cả các phương án trên"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: I"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 9 · Trang 4",
+        "evidence": "Hồ Chí Minh đã tiếp thu những mặt tích cực nào của Phật giáo?\nTư tưởng từ bi, hỷ xả, cứu khổ cứu nạn\nLòng thương người như thể thương thân\nTinh thần bình đẳng, dân chủ\nCả ba nội dung còn lại",
+        "references": [
+          {
+            "title": "Tham khảo · hochiminh.vn",
+            "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/gia-tri-cua-tu-tuong-ho-chi-minh-ve-tin-nguong-ton-giao-va-su-van-dung-de-bao-ve-nen-tang-tu-tuong-cua-10046"
+          }
+        ],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 13,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 14,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Từ bi và cứu khổ thể hiện lòng thương người. Tinh thần bình đẳng thể hiện ở việc chống phân biệt đẳng cấp. Các giá trị này cũng có thể gặp trong truyền thống Việt Nam."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-010",
+      "finalExam": true,
+      "originalNumber": 10,
+      "chapter": 0,
+      "duplicateOf": "bank-confucius-merit",
+      "question": "Theo Hồ Chí Minh, ưu điểm nổi bật của học thuyết Khổng Tử là gì?",
+      "choices": [
+        "Sự tu dưỡng đạo đức cá nhân",
+        "Quản lý xã hội bằng pháp luật",
+        "Tư tưởng đại đồng",
+        "Tinh thần hiếu học"
+      ],
+      "answer": 0,
+      "explanation": "Khi so sánh các học thuyết, Hồ Chí Minh nhấn mạnh ưu điểm của Khổng Tử ở việc mỗi người tự rèn luyện đạo đức.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-010",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 10,
+          "page": 4,
+          "question": "Theo Hồ Chí Minh, ưu điểm nổi bật của học thuyết Khổng Tử là gì?",
+          "choices": [
+            "Sự tu dưỡng đạo đức cá nhân",
+            "Quản lý xã hội bằng pháp luật",
+            "Tư tưởng đại đồng",
+            "Tinh thần hiếu học"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: J"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 10 · Trang 4",
+        "evidence": "Theo Hồ Chí Minh, ưu điểm nổi bật của học thuyết Khổng Tử là gì?\nSự tu dưỡng đạo đức cá nhân\nQuản lý xã hội bằng pháp luật\nTư tưởng đại đồng\nTinh thần hiếu học",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 13,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Khi so sánh các học thuyết, Hồ Chí Minh nhấn mạnh ưu điểm của Khổng Tử ở việc mỗi người tự rèn luyện đạo đức."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-011",
+      "finalExam": true,
+      "originalNumber": 11,
+      "chapter": 0,
+      "duplicateOf": "bank-became-communist",
+      "question": "Sự kiện nào đánh dấu việc Nguyễn Ái Quốc chính thức trở thành người cộng sản, từ lập trường yêu nước đến lập trường cộng sản?",
+      "choices": [
+        "Tham gia sáng lập Đảng Cộng sản Pháp tại Đại hội Tua (12/1920)",
+        "Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin (1920)",
+        "Gửi Bản yêu sách của nhân dân An Nam tới Hội nghị Véc-xây (1919)",
+        "Thành lập Hội Việt Nam Cách mạng Thanh niên (1925)"
+      ],
+      "answer": 0,
+      "explanation": "Đọc Luận cương tháng 7 giúp Người tìm thấy con đường cứu nước. Việc bỏ phiếu tại Đại hội Tua tháng 12 đánh dấu bước chuyển về tổ chức và lập trường chính trị.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-011",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 11,
+          "page": 4,
+          "question": "Sự kiện nào đánh dấu bước ngoặt về chất trong tư tưởng của Nguyễn Ái Quốc, từ chủ nghĩa yêu nước đến với chủ nghĩa cộng sản?",
+          "choices": [
+            "Tham gia sáng lập Đảng Cộng sản Pháp tại Đại hội Tua (12/1920)",
+            "Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin (1920)",
+            "Gửi Bản yêu sách của nhân dân An Nam tới Hội nghị Véc-xây (1919)",
+            "Thành lập Hội Việt Nam Cách mạng Thanh niên (1925)"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: K"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 11 · Trang 4",
+        "evidence": "Sự kiện nào đánh dấu việc Nguyễn Ái Quốc chính thức trở thành người cộng sản, từ lập trường yêu nước đến lập trường cộng sản?\nTham gia sáng lập Đảng Cộng sản Pháp tại Đại hội Tua (12/1920)\nĐọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin (1920)\nGửi Bản yêu sách của nhân dân An Nam tới Hội nghị Véc-xây (1919)\nThành lập Hội Việt Nam Cách mạng Thanh niên (1925)",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 31,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Đọc Luận cương tháng 7 giúp Người tìm thấy con đường cứu nước. Việc bỏ phiếu tại Đại hội Tua tháng 12 đánh dấu bước chuyển về tổ chức và lập trường chính trị."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-012",
+      "finalExam": true,
+      "originalNumber": 12,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Tác phẩm nào xuất bản năm 1925, tố cáo tội ác của thực dân Pháp tại các thuộc địa?",
+      "choices": [
+        "Vi hành",
+        "Đường cách mệnh",
+        "Bản án chế độ thực dân Pháp",
+        "Lời kêu gọi toàn quốc kháng chiến"
+      ],
+      "answer": 2,
+      "explanation": "Bản án chế độ thực dân Pháp ra đời năm 1925. Đường cách mệnh xuất bản sau đó hai năm và tập trung vào lý luận cách mạng.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-012",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 12,
+          "page": 5,
+          "question": "Tác phẩm nào xuất bản năm 1925, tố cáo tội ác của thực dân Pháp tại các thuộc địa?",
+          "choices": [
+            "Vi hành",
+            "Đường cách mệnh",
+            "Bản án chế độ thực dân Pháp",
+            "Lời kêu gọi toàn quốc kháng chiến"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: L"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 12 · Trang 5",
+        "evidence": "Tác phẩm nào xuất bản năm 1925, tố cáo tội ác của thực dân Pháp tại các thuộc địa?\nVi hành\nĐường cách mệnh\nBản án chế độ thực dân Pháp\nLời kêu gọi toàn quốc kháng chiến",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 32,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Bản án chế độ thực dân Pháp ra đời năm 1925. Đường cách mệnh xuất bản sau đó hai năm và tập trung vào lý luận cách mạng."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-013",
+      "finalExam": true,
+      "originalNumber": 13,
+      "chapter": 0,
+      "duplicateOf": "bank-method-party-science",
+      "question": "Nguyên tắc phương pháp luận nào trong nghiên cứu tư tưởng Hồ Chí Minh đòi hỏi vừa giữ vững lập trường chính trị vừa bảo đảm tính khách quan?",
+      "choices": [
+        "Quan điểm thực tiễn",
+        "Thống nhất giữa tính Đảng và tính khoa học",
+        "Quan điểm lịch sử – cụ thể",
+        "Quan điểm toàn diện và hệ thống"
+      ],
+      "answer": 1,
+      "explanation": "Tính Đảng xác định lập trường nghiên cứu, còn tính khoa học đòi hỏi tôn trọng chứng cứ khách quan. Hai yêu cầu phải thống nhất.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-013",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 13,
+          "page": 5,
+          "question": "Nguyên tắc phương pháp luận quan trọng hàng đầu trong nghiên cứu tư tưởng Hồ Chí Minh là gì?",
+          "choices": [
+            "Quan điểm thực tiễn",
+            "Thống nhất giữa tính Đảng và tính khoa học",
+            "Quan điểm lịch sử – cụ thể",
+            "Quan điểm toàn diện và hệ thống"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: M"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 13 · Trang 5",
+        "evidence": "Nguyên tắc phương pháp luận nào trong nghiên cứu tư tưởng Hồ Chí Minh đòi hỏi vừa giữ vững lập trường chính trị vừa bảo đảm tính khách quan?\nQuan điểm thực tiễn\nThống nhất giữa tính Đảng và tính khoa học\nQuan điểm lịch sử – cụ thể\nQuan điểm toàn diện và hệ thống",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 1,
+            "page": 4,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Tính Đảng xác định lập trường nghiên cứu, còn tính khoa học đòi hỏi tôn trọng chứng cứ khách quan. Hai yêu cầu phải thống nhất."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-014",
+      "finalExam": true,
+      "originalNumber": 14,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Giai đoạn vượt qua thử thách, giữ vững đường lối và phương pháp cách mạng Việt Nam đúng đắn, sáng tạo được xác định vào thời kỳ nào?",
+      "choices": [
+        "1911–1920",
+        "1945–1969",
+        "1930–1941",
+        "1921–1930"
+      ],
+      "answer": 2,
+      "explanation": "Từ 4/2/1930 đến 28/1/1941, Người kiên trì bảo vệ đường lối giải phóng dân tộc. Đề gốc dùng cách chia đến năm 1945, còn slide lớp lấy ngày Người về nước làm mốc chuyển thời kỳ.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-014",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 14,
+          "page": 5,
+          "question": "Giai đoạn vượt qua thử thách, giữ vững đường lối và phương pháp cách mạng Việt Nam đúng đắn, sáng tạo được xác định vào thời kỳ nào?",
+          "choices": [
+            "1911–1920",
+            "1945–1969",
+            "1930–1945",
+            "1921–1930"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: N"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 14 · Trang 5",
+        "evidence": "Giai đoạn vượt qua thử thách, giữ vững đường lối và phương pháp cách mạng Việt Nam đúng đắn, sáng tạo được xác định vào thời kỳ nào?\n1911–1920\n1945–1969\n1930–1941\n1921–1930",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 28,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 35,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Từ 4/2/1930 đến 28/1/1941, Người kiên trì bảo vệ đường lối giải phóng dân tộc. Đề gốc dùng cách chia đến năm 1945, còn slide lớp lấy ngày Người về nước làm mốc chuyển thời kỳ."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-015",
+      "finalExam": true,
+      "originalNumber": 15,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Câu nói nào trực tiếp thể hiện ước nguyện cá nhân mà Hồ Chí Minh gọi là mục tiêu tột bậc của đời mình?",
+      "choices": [
+        "Tôi chỉ có một sự ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập…",
+        "Cần, kiệm, liêm, chính, chí công vô tư",
+        "Đoàn kết, đoàn kết, đại đoàn kết",
+        "Không có gì quý hơn độc lập, tự do"
+      ],
+      "answer": 0,
+      "explanation": "Lời bày tỏ ước nguyện còn nói đến tự do của dân và việc đồng bào có cơm ăn, áo mặc, được học hành. Khẩu hiệu về độc lập, tự do diễn đạt một chân lý chung.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-015",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 15,
+          "page": 5,
+          "question": "Câu nói nào trực tiếp thể hiện ước nguyện cá nhân mà Hồ Chí Minh gọi là mục tiêu tột bậc của đời mình?",
+          "choices": [
+            "Tôi chỉ có một sự ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập…",
+            "Cần, kiệm, liêm, chính, chí công vô tư",
+            "Đoàn kết, đoàn kết, đại đoàn kết",
+            "Không có gì quý hơn độc lập, tự do"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: O"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 15 · Trang 5",
+        "evidence": "Câu nói nào trực tiếp thể hiện ước nguyện cá nhân mà Hồ Chí Minh gọi là mục tiêu tột bậc của đời mình?\nTôi chỉ có một sự ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập…\nCần, kiệm, liêm, chính, chí công vô tư\nĐoàn kết, đoàn kết, đại đoàn kết\nKhông có gì quý hơn độc lập, tự do",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 3,
+            "page": 4,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 8,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Lời bày tỏ ước nguyện còn nói đến tự do của dân và việc đồng bào có cơm ăn, áo mặc, được học hành. Khẩu hiệu về độc lập, tự do diễn đạt một chân lý chung."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-016",
+      "finalExam": true,
+      "originalNumber": 16,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Hồ Chí Minh đã tiếp thu những gì từ văn hóa và tư tưởng phương Tây?",
+      "choices": [
+        "Tư tưởng dân chủ, tự do",
+        "Các giá trị nhân quyền",
+        "Cả ba nội dung còn lại",
+        "Cách làm việc và tư duy khoa học"
+      ],
+      "answer": 2,
+      "explanation": "Việc tiếp thu bao gồm cả các giá trị chính trị về quyền con người lẫn tác phong làm việc và cách tư duy.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-016",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 16,
+          "page": 6,
+          "question": "Hồ Chí Minh đã tiếp thu những gì từ văn hóa và tư tưởng phương Tây?",
+          "choices": [
+            "Tư tưởng dân chủ, tự do",
+            "Các giá trị nhân quyền",
+            "Tất cả các phương án trên",
+            "Cách làm việc và tư duy khoa học"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: P"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 16 · Trang 6",
+        "evidence": "Hồ Chí Minh đã tiếp thu những gì từ văn hóa và tư tưởng phương Tây?\nTư tưởng dân chủ, tự do\nCác giá trị nhân quyền\nCả ba nội dung còn lại\nCách làm việc và tư duy khoa học",
+        "references": [
+          {
+            "title": "Tham khảo · hochiminh.vn",
+            "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/van-dung-sang-tao-tu-tuong-ho-chi-minh-ve-quyen-con-nguoi-trong-boi-canh-moi-o-viet-nam-hien-nay-12230"
+          }
+        ],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 13,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Việc tiếp thu bao gồm cả các giá trị chính trị về quyền con người lẫn tác phong làm việc và cách tư duy."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-017",
+      "finalExam": true,
+      "originalNumber": 17,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Hồ Chí Minh ví chủ nghĩa đế quốc giống con vật nào để chỉ rõ bản chất bóc lột ở cả chính quốc và thuộc địa?",
+      "choices": [
+        "Con bạch tuộc",
+        "Con rắn độc",
+        "Con hổ hung dữ",
+        "Con đỉa hai vòi"
+      ],
+      "answer": 3,
+      "explanation": "Một vòi hút ở chính quốc, vòi kia hút ở thuộc địa. Hình ảnh này giải thích vì sao cách mạng ở hai nơi cần phối hợp.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-017",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 17,
+          "page": 6,
+          "question": "Hồ Chí Minh ví chủ nghĩa đế quốc giống con vật nào để chỉ rõ bản chất bóc lột ở cả chính quốc và thuộc địa?",
+          "choices": [
+            "Con bạch tuộc",
+            "Con rắn độc",
+            "Con hổ hung dữ",
+            "Con đỉa hai vòi"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: Q"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 17 · Trang 6",
+        "evidence": "Hồ Chí Minh ví chủ nghĩa đế quốc giống con vật nào để chỉ rõ bản chất bóc lột ở cả chính quốc và thuộc địa?\nCon bạch tuộc\nCon rắn độc\nCon hổ hung dữ\nCon đỉa hai vòi",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 3,
+            "page": 25,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Một vòi hút ở chính quốc, vòi kia hút ở thuộc địa. Hình ảnh này giải thích vì sao cách mạng ở hai nơi cần phối hợp."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-018",
+      "finalExam": true,
+      "originalNumber": 18,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Cặp văn kiện nào do Nguyễn Ái Quốc soạn thảo thuộc Cương lĩnh chính trị đầu tiên của Đảng?",
+      "choices": [
+        "Tuyên ngôn Độc lập",
+        "Luận cương chính trị (10/1930)",
+        "Đường cách mệnh",
+        "Chánh cương vắn tắt, Sách lược vắn tắt"
+      ],
+      "answer": 3,
+      "explanation": "Hai văn kiện được thông qua tại Hội nghị thành lập Đảng đầu năm 1930. Luận cương chính trị tháng 10 thuộc một thời điểm khác.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-018",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 18,
+          "page": 6,
+          "question": "Cặp văn kiện nào do Nguyễn Ái Quốc soạn thảo thuộc Cương lĩnh chính trị đầu tiên của Đảng?",
+          "choices": [
+            "Tuyên ngôn Độc lập",
+            "Luận cương chính trị (10/1930)",
+            "Đường cách mệnh",
+            "Chánh cương vắn tắt, Sách lược vắn tắt"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: R"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 18 · Trang 6",
+        "evidence": "Cặp văn kiện nào do Nguyễn Ái Quốc soạn thảo thuộc Cương lĩnh chính trị đầu tiên của Đảng?\nTuyên ngôn Độc lập\nLuận cương chính trị (10/1930)\nĐường cách mệnh\nChánh cương vắn tắt, Sách lược vắn tắt",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 33,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Hai văn kiện được thông qua tại Hội nghị thành lập Đảng đầu năm 1930. Luận cương chính trị tháng 10 thuộc một thời điểm khác."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-019",
+      "finalExam": true,
+      "originalNumber": 19,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Môn học Tư tưởng Hồ Chí Minh có nhiệm vụ làm rõ những nội dung nào?",
+      "choices": [
+        "Cơ sở hình thành tư tưởng",
+        "Giá trị của tư tưởng đối với dân tộc và nhân loại",
+        "Cả ba nội dung còn lại",
+        "Nội dung các quan điểm về cách mạng Việt Nam"
+      ],
+      "answer": 2,
+      "explanation": "Việc nghiên cứu bao gồm nguồn gốc, hệ thống quan điểm và giá trị của tư tưởng trong thực tiễn Việt Nam và thế giới.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-019",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 19,
+          "page": 6,
+          "question": "Môn học Tư tưởng Hồ Chí Minh có nhiệm vụ làm rõ những nội dung nào?",
+          "choices": [
+            "Cơ sở hình thành tư tưởng",
+            "Giá trị của tư tưởng đối với dân tộc và nhân loại",
+            "Tất cả các phương án trên",
+            "Nội dung các quan điểm về cách mạng Việt Nam"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: S"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 19 · Trang 6",
+        "evidence": "Môn học Tư tưởng Hồ Chí Minh có nhiệm vụ làm rõ những nội dung nào?\nCơ sở hình thành tư tưởng\nGiá trị của tư tưởng đối với dân tộc và nhân loại\nCả ba nội dung còn lại\nNội dung các quan điểm về cách mạng Việt Nam",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 1,
+            "page": 3,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 53,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 54,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Việc nghiên cứu bao gồm nguồn gốc, hệ thống quan điểm và giá trị của tư tưởng trong thực tiễn Việt Nam và thế giới."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-020",
+      "finalExam": true,
+      "originalNumber": 20,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Năm 1941, Hồ Chí Minh về nước trực tiếp lãnh đạo cách mạng tại địa danh nào?",
+      "choices": [
+        "Tân Trào, Tuyên Quang",
+        "Nam Đàn, Nghệ An",
+        "Pác Bó, Cao Bằng",
+        "Định Hóa, Thái Nguyên"
+      ],
+      "answer": 2,
+      "explanation": "Sau khi trở về nước ngày 28/1/1941, Nguyễn Ái Quốc chọn Pác Bó làm nơi ở và hoạt động. Tân Trào gắn với giai đoạn chuẩn bị Tổng khởi nghĩa năm 1945.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-020",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 20,
+          "page": 7,
+          "question": "Năm 1941, Hồ Chí Minh về nước trực tiếp lãnh đạo cách mạng tại địa danh nào?",
+          "choices": [
+            "Tân Trào, Tuyên Quang",
+            "Nam Đàn, Nghệ An",
+            "Pác Bó, Cao Bằng",
+            "Định Hóa, Thái Nguyên"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: T"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 20 · Trang 7",
+        "evidence": "Năm 1941, Hồ Chí Minh về nước trực tiếp lãnh đạo cách mạng tại địa danh nào?\nTân Trào, Tuyên Quang\nNam Đàn, Nghệ An\nPác Bó, Cao Bằng\nĐịnh Hóa, Thái Nguyên",
+        "references": [
+          {
+            "title": "Tham khảo · pacbo.hochiminh.vn",
+            "url": "https://pacbo.hochiminh.vn/PacBodata/pano/info.html"
+          }
+        ],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 35,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Sau khi trở về nước ngày 28/1/1941, Nguyễn Ái Quốc chọn Pác Bó làm nơi ở và hoạt động. Tân Trào gắn với giai đoạn chuẩn bị Tổng khởi nghĩa năm 1945."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-021",
+      "finalExam": true,
+      "originalNumber": 21,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Đại hội nào khởi xướng đường lối đổi mới toàn diện đất nước, mở ra giai đoạn mới trong vận dụng tư tưởng Hồ Chí Minh?",
+      "choices": [
+        "Đại hội X (2006)",
+        "Đại hội VI (1986)",
+        "Đại hội XIII (2021)",
+        "Đại hội VII (1991)"
+      ],
+      "answer": 1,
+      "explanation": "Đại hội VI mở đầu công cuộc đổi mới năm 1986. Đại hội VII năm 1991 đánh dấu việc khẳng định tư tưởng Hồ Chí Minh cùng chủ nghĩa Mác – Lênin là nền tảng tư tưởng của Đảng.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-021",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 21,
+          "page": 7,
+          "question": "Sự kiện nào đánh dấu tư tưởng Hồ Chí Minh tiếp tục được Đảng ta vận dụng sáng tạo trong công cuộc đổi mới đất nước?",
+          "choices": [
+            "Đại hội X (2006)",
+            "Đại hội VI (1986)",
+            "Đại hội XIII (2021)",
+            "Đại hội VII (1991)"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: U"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 21 · Trang 7",
+        "evidence": "Đại hội nào khởi xướng đường lối đổi mới toàn diện đất nước, mở ra giai đoạn mới trong vận dụng tư tưởng Hồ Chí Minh?\nĐại hội X (2006)\nĐại hội VI (1986)\nĐại hội XIII (2021)\nĐại hội VII (1991)",
+        "references": [
+          {
+            "title": "Tham khảo · hochiminh.vn",
+            "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/van-dung-tu-tuong-ho-chi-minh-vao-nghien-cuu-phat-trien-sang-tao-ly-luan-o-viet-nam-trong-giai-doan-hien-nay-3786"
+          }
+        ],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 53,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Đại hội VI mở đầu công cuộc đổi mới năm 1986. Đại hội VII năm 1991 đánh dấu việc khẳng định tư tưởng Hồ Chí Minh cùng chủ nghĩa Mác – Lênin là nền tảng tư tưởng của Đảng."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-022",
+      "finalExam": true,
+      "originalNumber": 22,
+      "chapter": 0,
+      "duplicateOf": "bank-maternal-village",
+      "question": "Quê ngoại của Chủ tịch Hồ Chí Minh là ở đâu theo địa danh lịch sử?",
+      "choices": [
+        "Làng Đỏ, xã Hưng Dũng",
+        "Làng Đình, xã Nghĩa Đàn",
+        "Làng Sen, xã Kim Liên",
+        "Làng Chùa, xã Kim Liên"
+      ],
+      "answer": 3,
+      "explanation": "Làng Chùa còn gọi là Hoàng Trù, quê ngoại và nơi Người sinh ra. Làng Sen là quê nội.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-022",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 22,
+          "page": 7,
+          "question": "Quê ngoại của Chủ tịch Hồ Chí Minh là ở đâu theo địa danh lịch sử?",
+          "choices": [
+            "Làng Đỏ, xã Hưng Dũng",
+            "Làng Đình, xã Nghĩa Đàn",
+            "Làng Sen, xã Kim Liên",
+            "Làng Chùa, xã Kim Liên"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: V"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 22 · Trang 7",
+        "evidence": "Quê ngoại của Chủ tịch Hồ Chí Minh là ở đâu theo địa danh lịch sử?\nLàng Đỏ, xã Hưng Dũng\nLàng Đình, xã Nghĩa Đàn\nLàng Sen, xã Kim Liên\nLàng Chùa, xã Kim Liên",
+        "references": [
+          {
+            "title": "Tham khảo · hochiminh.vn",
+            "url": "https://hochiminh.vn/upload/3000001/20251024/79ed914d48d49e14f16a4d8095ff7a33DTLNCTHCMTQH.pdf#page=10"
+          }
+        ],
+        "slides": [],
+        "slideMatch": {
+          "status": "none",
+          "reason": "Làng Chùa còn gọi là Hoàng Trù, quê ngoại và nơi Người sinh ra. Làng Sen là quê nội."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-023",
+      "finalExam": true,
+      "originalNumber": 23,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Nguyễn Tất Thành rời Bến Nhà Rồng ra đi tìm đường cứu nước vào ngày nào?",
+      "choices": [
+        "19/05/1911",
+        "05/06/1912",
+        "05/06/1911",
+        "17/07/1920"
+      ],
+      "answer": 2,
+      "explanation": "Ngày 5/6/1911 mở đầu hành trình tìm đường cứu nước. Tháng 7/1920 gắn với việc đọc Luận cương của Lênin.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-023",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 23,
+          "page": 7,
+          "question": "Nguyễn Tất Thành rời Bến Nhà Rồng ra đi tìm đường cứu nước vào ngày nào?",
+          "choices": [
+            "19/05/1911",
+            "05/06/1912",
+            "05/06/1911",
+            "17/07/1920"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: W"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 23 · Trang 7",
+        "evidence": "Nguyễn Tất Thành rời Bến Nhà Rồng ra đi tìm đường cứu nước vào ngày nào?\n19/05/1911\n05/06/1912\n05/06/1911\n17/07/1920",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 28,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 29,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Ngày 5/6/1911 mở đầu hành trình tìm đường cứu nước. Tháng 7/1920 gắn với việc đọc Luận cương của Lênin."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-024",
+      "finalExam": true,
+      "originalNumber": 24,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Theo Hồ Chí Minh, ưu điểm nổi bật của chủ nghĩa Tam dân của Tôn Trung Sơn là gì?",
+      "choices": [
+        "Tư tưởng hòa bình",
+        "Phù hợp với điều kiện nước ta",
+        "Tư tưởng dân chủ khoa học",
+        "Tinh thần đấu tranh giai cấp"
+      ],
+      "answer": 1,
+      "explanation": "Khi đánh giá học thuyết của Tôn Dật Tiên, Hồ Chí Minh nhấn mạnh tính thích hợp của chính sách ấy với hoàn cảnh Việt Nam.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-024",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 24,
+          "page": 8,
+          "question": "Theo Hồ Chí Minh, ưu điểm nổi bật của chủ nghĩa Tam dân của Tôn Trung Sơn là gì?",
+          "choices": [
+            "Tư tưởng hòa bình",
+            "Phù hợp với điều kiện nước ta",
+            "Tư tưởng dân chủ khoa học",
+            "Tinh thần đấu tranh giai cấp"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: X"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 24 · Trang 8",
+        "evidence": "Theo Hồ Chí Minh, ưu điểm nổi bật của chủ nghĩa Tam dân của Tôn Trung Sơn là gì?\nTư tưởng hòa bình\nPhù hợp với điều kiện nước ta\nTư tưởng dân chủ khoa học\nTinh thần đấu tranh giai cấp",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 13,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Khi đánh giá học thuyết của Tôn Dật Tiên, Hồ Chí Minh nhấn mạnh tính thích hợp của chính sách ấy với hoàn cảnh Việt Nam."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-025",
+      "finalExam": true,
+      "originalNumber": 25,
+      "chapter": 0,
+      "duplicateOf": "bank-marxist-nature",
+      "question": "Điền cụm từ còn thiếu. Chủ nghĩa … là cơ sở thế giới quan và phương pháp luận của tư tưởng Hồ Chí Minh.",
+      "choices": [
+        "Mác – Lênin",
+        "Yêu nước",
+        "Xã hội",
+        "Nhân đạo"
+      ],
+      "answer": 0,
+      "explanation": "Chủ nghĩa yêu nước là động lực ban đầu. Chủ nghĩa Mác – Lênin cung cấp thế giới quan và phương pháp luận khoa học.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-025",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 25,
+          "page": 8,
+          "question": "Điền cụm từ còn thiếu. Chủ nghĩa … là cơ sở thế giới quan và phương pháp luận của tư tưởng Hồ Chí Minh.",
+          "choices": [
+            "Mác – Lênin",
+            "Yêu nước",
+            "Xã hội",
+            "Nhân đạo"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: Y"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 25 · Trang 8",
+        "evidence": "Điền cụm từ còn thiếu. Chủ nghĩa … là cơ sở thế giới quan và phương pháp luận của tư tưởng Hồ Chí Minh.\nMác – Lênin\nYêu nước\nXã hội\nNhân đạo",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 21,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 22,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Chủ nghĩa yêu nước là động lực ban đầu. Chủ nghĩa Mác – Lênin cung cấp thế giới quan và phương pháp luận khoa học."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-026",
+      "finalExam": true,
+      "originalNumber": 26,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Luật sư người Anh nào trực tiếp bào chữa cho Nguyễn Ái Quốc ở Hồng Kông trong vụ án Tống Văn Sơ và giúp Người thoát khỏi cảnh giam giữ?",
+      "choices": [
+        "Tô-mát Xâu-tơn",
+        "V.I. Lênin",
+        "Luật sư Lô-dơ-bai",
+        "Luật sư Nô-oen Prit"
+      ],
+      "answer": 2,
+      "explanation": "Luật sư Loseby trực tiếp bảo vệ Tống Văn Sơ ở Hồng Kông. Denis Pritt cũng tham gia hỗ trợ về pháp lý ở Anh nên cần phân biệt địa điểm và vai trò.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-026",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 26,
+          "page": 8,
+          "question": "Ai là người đã giúp Nguyễn Ái Quốc thoát khỏi nhà tù thực dân Anh tại Hồng Kông năm 1932?",
+          "choices": [
+            "Tô-mát Xâu-tơn",
+            "V.I. Lênin",
+            "Luật sư Lô-dơ-bai",
+            "Luật sư Nô-oen Prit"
+          ],
+          "notes": [
+            "Ký hiệu trong PDF: Z"
+          ]
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 26 · Trang 8",
+        "evidence": "Luật sư người Anh nào trực tiếp bào chữa cho Nguyễn Ái Quốc ở Hồng Kông trong vụ án Tống Văn Sơ và giúp Người thoát khỏi cảnh giam giữ?\nTô-mát Xâu-tơn\nV.I. Lênin\nLuật sư Lô-dơ-bai\nLuật sư Nô-oen Prit",
+        "references": [
+          {
+            "title": "Tham khảo · baotanghochiminh.vn",
+            "url": "https://baotanghochiminh.vn/nguyen-ai-quoc-bi-toa-an-toi-cao-hong-kong-xet-xu-phien-toa-thu-tam.htm"
+          }
+        ],
+        "slides": [],
+        "slideMatch": {
+          "status": "none",
+          "reason": "Luật sư Loseby trực tiếp bảo vệ Tống Văn Sơ ở Hồng Kông. Denis Pritt cũng tham gia hỗ trợ về pháp lý ở Anh nên cần phân biệt địa điểm và vai trò."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-027",
+      "finalExam": true,
+      "originalNumber": 27,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Trong nghiên cứu tư tưởng Hồ Chí Minh, phương pháp nào dùng để tái hiện quá trình hình thành tư tưởng theo trình tự thời gian?",
+      "choices": [
+        "Phương pháp lịch sử",
+        "Phương pháp phân tích",
+        "Phương pháp so sánh",
+        "Phương pháp logic"
+      ],
+      "answer": 0,
+      "explanation": "Phương pháp lịch sử theo dõi sự kiện trong trình tự và hoàn cảnh cụ thể. Phương pháp logic đi sâu vào bản chất và quy luật.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-027",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 27,
+          "page": 8,
+          "question": "Trong nghiên cứu tư tưởng Hồ Chí Minh, phương pháp nào dùng để tái hiện quá trình hình thành tư tưởng theo trình tự thời gian?",
+          "choices": [
+            "Phương pháp lịch sử",
+            "Phương pháp phân tích",
+            "Phương pháp so sánh",
+            "Phương pháp logic"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 27 · Trang 8",
+        "evidence": "Trong nghiên cứu tư tưởng Hồ Chí Minh, phương pháp nào dùng để tái hiện quá trình hình thành tư tưởng theo trình tự thời gian?\nPhương pháp lịch sử\nPhương pháp phân tích\nPhương pháp so sánh\nPhương pháp logic",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 1,
+            "page": 5,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Phương pháp lịch sử theo dõi sự kiện trong trình tự và hoàn cảnh cụ thể. Phương pháp logic đi sâu vào bản chất và quy luật."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-028",
+      "finalExam": true,
+      "originalNumber": 28,
+      "chapter": 0,
+      "duplicateOf": "bank-will-start-year",
+      "question": "Hồ Chí Minh bắt đầu viết bản Di chúc lịch sử vào năm nào?",
+      "choices": [
+        "1965",
+        "1968",
+        "1960",
+        "1969"
+      ],
+      "answer": 0,
+      "explanation": "Người bắt đầu viết ngày 10/5/1965 và tiếp tục xem lại, bổ sung trong những năm sau. Năm 1969 là năm công bố Di chúc.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-028",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 28,
+          "page": 9,
+          "question": "Hồ Chí Minh bắt đầu viết bản Di chúc lịch sử vào năm nào?",
+          "choices": [
+            "1965",
+            "1968",
+            "1960",
+            "1969"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 28 · Trang 9",
+        "evidence": "Hồ Chí Minh bắt đầu viết bản Di chúc lịch sử vào năm nào?\n1965\n1968\n1960\n1969",
+        "references": [
+          {
+            "title": "Tham khảo · hochiminh.vn",
+            "url": "https://hochiminh.vn/hoc-va-lam-theo-bac/di-chuc/tuyet-doi-bi-mat-ban-di-chuc-cua-chu-tich-ho-chi-minh-viet-nam-1965-106"
+          }
+        ],
+        "slides": [],
+        "slideMatch": {
+          "status": "none",
+          "reason": "Người bắt đầu viết ngày 10/5/1965 và tiếp tục xem lại, bổ sung trong những năm sau. Năm 1969 là năm công bố Di chúc."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-029",
+      "finalExam": true,
+      "originalNumber": 29,
+      "chapter": 0,
+      "duplicateOf": "bank-father-phobang-year",
+      "question": "Cụ Nguyễn Sinh Sắc, thân phụ của Hồ Chí Minh, thi đậu Phó bảng vào năm nào?",
+      "choices": [
+        "1906",
+        "1910",
+        "1890",
+        "1901"
+      ],
+      "answer": 3,
+      "explanation": "Cụ đỗ Phó bảng khoa Tân Sửu năm 1901. Năm 1906 là mốc cụ nhận chức ở Bộ Lễ.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-029",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 29,
+          "page": 9,
+          "question": "Cụ Nguyễn Sinh Sắc, thân phụ của Hồ Chí Minh, thi đậu Phó bảng vào năm nào?",
+          "choices": [
+            "1906",
+            "1910",
+            "1890",
+            "1901"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 29 · Trang 9",
+        "evidence": "Cụ Nguyễn Sinh Sắc, thân phụ của Hồ Chí Minh, thi đậu Phó bảng vào năm nào?\n1906\n1910\n1890\n1901",
+        "references": [
+          {
+            "title": "Tham khảo · dongthap.hochiminh.vn",
+            "url": "https://dongthap.hochiminh.vn/DongThapdata/pano/info.html"
+          }
+        ],
+        "slides": [],
+        "slideMatch": {
+          "status": "none",
+          "reason": "Cụ đỗ Phó bảng khoa Tân Sửu năm 1901. Năm 1906 là mốc cụ nhận chức ở Bộ Lễ."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-030",
+      "finalExam": true,
+      "originalNumber": 30,
+      "chapter": 0,
+      "duplicateOf": "bank-basic-thought-period",
+      "question": "Thời kỳ 1921–1930 trong quá trình phát triển tư tưởng Hồ Chí Minh được gọi là gì?",
+      "choices": [
+        "Thời kỳ hình thành cơ bản tư tưởng về cách mạng Việt Nam",
+        "Thời kỳ tìm thấy con đường cứu nước",
+        "Thời kỳ tư tưởng tiếp tục phát triển và hoàn thiện",
+        "Thời kỳ hình thành tư tưởng yêu nước"
+      ],
+      "answer": 0,
+      "explanation": "Sau khi xác định con đường cứu nước, Người xây dựng những quan điểm cơ bản về cách mạng Việt Nam, thể hiện qua các tác phẩm và Cương lĩnh đầu năm 1930.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-030",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 30,
+          "page": 9,
+          "question": "Thời kỳ 1921–1930 trong quá trình phát triển tư tưởng Hồ Chí Minh được gọi là gì?",
+          "choices": [
+            "Thời kỳ hình thành cơ bản tư tưởng về cách mạng Việt Nam",
+            "Thời kỳ tìm thấy con đường cứu nước",
+            "Thời kỳ tư tưởng tiếp tục phát triển và hoàn thiện",
+            "Thời kỳ hình thành tư tưởng yêu nước"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 30 · Trang 9",
+        "evidence": "Thời kỳ 1921–1930 trong quá trình phát triển tư tưởng Hồ Chí Minh được gọi là gì?\nThời kỳ hình thành cơ bản tư tưởng về cách mạng Việt Nam\nThời kỳ tìm thấy con đường cứu nước\nThời kỳ tư tưởng tiếp tục phát triển và hoàn thiện\nThời kỳ hình thành tư tưởng yêu nước",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 32,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Sau khi xác định con đường cứu nước, Người xây dựng những quan điểm cơ bản về cách mạng Việt Nam, thể hiện qua các tác phẩm và Cương lĩnh đầu năm 1930."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-031",
+      "finalExam": true,
+      "originalNumber": 31,
+      "chapter": 0,
+      "duplicateOf": "bank-nguyen-ai-quoc-name",
+      "question": "Tên Nguyễn Ái Quốc lần đầu xuất hiện công khai gắn với sự kiện nào?",
+      "choices": [
+        "Khi lên tàu Amiral Latouche-Tréville năm 1911",
+        "Khi thành lập Đảng năm 1930",
+        "Khi tham dự Đại hội Tua năm 1920",
+        "Khi gửi Bản yêu sách của nhân dân An Nam năm 1919"
+      ],
+      "answer": 3,
+      "explanation": "Bản yêu sách gửi Hội nghị Véc-xây tháng 6/1919 mang tên Nguyễn Ái Quốc. Mốc này có trước Đại hội Tua hơn một năm.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-031",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 31,
+          "page": 9,
+          "question": "Tên Nguyễn Ái Quốc lần đầu xuất hiện công khai gắn với sự kiện nào?",
+          "choices": [
+            "Khi lên tàu Amiral Latouche-Tréville năm 1911",
+            "Khi thành lập Đảng năm 1930",
+            "Khi tham dự Đại hội Tua năm 1920",
+            "Khi gửi Bản yêu sách của nhân dân An Nam năm 1919"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 31 · Trang 9",
+        "evidence": "Tên Nguyễn Ái Quốc lần đầu xuất hiện công khai gắn với sự kiện nào?\nKhi lên tàu Amiral Latouche-Tréville năm 1911\nKhi thành lập Đảng năm 1930\nKhi tham dự Đại hội Tua năm 1920\nKhi gửi Bản yêu sách của nhân dân An Nam năm 1919",
+        "references": [
+          {
+            "title": "Tham khảo · baotanghochiminh.vn",
+            "url": "https://baotanghochiminh.vn/ban-yeu-sach-cua-nhan-dan-an-nam-gui-hoi-nghi-vecxay-cua-nguyen-ai-quoc-duoc-dang-tren-bao-yiche-pao-nghi-xa-bao.htm"
+          }
+        ],
+        "slides": [
+          {
+            "chapter": 3,
+            "page": 4,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Bản yêu sách gửi Hội nghị Véc-xây tháng 6/1919 mang tên Nguyễn Ái Quốc. Mốc này có trước Đại hội Tua hơn một năm."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-032",
+      "finalExam": true,
+      "originalNumber": 32,
+      "chapter": 0,
+      "duplicateOf": "bank-final-001",
+      "question": "Cùng với chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh có vị trí như thế nào đối với Đảng Cộng sản Việt Nam?",
+      "choices": [
+        "Là nền tảng tư tưởng và kim chỉ nam cho hành động",
+        "Là một bộ phận quan trọng",
+        "Là kim chỉ nam cho hành động",
+        "Là tư tưởng chủ đạo duy nhất"
+      ],
+      "answer": 0,
+      "explanation": "Cách diễn đạt đầy đủ bao gồm hai chức năng, làm cơ sở tư tưởng và định hướng hành động. Đại hội VII khẳng định đồng thời cả hai.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-032",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 32,
+          "page": 10,
+          "question": "Cùng với chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh có vị trí như thế nào đối với Đảng Cộng sản Việt Nam?",
+          "choices": [
+            "Là nền tảng tư tưởng và kim chỉ nam cho hành động",
+            "Là một bộ phận quan trọng",
+            "Là kim chỉ nam cho hành động",
+            "Là tư tưởng chủ đạo duy nhất"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 32 · Trang 10",
+        "evidence": "Cùng với chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh có vị trí như thế nào đối với Đảng Cộng sản Việt Nam?\nLà nền tảng tư tưởng và kim chỉ nam cho hành động\nLà một bộ phận quan trọng\nLà kim chỉ nam cho hành động\nLà tư tưởng chủ đạo duy nhất",
+        "references": [
+          {
+            "title": "Tham khảo · hochiminh.vn",
+            "url": "https://hochiminh.vn/tin-tuc/tu-tuong-ho-chi-minh-ngon-co-dan-dat-dat-nuoc-phat-trien-phon-vinh-hanh-phuc-6593"
+          }
+        ],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 53,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 4,
+            "page": 15,
+            "file": "C4. DCSVN va Nha nuoc cua ND, do ND va vi ND.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Cách diễn đạt đầy đủ bao gồm hai chức năng, làm cơ sở tư tưởng và định hướng hành động. Đại hội VII khẳng định đồng thời cả hai."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-033",
+      "finalExam": true,
+      "originalNumber": 33,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Nguyễn Ái Quốc đọc Luận cương của Lênin về vấn đề dân tộc và thuộc địa vào thời gian nào?",
+      "choices": [
+        "Tháng 12/1920",
+        "Tháng 1/1920",
+        "Tháng 5/1921",
+        "Tháng 7/1920"
+      ],
+      "answer": 3,
+      "explanation": "Bản Sơ thảo đăng trên báo Nhân đạo ngày 16 và 17/7/1920. Tháng 12 cùng năm là thời điểm diễn ra Đại hội Tua.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-033",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 33,
+          "page": 10,
+          "question": "Nguyễn Ái Quốc đọc Luận cương của Lênin về vấn đề dân tộc và thuộc địa vào thời gian nào?",
+          "choices": [
+            "Tháng 12/1920",
+            "Tháng 1/1920",
+            "Tháng 5/1921",
+            "Tháng 7/1920"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 33 · Trang 10",
+        "evidence": "Nguyễn Ái Quốc đọc Luận cương của Lênin về vấn đề dân tộc và thuộc địa vào thời gian nào?\nTháng 12/1920\nTháng 1/1920\nTháng 5/1921\nTháng 7/1920",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 31,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Bản Sơ thảo đăng trên báo Nhân đạo ngày 16 và 17/7/1920. Tháng 12 cùng năm là thời điểm diễn ra Đại hội Tua."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-034",
+      "finalExam": true,
+      "originalNumber": 34,
+      "chapter": 0,
+      "duplicateOf": "bank-eulogy-reader",
+      "question": "Ai là người đọc Điếu văn trong lễ truy điệu Chủ tịch Hồ Chí Minh năm 1969?",
+      "choices": [
+        "Trường Chinh",
+        "Võ Nguyên Giáp",
+        "Lê Duẩn",
+        "Phạm Văn Đồng"
+      ],
+      "answer": 2,
+      "explanation": "Bí thư thứ nhất Lê Duẩn đọc Điếu văn của Ban Chấp hành Trung ương Đảng trong lễ truy điệu tại Quảng trường Ba Đình.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-034",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 34,
+          "page": 10,
+          "question": "Ai là người đọc Điếu văn trong lễ truy điệu Chủ tịch Hồ Chí Minh năm 1969?",
+          "choices": [
+            "Trường Chinh",
+            "Võ Nguyên Giáp",
+            "Lê Duẩn",
+            "Phạm Văn Đồng"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 34 · Trang 10",
+        "evidence": "Ai là người đọc Điếu văn trong lễ truy điệu Chủ tịch Hồ Chí Minh năm 1969?\nTrường Chinh\nVõ Nguyên Giáp\nLê Duẩn\nPhạm Văn Đồng",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 46,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Bí thư thứ nhất Lê Duẩn đọc Điếu văn của Ban Chấp hành Trung ương Đảng trong lễ truy điệu tại Quảng trường Ba Đình."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-035",
+      "finalExam": true,
+      "originalNumber": 35,
+      "chapter": 0,
+      "duplicateOf": "bank-proletarian-path",
+      "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường nào?",
+      "choices": [
+        "Cách mạng tư sản",
+        "Cách mạng dân chủ",
+        "Cách mạng phong kiến",
+        "Cách mạng vô sản"
+      ],
+      "answer": 3,
+      "explanation": "Từ thực tiễn thất bại của các khuynh hướng cứu nước trước đó và ảnh hưởng của Cách mạng Tháng Mười, Người lựa chọn con đường cách mạng vô sản.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-035",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 35,
+          "page": 10,
+          "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường nào?",
+          "choices": [
+            "Cách mạng tư sản",
+            "Cách mạng dân chủ",
+            "Cách mạng phong kiến",
+            "Cách mạng vô sản"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 35 · Trang 10",
+        "evidence": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường nào?\nCách mạng tư sản\nCách mạng dân chủ\nCách mạng phong kiến\nCách mạng vô sản",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 3,
+            "page": 11,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 5,
+            "page": 19,
+            "file": "C5. Dai doan ket dan toc va doan ket quoc te.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Từ thực tiễn thất bại của các khuynh hướng cứu nước trước đó và ảnh hưởng của Cách mạng Tháng Mười, Người lựa chọn con đường cách mạng vô sản."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-036",
+      "finalExam": true,
+      "originalNumber": 36,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Một trong những yêu sách tám điểm của Nguyễn Ái Quốc tại Hội nghị Véc-xây là gì?",
+      "choices": [
+        "Đòi quyền bình đẳng về pháp lý cho nhân dân Đông Dương",
+        "Đòi quyền tự trị của dân tộc",
+        "Đòi Pháp rút quân về nước",
+        "Đòi độc lập hoàn toàn cho Việt Nam"
+      ],
+      "answer": 0,
+      "explanation": "Yêu sách năm 1919 đòi cải cách nền pháp lý, bảo đảm quyền tự do, dân chủ và bình đẳng. Văn bản chưa trực tiếp yêu cầu độc lập hoàn toàn.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-036",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 36,
+          "page": 11,
+          "question": "Một trong những yêu sách tám điểm của Nguyễn Ái Quốc tại Hội nghị Véc-xây là gì?",
+          "choices": [
+            "Đòi quyền bình đẳng về pháp lý cho nhân dân Đông Dương",
+            "Đòi quyền tự trị của dân tộc",
+            "Đòi Pháp rút quân về nước",
+            "Đòi độc lập hoàn toàn cho Việt Nam"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 36 · Trang 11",
+        "evidence": "Một trong những yêu sách tám điểm của Nguyễn Ái Quốc tại Hội nghị Véc-xây là gì?\nĐòi quyền bình đẳng về pháp lý cho nhân dân Đông Dương\nĐòi quyền tự trị của dân tộc\nĐòi Pháp rút quân về nước\nĐòi độc lập hoàn toàn cho Việt Nam",
+        "references": [
+          {
+            "title": "Tham khảo · baotanghochiminh.vn",
+            "url": "https://baotanghochiminh.vn/ban-yeu-sach-cua-nhan-dan-an-nam-gui-hoi-nghi-vecxay-cua-nguyen-ai-quoc-duoc-dang-tren-bao-yiche-pao-nghi-xa-bao.htm"
+          }
+        ],
+        "slides": [
+          {
+            "chapter": 3,
+            "page": 4,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Yêu sách năm 1919 đòi cải cách nền pháp lý, bảo đảm quyền tự do, dân chủ và bình đẳng. Văn bản chưa trực tiếp yêu cầu độc lập hoàn toàn."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-037",
+      "finalExam": true,
+      "originalNumber": 37,
+      "chapter": 0,
+      "duplicateOf": "bank-three-peoples",
+      "question": "“Dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc” là nội dung của học thuyết nào?",
+      "choices": [
+        "Chủ nghĩa Tam dân",
+        "Chủ nghĩa Mác – Lênin",
+        "Phật giáo",
+        "Nho giáo"
+      ],
+      "answer": 0,
+      "explanation": "Ba vế dân tộc, dân quyền, dân sinh là ba nội dung trong chủ nghĩa Tam dân của Tôn Trung Sơn.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-037",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 37,
+          "page": 11,
+          "question": "“Dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc” là nội dung của học thuyết nào?",
+          "choices": [
+            "Chủ nghĩa Tam dân",
+            "Chủ nghĩa Mác – Lênin",
+            "Phật giáo",
+            "Nho giáo"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 37 · Trang 11",
+        "evidence": "“Dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc” là nội dung của học thuyết nào?\nChủ nghĩa Tam dân\nChủ nghĩa Mác – Lênin\nPhật giáo\nNho giáo",
+        "references": [
+          {
+            "title": "Tham khảo · hochiminh.vn",
+            "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/van-dung-sang-tao-tu-tuong-ho-chi-minh-ve-quyen-con-nguoi-trong-boi-canh-moi-o-viet-nam-hien-nay-12230"
+          }
+        ],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 13,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Ba vế dân tộc, dân quyền, dân sinh là ba nội dung trong chủ nghĩa Tam dân của Tôn Trung Sơn."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-038",
+      "finalExam": true,
+      "originalNumber": 38,
+      "chapter": 0,
+      "duplicateOf": "bank-departure-baggage",
+      "question": "Trước khi ra đi tìm đường cứu nước, hành trang tinh thần quan trọng nhất của Nguyễn Tất Thành là gì?",
+      "choices": [
+        "Kinh nghiệm đấu tranh giai cấp",
+        "Chủ nghĩa yêu nước và truyền thống dân tộc",
+        "Lý luận cách mạng vô sản",
+        "Kiến thức về văn minh phương Tây"
+      ],
+      "answer": 1,
+      "explanation": "Lòng yêu nước và truyền thống dân tộc hình thành chí hướng cứu nước trước năm 1911. Việc tiếp cận lý luận cách mạng vô sản diễn ra về sau.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-038",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 38,
+          "page": 11,
+          "question": "Trước khi ra đi tìm đường cứu nước, hành trang tinh thần quan trọng nhất của Nguyễn Tất Thành là gì?",
+          "choices": [
+            "Kinh nghiệm đấu tranh giai cấp",
+            "Chủ nghĩa yêu nước và truyền thống dân tộc",
+            "Lý luận cách mạng vô sản",
+            "Kiến thức về văn minh phương Tây"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 38 · Trang 11",
+        "evidence": "Trước khi ra đi tìm đường cứu nước, hành trang tinh thần quan trọng nhất của Nguyễn Tất Thành là gì?\nKinh nghiệm đấu tranh giai cấp\nChủ nghĩa yêu nước và truyền thống dân tộc\nLý luận cách mạng vô sản\nKiến thức về văn minh phương Tây",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 29,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 8,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Lòng yêu nước và truyền thống dân tộc hình thành chí hướng cứu nước trước năm 1911. Việc tiếp cận lý luận cách mạng vô sản diễn ra về sau."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-039",
+      "finalExam": true,
+      "originalNumber": 39,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Trong những năm 1945–1969, tư tưởng Hồ Chí Minh phát triển theo hướng nào?",
+      "choices": [
+        "Hình thành cơ bản lý luận cách mạng",
+        "Tìm đường cứu nước",
+        "Khẳng định sự thất bại của các phong trào yêu nước",
+        "Tiếp tục phát triển, soi đường cho sự nghiệp cách mạng của Đảng và dân tộc"
+      ],
+      "answer": 3,
+      "explanation": "Giai đoạn này gắn với kháng chiến, kiến quốc và xây dựng xã hội mới. Theo cách chia của lớp, thời kỳ cuối đã bắt đầu từ tháng 1/1941, bao gồm cả những năm đề hỏi.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-039",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 39,
+          "page": 11,
+          "question": "Giai đoạn cuối cùng (1945–1969) trong sự phát triển tư tưởng Hồ Chí Minh có đặc điểm gì?",
+          "choices": [
+            "Hình thành cơ bản lý luận cách mạng",
+            "Tìm đường cứu nước",
+            "Khẳng định sự thất bại của các phong trào yêu nước",
+            "Tiếp tục phát triển, soi đường cho sự nghiệp cách mạng của Đảng và dân tộc"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 39 · Trang 11",
+        "evidence": "Trong những năm 1945–1969, tư tưởng Hồ Chí Minh phát triển theo hướng nào?\nHình thành cơ bản lý luận cách mạng\nTìm đường cứu nước\nKhẳng định sự thất bại của các phong trào yêu nước\nTiếp tục phát triển, soi đường cho sự nghiệp cách mạng của Đảng và dân tộc",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 36,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 37,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Giai đoạn này gắn với kháng chiến, kiến quốc và xây dựng xã hội mới. Theo cách chia của lớp, thời kỳ cuối đã bắt đầu từ tháng 1/1941, bao gồm cả những năm đề hỏi."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-040",
+      "finalExam": true,
+      "originalNumber": 40,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Phương pháp logic trong nghiên cứu tư tưởng Hồ Chí Minh nhằm mục đích gì?",
+      "choices": [
+        "Tìm ra bản chất, quy luật của hệ thống quan điểm",
+        "So sánh với các nhà tư tưởng khác",
+        "Ghi chép các sự kiện lịch sử",
+        "Tuyên truyền về thân thế, sự nghiệp của Người"
+      ],
+      "answer": 0,
+      "explanation": "Phương pháp logic khái quát những mối liên hệ bản chất và tất yếu từ tư liệu lịch sử cụ thể.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-040",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 40,
+          "page": 12,
+          "question": "Phương pháp logic trong nghiên cứu tư tưởng Hồ Chí Minh nhằm mục đích gì?",
+          "choices": [
+            "Tìm ra bản chất, quy luật của hệ thống quan điểm",
+            "So sánh với các nhà tư tưởng khác",
+            "Ghi chép các sự kiện lịch sử",
+            "Tuyên truyền về thân thế, sự nghiệp của Người"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 40 · Trang 12",
+        "evidence": "Phương pháp logic trong nghiên cứu tư tưởng Hồ Chí Minh nhằm mục đích gì?\nTìm ra bản chất, quy luật của hệ thống quan điểm\nSo sánh với các nhà tư tưởng khác\nGhi chép các sự kiện lịch sử\nTuyên truyền về thân thế, sự nghiệp của Người",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 1,
+            "page": 5,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Phương pháp logic khái quát những mối liên hệ bản chất và tất yếu từ tư liệu lịch sử cụ thể."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-041",
+      "finalExam": true,
+      "originalNumber": 41,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Hồ Chí Minh đã tiếp thu nội dung nào từ Tuyên ngôn Độc lập năm 1776 của Mỹ?",
+      "choices": [
+        "Tư tưởng bóc lột thuộc địa",
+        "Chủ nghĩa cá nhân",
+        "Quyền được sống, quyền tự do và quyền mưu cầu hạnh phúc",
+        "Quyền sở hữu tư nhân vô hạn"
+      ],
+      "answer": 2,
+      "explanation": "Từ các quyền cơ bản của con người trong Tuyên ngôn năm 1776, Hồ Chí Minh suy rộng ra quyền bình đẳng của các dân tộc.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-041",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 41,
+          "page": 12,
+          "question": "Hồ Chí Minh đã tiếp thu nội dung nào từ Tuyên ngôn Độc lập năm 1776 của Mỹ?",
+          "choices": [
+            "Tư tưởng bóc lột thuộc địa",
+            "Chủ nghĩa cá nhân",
+            "Quyền được sống, quyền tự do và quyền mưu cầu hạnh phúc",
+            "Quyền sở hữu tư nhân vô hạn"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 41 · Trang 12",
+        "evidence": "Hồ Chí Minh đã tiếp thu nội dung nào từ Tuyên ngôn Độc lập năm 1776 của Mỹ?\nTư tưởng bóc lột thuộc địa\nChủ nghĩa cá nhân\nQuyền được sống, quyền tự do và quyền mưu cầu hạnh phúc\nQuyền sở hữu tư nhân vô hạn",
+        "references": [
+          {
+            "title": "Tham khảo · hochiminh.vn",
+            "url": "https://hochiminh.vn/upload/3000001/20251024/786ba6cbfbb9aa4c66f7e55c826dce2bHO_CHI_MINH_TOAN_TAP_-_TAP_4.pdf#page=13"
+          }
+        ],
+        "slides": [
+          {
+            "chapter": 3,
+            "page": 5,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 3,
+            "page": 8,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Từ các quyền cơ bản của con người trong Tuyên ngôn năm 1776, Hồ Chí Minh suy rộng ra quyền bình đẳng của các dân tộc."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-042",
+      "finalExam": true,
+      "originalNumber": 42,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Sự kiện cách mạng nào trên thế giới năm 1917 đã ảnh hưởng sâu sắc đến sự lựa chọn con đường cứu nước của Hồ Chí Minh?",
+      "choices": [
+        "Phong trào Duy Tân",
+        "Cách mạng Tân Hợi (Trung Quốc)",
+        "Cách mạng Tháng Mười Nga",
+        "Cách mạng tư sản Pháp"
+      ],
+      "answer": 2,
+      "explanation": "Thắng lợi của Cách mạng Tháng Mười Nga năm 1917 mở ra triển vọng giải phóng cho các dân tộc thuộc địa và ảnh hưởng tới việc lựa chọn con đường cách mạng vô sản.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-042",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 42,
+          "page": 12,
+          "question": "Sự kiện cách mạng nào trên thế giới năm 1917 đã ảnh hưởng sâu sắc đến sự lựa chọn con đường cứu nước của Hồ Chí Minh?",
+          "choices": [
+            "Phong trào Duy Tân",
+            "Cách mạng Tân Hợi (Trung Quốc)",
+            "Cách mạng Tháng Mười Nga",
+            "Cách mạng tư sản Pháp"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 42 · Trang 12",
+        "evidence": "Sự kiện cách mạng nào trên thế giới năm 1917 đã ảnh hưởng sâu sắc đến sự lựa chọn con đường cứu nước của Hồ Chí Minh?\nPhong trào Duy Tân\nCách mạng Tân Hợi (Trung Quốc)\nCách mạng Tháng Mười Nga\nCách mạng tư sản Pháp",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 7,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 6,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Thắng lợi của Cách mạng Tháng Mười Nga năm 1917 mở ra triển vọng giải phóng cho các dân tộc thuộc địa và ảnh hưởng tới việc lựa chọn con đường cách mạng vô sản."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-043",
+      "finalExam": true,
+      "originalNumber": 43,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Tác phẩm Sửa đổi lối làm việc của Hồ Chí Minh năm 1947 chủ yếu bàn về vấn đề gì?",
+      "choices": [
+        "Chính sách ngoại giao",
+        "Xây dựng, chỉnh đốn Đảng và đạo đức cách mạng",
+        "Kỹ thuật tác chiến quân sự",
+        "Phát triển kinh tế nông nghiệp"
+      ],
+      "answer": 1,
+      "explanation": "Tác phẩm phân tích các khuyết điểm trong công tác, đề cao tự phê bình, sửa chữa tác phong và rèn luyện đạo đức của cán bộ, đảng viên.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-043",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 43,
+          "page": 12,
+          "question": "Tác phẩm Sửa đổi lối làm việc của Hồ Chí Minh năm 1947 chủ yếu bàn về vấn đề gì?",
+          "choices": [
+            "Chính sách ngoại giao",
+            "Xây dựng, chỉnh đốn Đảng và đạo đức cách mạng",
+            "Kỹ thuật tác chiến quân sự",
+            "Phát triển kinh tế nông nghiệp"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 43 · Trang 12",
+        "evidence": "Tác phẩm Sửa đổi lối làm việc của Hồ Chí Minh năm 1947 chủ yếu bàn về vấn đề gì?\nChính sách ngoại giao\nXây dựng, chỉnh đốn Đảng và đạo đức cách mạng\nKỹ thuật tác chiến quân sự\nPhát triển kinh tế nông nghiệp",
+        "references": [
+          {
+            "title": "Tham khảo · hochiminh.vn",
+            "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/tac-pham-sua-doi-loi-lam-viec-voi-su-nghiep-xay-dung-chinh-don-dang-theo-tu-tuong-ho-chi-minh-hien-nay-7893"
+          }
+        ],
+        "slides": [
+          {
+            "chapter": 4,
+            "page": 15,
+            "file": "C4. DCSVN va Nha nuoc cua ND, do ND va vi ND.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Tác phẩm phân tích các khuyết điểm trong công tác, đề cao tự phê bình, sửa chữa tác phong và rèn luyện đạo đức của cán bộ, đảng viên."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-044",
+      "finalExam": true,
+      "originalNumber": 44,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Việc học tập môn Tư tưởng Hồ Chí Minh giúp sinh viên đạt được điều gì?",
+      "choices": [
+        "Nâng cao bản lĩnh chính trị",
+        "Bồi dưỡng phẩm chất đạo đức cách mạng",
+        "Rèn luyện tư duy lý luận",
+        "Cả ba kết quả còn lại"
+      ],
+      "answer": 3,
+      "explanation": "Môn học kết hợp nâng cao năng lực tư duy lý luận với củng cố niềm tin, bản lĩnh chính trị và thực hành đạo đức cách mạng.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-044",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 44,
+          "page": 13,
+          "question": "Việc học tập môn Tư tưởng Hồ Chí Minh giúp sinh viên đạt được điều gì?",
+          "choices": [
+            "Nâng cao bản lĩnh chính trị",
+            "Bồi dưỡng phẩm chất đạo đức cách mạng",
+            "Rèn luyện tư duy lý luận",
+            "Tất cả các phương án trên"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 44 · Trang 13",
+        "evidence": "Việc học tập môn Tư tưởng Hồ Chí Minh giúp sinh viên đạt được điều gì?\nNâng cao bản lĩnh chính trị\nBồi dưỡng phẩm chất đạo đức cách mạng\nRèn luyện tư duy lý luận\nCả ba kết quả còn lại",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 1,
+            "page": 6,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          },
+          {
+            "chapter": 1,
+            "page": 7,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Môn học kết hợp nâng cao năng lực tư duy lý luận với củng cố niềm tin, bản lĩnh chính trị và thực hành đạo đức cách mạng."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-045",
+      "finalExam": true,
+      "originalNumber": 45,
+      "chapter": 0,
+      "duplicateOf": "bank-duc-thanh-teacher",
+      "question": "Nguyễn Tất Thành từng dạy học ở ngôi trường nào vào năm 1910?",
+      "choices": [
+        "Trường Quốc học Huế",
+        "Trường Đông Kinh Nghĩa Thục",
+        "Trường Dục Thanh ở Phan Thiết",
+        "Trường tiểu học Pháp – Việt ở Vinh"
+      ],
+      "answer": 2,
+      "explanation": "Trên đường vào Nam, Nguyễn Tất Thành dừng lại dạy học ở Trường Dục Thanh, Phan Thiết, trước khi đến Sài Gòn.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-045",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 45,
+          "page": 13,
+          "question": "Nguyễn Tất Thành từng dạy học ở ngôi trường nào vào năm 1910?",
+          "choices": [
+            "Trường Quốc học Huế",
+            "Trường Đông Kinh Nghĩa Thục",
+            "Trường Dục Thanh ở Phan Thiết",
+            "Trường tiểu học Pháp – Việt ở Vinh"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 45 · Trang 13",
+        "evidence": "Nguyễn Tất Thành từng dạy học ở ngôi trường nào vào năm 1910?\nTrường Quốc học Huế\nTrường Đông Kinh Nghĩa Thục\nTrường Dục Thanh ở Phan Thiết\nTrường tiểu học Pháp – Việt ở Vinh",
+        "references": [
+          {
+            "title": "Tham khảo · hochiminh.vn",
+            "url": "https://hochiminh.vn/book/cuoc-doi-su-nghiep/bien-nien-tieu-su-ho-chi-minh/ho-chi-minh-bien-nien-tieu-su-tap-1-19-5-1890-1929-21"
+          }
+        ],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 29,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Trên đường vào Nam, Nguyễn Tất Thành dừng lại dạy học ở Trường Dục Thanh, Phan Thiết, trước khi đến Sài Gòn."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-046",
+      "finalExam": true,
+      "originalNumber": 46,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Câu nói “Muốn người ta giúp cho, thì trước hết mình phải tự giúp lấy mình đã” thể hiện tư tưởng nào?",
+      "choices": [
+        "Độc lập, tự lực cánh sinh",
+        "Hợp tác quốc tế",
+        "Chủ nghĩa dân tộc cực đoan",
+        "Dựa dẫm vào bên ngoài"
+      ],
+      "answer": 0,
+      "explanation": "Tự lực cánh sinh đặt sức mình ở vị trí quyết định, tạo cơ sở để sự giúp đỡ từ bên ngoài phát huy tác dụng.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-046",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 46,
+          "page": 13,
+          "question": "Câu nói “Muốn người ta giúp cho, thì trước hết mình phải tự giúp lấy mình đã” thể hiện tư tưởng nào?",
+          "choices": [
+            "Độc lập, tự lực cánh sinh",
+            "Hợp tác quốc tế",
+            "Chủ nghĩa dân tộc cực đoan",
+            "Dựa dẫm vào bên ngoài"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 46 · Trang 13",
+        "evidence": "Câu nói “Muốn người ta giúp cho, thì trước hết mình phải tự giúp lấy mình đã” thể hiện tư tưởng nào?\nĐộc lập, tự lực cánh sinh\nHợp tác quốc tế\nChủ nghĩa dân tộc cực đoan\nDựa dẫm vào bên ngoài",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 5,
+            "page": 27,
+            "file": "C5. Dai doan ket dan toc va doan ket quoc te.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Tự lực cánh sinh đặt sức mình ở vị trí quyết định, tạo cơ sở để sự giúp đỡ từ bên ngoài phát huy tác dụng."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-047",
+      "finalExam": true,
+      "originalNumber": 47,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Đảng Cộng sản Việt Nam ra đời là kết quả của sự kết hợp giữa chủ nghĩa Mác – Lênin, phong trào công nhân và yếu tố nào?",
+      "choices": [
+        "Sự giúp đỡ của Quốc tế III",
+        "Phong trào dân chủ",
+        "Tư tưởng Nho giáo",
+        "Phong trào yêu nước"
+      ],
+      "answer": 3,
+      "explanation": "Phong trào yêu nước là yếu tố đặc thù của Việt Nam, bổ sung vào sự kết hợp giữa chủ nghĩa Mác – Lênin và phong trào công nhân.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-047",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 47,
+          "page": 13,
+          "question": "Đảng Cộng sản Việt Nam ra đời là kết quả của sự kết hợp giữa chủ nghĩa Mác – Lênin, phong trào công nhân và yếu tố nào?",
+          "choices": [
+            "Sự giúp đỡ của Quốc tế III",
+            "Phong trào dân chủ",
+            "Tư tưởng Nho giáo",
+            "Phong trào yêu nước"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 47 · Trang 13",
+        "evidence": "Đảng Cộng sản Việt Nam ra đời là kết quả của sự kết hợp giữa chủ nghĩa Mác – Lênin, phong trào công nhân và yếu tố nào?\nSự giúp đỡ của Quốc tế III\nPhong trào dân chủ\nTư tưởng Nho giáo\nPhong trào yêu nước",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 4,
+            "page": 12,
+            "file": "C4. DCSVN va Nha nuoc cua ND, do ND va vi ND.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Phong trào yêu nước là yếu tố đặc thù của Việt Nam, bổ sung vào sự kết hợp giữa chủ nghĩa Mác – Lênin và phong trào công nhân."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-048",
+      "finalExam": true,
+      "originalNumber": 48,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Tháng 12/1920, tại Pháp, Nguyễn Ái Quốc bỏ phiếu tán thành gia nhập tổ chức quốc tế nào?",
+      "choices": [
+        "Quốc tế III (Quốc tế Cộng sản)",
+        "Hội Liên minh thuộc địa",
+        "Quốc tế I",
+        "Quốc tế II"
+      ],
+      "answer": 0,
+      "explanation": "Tại Đại hội Tua, Nguyễn Ái Quốc tán thành việc gia nhập Quốc tế III và tham gia sáng lập Đảng Cộng sản Pháp.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-048",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 48,
+          "page": 14,
+          "question": "Tháng 12/1920, tại Pháp, Nguyễn Ái Quốc bỏ phiếu tán thành gia nhập tổ chức quốc tế nào?",
+          "choices": [
+            "Quốc tế III (Quốc tế Cộng sản)",
+            "Hội Liên minh thuộc địa",
+            "Quốc tế I",
+            "Quốc tế II"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 48 · Trang 14",
+        "evidence": "Tháng 12/1920, tại Pháp, Nguyễn Ái Quốc bỏ phiếu tán thành gia nhập tổ chức quốc tế nào?\nQuốc tế III (Quốc tế Cộng sản)\nHội Liên minh thuộc địa\nQuốc tế I\nQuốc tế II",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 2,
+            "page": 31,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "direct",
+          "reason": "Tại Đại hội Tua, Nguyễn Ái Quốc tán thành việc gia nhập Quốc tế III và tham gia sáng lập Đảng Cộng sản Pháp."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-049",
+      "finalExam": true,
+      "originalNumber": 49,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Nội dung cốt lõi của tư tưởng Hồ Chí Minh là gì?",
+      "choices": [
+        "Giải phóng giai cấp",
+        "Giải phóng dân tộc",
+        "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
+        "Xây dựng chủ nghĩa xã hội"
+      ],
+      "answer": 2,
+      "explanation": "Độc lập dân tộc là tiền đề để tiến lên chủ nghĩa xã hội. Chủ nghĩa xã hội tạo cơ sở bảo đảm nền độc lập bền vững.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-049",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 49,
+          "page": 14,
+          "question": "Nội dung cốt lõi của tư tưởng Hồ Chí Minh là gì?",
+          "choices": [
+            "Giải phóng giai cấp",
+            "Giải phóng dân tộc",
+            "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
+            "Xây dựng chủ nghĩa xã hội"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 49 · Trang 14",
+        "evidence": "Nội dung cốt lõi của tư tưởng Hồ Chí Minh là gì?\nGiải phóng giai cấp\nGiải phóng dân tộc\nĐộc lập dân tộc gắn liền với chủ nghĩa xã hội\nXây dựng chủ nghĩa xã hội",
+        "references": [],
+        "slides": [
+          {
+            "chapter": 3,
+            "page": 64,
+            "file": "C3. Doc lap dan toc va chu nghia xa hoi.pdf"
+          },
+          {
+            "chapter": 1,
+            "page": 2,
+            "file": "C1. Khai niem, doi tuong, phuong phap nghien cuu.pdf"
+          },
+          {
+            "chapter": 2,
+            "page": 53,
+            "file": "C2. Co so, qua trinh hinh thanh va phat trien.pdf"
+          }
+        ],
+        "slideMatch": {
+          "status": "context",
+          "reason": "Độc lập dân tộc là tiền đề để tiến lên chủ nghĩa xã hội. Chủ nghĩa xã hội tạo cơ sở bảo đảm nền độc lập bền vững."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
+    },
+    {
+      "id": "bank-mock1-050",
+      "finalExam": true,
+      "originalNumber": 50,
+      "chapter": 0,
+      "duplicateOf": null,
+      "question": "Trước khi qua đời, Hồ Chí Minh để lại tác phẩm quan trọng nào cho Đảng và nhân dân ta?",
+      "choices": [
+        "Tuyên ngôn Độc lập",
+        "Lời kêu gọi toàn quốc kháng chiến",
+        "Đường cách mệnh",
+        "Di chúc"
+      ],
+      "answer": 3,
+      "explanation": "Di chúc được viết và bổ sung trong những năm cuối đời, gửi gắm những lời căn dặn về Đảng, nhân dân và công việc sau chiến tranh.",
+      "kind": "mcq",
+      "keyOrigin": "reviewed",
+      "generatedDistractors": false,
+      "setIds": [
+        "mock-final-1"
+      ],
+      "groupIds": [
+        "mock-final-1-pdf"
+      ],
+      "occurrences": [
+        {
+          "id": "bank-mock1-050",
+          "setId": "mock-final-1",
+          "setTitle": "Đề thi thử cuối kỳ 1",
+          "subgroup": "pdf",
+          "number": 50,
+          "page": 14,
+          "question": "Trước khi qua đời, Hồ Chí Minh để lại tác phẩm quan trọng nào cho Đảng và nhân dân ta?",
+          "choices": [
+            "Tuyên ngôn Độc lập",
+            "Lời kêu gọi toàn quốc kháng chiến",
+            "Đường cách mệnh",
+            "Di chúc"
+          ],
+          "notes": []
+        }
+      ],
+      "source": {
+        "kind": "bank",
+        "label": "Đề thi thử cuối kỳ 1 · Câu 50 · Trang 14",
+        "evidence": "Trước khi qua đời, Hồ Chí Minh để lại tác phẩm quan trọng nào cho Đảng và nhân dân ta?\nTuyên ngôn Độc lập\nLời kêu gọi toàn quốc kháng chiến\nĐường cách mệnh\nDi chúc",
+        "references": [
+          {
+            "title": "Tham khảo · hochiminh.vn",
+            "url": "https://hochiminh.vn/hoc-va-lam-theo-bac/di-chuc/tuyet-doi-bi-mat-ban-di-chuc-cua-chu-tich-ho-chi-minh-viet-nam-1965-106"
+          }
+        ],
+        "slides": [],
+        "slideMatch": {
+          "status": "none",
+          "reason": "Di chúc được viết và bổ sung trong những năm cuối đời, gửi gắm những lời căn dặn về Đảng, nhân dân và công việc sau chiến tranh."
+        }
+      },
+      "editorialNote": "Đề Studocu AI đã được sửa lỗi chữ và hiệu đính. Đáp án luyện tập do biên tập chọn.",
+      "mockExam": true
     }
   ],
   "sets": [
@@ -26975,9 +30675,20 @@
     {
       "id": "final-exam",
       "title": "Trắc nghiệm cuối kỳ",
+      "period": "final",
       "description": "Theo thứ tự PDF · Chương 1–6",
       "rawCount": 193,
       "uniqueCount": 193,
+      "preservePositions": true,
+      "groups": []
+    },
+    {
+      "id": "mock-final-1",
+      "title": "Đề thi thử cuối kỳ 1",
+      "period": "final",
+      "description": "Studocu · 50 câu theo thứ tự PDF",
+      "rawCount": 50,
+      "uniqueCount": 50,
       "preservePositions": true,
       "groups": []
     }
@@ -27466,7 +31177,57 @@
     "bank-final-190": "bank-final-190",
     "bank-final-191": "bank-final-191",
     "bank-final-192": "bank-final-192",
-    "bank-final-193": "bank-final-193"
+    "bank-final-193": "bank-final-193",
+    "bank-mock1-001": "bank-marxist-nature",
+    "bank-mock1-002": "bank-patriotism-first",
+    "bank-mock1-003": "bank-mock1-003",
+    "bank-mock1-004": "bank-mock1-004",
+    "bank-mock1-005": "bank-definition-congress-xi",
+    "bank-mock1-006": "bank-period-1911-1920",
+    "bank-mock1-007": "bank-independent-thinking",
+    "bank-mock1-008": "bank-mock1-008",
+    "bank-mock1-009": "bank-mock1-009",
+    "bank-mock1-010": "bank-confucius-merit",
+    "bank-mock1-011": "bank-became-communist",
+    "bank-mock1-012": "bank-mock1-012",
+    "bank-mock1-013": "bank-method-party-science",
+    "bank-mock1-014": "bank-mock1-014",
+    "bank-mock1-015": "bank-mock1-015",
+    "bank-mock1-016": "bank-mock1-016",
+    "bank-mock1-017": "bank-mock1-017",
+    "bank-mock1-018": "bank-mock1-018",
+    "bank-mock1-019": "bank-mock1-019",
+    "bank-mock1-020": "bank-mock1-020",
+    "bank-mock1-021": "bank-mock1-021",
+    "bank-mock1-022": "bank-maternal-village",
+    "bank-mock1-023": "bank-mock1-023",
+    "bank-mock1-024": "bank-mock1-024",
+    "bank-mock1-025": "bank-marxist-nature",
+    "bank-mock1-026": "bank-mock1-026",
+    "bank-mock1-027": "bank-mock1-027",
+    "bank-mock1-028": "bank-will-start-year",
+    "bank-mock1-029": "bank-father-phobang-year",
+    "bank-mock1-030": "bank-basic-thought-period",
+    "bank-mock1-031": "bank-nguyen-ai-quoc-name",
+    "bank-mock1-032": "bank-final-001",
+    "bank-mock1-033": "bank-mock1-033",
+    "bank-mock1-034": "bank-eulogy-reader",
+    "bank-mock1-035": "bank-proletarian-path",
+    "bank-mock1-036": "bank-mock1-036",
+    "bank-mock1-037": "bank-three-peoples",
+    "bank-mock1-038": "bank-departure-baggage",
+    "bank-mock1-039": "bank-mock1-039",
+    "bank-mock1-040": "bank-mock1-040",
+    "bank-mock1-041": "bank-mock1-041",
+    "bank-mock1-042": "bank-mock1-042",
+    "bank-mock1-043": "bank-mock1-043",
+    "bank-mock1-044": "bank-mock1-044",
+    "bank-mock1-045": "bank-duc-thanh-teacher",
+    "bank-mock1-046": "bank-mock1-046",
+    "bank-mock1-047": "bank-mock1-047",
+    "bank-mock1-048": "bank-mock1-048",
+    "bank-mock1-049": "bank-mock1-049",
+    "bank-mock1-050": "bank-mock1-050"
   },
   "sourceOrder": {
     "t1-short-01": 0,
@@ -27952,17 +31713,67 @@
     "bank-final-190": 480,
     "bank-final-191": 481,
     "bank-final-192": 482,
-    "bank-final-193": 483
+    "bank-final-193": 483,
+    "bank-mock1-001": 484,
+    "bank-mock1-002": 485,
+    "bank-mock1-003": 486,
+    "bank-mock1-004": 487,
+    "bank-mock1-005": 488,
+    "bank-mock1-006": 489,
+    "bank-mock1-007": 490,
+    "bank-mock1-008": 491,
+    "bank-mock1-009": 492,
+    "bank-mock1-010": 493,
+    "bank-mock1-011": 494,
+    "bank-mock1-012": 495,
+    "bank-mock1-013": 496,
+    "bank-mock1-014": 497,
+    "bank-mock1-015": 498,
+    "bank-mock1-016": 499,
+    "bank-mock1-017": 500,
+    "bank-mock1-018": 501,
+    "bank-mock1-019": 502,
+    "bank-mock1-020": 503,
+    "bank-mock1-021": 504,
+    "bank-mock1-022": 505,
+    "bank-mock1-023": 506,
+    "bank-mock1-024": 507,
+    "bank-mock1-025": 508,
+    "bank-mock1-026": 509,
+    "bank-mock1-027": 510,
+    "bank-mock1-028": 511,
+    "bank-mock1-029": 512,
+    "bank-mock1-030": 513,
+    "bank-mock1-031": 514,
+    "bank-mock1-032": 515,
+    "bank-mock1-033": 516,
+    "bank-mock1-034": 517,
+    "bank-mock1-035": 518,
+    "bank-mock1-036": 519,
+    "bank-mock1-037": 520,
+    "bank-mock1-038": 521,
+    "bank-mock1-039": 522,
+    "bank-mock1-040": 523,
+    "bank-mock1-041": 524,
+    "bank-mock1-042": 525,
+    "bank-mock1-043": 526,
+    "bank-mock1-044": 527,
+    "bank-mock1-045": 528,
+    "bank-mock1-046": 529,
+    "bank-mock1-047": 530,
+    "bank-mock1-048": 531,
+    "bank-mock1-049": 532,
+    "bank-mock1-050": 533
   },
   "statistics": {
-    "sourceOccurrences": 484,
-    "uniqueItems": 318,
-    "duplicateOccurrencesRemoved": 166,
-    "gradable": 316,
+    "sourceOccurrences": 534,
+    "uniqueItems": 348,
+    "duplicateOccurrencesRemoved": 186,
+    "gradable": 346,
     "pending": 0,
     "essays": 2,
     "generatedDistractorItems": 23,
-    "displayItems": 362
+    "displayItems": 412
   },
   "chapters": [],
   "examForms": [],

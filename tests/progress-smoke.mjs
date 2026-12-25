@@ -316,9 +316,9 @@ const bank=JSON.parse(await fs.readFile(new URL('../dist/hcm-bank-data.json',imp
 const slideProgress=JSON.stringify({answers:{[hcm.questions[0].id]:hcm.questions[0].answer},bookmarks:[hcm.questions[0].id]});
 const bankPage=await boot({[existingKey]:existingWork,'dai-cuong-hcm-v1':slideProgress},{course:'bank',data:bank});
 assert.equal(bankPage.api.storageKey,'dai-cuong-hcm-bank-v1');
-assert.equal(bankPage.api.visibleQuestions().length,318);
+assert.equal(bankPage.api.visibleQuestions().length,348);
 assert(!bankPage.html.includes('Chương 0'));
-assert(bankPage.html.includes('318 mục không lặp'));
+assert(bankPage.html.includes('348 mục không lặp'));
 assert(!bankPage.html.includes('data-mode="exam"'));
 const firstBank=bankPage.api.current();
 assert(!bankPage.html.includes('bank-source-occurrence'));
@@ -353,13 +353,13 @@ assert(bankPage.html.includes('Gợi ý:'));
 assert.equal(Object.keys(bankPage.api.state.answers).length,countBefore,'Essay reveal is not a correct quiz answer');
 bankPage.click('[data-bank-kind]','all');
 bankPage.click('[data-mode]','reader');
-assert.equal([...bankPage.html.matchAll(/class="reader-item"/g)].length,318);
-assert.equal([...bankPage.html.matchAll(/class="bank-source-title"/g)].length,484,'Every original source occurrence is readable after deduplication');
+assert.equal([...bankPage.html.matchAll(/class="reader-item"/g)].length,348);
+assert.equal([...bankPage.html.matchAll(/class="bank-source-title"/g)].length,534,'Every original source occurrence is readable after deduplication');
 assert.equal(bankPage.memory.get('dai-cuong-hcm-v1'),slideProgress);
 assert.equal(bankPage.memory.get(existingKey),existingWork);
 const reloadedBank=await boot(Object.fromEntries(bankPage.memory),{course:'bank',data:bank});
 assert.equal(reloadedBank.api.state.answers[firstBank.id],firstBank.answer);
-console.log('PASS: bank deduplication, eight sets/subgroups, shared retries, reviewed questions and read-only essays, 484 source occurrences and three isolated progress stores');
+console.log('PASS: bank deduplication, nine sets/subgroups, shared retries, reviewed questions and read-only essays, 534 source occurrences and three isolated progress stores');
 
 bankPage.click('[data-bank-set]','past-exam-1');
 bankPage.click('[data-mode]','quiz');
@@ -396,7 +396,7 @@ bankPage.click('[data-answer]',String(past20.answer));
 assert.equal(bankPage.api.overall(),totalBeforeDuplicate+1,'Same content never inflates unique progress');
 bankPage.click('[data-bookmark]');
 bankPage.click('[data-bank-set]','all');
-assert.equal(bankPage.api.visibleQuestions().length,318);
+assert.equal(bankPage.api.visibleQuestions().length,348);
 assert(!bankPage.api.visibleQuestions().some(q=>q.duplicateOf));
 bankPage.click('[data-review]','saved');
 assert(bankPage.api.visibleQuestions().some(q=>q.id===past17.duplicateOf),'Bookmark in past exam appears on canonical item in All');
@@ -445,6 +445,26 @@ for(const [i,q] of finalItems.entries()){
 finals.click('[data-mode]','reader');
 assert.equal([...finals.html.matchAll(/class="reader-item"/g)].length,193);
 console.log('PASS: all 193 final positions, source visibility, grading, shuffle and direct URL');
+const mock=await boot({}, {course:'bank',data:bank,query:'&set=mock-final-1'});
+const trial=mock.api.visibleQuestions();
+assert.equal(trial.length,50);
+assert.equal(trial.filter(q=>q.duplicateOf).length,20);
+for(const [i,q] of trial.entries()){
+ mock.click('[data-index]',String(i));
+ assert.equal(q.originalNumber,i+1);
+ assert.equal(mock.api.current().id,q.id);
+ assert(mock.html.includes(q.source.label));
+ assert(!mock.html.includes('data-slide-image'));
+ assert.equal(mock.document.querySelectorAll('[data-answer]').length,4);
+ mock.key(String(q.answer+1));
+ assert(mock.html.includes('Chính xác · Đáp án'),q.id);
+ assert(mock.html.includes(q.explanation),q.id);
+ assert.equal(mock.html.includes('data-slide-image'),q.source.slides.length>0);
+ for(const ref of q.source.references)assert(mock.html.includes(ref.url));
+}
+mock.click('[data-bank-set]','final-exam');
+assert.equal(mock.api.visibleQuestions().length,193);
+console.log('PASS: mock final 1, 50 questions, explanations, evidence and scope switch');
 const c6=await boot({}, {course:'hcm',data:hcm});
 c6.click('[data-chapter]','6');
 assert.equal(c6.api.visibleQuestions().length,90);
@@ -518,7 +538,7 @@ hcmImages.click('[data-practice-retry]','question');
 assert(!hcmImages.html.includes('data-slide-image'));
 hcmImages.click('[data-mode]','reader');
 assert.equal(hcmImages.document.querySelectorAll('[data-slide-open]').length,254,'HCM reader shows all original chapter 1–6 images');
-console.log('PASS: 30 preserved exam positions, 318 deduplicated items, variant-aware progress/bookmarks, direct/context/absent evidence, image privacy, modal navigation and original PDF reader');
+console.log('PASS: 30 preserved exam positions, 348 deduplicated items, variant-aware progress/bookmarks, direct/context/absent evidence, image privacy, modal navigation and original PDF reader');
 
 for(const [course,data] of [['cnxh',raw],['hcm',hcm],['bank',bank]]){
  const retry=await boot({}, {course,data,shuffleOptions:true});

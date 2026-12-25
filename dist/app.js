@@ -17,8 +17,9 @@ let slideViewer=null,slideZoom=1;
 const storageKey = `dai-cuong-${isBank?'hcm-bank':isHcm?'hcm':'cnxh'}-${raw.questionRevision || 'v1'}`;
 let stored = {}, previous = {};
 try { stored = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch {}
-if(isBank && window.location.search.split('&').includes('set=final-exam') && stored.bankScope!=='final-exam'){
- Object.assign(stored,{bankScope:'final-exam',bankKind:'all',index:0,review:'all',reviewIds:null,search:''});
+const linkedSet=isBank && raw.sets.find(set=>set.period==='final' && window.location.search.replace(/^\?/,'').split('&').includes('set='+set.id));
+if(linkedSet && stored.bankScope!==linkedSet.id){
+ Object.assign(stored,{bankScope:linkedSet.id,bankKind:'all',index:0,review:'all',reviewIds:null,search:''});
 }
 try { if(!isHcm)previous = JSON.parse(localStorage.getItem('dai-cuong-cnxh-v1')) || {}; } catch {}
 const previousExamScores = Object.fromEntries(examForms.map(form=>{
@@ -364,7 +365,7 @@ function practiceOrder(q){
 }
 function practiceChoice(q,i){
  const choice=q.choices[i];
- if(!q.finalExam)return choice;
+ if(!q.finalExam||q.mockExam)return choice;
  // References in the PDF use the original letters. Recompute them after retries.
  const pair=/^(?:Tất )?cả a(?:, | và )b(?!, c)/i.test(choice)||/^Nhân dân có tất cả/.test(choice);
  if(!pair&&!/^(?:Cả |Tất cả |Không thuộc ba tác phẩm)/i.test(choice))return choice;
@@ -659,8 +660,8 @@ function selectBankScope(scope){
 
 }
 function renderBankSets(){
- const finals=raw.sets.filter(set=>set.id==='final-exam');
- const midterms=raw.sets.filter(set=>set.id!=='final-exam');
+ const finals=raw.sets.filter(set=>set.period==='final');
+ const midterms=raw.sets.filter(set=>set.period!=='final');
  const active=id=>state.bankScope===id;
  const inMidterms=midterms.some(set=>active(set.id)||set.groups.some(group=>active(group.id)));
  const button=(id,title,count,description='',subgroup=false)=>`
@@ -684,7 +685,7 @@ function renderBankSets(){
   ${button('all','Toàn bộ · Không lặp',raw.statistics.uniqueItems)}
  </div>
  <label class="bank-set-mobile">Chọn tập<select class="bank-set-select" aria-label="Chọn tập câu hỏi">
-  ${finals.map(options).join('')}
+  <optgroup label="Cuối kỳ">${finals.map(options).join('')}</optgroup>
   <optgroup label="Giữa kỳ">${midterms.map(options).join('')}</optgroup>
   ${option('all','Toàn bộ · Không lặp ('+raw.statistics.uniqueItems+')')}
  </select></label>`;
@@ -698,7 +699,7 @@ function bankOccurrenceLabel(record){if(record.setTitle)return `${record.setTitl
 function bankOriginalText(record){return [record.question,...record.choices.map((choice,index)=>`${letters[index]}. ${choice}`),record.providedAnswer?`Đáp án có sẵn trong nguồn: ${record.providedAnswer}`:'',...(record.notes||[])].filter(Boolean).join('\n');}
 function renderBankEvidence(q){
  const shown=state.practiceAnswers[q.id]!==undefined||state.bankRevealed.includes(q.id);
- return `<span class="evidence-label">${q.occurrences.length} vị trí trong ${q.setIds.length} tập</span>${shown?`${renderHcmSlideEvidence(q)}<p class="source-caption">${q.rechecked?'Đáp án luyện tập do biên tập chọn, chưa có khóa chính thức của giảng viên.':q.finalExam?'Bản hiệu đính từ PDF cuối kỳ. Dấu in đậm trong đề là gợi ý, chưa phải khóa chấm chính thức.':q.keyOrigin==='provided'?'Đáp án đúng có trong nguồn; ba phương án nhiễu được bổ sung.':q.kind==='mcq'?'Nguồn không kèm khóa chấm. Đáp án và giải thích do biên tập bổ sung.':q.kind==='essay'?'Câu tự luận · Gợi ý tham khảo, không chấm A/B/C/D.':'Chưa có đủ căn cứ để chấm một đáp án duy nhất.'}</p>${q.editorialNote?`<p class="bank-editorial-note">${escapeHtml(q.editorialNote)}</p>`:''}${q.occurrences.map((record,index)=>`<details class="bank-source-occurrence" ${index===0?'open':''}><summary>${escapeHtml(bankOccurrenceLabel(record))}</summary><div class="evidence-card ${index===0?'focused':''}">${escapeHtml(bankOriginalText(record))}</div></details>`).join('')}${q.source.references.length?`<div class="bank-references"><h3>Tham khảo đối chiếu</h3>${q.source.references.map(ref=>ref.url?`<a class="source-link" href="${escapeHtml(ref.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ref.title)} ↗</a>`:`<details class="source-transcript"><summary>${escapeHtml(ref.title)}</summary><div class="evidence-card">${escapeHtml(ref.text)}</div></details>`).join('')}</div>`:''}`:'<div class="evidence-placeholder">Chọn đáp án để xem câu gốc, giải thích và các vị trí xuất hiện. Với câu tự luận, bấm mở hướng dẫn.</div>'}`;
+ return `<span class="evidence-label">${q.occurrences.length} vị trí trong ${q.setIds.length} tập</span>${shown?`${renderHcmSlideEvidence(q)}<p class="source-caption">${q.rechecked?'Đáp án luyện tập do biên tập chọn, chưa có khóa chính thức của giảng viên.':q.mockExam?'Bản chép từ đề thi thử, có chuẩn hóa chính tả.':q.finalExam?'Bản hiệu đính từ PDF cuối kỳ. Dấu in đậm trong đề là gợi ý, chưa phải khóa chấm chính thức.':q.keyOrigin==='provided'?'Đáp án đúng có trong nguồn; ba phương án nhiễu được bổ sung.':q.kind==='mcq'?'Nguồn không kèm khóa chấm. Đáp án và giải thích do biên tập bổ sung.':q.kind==='essay'?'Câu tự luận · Gợi ý tham khảo, không chấm A/B/C/D.':'Chưa có đủ căn cứ để chấm một đáp án duy nhất.'}</p>${q.editorialNote?`<p class="bank-editorial-note">${escapeHtml(q.editorialNote)}</p>`:''}${q.occurrences.map((record,index)=>`<details class="bank-source-occurrence" ${index===0?'open':''}><summary>${escapeHtml(bankOccurrenceLabel(record))}</summary><div class="evidence-card ${index===0?'focused':''}">${escapeHtml(bankOriginalText(record))}</div></details>`).join('')}${q.source.references.length?`<div class="bank-references"><h3>Tham khảo đối chiếu</h3>${q.source.references.map(ref=>ref.url?`<a class="source-link" href="${escapeHtml(ref.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ref.title)} ↗</a>`:`<details class="source-transcript"><summary>${escapeHtml(ref.title)}</summary><div class="evidence-card">${escapeHtml(ref.text)}</div></details>`).join('')}</div>`:''}`:'<div class="evidence-placeholder">Chọn đáp án để xem câu gốc, giải thích và các vị trí xuất hiện. Với câu tự luận, bấm mở hướng dẫn.</div>'}`;
 }
 function renderBankReadOnly(q,qs){
  const essay=q.kind==='essay',shown=state.bankRevealed.includes(q.id);

@@ -37,12 +37,12 @@ def audit():
     past=[q for q in bank['questions'] if q.get('pastExam')]
     assert [q['occurrences'][0] for q in past]==parse()
     canonical={q['id']:q for q in bank['questions'] if not q.get('duplicateOf')}
-    assert len(canonical)==318 and len(past)==30
+    assert len(canonical)==348 and len(past)==30
     for q in past:
         if q.get('duplicateOf'): assert q['duplicateOf'] in canonical
     counts=Counter(q['source']['slideMatch']['status'] for q in bank['questions'])
     report=['# Đối chiếu ngân hàng HCM với sáu PDF gốc','',
-            'Đủ 362 bản câu hiển thị: 139 bản cũ + 30 vị trí Đề năm trước 1 + 193 vị trí Trắc nghiệm cuối kỳ. Toàn bộ gộp còn 318 nội dung.',
+            'Đủ 412 bản câu hiển thị: 139 bản cũ + 30 vị trí Đề năm trước 1 + 193 vị trí Trắc nghiệm cuối kỳ + 50 câu Đề thi thử cuối kỳ 1. Toàn bộ gộp còn 348 nội dung.',
             'direct: trang chứa nội dung trả lời; context: chỉ liên quan và còn thiếu chi tiết; none: không tìm thấy trong sáu PDF.',
             'Ảnh dùng đúng thứ tự trang PDF, đánh số từ 1, không tính theo số trang nội bộ của tài liệu khác.','',
             '| ID | Câu hỏi | Mức đối chiếu | Trang PDF | Căn cứ/giới hạn |','|---|---|---|---|---|']
@@ -53,7 +53,7 @@ def audit():
     report+=['','## Ôn theo slide','',f"480/480 câu giữ ánh xạ sectionId sang đúng trang PDF của chương 1–6. Có {len(course['slidePages'])} ảnh trang trong phần đọc.",
              '',f'Ngân hàng: {dict(counts)}. Mỗi câu có quyết định đối chiếu riêng, không có ánh xạ theo tìm từ khóa tự động.']
     (ROOT/'content/hcm-bank/slide-review-report.md').write_text('\n'.join(report)+'\n',encoding='utf-8')
-    return {'originalPDFs':6,'renderedPages':254,'slideCourseQuestions':480,'reviewedBankPositions':362,'allDeduplicated':318,'slideMatch':dict(counts)}
+    return {'originalPDFs':6,'renderedPages':254,'slideCourseQuestions':480,'reviewedBankPositions':412,'allDeduplicated':348,'slideMatch':dict(counts)}
 
 
 if __name__=='__main__': print(json.dumps(audit(),ensure_ascii=False,indent=2))

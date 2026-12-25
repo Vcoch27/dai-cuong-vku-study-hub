@@ -25,7 +25,7 @@ Mở từ ảnh bên phải hoặc nút chương/trang dưới giải thích. C�
 | --- | --- | --- |
 | **Chủ nghĩa xã hội khoa học** | 249 câu: 123 từ ghi chú, 126 từ slide; 8 đề giữa kỳ; 125 trang slide gốc | Học ghi chú trước, sau đó ôn ý chính từ slide chương 1–4 |
 | **Tư tưởng Hồ Chí Minh · Ôn theo slide** | 480 câu · Chương 1 có 30, chương 2 có 90, chương 3 có 120, chương 4 có 90, chương 5 có 60, chương 6 có 90 · 16 đề · 254 trang học liệu | Chọn từng chương, luyện câu hỏi và đối chiếu văn bản, ảnh PDF gốc |
-| **Tư tưởng Hồ Chí Minh · Ngân hàng riêng** | Sáu tập, **Đề năm trước 1** (30 câu) và [**Trắc nghiệm cuối kỳ**](https://dai-cuong-study-hub.vercel.app/?course=hcm&track=bank&set=final-exam) (193 vị trí). Mục Toàn bộ có 318 nội dung sau gộp trùng | Ôn theo tập/nhóm hoặc toàn bộ; xem bản câu gốc và các vị trí xuất hiện |
+| **Tư tưởng Hồ Chí Minh · Ngân hàng riêng** | Sáu tập, **Đề năm trước 1** (30 câu) và [**Trắc nghiệm cuối kỳ**](https://dai-cuong-study-hub.vercel.app/?course=hcm&track=bank&set=final-exam) (193 vị trí), [**Đề thi thử cuối kỳ 1**](https://dai-cuong-study-hub.vercel.app/?course=hcm&track=bank&set=mock-final-1) (50 câu). Mục Toàn bộ có 348 nội dung sau gộp trùng | Ôn theo tập/nhóm hoặc toàn bộ; xem bản câu gốc và các vị trí xuất hiện |
 
 Mỗi đề giữa kỳ có **30 câu trong 15 phút**, tự nộp khi hết giờ. HCM có bốn đề chương 1–2 và bốn đề riêng chương 3.
 
@@ -64,7 +64,7 @@ Tiến trình lưu bằng **localStorage trên trình duyệt đang dùng**, ch�
 - **Không có căn cứ trực tiếp trong sáu PDF:** chi tiết không có trong bộ slide đã nhận.
 - **Đã đối chiếu** giúp luyện riêng những câu vừa được hiệu đính. Hai câu tự luận có gợi ý và không tính điểm.
 
-Ngân hàng HCM có 316 câu trắc nghiệm và 2 mục tự luận sau gộp trùng. Đề năm trước 1 chấm đủ 30 câu, đề cuối kỳ chấm đủ 193 câu. Riêng câu 369 dùng gợi ý của bản đề vì chưa xác minh được số từ.
+Ngân hàng HCM có 346 câu trắc nghiệm và 2 mục tự luận sau gộp trùng. Đề năm trước 1 chấm đủ 30 câu, đề cuối kỳ chấm đủ 193 câu. Riêng câu 369 dùng gợi ý của bản đề vì chưa xác minh được số từ.
 
 ## Đóng góp dữ liệu
 

@@ -1,0 +1,812 @@
+[
+  {
+    "page": 2,
+    "number": 1,
+    "key": "D",
+    "duplicate": "marxist-nature",
+    "pages": "2.21,2.22",
+    "stem": "Yếu tố nào đóng vai trò quyết định bản chất thế giới quan khoa học và phương pháp luận của tư tưởng Hồ Chí Minh?",
+    "choices": [
+      "Tinh hoa văn hóa nhân loại",
+      "Phẩm chất cá nhân của Hồ Chí Minh",
+      "Văn hóa truyền thống dân tộc Việt Nam",
+      "Chủ nghĩa Mác – Lênin"
+    ],
+    "reason": "Chủ nghĩa Mác – Lênin cung cấp thế giới quan khoa học và phương pháp biện chứng để phân tích và giải quyết các vấn đề của cách mạng."
+  },
+  {
+    "page": 2,
+    "number": 2,
+    "key": "D",
+    "duplicate": "patriotism-first",
+    "pages": "2.8",
+    "stem": "Trong các giá trị truyền thống tốt đẹp của dân tộc Việt Nam, yếu tố nào giữ vai trò hàng đầu trong việc hình thành tư tưởng Hồ Chí Minh?",
+    "choices": [
+      "Tinh thần hiếu học",
+      "Lòng nhân ái, bao dung",
+      "Cần cù lao động",
+      "Chủ nghĩa yêu nước"
+    ],
+    "reason": "Chính lòng yêu nước thúc đẩy Nguyễn Tất Thành đi tìm con đường cứu nước, từ đó tiếp thu các nguồn tư tưởng khác."
+  },
+  {
+    "page": 2,
+    "number": 3,
+    "key": "B",
+    "duplicate": "-",
+    "pages": "2.21,2.22",
+    "stem": "Vai trò của chủ nghĩa Mác – Lênin đối với tư tưởng Hồ Chí Minh được thể hiện như thế nào?",
+    "choices": [
+      "Là cơ sở lý luận, kim chỉ nam cho hành động",
+      "Cả ba nhận định còn lại đều đúng",
+      "Là thành tố quan trọng nhất quyết định bản chất tư tưởng",
+      "Là một trong những nguồn gốc hình thành"
+    ],
+    "reason": "Ba nhận định lần lượt nói về chức năng, vai trò quyết định và vị trí trong các nguồn gốc lý luận. Các mặt này bổ sung cho nhau.",
+    "originalChoices": [
+      "Là cơ sở lý luận, kim chỉ nam cho hành động",
+      "Tất cả các phương án trên",
+      "Là thành tố quan trọng nhất quyết định bản chất tư tưởng",
+      "Là một trong những nguồn gốc hình thành"
+    ]
+  },
+  {
+    "page": 3,
+    "number": 4,
+    "key": "C",
+    "duplicate": "-",
+    "pages": "~2.32,2.33",
+    "stem": "Tác phẩm nào của Hồ Chí Minh được coi là sự chuẩn bị về mặt tư tưởng và tổ chức cho sự ra đời của Đảng Cộng sản Việt Nam?",
+    "choices": [
+      "Tuyên ngôn Độc lập",
+      "Lời kêu gọi toàn quốc kháng chiến",
+      "Đường cách mệnh",
+      "Bản án chế độ thực dân Pháp"
+    ],
+    "reason": "Đường cách mệnh tập hợp các bài giảng huấn luyện cán bộ tại Quảng Châu, nêu sự cần thiết của đảng cách mạng và cách tổ chức lực lượng.",
+    "url": "https://hochiminh.vn/book/cuoc-doi-su-nghiep/bien-nien-tieu-su-ho-chi-minh/ho-chi-minh-bien-nien-tieu-su-tap-1-19-5-1890-1929-21?categoryId=102001151"
+  },
+  {
+    "page": 3,
+    "number": 5,
+    "key": "C",
+    "duplicate": "definition-congress-xi",
+    "pages": "~1.2",
+    "stem": "Đại hội nào hoàn thiện định nghĩa tư tưởng Hồ Chí Minh, nhấn mạnh đây là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc?",
+    "choices": [
+      "Đại hội VII",
+      "Đại hội VI",
+      "Đại hội XI",
+      "Đại hội IX"
+    ],
+    "reason": "Đại hội IX nêu khái niệm năm 2001. Đại hội XI năm 2011 bổ sung, phát triển định nghĩa, nhấn mạnh giá trị tài sản tinh thần của Đảng và dân tộc.",
+    "url": "https://hochiminh.vn/tin-tuc/tu-tuong-ho-chi-minh-ngon-co-dan-dat-dat-nuoc-phat-trien-phon-vinh-hanh-phuc-6593",
+    "originalStem": "Định nghĩa tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam hoàn thiện và nêu rõ trong văn kiện đại hội đại biểu toàn quốc lần thứ mấy?"
+  },
+  {
+    "page": 3,
+    "number": 6,
+    "key": "A",
+    "duplicate": "period-1911-1920",
+    "pages": "2.30,2.31",
+    "stem": "Giai đoạn tìm thấy con đường cứu nước, giải phóng dân tộc của Hồ Chí Minh được xác định trong khoảng thời gian nào?",
+    "choices": [
+      "1911–1920",
+      "1930–1945",
+      "1920–1930",
+      "1890–1911"
+    ],
+    "reason": "Từ khi ra đi năm 1911 đến khi tiếp cận Luận cương của Lênin năm 1920, Nguyễn Ái Quốc tìm thấy con đường cách mạng vô sản."
+  },
+  {
+    "page": 3,
+    "number": 7,
+    "key": "A",
+    "duplicate": "independent-thinking",
+    "pages": "2.23,2.25",
+    "stem": "Yếu tố nào thuộc về nhân tố chủ quan trong sự hình thành tư tưởng Hồ Chí Minh?",
+    "choices": [
+      "Tư duy độc lập, sáng tạo và lòng yêu nước thương dân thiết tha",
+      "Sự ra đời của chủ nghĩa Mác – Lênin",
+      "Phong trào giải phóng dân tộc trên thế giới",
+      "Bối cảnh lịch sử dân tộc"
+    ],
+    "reason": "Nhân tố chủ quan nằm ở phẩm chất và năng lực của bản thân Hồ Chí Minh. Các phong trào và điều kiện lịch sử thuộc về hoàn cảnh khách quan."
+  },
+  {
+    "page": 4,
+    "number": 8,
+    "key": "B",
+    "duplicate": "-",
+    "pages": "~2.13,2.16",
+    "stem": "Hồ Chí Minh đã tiếp thu giá trị tích cực nào từ Nho giáo?",
+    "choices": [
+      "Tư tưởng trọng nam khinh nữ",
+      "Triết lý hành đạo, giúp đời, tu thân dưỡng tính",
+      "Sự khinh miệt đối với lao động chân tay",
+      "Tư tưởng thứ bậc quân thần nghiêm ngặt"
+    ],
+    "reason": "Tu dưỡng bản thân gắn với hành động giúp đời là mặt tích cực được kế thừa có chọn lọc từ Nho giáo."
+  },
+  {
+    "page": 4,
+    "number": 9,
+    "key": "D",
+    "duplicate": "-",
+    "pages": "~2.13,2.14",
+    "stem": "Hồ Chí Minh đã tiếp thu những mặt tích cực nào của Phật giáo?",
+    "choices": [
+      "Tư tưởng từ bi, hỷ xả, cứu khổ cứu nạn",
+      "Lòng thương người như thể thương thân",
+      "Tinh thần bình đẳng, dân chủ",
+      "Cả ba nội dung còn lại"
+    ],
+    "reason": "Từ bi và cứu khổ thể hiện lòng thương người. Tinh thần bình đẳng thể hiện ở việc chống phân biệt đẳng cấp. Các giá trị này cũng có thể gặp trong truyền thống Việt Nam.",
+    "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/gia-tri-cua-tu-tuong-ho-chi-minh-ve-tin-nguong-ton-giao-va-su-van-dung-de-bao-ve-nen-tang-tu-tuong-cua-10046",
+    "originalChoices": [
+      "Tư tưởng từ bi, hỷ xả, cứu khổ cứu nạn",
+      "Lòng thương người như thể thương thân",
+      "Tinh thần bình đẳng, dân chủ",
+      "Tất cả các phương án trên"
+    ]
+  },
+  {
+    "page": 4,
+    "number": 10,
+    "key": "A",
+    "duplicate": "confucius-merit",
+    "pages": "2.13",
+    "stem": "Theo Hồ Chí Minh, ưu điểm nổi bật của học thuyết Khổng Tử là gì?",
+    "choices": [
+      "Sự tu dưỡng đạo đức cá nhân",
+      "Quản lý xã hội bằng pháp luật",
+      "Tư tưởng đại đồng",
+      "Tinh thần hiếu học"
+    ],
+    "reason": "Khi so sánh các học thuyết, Hồ Chí Minh nhấn mạnh ưu điểm của Khổng Tử ở việc mỗi người tự rèn luyện đạo đức."
+  },
+  {
+    "page": 4,
+    "number": 11,
+    "key": "A",
+    "duplicate": "became-communist",
+    "pages": "2.31",
+    "stem": "Sự kiện nào đánh dấu việc Nguyễn Ái Quốc chính thức trở thành người cộng sản, từ lập trường yêu nước đến lập trường cộng sản?",
+    "choices": [
+      "Tham gia sáng lập Đảng Cộng sản Pháp tại Đại hội Tua (12/1920)",
+      "Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin (1920)",
+      "Gửi Bản yêu sách của nhân dân An Nam tới Hội nghị Véc-xây (1919)",
+      "Thành lập Hội Việt Nam Cách mạng Thanh niên (1925)"
+    ],
+    "reason": "Đọc Luận cương tháng 7 giúp Người tìm thấy con đường cứu nước. Việc bỏ phiếu tại Đại hội Tua tháng 12 đánh dấu bước chuyển về tổ chức và lập trường chính trị.",
+    "originalStem": "Sự kiện nào đánh dấu bước ngoặt về chất trong tư tưởng của Nguyễn Ái Quốc, từ chủ nghĩa yêu nước đến với chủ nghĩa cộng sản?"
+  },
+  {
+    "page": 5,
+    "number": 12,
+    "key": "C",
+    "duplicate": "-",
+    "pages": "2.32",
+    "stem": "Tác phẩm nào xuất bản năm 1925, tố cáo tội ác của thực dân Pháp tại các thuộc địa?",
+    "choices": [
+      "Vi hành",
+      "Đường cách mệnh",
+      "Bản án chế độ thực dân Pháp",
+      "Lời kêu gọi toàn quốc kháng chiến"
+    ],
+    "reason": "Bản án chế độ thực dân Pháp ra đời năm 1925. Đường cách mệnh xuất bản sau đó hai năm và tập trung vào lý luận cách mạng."
+  },
+  {
+    "page": 5,
+    "number": 13,
+    "key": "B",
+    "duplicate": "method-party-science",
+    "pages": "1.4",
+    "stem": "Nguyên tắc phương pháp luận nào trong nghiên cứu tư tưởng Hồ Chí Minh đòi hỏi vừa giữ vững lập trường chính trị vừa bảo đảm tính khách quan?",
+    "choices": [
+      "Quan điểm thực tiễn",
+      "Thống nhất giữa tính Đảng và tính khoa học",
+      "Quan điểm lịch sử – cụ thể",
+      "Quan điểm toàn diện và hệ thống"
+    ],
+    "reason": "Tính Đảng xác định lập trường nghiên cứu, còn tính khoa học đòi hỏi tôn trọng chứng cứ khách quan. Hai yêu cầu phải thống nhất.",
+    "originalStem": "Nguyên tắc phương pháp luận quan trọng hàng đầu trong nghiên cứu tư tưởng Hồ Chí Minh là gì?"
+  },
+  {
+    "page": 5,
+    "number": 14,
+    "key": "C",
+    "duplicate": "-",
+    "pages": "2.28,2.35",
+    "stem": "Giai đoạn vượt qua thử thách, giữ vững đường lối và phương pháp cách mạng Việt Nam đúng đắn, sáng tạo được xác định vào thời kỳ nào?",
+    "choices": [
+      "1911–1920",
+      "1945–1969",
+      "1930–1941",
+      "1921–1930"
+    ],
+    "reason": "Từ 4/2/1930 đến 28/1/1941, Người kiên trì bảo vệ đường lối giải phóng dân tộc. Đề gốc dùng cách chia đến năm 1945, còn slide lớp lấy ngày Người về nước làm mốc chuyển thời kỳ.",
+    "originalChoices": [
+      "1911–1920",
+      "1945–1969",
+      "1930–1945",
+      "1921–1930"
+    ]
+  },
+  {
+    "page": 5,
+    "number": 15,
+    "key": "A",
+    "duplicate": "-",
+    "pages": "~3.4,3.8",
+    "stem": "Câu nói nào trực tiếp thể hiện ước nguyện cá nhân mà Hồ Chí Minh gọi là mục tiêu tột bậc của đời mình?",
+    "choices": [
+      "Tôi chỉ có một sự ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập…",
+      "Cần, kiệm, liêm, chính, chí công vô tư",
+      "Đoàn kết, đoàn kết, đại đoàn kết",
+      "Không có gì quý hơn độc lập, tự do"
+    ],
+    "reason": "Lời bày tỏ ước nguyện còn nói đến tự do của dân và việc đồng bào có cơm ăn, áo mặc, được học hành. Khẩu hiệu về độc lập, tự do diễn đạt một chân lý chung."
+  },
+  {
+    "page": 6,
+    "number": 16,
+    "key": "C",
+    "duplicate": "-",
+    "pages": "~2.13",
+    "stem": "Hồ Chí Minh đã tiếp thu những gì từ văn hóa và tư tưởng phương Tây?",
+    "choices": [
+      "Tư tưởng dân chủ, tự do",
+      "Các giá trị nhân quyền",
+      "Cả ba nội dung còn lại",
+      "Cách làm việc và tư duy khoa học"
+    ],
+    "reason": "Việc tiếp thu bao gồm cả các giá trị chính trị về quyền con người lẫn tác phong làm việc và cách tư duy.",
+    "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/van-dung-sang-tao-tu-tuong-ho-chi-minh-ve-quyen-con-nguoi-trong-boi-canh-moi-o-viet-nam-hien-nay-12230",
+    "originalChoices": [
+      "Tư tưởng dân chủ, tự do",
+      "Các giá trị nhân quyền",
+      "Tất cả các phương án trên",
+      "Cách làm việc và tư duy khoa học"
+    ]
+  },
+  {
+    "page": 6,
+    "number": 17,
+    "key": "D",
+    "duplicate": "-",
+    "pages": "3.25",
+    "stem": "Hồ Chí Minh ví chủ nghĩa đế quốc giống con vật nào để chỉ rõ bản chất bóc lột ở cả chính quốc và thuộc địa?",
+    "choices": [
+      "Con bạch tuộc",
+      "Con rắn độc",
+      "Con hổ hung dữ",
+      "Con đỉa hai vòi"
+    ],
+    "reason": "Một vòi hút ở chính quốc, vòi kia hút ở thuộc địa. Hình ảnh này giải thích vì sao cách mạng ở hai nơi cần phối hợp."
+  },
+  {
+    "page": 6,
+    "number": 18,
+    "key": "D",
+    "duplicate": "-",
+    "pages": "~2.33",
+    "stem": "Cặp văn kiện nào do Nguyễn Ái Quốc soạn thảo thuộc Cương lĩnh chính trị đầu tiên của Đảng?",
+    "choices": [
+      "Tuyên ngôn Độc lập",
+      "Luận cương chính trị (10/1930)",
+      "Đường cách mệnh",
+      "Chánh cương vắn tắt, Sách lược vắn tắt"
+    ],
+    "reason": "Hai văn kiện được thông qua tại Hội nghị thành lập Đảng đầu năm 1930. Luận cương chính trị tháng 10 thuộc một thời điểm khác."
+  },
+  {
+    "page": 6,
+    "number": 19,
+    "key": "C",
+    "duplicate": "-",
+    "pages": "1.3,2.53,2.54",
+    "stem": "Môn học Tư tưởng Hồ Chí Minh có nhiệm vụ làm rõ những nội dung nào?",
+    "choices": [
+      "Cơ sở hình thành tư tưởng",
+      "Giá trị của tư tưởng đối với dân tộc và nhân loại",
+      "Cả ba nội dung còn lại",
+      "Nội dung các quan điểm về cách mạng Việt Nam"
+    ],
+    "reason": "Việc nghiên cứu bao gồm nguồn gốc, hệ thống quan điểm và giá trị của tư tưởng trong thực tiễn Việt Nam và thế giới.",
+    "originalChoices": [
+      "Cơ sở hình thành tư tưởng",
+      "Giá trị của tư tưởng đối với dân tộc và nhân loại",
+      "Tất cả các phương án trên",
+      "Nội dung các quan điểm về cách mạng Việt Nam"
+    ]
+  },
+  {
+    "page": 7,
+    "number": 20,
+    "key": "C",
+    "duplicate": "-",
+    "pages": "~2.35",
+    "stem": "Năm 1941, Hồ Chí Minh về nước trực tiếp lãnh đạo cách mạng tại địa danh nào?",
+    "choices": [
+      "Tân Trào, Tuyên Quang",
+      "Nam Đàn, Nghệ An",
+      "Pác Bó, Cao Bằng",
+      "Định Hóa, Thái Nguyên"
+    ],
+    "reason": "Sau khi trở về nước ngày 28/1/1941, Nguyễn Ái Quốc chọn Pác Bó làm nơi ở và hoạt động. Tân Trào gắn với giai đoạn chuẩn bị Tổng khởi nghĩa năm 1945.",
+    "url": "https://pacbo.hochiminh.vn/PacBodata/pano/info.html"
+  },
+  {
+    "page": 7,
+    "number": 21,
+    "key": "B",
+    "duplicate": "-",
+    "pages": "~2.53",
+    "stem": "Đại hội nào khởi xướng đường lối đổi mới toàn diện đất nước, mở ra giai đoạn mới trong vận dụng tư tưởng Hồ Chí Minh?",
+    "choices": [
+      "Đại hội X (2006)",
+      "Đại hội VI (1986)",
+      "Đại hội XIII (2021)",
+      "Đại hội VII (1991)"
+    ],
+    "reason": "Đại hội VI mở đầu công cuộc đổi mới năm 1986. Đại hội VII năm 1991 đánh dấu việc khẳng định tư tưởng Hồ Chí Minh cùng chủ nghĩa Mác – Lênin là nền tảng tư tưởng của Đảng.",
+    "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/van-dung-tu-tuong-ho-chi-minh-vao-nghien-cuu-phat-trien-sang-tao-ly-luan-o-viet-nam-trong-giai-doan-hien-nay-3786",
+    "originalStem": "Sự kiện nào đánh dấu tư tưởng Hồ Chí Minh tiếp tục được Đảng ta vận dụng sáng tạo trong công cuộc đổi mới đất nước?"
+  },
+  {
+    "page": 7,
+    "number": 22,
+    "key": "D",
+    "duplicate": "maternal-village",
+    "pages": "-",
+    "stem": "Quê ngoại của Chủ tịch Hồ Chí Minh là ở đâu theo địa danh lịch sử?",
+    "choices": [
+      "Làng Đỏ, xã Hưng Dũng",
+      "Làng Đình, xã Nghĩa Đàn",
+      "Làng Sen, xã Kim Liên",
+      "Làng Chùa, xã Kim Liên"
+    ],
+    "reason": "Làng Chùa còn gọi là Hoàng Trù, quê ngoại và nơi Người sinh ra. Làng Sen là quê nội.",
+    "url": "https://hochiminh.vn/upload/3000001/20251024/79ed914d48d49e14f16a4d8095ff7a33DTLNCTHCMTQH.pdf#page=10"
+  },
+  {
+    "page": 7,
+    "number": 23,
+    "key": "C",
+    "duplicate": "-",
+    "pages": "2.28,2.29",
+    "stem": "Nguyễn Tất Thành rời Bến Nhà Rồng ra đi tìm đường cứu nước vào ngày nào?",
+    "choices": [
+      "19/05/1911",
+      "05/06/1912",
+      "05/06/1911",
+      "17/07/1920"
+    ],
+    "reason": "Ngày 5/6/1911 mở đầu hành trình tìm đường cứu nước. Tháng 7/1920 gắn với việc đọc Luận cương của Lênin."
+  },
+  {
+    "page": 8,
+    "number": 24,
+    "key": "B",
+    "duplicate": "-",
+    "pages": "2.13",
+    "stem": "Theo Hồ Chí Minh, ưu điểm nổi bật của chủ nghĩa Tam dân của Tôn Trung Sơn là gì?",
+    "choices": [
+      "Tư tưởng hòa bình",
+      "Phù hợp với điều kiện nước ta",
+      "Tư tưởng dân chủ khoa học",
+      "Tinh thần đấu tranh giai cấp"
+    ],
+    "reason": "Khi đánh giá học thuyết của Tôn Dật Tiên, Hồ Chí Minh nhấn mạnh tính thích hợp của chính sách ấy với hoàn cảnh Việt Nam."
+  },
+  {
+    "page": 8,
+    "number": 25,
+    "key": "A",
+    "duplicate": "marxist-nature",
+    "pages": "2.21,2.22",
+    "stem": "Điền cụm từ còn thiếu. Chủ nghĩa … là cơ sở thế giới quan và phương pháp luận của tư tưởng Hồ Chí Minh.",
+    "choices": [
+      "Mác – Lênin",
+      "Yêu nước",
+      "Xã hội",
+      "Nhân đạo"
+    ],
+    "reason": "Chủ nghĩa yêu nước là động lực ban đầu. Chủ nghĩa Mác – Lênin cung cấp thế giới quan và phương pháp luận khoa học."
+  },
+  {
+    "page": 8,
+    "number": 26,
+    "key": "C",
+    "duplicate": "-",
+    "pages": "-",
+    "stem": "Luật sư người Anh nào trực tiếp bào chữa cho Nguyễn Ái Quốc ở Hồng Kông trong vụ án Tống Văn Sơ và giúp Người thoát khỏi cảnh giam giữ?",
+    "choices": [
+      "Tô-mát Xâu-tơn",
+      "V.I. Lênin",
+      "Luật sư Lô-dơ-bai",
+      "Luật sư Nô-oen Prit"
+    ],
+    "reason": "Luật sư Loseby trực tiếp bảo vệ Tống Văn Sơ ở Hồng Kông. Denis Pritt cũng tham gia hỗ trợ về pháp lý ở Anh nên cần phân biệt địa điểm và vai trò.",
+    "url": "https://baotanghochiminh.vn/nguyen-ai-quoc-bi-toa-an-toi-cao-hong-kong-xet-xu-phien-toa-thu-tam.htm",
+    "originalStem": "Ai là người đã giúp Nguyễn Ái Quốc thoát khỏi nhà tù thực dân Anh tại Hồng Kông năm 1932?"
+  },
+  {
+    "page": 8,
+    "number": 27,
+    "key": "A",
+    "duplicate": "-",
+    "pages": "~1.5",
+    "stem": "Trong nghiên cứu tư tưởng Hồ Chí Minh, phương pháp nào dùng để tái hiện quá trình hình thành tư tưởng theo trình tự thời gian?",
+    "choices": [
+      "Phương pháp lịch sử",
+      "Phương pháp phân tích",
+      "Phương pháp so sánh",
+      "Phương pháp logic"
+    ],
+    "reason": "Phương pháp lịch sử theo dõi sự kiện trong trình tự và hoàn cảnh cụ thể. Phương pháp logic đi sâu vào bản chất và quy luật."
+  },
+  {
+    "page": 9,
+    "number": 28,
+    "key": "A",
+    "duplicate": "will-start-year",
+    "pages": "-",
+    "stem": "Hồ Chí Minh bắt đầu viết bản Di chúc lịch sử vào năm nào?",
+    "choices": [
+      "1965",
+      "1968",
+      "1960",
+      "1969"
+    ],
+    "reason": "Người bắt đầu viết ngày 10/5/1965 và tiếp tục xem lại, bổ sung trong những năm sau. Năm 1969 là năm công bố Di chúc.",
+    "url": "https://hochiminh.vn/hoc-va-lam-theo-bac/di-chuc/tuyet-doi-bi-mat-ban-di-chuc-cua-chu-tich-ho-chi-minh-viet-nam-1965-106"
+  },
+  {
+    "page": 9,
+    "number": 29,
+    "key": "D",
+    "duplicate": "father-phobang-year",
+    "pages": "-",
+    "stem": "Cụ Nguyễn Sinh Sắc, thân phụ của Hồ Chí Minh, thi đậu Phó bảng vào năm nào?",
+    "choices": [
+      "1906",
+      "1910",
+      "1890",
+      "1901"
+    ],
+    "reason": "Cụ đỗ Phó bảng khoa Tân Sửu năm 1901. Năm 1906 là mốc cụ nhận chức ở Bộ Lễ.",
+    "url": "https://dongthap.hochiminh.vn/DongThapdata/pano/info.html"
+  },
+  {
+    "page": 9,
+    "number": 30,
+    "key": "A",
+    "duplicate": "basic-thought-period",
+    "pages": "2.32",
+    "stem": "Thời kỳ 1921–1930 trong quá trình phát triển tư tưởng Hồ Chí Minh được gọi là gì?",
+    "choices": [
+      "Thời kỳ hình thành cơ bản tư tưởng về cách mạng Việt Nam",
+      "Thời kỳ tìm thấy con đường cứu nước",
+      "Thời kỳ tư tưởng tiếp tục phát triển và hoàn thiện",
+      "Thời kỳ hình thành tư tưởng yêu nước"
+    ],
+    "reason": "Sau khi xác định con đường cứu nước, Người xây dựng những quan điểm cơ bản về cách mạng Việt Nam, thể hiện qua các tác phẩm và Cương lĩnh đầu năm 1930."
+  },
+  {
+    "page": 9,
+    "number": 31,
+    "key": "D",
+    "duplicate": "nguyen-ai-quoc-name",
+    "pages": "~3.4",
+    "stem": "Tên Nguyễn Ái Quốc lần đầu xuất hiện công khai gắn với sự kiện nào?",
+    "choices": [
+      "Khi lên tàu Amiral Latouche-Tréville năm 1911",
+      "Khi thành lập Đảng năm 1930",
+      "Khi tham dự Đại hội Tua năm 1920",
+      "Khi gửi Bản yêu sách của nhân dân An Nam năm 1919"
+    ],
+    "reason": "Bản yêu sách gửi Hội nghị Véc-xây tháng 6/1919 mang tên Nguyễn Ái Quốc. Mốc này có trước Đại hội Tua hơn một năm.",
+    "url": "https://baotanghochiminh.vn/ban-yeu-sach-cua-nhan-dan-an-nam-gui-hoi-nghi-vecxay-cua-nguyen-ai-quoc-duoc-dang-tren-bao-yiche-pao-nghi-xa-bao.htm"
+  },
+  {
+    "page": 10,
+    "number": 32,
+    "key": "A",
+    "duplicate": "final-001",
+    "pages": "2.53,4.15",
+    "stem": "Cùng với chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh có vị trí như thế nào đối với Đảng Cộng sản Việt Nam?",
+    "choices": [
+      "Là nền tảng tư tưởng và kim chỉ nam cho hành động",
+      "Là một bộ phận quan trọng",
+      "Là kim chỉ nam cho hành động",
+      "Là tư tưởng chủ đạo duy nhất"
+    ],
+    "reason": "Cách diễn đạt đầy đủ bao gồm hai chức năng, làm cơ sở tư tưởng và định hướng hành động. Đại hội VII khẳng định đồng thời cả hai.",
+    "url": "https://hochiminh.vn/tin-tuc/tu-tuong-ho-chi-minh-ngon-co-dan-dat-dat-nuoc-phat-trien-phon-vinh-hanh-phuc-6593"
+  },
+  {
+    "page": 10,
+    "number": 33,
+    "key": "D",
+    "duplicate": "-",
+    "pages": "2.31",
+    "stem": "Nguyễn Ái Quốc đọc Luận cương của Lênin về vấn đề dân tộc và thuộc địa vào thời gian nào?",
+    "choices": [
+      "Tháng 12/1920",
+      "Tháng 1/1920",
+      "Tháng 5/1921",
+      "Tháng 7/1920"
+    ],
+    "reason": "Bản Sơ thảo đăng trên báo Nhân đạo ngày 16 và 17/7/1920. Tháng 12 cùng năm là thời điểm diễn ra Đại hội Tua."
+  },
+  {
+    "page": 10,
+    "number": 34,
+    "key": "C",
+    "duplicate": "eulogy-reader",
+    "pages": "2.46",
+    "stem": "Ai là người đọc Điếu văn trong lễ truy điệu Chủ tịch Hồ Chí Minh năm 1969?",
+    "choices": [
+      "Trường Chinh",
+      "Võ Nguyên Giáp",
+      "Lê Duẩn",
+      "Phạm Văn Đồng"
+    ],
+    "reason": "Bí thư thứ nhất Lê Duẩn đọc Điếu văn của Ban Chấp hành Trung ương Đảng trong lễ truy điệu tại Quảng trường Ba Đình."
+  },
+  {
+    "page": 10,
+    "number": 35,
+    "key": "D",
+    "duplicate": "proletarian-path",
+    "pages": "3.11,5.19",
+    "stem": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường nào?",
+    "choices": [
+      "Cách mạng tư sản",
+      "Cách mạng dân chủ",
+      "Cách mạng phong kiến",
+      "Cách mạng vô sản"
+    ],
+    "reason": "Từ thực tiễn thất bại của các khuynh hướng cứu nước trước đó và ảnh hưởng của Cách mạng Tháng Mười, Người lựa chọn con đường cách mạng vô sản."
+  },
+  {
+    "page": 11,
+    "number": 36,
+    "key": "A",
+    "duplicate": "-",
+    "pages": "~3.4",
+    "stem": "Một trong những yêu sách tám điểm của Nguyễn Ái Quốc tại Hội nghị Véc-xây là gì?",
+    "choices": [
+      "Đòi quyền bình đẳng về pháp lý cho nhân dân Đông Dương",
+      "Đòi quyền tự trị của dân tộc",
+      "Đòi Pháp rút quân về nước",
+      "Đòi độc lập hoàn toàn cho Việt Nam"
+    ],
+    "reason": "Yêu sách năm 1919 đòi cải cách nền pháp lý, bảo đảm quyền tự do, dân chủ và bình đẳng. Văn bản chưa trực tiếp yêu cầu độc lập hoàn toàn.",
+    "url": "https://baotanghochiminh.vn/ban-yeu-sach-cua-nhan-dan-an-nam-gui-hoi-nghi-vecxay-cua-nguyen-ai-quoc-duoc-dang-tren-bao-yiche-pao-nghi-xa-bao.htm"
+  },
+  {
+    "page": 11,
+    "number": 37,
+    "key": "A",
+    "duplicate": "three-peoples",
+    "pages": "~2.13",
+    "stem": "“Dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc” là nội dung của học thuyết nào?",
+    "choices": [
+      "Chủ nghĩa Tam dân",
+      "Chủ nghĩa Mác – Lênin",
+      "Phật giáo",
+      "Nho giáo"
+    ],
+    "reason": "Ba vế dân tộc, dân quyền, dân sinh là ba nội dung trong chủ nghĩa Tam dân của Tôn Trung Sơn.",
+    "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/van-dung-sang-tao-tu-tuong-ho-chi-minh-ve-quyen-con-nguoi-trong-boi-canh-moi-o-viet-nam-hien-nay-12230"
+  },
+  {
+    "page": 11,
+    "number": 38,
+    "key": "B",
+    "duplicate": "departure-baggage",
+    "pages": "2.29,2.8",
+    "stem": "Trước khi ra đi tìm đường cứu nước, hành trang tinh thần quan trọng nhất của Nguyễn Tất Thành là gì?",
+    "choices": [
+      "Kinh nghiệm đấu tranh giai cấp",
+      "Chủ nghĩa yêu nước và truyền thống dân tộc",
+      "Lý luận cách mạng vô sản",
+      "Kiến thức về văn minh phương Tây"
+    ],
+    "reason": "Lòng yêu nước và truyền thống dân tộc hình thành chí hướng cứu nước trước năm 1911. Việc tiếp cận lý luận cách mạng vô sản diễn ra về sau."
+  },
+  {
+    "page": 11,
+    "number": 39,
+    "key": "D",
+    "duplicate": "-",
+    "pages": "2.36,2.37",
+    "stem": "Trong những năm 1945–1969, tư tưởng Hồ Chí Minh phát triển theo hướng nào?",
+    "choices": [
+      "Hình thành cơ bản lý luận cách mạng",
+      "Tìm đường cứu nước",
+      "Khẳng định sự thất bại của các phong trào yêu nước",
+      "Tiếp tục phát triển, soi đường cho sự nghiệp cách mạng của Đảng và dân tộc"
+    ],
+    "reason": "Giai đoạn này gắn với kháng chiến, kiến quốc và xây dựng xã hội mới. Theo cách chia của lớp, thời kỳ cuối đã bắt đầu từ tháng 1/1941, bao gồm cả những năm đề hỏi.",
+    "originalStem": "Giai đoạn cuối cùng (1945–1969) trong sự phát triển tư tưởng Hồ Chí Minh có đặc điểm gì?"
+  },
+  {
+    "page": 12,
+    "number": 40,
+    "key": "A",
+    "duplicate": "-",
+    "pages": "~1.5",
+    "stem": "Phương pháp logic trong nghiên cứu tư tưởng Hồ Chí Minh nhằm mục đích gì?",
+    "choices": [
+      "Tìm ra bản chất, quy luật của hệ thống quan điểm",
+      "So sánh với các nhà tư tưởng khác",
+      "Ghi chép các sự kiện lịch sử",
+      "Tuyên truyền về thân thế, sự nghiệp của Người"
+    ],
+    "reason": "Phương pháp logic khái quát những mối liên hệ bản chất và tất yếu từ tư liệu lịch sử cụ thể."
+  },
+  {
+    "page": 12,
+    "number": 41,
+    "key": "C",
+    "duplicate": "-",
+    "pages": "~3.5,3.8",
+    "stem": "Hồ Chí Minh đã tiếp thu nội dung nào từ Tuyên ngôn Độc lập năm 1776 của Mỹ?",
+    "choices": [
+      "Tư tưởng bóc lột thuộc địa",
+      "Chủ nghĩa cá nhân",
+      "Quyền được sống, quyền tự do và quyền mưu cầu hạnh phúc",
+      "Quyền sở hữu tư nhân vô hạn"
+    ],
+    "reason": "Từ các quyền cơ bản của con người trong Tuyên ngôn năm 1776, Hồ Chí Minh suy rộng ra quyền bình đẳng của các dân tộc.",
+    "url": "https://hochiminh.vn/upload/3000001/20251024/786ba6cbfbb9aa4c66f7e55c826dce2bHO_CHI_MINH_TOAN_TAP_-_TAP_4.pdf#page=13"
+  },
+  {
+    "page": 12,
+    "number": 42,
+    "key": "C",
+    "duplicate": "-",
+    "pages": "2.7,2.6",
+    "stem": "Sự kiện cách mạng nào trên thế giới năm 1917 đã ảnh hưởng sâu sắc đến sự lựa chọn con đường cứu nước của Hồ Chí Minh?",
+    "choices": [
+      "Phong trào Duy Tân",
+      "Cách mạng Tân Hợi (Trung Quốc)",
+      "Cách mạng Tháng Mười Nga",
+      "Cách mạng tư sản Pháp"
+    ],
+    "reason": "Thắng lợi của Cách mạng Tháng Mười Nga năm 1917 mở ra triển vọng giải phóng cho các dân tộc thuộc địa và ảnh hưởng tới việc lựa chọn con đường cách mạng vô sản."
+  },
+  {
+    "page": 12,
+    "number": 43,
+    "key": "B",
+    "duplicate": "-",
+    "pages": "~4.15",
+    "stem": "Tác phẩm Sửa đổi lối làm việc của Hồ Chí Minh năm 1947 chủ yếu bàn về vấn đề gì?",
+    "choices": [
+      "Chính sách ngoại giao",
+      "Xây dựng, chỉnh đốn Đảng và đạo đức cách mạng",
+      "Kỹ thuật tác chiến quân sự",
+      "Phát triển kinh tế nông nghiệp"
+    ],
+    "reason": "Tác phẩm phân tích các khuyết điểm trong công tác, đề cao tự phê bình, sửa chữa tác phong và rèn luyện đạo đức của cán bộ, đảng viên.",
+    "url": "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/nghien-cuu-tu-tuong-dao-duc-ho-chi-minh/tac-pham-sua-doi-loi-lam-viec-voi-su-nghiep-xay-dung-chinh-don-dang-theo-tu-tuong-ho-chi-minh-hien-nay-7893"
+  },
+  {
+    "page": 13,
+    "number": 44,
+    "key": "D",
+    "duplicate": "-",
+    "pages": "1.6,1.7",
+    "stem": "Việc học tập môn Tư tưởng Hồ Chí Minh giúp sinh viên đạt được điều gì?",
+    "choices": [
+      "Nâng cao bản lĩnh chính trị",
+      "Bồi dưỡng phẩm chất đạo đức cách mạng",
+      "Rèn luyện tư duy lý luận",
+      "Cả ba kết quả còn lại"
+    ],
+    "reason": "Môn học kết hợp nâng cao năng lực tư duy lý luận với củng cố niềm tin, bản lĩnh chính trị và thực hành đạo đức cách mạng.",
+    "originalChoices": [
+      "Nâng cao bản lĩnh chính trị",
+      "Bồi dưỡng phẩm chất đạo đức cách mạng",
+      "Rèn luyện tư duy lý luận",
+      "Tất cả các phương án trên"
+    ]
+  },
+  {
+    "page": 13,
+    "number": 45,
+    "key": "C",
+    "duplicate": "duc-thanh-teacher",
+    "pages": "~2.29",
+    "stem": "Nguyễn Tất Thành từng dạy học ở ngôi trường nào vào năm 1910?",
+    "choices": [
+      "Trường Quốc học Huế",
+      "Trường Đông Kinh Nghĩa Thục",
+      "Trường Dục Thanh ở Phan Thiết",
+      "Trường tiểu học Pháp – Việt ở Vinh"
+    ],
+    "reason": "Trên đường vào Nam, Nguyễn Tất Thành dừng lại dạy học ở Trường Dục Thanh, Phan Thiết, trước khi đến Sài Gòn.",
+    "url": "https://hochiminh.vn/book/cuoc-doi-su-nghiep/bien-nien-tieu-su-ho-chi-minh/ho-chi-minh-bien-nien-tieu-su-tap-1-19-5-1890-1929-21"
+  },
+  {
+    "page": 13,
+    "number": 46,
+    "key": "A",
+    "duplicate": "-",
+    "pages": "5.27",
+    "stem": "Câu nói “Muốn người ta giúp cho, thì trước hết mình phải tự giúp lấy mình đã” thể hiện tư tưởng nào?",
+    "choices": [
+      "Độc lập, tự lực cánh sinh",
+      "Hợp tác quốc tế",
+      "Chủ nghĩa dân tộc cực đoan",
+      "Dựa dẫm vào bên ngoài"
+    ],
+    "reason": "Tự lực cánh sinh đặt sức mình ở vị trí quyết định, tạo cơ sở để sự giúp đỡ từ bên ngoài phát huy tác dụng."
+  },
+  {
+    "page": 13,
+    "number": 47,
+    "key": "D",
+    "duplicate": "-",
+    "pages": "4.12",
+    "stem": "Đảng Cộng sản Việt Nam ra đời là kết quả của sự kết hợp giữa chủ nghĩa Mác – Lênin, phong trào công nhân và yếu tố nào?",
+    "choices": [
+      "Sự giúp đỡ của Quốc tế III",
+      "Phong trào dân chủ",
+      "Tư tưởng Nho giáo",
+      "Phong trào yêu nước"
+    ],
+    "reason": "Phong trào yêu nước là yếu tố đặc thù của Việt Nam, bổ sung vào sự kết hợp giữa chủ nghĩa Mác – Lênin và phong trào công nhân."
+  },
+  {
+    "page": 14,
+    "number": 48,
+    "key": "A",
+    "duplicate": "-",
+    "pages": "2.31",
+    "stem": "Tháng 12/1920, tại Pháp, Nguyễn Ái Quốc bỏ phiếu tán thành gia nhập tổ chức quốc tế nào?",
+    "choices": [
+      "Quốc tế III (Quốc tế Cộng sản)",
+      "Hội Liên minh thuộc địa",
+      "Quốc tế I",
+      "Quốc tế II"
+    ],
+    "reason": "Tại Đại hội Tua, Nguyễn Ái Quốc tán thành việc gia nhập Quốc tế III và tham gia sáng lập Đảng Cộng sản Pháp."
+  },
+  {
+    "page": 14,
+    "number": 49,
+    "key": "C",
+    "duplicate": "-",
+    "pages": "~3.64,1.2,2.53",
+    "stem": "Nội dung cốt lõi của tư tưởng Hồ Chí Minh là gì?",
+    "choices": [
+      "Giải phóng giai cấp",
+      "Giải phóng dân tộc",
+      "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
+      "Xây dựng chủ nghĩa xã hội"
+    ],
+    "reason": "Độc lập dân tộc là tiền đề để tiến lên chủ nghĩa xã hội. Chủ nghĩa xã hội tạo cơ sở bảo đảm nền độc lập bền vững."
+  },
+  {
+    "page": 14,
+    "number": 50,
+    "key": "D",
+    "duplicate": "-",
+    "pages": "-",
+    "stem": "Trước khi qua đời, Hồ Chí Minh để lại tác phẩm quan trọng nào cho Đảng và nhân dân ta?",
+    "choices": [
+      "Tuyên ngôn Độc lập",
+      "Lời kêu gọi toàn quốc kháng chiến",
+      "Đường cách mệnh",
+      "Di chúc"
+    ],
+    "reason": "Di chúc được viết và bổ sung trong những năm cuối đời, gửi gắm những lời căn dặn về Đảng, nhân dân và công việc sau chiến tranh.",
+    "url": "https://hochiminh.vn/hoc-va-lam-theo-bac/di-chuc/tuyet-doi-bi-mat-ban-di-chuc-cua-chu-tich-ho-chi-minh-viet-nam-1965-106"
+  }
+]
