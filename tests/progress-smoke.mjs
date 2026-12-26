@@ -354,12 +354,12 @@ assert.equal(Object.keys(bankPage.api.state.answers).length,countBefore,'Essay r
 bankPage.click('[data-bank-kind]','all');
 bankPage.click('[data-mode]','reader');
 assert.equal([...bankPage.html.matchAll(/class="reader-item"/g)].length,348);
-assert.equal([...bankPage.html.matchAll(/class="bank-source-title"/g)].length,534,'Every original source occurrence is readable after deduplication');
+assert.equal([...bankPage.html.matchAll(/class="bank-source-title"/g)].length,725,'Every original source occurrence is readable after deduplication');
 assert.equal(bankPage.memory.get('dai-cuong-hcm-v1'),slideProgress);
 assert.equal(bankPage.memory.get(existingKey),existingWork);
 const reloadedBank=await boot(Object.fromEntries(bankPage.memory),{course:'bank',data:bank});
 assert.equal(reloadedBank.api.state.answers[firstBank.id],firstBank.answer);
-console.log('PASS: bank deduplication, nine sets/subgroups, shared retries, reviewed questions and read-only essays, 534 source occurrences and three isolated progress stores');
+console.log('PASS: bank deduplication, ten sets/subgroups, shared retries, reviewed questions and read-only essays, 725 source occurrences and three isolated progress stores');
 
 bankPage.click('[data-bank-set]','past-exam-1');
 bankPage.click('[data-mode]','quiz');
@@ -465,6 +465,29 @@ for(const [i,q] of trial.entries()){
 mock.click('[data-bank-set]','final-exam');
 assert.equal(mock.api.visibleQuestions().length,193);
 console.log('PASS: mock final 1, 50 questions, explanations, evidence and scope switch');
+const word=await boot({}, {course:'bank',data:bank,query:'&set=nghiem-trac'});
+const wordItems=word.api.visibleQuestions();
+assert.equal(wordItems.length,191);
+for(const [i,q] of wordItems.entries()){
+ const number=i+1;
+ const pos=number<=92?number:number===93?96:number<=96?number-1:number+2;
+ const base=finalItems[pos-1];
+ assert.equal(q.originalNumber,number);
+ assert.equal(q.duplicateOf,base.duplicateOf||base.id);
+ assert.equal(q.answer,base.answer);
+ assert.deepEqual(q.choices,base.choices);
+ assert.deepEqual(q.source.slides,base.source.slides);
+ word.click('[data-index]',String(i));
+ assert(word.html.includes(q.source.label));
+ assert(!word.html.includes('data-slide-image'));
+ word.key(String(q.answer+1));
+ assert(word.html.includes('Chính xác · Đáp án'),q.id);
+ assert(word.html.includes(q.explanation),q.id);
+ assert.equal(word.html.includes('data-slide-image'),q.source.slides.length>0);
+}
+word.click('[data-mode]','reader');
+assert.equal([...word.html.matchAll(/class="reader-item"/g)].length,191);
+console.log('PASS: 191 Word positions, reviewed answers, source ordering and slide reveal');
 const c6=await boot({}, {course:'hcm',data:hcm});
 c6.click('[data-chapter]','6');
 assert.equal(c6.api.visibleQuestions().length,90);

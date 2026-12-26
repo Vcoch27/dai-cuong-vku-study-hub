@@ -8,6 +8,41 @@ TITLE = 'Trắc nghiệm cuối kỳ'
 SOURCE = Path(__file__).parent / 'content/hcm-bank/final-exam.txt'
 
 
+def append_nghiem_trac(data):
+    """Reuse reviewed PDF answers, but keep the Word order and source text."""
+    rows = json.loads(SOURCE.with_name('nghiem-trac.json').read_text(encoding='utf-8'))
+    assert [r['number'] for r in rows] == list(range(1, 192))
+    assert sorted(r['finalPosition'] for r in rows) == [i for i in range(1,194) if i not in (97,98)]
+    by_id = {q['id']: q for q in data['questions']}
+    sid, title = 'nghiem-trac', 'Nghiệm Trắc · Cuối kỳ'
+    for row in rows:
+        number = row['number']
+        uid = f'bank-word-{number:03}'
+        base = by_id[f"bank-final-{row['finalPosition']:03}"]
+        assert base['kind']=='mcq' and len(base['choices'])==len(row['choices'])
+        parent = by_id[base.get('duplicateOf') or base['id']]
+        record = dict(id=uid, setId=sid, setTitle=title, subgroup='word', number=number,
+                      question=row['question'], choices=row['choices'], notes=[])
+        parent['occurrences'].append(record)
+        if sid not in parent['setIds']:
+            parent['setIds'].append(sid)
+            parent['groupIds'].append(sid+'-word')
+        data['sourceMap'][uid] = parent['id']
+        data['sourceOrder'][uid] = len(data['sourceOrder'])
+        source = dict(base['source'], label=f'{title} · Câu {number}',
+                      evidence='\n'.join([row['question'], *row['choices']]))
+        item = dict(base, id=uid, wordExam=True, originalNumber=number, duplicateOf=parent['id'],
+                    occurrences=[record], source=source, setIds=[sid], groupIds=[sid+'-word'])
+        if base['keyOrigin']=='pdf-hint':
+            item['editorialNote']='Chấm theo gợi ý ở câu 369 của bản PDF cuối kỳ. Số từ chưa được xác minh độc lập.'
+        data['questions'].append(item)
+    data['sets'].append(dict(id=sid, title=title, period='final', description='Theo thứ tự bản Word',
+                             rawCount=len(rows), uniqueCount=len(rows), preservePositions=True, groups=[]))
+    count = len(data['sourceMap'])
+    data['statistics'].update(sourceOccurrences=count, displayItems=len(data['questions']),
+                              duplicateOccurrencesRemoved=count-data['statistics']['uniqueItems'])
+
+
 def extend(data):
     rows = SOURCE.read_text(encoding='utf-8').splitlines()
     assert len(rows) == 193

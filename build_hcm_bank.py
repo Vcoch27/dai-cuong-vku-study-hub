@@ -134,6 +134,8 @@ def build():
     extend_final(result)
     attach_bank(result)
     apply_review(result)
+    from extend_hcm_final import append_nghiem_trac
+    append_nghiem_trac(result)
     (ROOT/'dist/hcm-bank-data.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps(result['statistics']))
     return result

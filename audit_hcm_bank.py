@@ -11,9 +11,9 @@ def audit():
     data = json.loads((ROOT/'dist/hcm-bank-data.json').read_text(encoding='utf-8'))
     source = json.loads((ROOT/'content/hcm-bank/imported.json').read_text(encoding='utf-8'))
     questions = data['questions']
-    assert len(questions) == len({q['id'] for q in questions}) == 412
+    assert len(questions) == len({q['id'] for q in questions}) == 603
     canonical = [q for q in questions if not q.get('duplicateOf')]
-    final = [q for q in questions if q.get('finalExam') and not q.get('mockExam')]
+    final = [q for q in questions if q.get('finalExam') and not q.get('mockExam') and not q.get('wordExam')]
     assert len(final) == 193
     mock = [q for q in questions if q.get('mockExam')]
     assert [q['originalNumber'] for q in mock] == list(range(1,51))
@@ -33,10 +33,10 @@ def audit():
     assert [q['originalNumber'] for q in past]==list(range(1,31))
     original = {r['id']:r for r in source['records']}
     occurrences = [r for q in canonical for r in q['occurrences']]
-    assert len(occurrences) == len({r['id'] for r in occurrences}) == 534
+    assert len(occurrences) == len({r['id'] for r in occurrences}) == 725
     assert {r['id']:r for r in occurrences if not r.get('setTitle')} == original
-    assert len(data['sets']) == 9
-    assert len(data['sourceMap']) == 534
+    assert len(data['sets']) == 10
+    assert len(data['sourceMap']) == 725
     for q in questions:
         assert q['setIds'] == list(dict.fromkeys(r['setId'] for r in q['occurrences']))
         assert set(q['groupIds']) == {f"{r['setId']}-{r['subgroup']}" for r in q['occurrences']}
