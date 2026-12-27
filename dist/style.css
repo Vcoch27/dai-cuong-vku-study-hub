@@ -195,3 +195,24 @@
 @media(min-width:861px) and (max-width:1100px){
  .mode-quiz .header-right{display:none}
 }
+.question-meta,.question-actions,.voice-controls{flex-wrap:wrap}
+.question-actions,.voice-controls,.voice-controls label,.voice-toggle{display:flex;align-items:center;gap:8px}
+.question-actions{max-width:100%;margin-left:auto}
+.voice-controls{gap:6px;min-width:0;flex:1 1 auto}
+.voice-controls select{font:inherit;font-size:12px;font-weight:600;color:#284b76;background:white;border:1px solid #d7e2ef;border-radius:8px;padding:6px 4px;min-height:33px;cursor:pointer}
+.voice-controls label{font-size:12px;color:#526883;gap:4px;cursor:pointer;min-height:33px;white-space:nowrap}
+.voice-controls input{margin:0;accent-color:#21589f}
+.voice-toggle[aria-pressed="true"]{background:#eaf2ff;color:#154d95;border-color:#82a9e1}
+[data-speech-error]:empty{display:none}
+[data-speech-error]{flex-basis:100%;color:#a03625}
+@media(max-width:600px){
+ .question-actions{width:100%;margin:0;gap:5px}
+ .voice-controls .voice-toggle{padding:7px;gap:4px}
+ .question-meta{gap:7px}
+}
+@media(max-width:360px){
+ .voice-toggle svg{display:none}
+ .voice-controls{gap:4px}
+ .question-actions .outline-button{padding-inline:5px}
+ .voice-controls select{padding-inline:1px}
+}

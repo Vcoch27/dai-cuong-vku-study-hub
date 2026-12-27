@@ -706,7 +706,7 @@ function renderBankReadOnly(q,qs){
  const round=roundInfo(qs);
  const last=state.index===qs.length-1;
  const backToPractice=last&&round.total&&!browsing();
- return `<article class="question-card"><div class="question-meta"><div class="meta-left"><span class="badge">Mục ${state.index+1} / ${qs.length}</span><span class="badge neutral">${essay?'Tự luận':'Cần đối chiếu'}${q.finalExam?' · '+q.source.label:''}</span></div><button class="outline-button" data-bookmark="${q.id}">${isBookmarked(q)?'★ Đã lưu':'☆ Lưu câu'}</button></div><h2 class="question-title">${escapeHtml(q.question)}</h2><p class="bank-editorial-note">${essay?'Câu mở, không có một đáp án A/B/C/D để chấm tự động.':escapeHtml(q.editorialNote)}</p>${q.choices.length?`<ol class="bank-original-options" type="A">${q.choices.map(choice=>`<li>${escapeHtml(choice)}</li>`).join('')}</ol>`:''}<button class="outline-button" data-bank-reveal="${q.id}">${shown?'Ẩn hướng dẫn':essay?'Xem gợi ý trả lời':'Mở hướng dẫn đối chiếu'}</button>${shown?`<div class="answer-box">${escapeHtml(q.explanation)}${state.mode==='quiz'&&study.cards[canonicalId(q)]?.misses>=3?`<p>Bạn đã sai câu này ${study.cards[canonicalId(q)].misses} lần. Hãy đối chiếu với học liệu trước khi làm lại.</p>`:''}${renderExplanationSlideLinks(q)}</div>`:''}<div class="question-footer"><button class="nav-button" data-nav="-1" ${state.index===0?'disabled':''}>← Câu trước</button><span class="progress-copy">Không tính vào tiến độ trắc nghiệm</span>${backToPractice?`<button class="nav-button primary" data-study="${round.complete?'result':'missing'}">${round.complete?'Xem tổng kết':'Làm tiếp '+round.missing.length+' câu'}</button>`:`<button class="nav-button primary" data-nav="1" ${last?'disabled':''}>Câu tiếp theo →</button>`}</div></article><section class="grid-section"><div class="grid-heading"><span>Danh sách câu hỏi</span><span>${qs.length} mục</span></div><div class="number-grid">${qs.map((item,index)=>`<button data-index="${index}" class="${state.index===index?'current':''} ${state.practiceAnswers[item.id]===undefined?'':state.practiceAnswers[item.id]===item.answer?'done':'failed'}" aria-label="Câu ${index+1}">${index+1}</button>`).join('')}</div></section>`;
+ return `<article class="question-card"><div class="question-meta"><div class="meta-left"><span class="badge">Mục ${state.index+1} / ${qs.length}</span><span class="badge neutral">${essay?'Tự luận':'Cần đối chiếu'}${q.finalExam?' · '+q.source.label:''}</span></div><div class="question-actions">${voiceControls(q)}<button class="outline-button" data-bookmark="${q.id}">${isBookmarked(q)?'★ Đã lưu':'☆ Lưu câu'}</button></div></div><h2 class="question-title">${escapeHtml(q.question)}</h2><p class="bank-editorial-note">${essay?'Câu mở, không có một đáp án A/B/C/D để chấm tự động.':escapeHtml(q.editorialNote)}</p>${q.choices.length?`<ol class="bank-original-options" type="A">${q.choices.map(choice=>`<li>${escapeHtml(choice)}</li>`).join('')}</ol>`:''}<button class="outline-button" data-bank-reveal="${q.id}">${shown?'Ẩn hướng dẫn':essay?'Xem gợi ý trả lời':'Mở hướng dẫn đối chiếu'}</button>${shown?`<div class="answer-box">${escapeHtml(q.explanation)}${state.mode==='quiz'&&study.cards[canonicalId(q)]?.misses>=3?`<p>Bạn đã sai câu này ${study.cards[canonicalId(q)].misses} lần. Hãy đối chiếu với học liệu trước khi làm lại.</p>`:''}${renderExplanationSlideLinks(q)}</div>`:''}<div class="question-footer"><button class="nav-button" data-nav="-1" ${state.index===0?'disabled':''}>← Câu trước</button><span class="progress-copy">Không tính vào tiến độ trắc nghiệm</span>${backToPractice?`<button class="nav-button primary" data-study="${round.complete?'result':'missing'}">${round.complete?'Xem tổng kết':'Làm tiếp '+round.missing.length+' câu'}</button>`:`<button class="nav-button primary" data-nav="1" ${last?'disabled':''}>Câu tiếp theo →</button>`}</div></article><section class="grid-section"><div class="grid-heading"><span>Danh sách câu hỏi</span><span>${qs.length} mục</span></div><div class="number-grid">${qs.map((item,index)=>`<button data-index="${index}" class="${state.index===index?'current':''} ${state.practiceAnswers[item.id]===undefined?'':state.practiceAnswers[item.id]===item.answer?'done':'failed'}" aria-label="Câu ${index+1}">${index+1}</button>`).join('')}</div></section>`;
 }
 function renderCoursePreparation(mode){
  const selected=raw.chapters.find(chapter=>chapter.id===state.chapter);
@@ -721,7 +721,7 @@ function renderQuiz(q,qs){
  if(isBank&&q.kind!=='mcq')return renderBankReadOnly(q,qs);
  const selected=state.practiceAnswers[q.id],answered=selected!==undefined;
  return `<article class="question-card">${renderStudyTools(qs)}
- <div class="question-meta"><div class="meta-left"><span class="badge">Câu ${state.index+1} / ${qs.length}</span><span class="badge neutral">${isBank?`${q.setIds.length} tập có câu này`:`Chương ${q.chapter}`}</span><span class="badge neutral">${sourceLabel(q)}</span></div><button class="outline-button ${isBookmarked(q)?'saved':''}" data-bookmark="${q.id}" aria-label="${isBookmarked(q)?'Bỏ lưu':'Lưu'} câu hỏi">${isBookmarked(q)?'★ Đã lưu':'☆ Lưu câu'}</button></div>
+ <div class="question-meta"><div class="meta-left"><span class="badge">Câu ${state.index+1} / ${qs.length}</span><span class="badge neutral">${isBank?`${q.setIds.length} tập có câu này`:`Chương ${q.chapter}`}</span><span class="badge neutral">${sourceLabel(q)}</span></div><div class="question-actions">${voiceControls(q)}<button class="outline-button ${isBookmarked(q)?'saved':''}" data-bookmark="${q.id}" aria-label="${isBookmarked(q)?'Bỏ lưu':'Lưu'} câu hỏi">${isBookmarked(q)?'★ Đã lưu':'☆ Lưu câu'}</button></div></div>
   <h2 class="question-title">${escapeHtml(q.question)}</h2><div class="options">${practiceOrder(q).map((i,position)=>`<button class="option ${answered?(i===q.answer?'correct':i===selected?'wrong':'dim'):''}" data-answer="${i}" ${answered?'disabled':''}><span class="option-letter">${letters[position]}</span><span>${escapeHtml(practiceChoice(q,i))}</span></button>`).join('')}</div>
   ${answered?`<div class="answer-box ${selected===q.answer?'':'error'}"><div class="answer-heading"><strong>${selected===q.answer?'Chính xác':'Chưa đúng'} · Đáp án ${letters[practiceOrder(q).indexOf(q.answer)]}</strong><button class="outline-button" data-study="unsure" aria-pressed="${!!study.cards[canonicalId(q)]?.unsure}">${study.cards[canonicalId(q)]?.unsure?'✓ ':''}Chưa chắc</button><button class="outline-button" data-practice-retry="question">Làm lại câu này</button></div></div>`:''}
   ${roundFooter(qs,q)}
@@ -785,7 +785,7 @@ function renderExam(){
  const score=submitted?form.questionIds.reduce((n,id)=>n+(attempt.answers[id]===byId[id].answer),0):0;
  return `<div class="exam-top"><button class="outline-button" data-exam-back>← Danh sách đề</button><strong>${escapeHtml(form.title)}</strong><span class="exam-timer ${!submitted&&timeLeft(form,attempt)<120?'urgent':''}" id="exam-timer">${submitted?'Đã nộp':clockText(timeLeft(form,attempt))}</span></div>
  ${submitted?`<section class="exam-result"><div><span class="eyebrow">${attempt.reason==='time'?'Hết giờ · Bài đã tự nộp':'Kết quả bài làm'}</span><h2>${score}/30 câu đúng</h2><p>Tương đương ${(score/3).toFixed(1)}/10 điểm. Chọn số câu bên dưới để xem đáp án, giải thích và đoạn nguồn.</p></div><div class="exam-result-count">${30-answeredCount} câu bỏ trống</div></section>`:`<div class="exam-progress"><span>${answeredCount}/30 đã chọn</span><span>Đáp án được giữ kín đến khi nộp</span></div>`}
- <article class="question-card exam-question"><div class="question-meta"><div class="meta-left"><span class="badge">Câu ${position+1} / 30</span><span class="badge neutral">Chương ${q.chapter}</span><span class="badge neutral">${sourceLabel(q)}</span></div></div><h2 class="question-title">${escapeHtml(q.question)}</h2>
+ <article class="question-card exam-question"><div class="question-meta"><div class="meta-left"><span class="badge">Câu ${position+1} / 30</span><span class="badge neutral">Chương ${q.chapter}</span><span class="badge neutral">${sourceLabel(q)}</span></div>${voiceControls(q)}</div><h2 class="question-title">${escapeHtml(q.question)}</h2>
  <div class="options">${q.choices.map((choice,i)=>`<button class="option ${submitted?(i===q.answer?'correct':i===selected?'wrong':'dim'):i===selected?'selected':''}" data-exam-choice="${i}" ${submitted?'disabled':''}><span class="option-letter">${letters[i]}</span><span>${escapeHtml(choice)}</span></button>`).join('')}</div>
  ${submitted?`<div class="answer-box ${selected===q.answer?'':'error'}"><strong>${selected===q.answer?'Chính xác':answered?'Chưa đúng':'Chưa trả lời'} · Đáp án ${letters[q.answer]}</strong>${escapeHtml(q.explanation)}${state.mode==='quiz'&&study.cards[canonicalId(q)]?.misses>=3?`<p>Bạn đã sai câu này ${study.cards[canonicalId(q)].misses} lần. Hãy đối chiếu với học liệu trước khi làm lại.</p>`:''}${renderExplanationSlideLinks(q)}</div>`:''}
  <div class="question-footer"><button class="nav-button" data-exam-nav="-1" ${position===0?'disabled':''}>← Câu trước</button><div class="progress-copy">${submitted?'Xem đoạn nguồn bên cạnh':answered?'Đã chọn '+letters[selected]:'Chưa chọn đáp án'}</div><button class="nav-button primary" data-exam-nav="1" ${position===29?'disabled':''}>Câu tiếp theo →</button></div></article>
@@ -795,7 +795,92 @@ function renderExam(){
  }).join('')}</div></section>
  ${submitted?'':state.confirmSubmit?`<div class="submit-confirm"><strong>Nộp bài ngay?</strong><span>${30-answeredCount} câu chưa chọn sẽ tính là sai. Sau khi nộp, bạn có thể xem lại hoặc làm đề mới.</span><div><button class="outline-button" data-exam-cancel>Tiếp tục làm</button><button class="nav-button primary" data-exam-confirm>Xác nhận nộp</button></div></div>`:`<div class="submit-row"><button class="nav-button primary" data-exam-submit>Nộp bài và xem kết quả</button></div>`}`;
 }
+const speechRates=[0.5,0.75,1,1.25,1.5,1.75,2];
+const speechKey='dai-cuong-speech-v1';
+let speechRate=1,readOptions=false,reading=null;
+try{
+ const saved=JSON.parse(localStorage.getItem(speechKey));
+ if(speechRates.includes(saved?.rate))speechRate=saved.rate;
+ readOptions=saved?.options===true;
+}catch{}
+function voiceControls(q){
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return '<small class="muted">Trình duyệt chưa hỗ trợ đọc câu hỏi.</small>';
+ return `<div class="voice-controls">
+  <button type="button" class="outline-button voice-toggle" data-speak="${q.id}" aria-label="Đọc câu hỏi">
+   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 5 9H2v6h3l6 5zM15 9a4 4 0 0 1 0 6M18 5a9 9 0 0 1 0 14"/></svg>
+   <span data-speech-label>Đọc</span>
+  </button>
+  <select data-speech-rate aria-label="Tốc độ đọc" title="Tốc độ đọc">${speechRates.map(rate=>`<option value="${rate}" ${rate===speechRate?'selected':''}>${String(rate).replace('.',',')}×</option>`).join('')}</select>
+  ${q.choices.length?`<label title="Đọc cả các phương án theo thứ tự hiển thị"><input type="checkbox" data-speech-options ${readOptions?'checked':''}>Cả A–${letters[q.choices.length-1]}</label>`:''}
+  <small role="status" data-speech-error></small>
+ </div>`;
+}
+function updateSpeech(message=''){
+ const button=$('[data-speak]');
+ if(!button)return;
+ button.setAttribute('aria-label',reading?'Dừng đọc':'Đọc câu hỏi');
+ button.setAttribute('aria-pressed',String(!!reading));
+ $('[data-speech-label]').textContent=reading?'Dừng':'Đọc';
+ $('[data-speech-error]').textContent=message;
+}
+function stopReading(){
+ if(!reading)return;
+ reading=null;
+ window.speechSynthesis.cancel();
+ updateSpeech();
+}
+function readQuestion(q,part=0){
+ stopReading();
+ const synth=window.speechSynthesis;
+ const voice=synth.getVoices().find(v=>/^vi([-_]|$)/i.test(v.lang));
+ const lines=[q.question];
+ if(readOptions){
+  const exam=state.mode==='exam';
+  const choices=exam?q.choices:practiceOrder(q).map(i=>practiceChoice(q,i));
+  choices.forEach((text,i)=>lines.push(letters[i]+'. '+text));
+ }
+ function speak(index){
+  const utterance=new window.SpeechSynthesisUtterance(lines[index]);
+  utterance.lang='vi-VN';
+  if(voice)utterance.voice=voice;
+  utterance.rate=speechRate;
+  reading={utterance,index,id:q.id,mode:state.mode};
+  updateSpeech();
+  utterance.onend=()=>{
+   if(reading?.utterance!==utterance)return;
+   reading=null;
+   if(index+1<lines.length)speak(index+1);
+   else updateSpeech();
+  };
+  utterance.onerror=()=>{
+   if(reading?.utterance!==utterance)return;
+   reading=null;
+   updateSpeech('Không đọc được. Hãy kiểm tra giọng tiếng Việt trên thiết bị.');
+  };
+  try{synth.speak(utterance);}catch{utterance.onerror();}
+ }
+ speak(part);
+}
+window.addEventListener?.('pagehide',stopReading);
+function bindSpeech(){
+ const button=document.querySelectorAll('[data-speak]')[0];
+ if(reading&&(button?.dataset.speak!==reading.id||reading.mode!==state.mode))stopReading();
+ if(!button)return;
+ const q=byId[button.dataset.speak];
+ updateSpeech();
+ button.onclick=()=>reading?stopReading():readQuestion(q);
+ const rate=$('[data-speech-rate]'),options=$('[data-speech-options]');
+ function change(){
+  speechRate=Number(rate.value);
+  readOptions=options?.checked??readOptions;
+  try{localStorage.setItem(speechKey,JSON.stringify({rate:speechRate,options:readOptions}));}catch{}
+  if(reading)readQuestion(q,readOptions?reading.index:0);
+ }
+ rate.onchange=change;
+ if(options)options.onchange=change;
+}
 function bind(){
+ bindSpeech();
  document.querySelectorAll('[data-bank-set]').forEach(el=>el.onclick=()=>selectBankScope(el.dataset.bankSet));
  const bankSet=$('.bank-set-select');if(bankSet)bankSet.onchange=event=>selectBankScope(event.target.value);
  document.querySelectorAll('[data-bank-kind]').forEach(el=>el.onclick=()=>switchScope(()=>state.bankKind=el.dataset.bankKind));

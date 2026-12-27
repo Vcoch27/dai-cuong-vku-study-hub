@@ -9,13 +9,15 @@ const app=await fs.readFile(new URL('../dist/app.js',import.meta.url),'utf8');
 const oldKey='dai-cuong-cnxh-v1';
 const byId=Object.fromEntries(raw.questions.map(q=>[q.id,q]));
 
-async function boot(initial={}, {mobile=false,course='cnxh',data=raw,query='',shuffleOptions=false}={}){
+async function boot(initial={}, {mobile=false,course='cnxh',data=raw,query='',shuffleOptions=false,speech=null}={}){
  const memory=new Map(Object.entries(initial));
  let html='',buttons=[],panels={};
  const events={};
  const window={location:{search:course==='bank'?'?course=hcm&track=bank':course==='hcm'?'?course=hcm':''},scrollX:0,scrollY:0,scrollTo({left=0,top=0}){this.scrollX=left;this.scrollY=Math.max(0,top);}};
  window.location.search+=query;
+ if(speech)Object.assign(window,{speechSynthesis:speech,SpeechSynthesisUtterance:class{constructor(text){this.text=text;}}});
  const inert={scrollIntoView(){},focus(){},showModal(){}};
+ const voiceFields={'[data-speech-rate]':{value:'1'},'[data-speech-options]':{checked:false}};
  const root={get innerHTML(){return html;},set innerHTML(value){
   html=value;buttons=[];
   panels=Object.fromEntries(['.main','.sidebar','.evidence','.number-grid'].map(selector=>[selector,{scrollTop:0,scrollLeft:0,scrollHeight:2000,clientHeight:mobile?2000:700,
@@ -25,12 +27,14 @@ async function boot(initial={}, {mobile=false,course='cnxh',data=raw,query='',sh
    for(const attr of match[1].matchAll(/\bdata-([a-z-]+)(?:="([^"]*)")?/g)){
     dataset[attr[1].replace(/-([a-z])/g,(_,letter)=>letter.toUpperCase())]=attr[2]??'';
    }
-   buttons.push({dataset,disabled:/\bdisabled\b/.test(match[1])});
+   buttons.push({dataset,disabled:/\bdisabled\b/.test(match[1]),...(dataset.speak?{setAttribute(){}}:{})});
   }
  }};
  const document={activeElement:null,addEventListener(name,handler){events[name]=handler;},
   querySelector(selector){
    if(selector==='#app')return root;
+   if(selector==='[data-speak]')return buttons.find(b=>b.dataset.speak);
+   if(voiceFields[selector])return voiceFields[selector];
    if(selector==='.search')return null;
    if(selector==='.study-dialog')return {...inert,querySelector(name){return name==='[name=options]'?{checked:shuffleOptions}:null;}};
    if(panels[selector])return panels[selector];
@@ -60,6 +64,32 @@ async function boot(initial={}, {mobile=false,course='cnxh',data=raw,query='',sh
 }
 
 const first=raw.examForms[0];
+const spoken=[];
+let stops=0;
+const speech={getVoices:()=>[{lang:'en-US'},{lang:'vi-VN'}],speak:u=>spoken.push(u),cancel:()=>stops++};
+const audioPage=await boot({},{speech});
+const rate=audioPage.document.querySelector('[data-speech-rate]');
+const options=audioPage.document.querySelector('[data-speech-options]');
+options.checked=true;
+options.onchange();
+audioPage.click('[data-speak]');
+assert.equal(spoken[0].voice.lang,'vi-VN');
+assert.equal(spoken[0].text,audioPage.api.current().question);
+rate.value='1.5';
+rate.onchange();
+assert.equal(spoken[1].rate,1.5);
+spoken[0].onend();
+assert.equal(spoken.length,2);
+spoken[1].onend();
+assert.equal(spoken[2].text,'A. '+audioPage.api.current().choices[0]);
+audioPage.click('[data-nav]','1');
+spoken[2].onend();
+assert.equal(stops,2);
+assert.equal(spoken.length,3);
+const audioReload=await boot(Object.fromEntries(audioPage.memory),{speech});
+audioReload.click('[data-speak]');
+assert.equal(spoken.at(-1).rate,1.5);
+console.log('PASS: Vietnamese speech, rate, choices, cancellation and persisted preferences');
 const legacy={source:'doc',chapter:3,answers:{'doc-031':byId['doc-031'].answer},
  bookmarks:['doc-031','unknown-id'],mode:'exam',examId:'midterm-4',
  examAttempts:{[first.id]:{answers:Object.fromEntries(first.questionIds.map(id=>[id,byId[id].answer])),submittedAt:123},
