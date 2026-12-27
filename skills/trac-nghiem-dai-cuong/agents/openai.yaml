@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trắc nghiệm đại cương"
+  short_description: "Soạn câu hỏi và phương án nhiễu sát học liệu đại học"
+  default_prompt: "Dùng $trac-nghiem-dai-cuong để soạn câu hỏi theo chương và kiểm tra phương án nhiễu."
