@@ -203,6 +203,8 @@
 .voice-controls label{font-size:12px;color:#526883;gap:4px;cursor:pointer;min-height:33px;white-space:nowrap}
 .voice-controls input{margin:0;accent-color:#21589f}
 .voice-toggle[aria-pressed="true"]{background:#eaf2ff;color:#154d95;border-color:#82a9e1}
+.voice-toggle kbd{font:inherit;font-size:10px;border:1px solid #d6e0ef;border-radius:4px;padding:1px 4px}
+@media (max-width:600px),(pointer:coarse){.voice-toggle kbd{display:none}}
 [data-speech-error]:empty{display:none}
 [data-speech-error]{flex-basis:100%;color:#a03625}
 @media(max-width:600px){

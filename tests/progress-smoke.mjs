@@ -90,6 +90,22 @@ const audioReload=await boot(Object.fromEntries(audioPage.memory),{speech});
 audioReload.click('[data-speak]');
 assert.equal(spoken.at(-1).rate,1.5);
 console.log('PASS: Vietnamese speech, rate, choices, cancellation and persisted preferences');
+const noVietnamese=await boot({},{speech:{...speech,getVoices:()=>[{lang:'en-US'}]}});
+let player;
+noVietnamese.window.Audio=class{
+ constructor(){player=this;}
+ play(){return Promise.resolve();}
+ pause(){this.paused=true;}
+ removeAttribute(){}
+ load(){}
+};
+const beforeSpeech=spoken.length;
+assert(noVietnamese.key('r'));
+assert.equal(spoken.length,beforeSpeech);
+assert(player.src.includes('tl=vi&'));
+assert(noVietnamese.key('R'));
+assert(player.paused);
+console.log('PASS: R starts and stops Vietnamese audio without selecting an English voice');
 const legacy={source:'doc',chapter:3,answers:{'doc-031':byId['doc-031'].answer},
  bookmarks:['doc-031','unknown-id'],mode:'exam',examId:'midterm-4',
  examAttempts:{[first.id]:{answers:Object.fromEntries(first.questionIds.map(id=>[id,byId[id].answer])),submittedAt:123},

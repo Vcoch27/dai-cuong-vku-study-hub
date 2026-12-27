@@ -804,11 +804,11 @@ try{
  readOptions=saved?.options===true;
 }catch{}
 function voiceControls(q){
- if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return '<small class="muted">Trình duyệt chưa hỗ trợ đọc câu hỏi.</small>';
+ if(!window.Audio&&(!window.speechSynthesis||!window.SpeechSynthesisUtterance))return '<small class="muted">Trình duyệt chưa hỗ trợ đọc câu hỏi.</small>';
  return `<div class="voice-controls">
-  <button type="button" class="outline-button voice-toggle" data-speak="${q.id}" aria-label="Đọc câu hỏi">
+  <button type="button" class="outline-button voice-toggle" data-speak="${q.id}" aria-label="Đọc câu hỏi" aria-keyshortcuts="R" title="R · Đọc hoặc dừng. Khi thiếu giọng Việt, nội dung đọc được gửi tới Google Dịch.">
    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 5 9H2v6h3l6 5zM15 9a4 4 0 0 1 0 6M18 5a9 9 0 0 1 0 14"/></svg>
-   <span data-speech-label>Đọc</span>
+   <span data-speech-label>Đọc</span><kbd>R</kbd>
   </button>
   <select data-speech-rate aria-label="Tốc độ đọc" title="Tốc độ đọc">${speechRates.map(rate=>`<option value="${rate}" ${rate===speechRate?'selected':''}>${String(rate).replace('.',',')}×</option>`).join('')}</select>
   ${q.choices.length?`<label title="Đọc cả các phương án theo thứ tự hiển thị"><input type="checkbox" data-speech-options ${readOptions?'checked':''}>Cả A–${letters[q.choices.length-1]}</label>`:''}
@@ -825,24 +825,62 @@ function updateSpeech(message=''){
 }
 function stopReading(){
  if(!reading)return;
+ const {audio}=reading;
  reading=null;
- window.speechSynthesis.cancel();
+ if(audio){
+  audio.onended=audio.onerror=null;
+  audio.pause();
+  audio.removeAttribute('src');
+  audio.load();
+ }else window.speechSynthesis.cancel();
  updateSpeech();
+}
+function readOnline(q,lines,part){
+ if(!window.Audio){updateSpeech('Thiết bị chưa có giọng tiếng Việt.');return;}
+ const chunks=[];
+ for(let index=part;index<lines.length;index++){
+  let text=lines[index].trim();
+  while(text){
+   const boundary=text.length>180?text.lastIndexOf(' ',180):text.length;
+   const end=boundary>0?boundary:180;
+   chunks.push({index,text:text.slice(0,end)});
+   text=text.slice(end).trim();
+  }
+ }
+ const audio=new window.Audio();
+ const fail=()=>{
+  if(reading?.audio!==audio)return;
+  stopReading();
+  updateSpeech('Không tải được giọng Việt. Kiểm tra mạng hoặc cài giọng tiếng Việt trên thiết bị.');
+ };
+ function play(pos){
+  const chunk=chunks[pos];
+  if(!chunk){reading=null;updateSpeech();return;}
+  reading={audio,index:chunk.index,id:q.id,mode:state.mode};
+  updateSpeech();
+  audio.onended=()=>{if(reading?.audio===audio)play(pos+1);};
+  audio.onerror=fail;
+  audio.src='https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=vi&q='+encodeURIComponent(chunk.text);
+  audio.defaultPlaybackRate=audio.playbackRate=speechRate;
+  audio.play().catch(fail);
+ }
+ play(0);
 }
 function readQuestion(q,part=0){
  stopReading();
  const synth=window.speechSynthesis;
- const voice=synth.getVoices().find(v=>/^vi([-_]|$)/i.test(v.lang));
+ const voice=synth?.getVoices().find(v=>/^vi([-_]|$)/i.test(v.lang));
  const lines=[q.question];
  if(readOptions){
   const exam=state.mode==='exam';
   const choices=exam?q.choices:practiceOrder(q).map(i=>practiceChoice(q,i));
   choices.forEach((text,i)=>lines.push(letters[i]+'. '+text));
  }
+ if(!voice||!window.SpeechSynthesisUtterance)return readOnline(q,lines,part);
  function speak(index){
   const utterance=new window.SpeechSynthesisUtterance(lines[index]);
   utterance.lang='vi-VN';
-  if(voice)utterance.voice=voice;
+  utterance.voice=voice;
   utterance.rate=speechRate;
   reading={utterance,index,id:q.id,mode:state.mode};
   updateSpeech();
@@ -855,7 +893,7 @@ function readQuestion(q,part=0){
   utterance.onerror=()=>{
    if(reading?.utterance!==utterance)return;
    reading=null;
-   updateSpeech('Không đọc được. Hãy kiểm tra giọng tiếng Việt trên thiết bị.');
+   readOnline(q,lines,index);
   };
   try{synth.speak(utterance);}catch{utterance.onerror();}
  }
@@ -874,7 +912,8 @@ function bindSpeech(){
   speechRate=Number(rate.value);
   readOptions=options?.checked??readOptions;
   try{localStorage.setItem(speechKey,JSON.stringify({rate:speechRate,options:readOptions}));}catch{}
-  if(reading)readQuestion(q,readOptions?reading.index:0);
+  if(reading?.audio&&this===rate)reading.audio.defaultPlaybackRate=reading.audio.playbackRate=speechRate;
+  else if(reading)readQuestion(q,readOptions?reading.index:0);
  }
  rate.onchange=change;
  if(options)options.onchange=change;
@@ -923,6 +962,13 @@ function bind(){
 document.addEventListener('keydown',e=>{
  if(slideViewer){if(e.key==='ArrowRight'){e.preventDefault();changeSlide(1);}if(e.key==='ArrowLeft'){e.preventDefault();changeSlide(-1);}return;}
  if($('.study-dialog')?.open)return;
+ if((e.key==='r'||e.key==='R')&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!e.repeat&&!e.isComposing){
+  const focus=document.activeElement;
+  if(focus?.isContentEditable||focus?.matches?.('textarea,input:not([type=checkbox]),select:not([data-speech-rate])'))return;
+  const toggle=document.querySelectorAll('[data-speak]')[0];
+  if(toggle){e.preventDefault();toggle.onclick();}
+  return;
+ }
  if(['SELECT','INPUT','TEXTAREA'].includes(document.activeElement?.tagName))return;
  if(state.mode==='quiz'){
   if(e.key==='ArrowRight'&&state.index<visibleQuestions().length-1){e.preventDefault();navigatePractice(state.index+1);}
