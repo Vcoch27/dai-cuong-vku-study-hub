@@ -761,3 +761,41 @@ repeated.click('[data-chapter]','3');
 assert.equal(repeated.api.state.mode,'reader');
 assert.equal((await reloadSession(repeated)).api.state.mode,'reader');
 console.log('PASS: one persistent mistake, due review, spaced interval and reader mode across chapters');
+
+for(const [course,data] of [['cnxh',raw],['hcm',hcm],['bank',bank]]){
+ const recap=await boot({},{course,data});
+ const q=recap.api.current();
+ recap.click('[data-answer]',String((q.answer+1)%q.choices.length));
+ recap.key('d');
+ const start=recap.api.current(),s=recap.api.state;
+ const scores=state=>JSON.stringify([state.study,state.answers,state.practiceAnswers,state.bankResults,state.practiceOrders]);
+ const previousScores=scores(s);
+ recap.click('[data-mode]','recap');
+ assert.equal(recap.api.current().id,start.id);
+ assert(recap.html.includes('class="recap-answer"'));
+ assert(recap.html.includes('class="answer-box recap-explanation"'));
+ assert(!recap.html.includes('data-answer='));
+ assert(!recap.html.includes('class="evidence-placeholder"'));
+ assert(!recap.key('1'));
+ assert(recap.key('d'));
+ assert(recap.key('ArrowLeft'));
+ recap.click('[data-review]','wrong');
+ assert.equal(recap.api.current().id,q.id);
+ assert.equal(recap.api.visibleQuestions().length,1);
+ if(course==='bank'){
+  recap.click('[data-review]','all');
+  const idx=recap.api.visibleQuestions().findIndex(item=>item.choices[item.answer]==='Cả ba nội dung còn lại');
+  recap.click('[data-index]',String(idx));
+  assert.equal((recap.html.match(/data-recap-choice=/g)||[]).length,3);
+  recap.click('[data-bank-kind]','essay');
+  assert(recap.html.includes('Gợi ý trả lời'));
+  assert(!recap.html.includes('class="recap-answer"'));
+ }else recap.click('[data-chapter]','3');
+ const again=await boot(Object.fromEntries(recap.memory),{course,data});
+ assert.equal(again.api.state.mode,'recap');
+ assert.equal(again.api.current().id,recap.api.current().id);
+ again.click('[data-mode]','quiz');
+ assert.equal(again.api.current().id,start.id);
+ assert.equal(scores(again.api.state),previousScores);
+}
+console.log('PASS: read-only recap across both courses and bank, filters, combined answers, essays and practice restoration');

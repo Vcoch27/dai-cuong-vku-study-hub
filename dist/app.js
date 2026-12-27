@@ -21,6 +21,7 @@ let stored = {}, previous = {};
 try { stored = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch {}
 const linkedSet=isBank && raw.sets.find(set=>set.period==='final' && window.location.search.replace(/^\?/,'').split('&').includes('set='+set.id));
 if(linkedSet && stored.bankScope!==linkedSet.id){
+ if(stored.mode==='recap')stored.recapHome=null;
  Object.assign(stored,{bankScope:linkedSet.id,bankKind:'all',index:0,review:'all',reviewIds:null,search:''});
 }
 try { if(!isHcm)previous = JSON.parse(localStorage.getItem('dai-cuong-cnxh-v1')) || {}; } catch {}
@@ -32,7 +33,27 @@ const previousExamScores = Object.fromEntries(examForms.map(form=>{
 const hasPreviousWork=Object.keys(previous.answers||{}).length>0||Object.keys(previous.examAttempts||{}).length>0||Object.keys(previous.examHistory||{}).length>0;
 const state = {source:isBank?'bank':isHcm?'text':stored.source || previous.source || 'doc',chapter:isBank?0:stored.chapter ?? previous.chapter ?? 0,mode:stored.mode==='exam'&&!isBank?'exam':stored.mode==='reader'?'reader':'quiz',search:stored.search||'',index:stored.index || 0,answers:stored.answers || {},practiceAnswers:{...(stored.practiceAnswers ?? stored.answers ?? {})},bookmarks:(stored.bookmarks ?? previous.bookmarks ?? []).filter(id=>byId[id]),review:['all','wrong','saved'].includes(stored.review)?stored.review:'all',reviewIds:Array.isArray(stored.reviewIds)?stored.reviewIds.filter(id=>byId[id]):null,examId:stored.examId || null,examAttempts:stored.examAttempts || {},examHistory:stored.examHistory || {},confirmSubmit:false,reviewNotice:hasPreviousWork&&!stored.reviewNoticeDismissed,bankResults:stored.bankResults||{},bankScope:stored.bankScope||'all',bankKind:stored.bankKind==='pending'?'checked':['all','mcq','checked','essay'].includes(stored.bankKind)?stored.bankKind:'all',bankRevealed:Array.isArray(stored.bankRevealed)?stored.bankRevealed.filter(id=>byId[id]):[]};
 state.practiceOrders=stored.practiceOrders||{};
-function save(){try{localStorage.setItem(storageKey,JSON.stringify({study,source:state.source,chapter:state.chapter,index:state.index,search:state.search,answers:state.answers,practiceAnswers:state.practiceAnswers,practiceOrders:state.practiceOrders,bookmarks:state.bookmarks,review:state.review,reviewIds:state.reviewIds,mode:state.mode,examId:state.examId,examAttempts:state.examAttempts,examHistory:state.examHistory,reviewNoticeDismissed:!state.reviewNotice,bankResults:state.bankResults,bankScope:state.bankScope,bankKind:state.bankKind,bankRevealed:state.bankRevealed}));}catch{
+let recapHome=stored.mode==='recap'?stored.recapHome:null;
+if(recapHome)state.mode='recap';
+function onQuestionPage(){return state.mode==='quiz'||state.mode==='recap';}
+function switchMode(mode){
+ if(mode===state.mode)return;
+ stopReading();
+ if(mode==='recap'){
+  const {source,chapter,bankScope,bankKind,review,reviewIds,search,index}=state;
+  recapHome={source,chapter,bankScope,bankKind,review,reviewIds,search,index};
+  const start=visibleQuestions()[index];
+  state.mode=mode;
+  state.index=Math.max(0,visibleQuestions().findIndex(q=>q.id===start?.id));
+ }else if(recapHome){
+  Object.assign(state,recapHome);
+  recapHome=null;
+ }
+ state.mode=mode;
+ state.confirmSubmit=false;
+ render({position:onQuestionPage()?'question':'top',resetEvidence:true});
+}
+function save(){try{localStorage.setItem(storageKey,JSON.stringify({recapHome,study,source:state.source,chapter:state.chapter,index:state.index,search:state.search,answers:state.answers,practiceAnswers:state.practiceAnswers,practiceOrders:state.practiceOrders,bookmarks:state.bookmarks,review:state.review,reviewIds:state.reviewIds,mode:state.mode,examId:state.examId,examAttempts:state.examAttempts,examHistory:state.examHistory,reviewNoticeDismissed:!state.reviewNotice,bankResults:state.bankResults,bankScope:state.bankScope,bankKind:state.bankKind,bankRevealed:state.bankRevealed}));}catch{
  const notice=$('#save-error');
  if(notice)notice.hidden=false;
 }}
@@ -121,6 +142,11 @@ function restoreProgress(saved,paused){
 }
 function clearFilters(){delete study.undo;state.search='';state.review='all';state.reviewIds=null;}
 function switchScope(change){
+ if(state.mode==='recap'){
+  change();
+  reviewFilter('all');
+  return;
+ }
  const s=slot();
  offerResume=true;
  s.index=s.home??state.index;
@@ -299,6 +325,11 @@ function studyAction(action,el){
  }
 }
 function reviewFilter(review){
+ if(state.mode==='recap'){
+  state.review=review;state.reviewIds=null;state.search='';state.index=0;
+  render({position:'question',resetEvidence:true});
+  return;
+ }
  const s=slot();
  if(review==='all'&&s.fromFilter&&s.paused.length&&s.round&&roundInfo(mainQuestions()).complete&&!roundInfo(mainQuestions()).wrong.length)return resumeRound();
  if(!browsing())s.home=state.index;
@@ -316,6 +347,12 @@ function searchInput(e){
   study.readers[scopeKey()]??={};
   study.readers[scopeKey()].search=input.value;
   filterReader(input.value);save();return;
+ }
+ if(state.mode==='recap'){
+  state.search=input.value;
+  state.index=0;
+  render({resetEvidence:true,keepSearch:true});
+  return;
  }
  if(!browsing())slot().home=state.index;
  state.search=input.value;
@@ -412,7 +449,7 @@ function scopeQuestions(){
  return isBank?questions.sort((a,b)=>bankOrder(a)-bankOrder(b)):questions;
 }
 function visibleQuestions(){
- if(!browsing())return mainQuestions();
+ if(!browsing())return state.mode==='recap'?scopeQuestions():mainQuestions();
  const wrong=state.reviewIds&&new Set(state.reviewIds);
  const term=state.search.trim().toLowerCase();
  return scopeQuestions().filter(q=>(!term||(q.question+' '+q.choices.join(' ')).toLowerCase().includes(term))&&
@@ -476,7 +513,7 @@ function panelHandle(name,label,target){
   title="Kéo hoặc dùng phím ← → để chỉnh độ rộng"></div>`;
 }
 function updatePanels(){
- if(!inlineExplanation||state.mode!=='quiz')return;
+ if(!inlineExplanation||!onQuestionPage())return;
  const app=$('.mode-quiz');
  if(!app)return;
  if(inlineExplanation.matches){
@@ -485,7 +522,7 @@ function updatePanels(){
  }
  const width=app.clientWidth;
  const showMenu=!layout.sidebar;
- const showEvidence=!layout.evidence;
+ const showEvidence=state.mode==='recap'?!layout.recapEvidence:!layout.evidence;
  const clamp=(value,min,max)=>Math.min(max,Math.max(min,value));
  const maxMenu=width-400-(showEvidence?240:0);
  const menu=showMenu?clamp(layout.menuWidth*width||Math.min(270,width*.16),174,maxMenu):0;
@@ -497,10 +534,11 @@ function updatePanels(){
  for(const button of app.querySelectorAll('[data-panel]')){
   const name=button.dataset.panel;
   if(name==='reset')continue;
-  button.setAttribute('aria-pressed',String(!layout[name]));
-  button.title=(layout[name]?'Hiện ':'Ẩn ')+(name==='sidebar'?'mục lục':'giải thích sau khi trả lời');
+  const pref=name==='evidence'&&state.mode==='recap'?'recapEvidence':name;
+  button.setAttribute('aria-pressed',String(!layout[pref]));
+  button.title=(layout[pref]?'Hiện ':'Ẩn ')+(name==='sidebar'?'mục lục':state.mode==='recap'?'đối chiếu học liệu':'giải thích sau khi trả lời');
   button.onclick=()=>{
-   layout[name]=!layout[name];
+   layout[pref]=!layout[pref];
    updatePanels();
    saveLayout();
   };
@@ -549,7 +587,7 @@ window.addEventListener?.('resize',updatePanels);
 function placeExplanation(){
  if(!inlineExplanation)return;
  const panel=$('.mode-quiz .evidence');
- const answer=$('.mode-quiz .answer-heading');
+ const answer=$('.mode-quiz .answer-heading, .recap-explanation');
  if(!panel||!answer)return;
  if(inlineExplanation.matches)answer.closest('.answer-box').after(panel);
  else if(panel.parentElement!==$('.app'))$('.app').append(panel);
@@ -589,7 +627,7 @@ function retryPractice(kind){
 
 
 
-function navigatePractice(index){offerResume=false;state.index=index;render({position:'question',resetEvidence:true,practiceOnly:true});}
+function navigatePractice(index){if(state.mode!=='recap')offerResume=false;state.index=index;render({position:'question',resetEvidence:true,practiceOnly:true});}
 function navigateExam(index){const attempt=activeAttempt();if(!attempt)return;attempt.current=index;render({position:'question',resetEvidence:true});}
 function answerExam(choice){const q=examCurrent(),attempt=activeAttempt();if(!q||!attempt||attempt.submittedAt)return;if(timeLeft(activeForm(),attempt)===0){submitExam('time');return;}attempt.answers[q.id]=choice;render();}
 function render({position='preserve',resetEvidence=false,keepSearch=false,practiceOnly=false}={}){
@@ -610,9 +648,9 @@ function render({position='preserve',resetEvidence=false,keepSearch=false,practi
    if(item.id===state.examId)state.confirmSubmit=false;
   }
  }
- const html=`<div class="app mode-${state.mode}${hidePosition&&state.mode!=='reader'?' hide-position':''}"><div id="save-error" role="alert" hidden>Không lưu được tiến độ. Hãy kiểm tra dung lượng trình duyệt.</div>
-  <header class="topbar"><div class="brand-group"><span class="brand"><img class="brand-mark" src="/frog-180.png" alt="" width="46" height="46"><span>Đại cương</span></span><span class="course-name">/ ${escapeHtml(courseName)}</span></div><nav class="course-nav" aria-label="Chọn môn học"><a href="/" ${!isHcm?'aria-current="page"':''}>CNXH khoa học</a><a href="/?course=hcm" ${isHcm?'aria-current="page"':''}>Tư tưởng Hồ Chí Minh</a></nav>${state.mode==='quiz'?layoutControls():''}<div class="header-right"><span>${practiceTotal?`${done}/${practiceTotal} ${isBank?'trắc nghiệm đã làm':'đã làm'}`:'Chờ nội dung'}</span>${practiceTotal?`<span class="top-progress"><span style="width:${done/practiceTotal*100}%"></span></span>`:''}</div></header>
-  ${state.mode==='quiz'?panelHandle('sidebar','mục lục','study-menu')+panelHandle('evidence','giải thích','evidence'):''}
+ const html=`<div class="app ${state.mode==='recap'?'mode-quiz mode-recap':'mode-'+state.mode}${hidePosition&&state.mode!=='reader'?' hide-position':''}"><div id="save-error" role="alert" hidden>Không lưu được tiến độ. Hãy kiểm tra dung lượng trình duyệt.</div>
+  <header class="topbar"><div class="brand-group"><span class="brand"><img class="brand-mark" src="/frog-180.png" alt="" width="46" height="46"><span>Đại cương</span></span><span class="course-name">/ ${escapeHtml(courseName)}</span></div><nav class="course-nav" aria-label="Chọn môn học"><a href="/" ${!isHcm?'aria-current="page"':''}>CNXH khoa học</a><a href="/?course=hcm" ${isHcm?'aria-current="page"':''}>Tư tưởng Hồ Chí Minh</a></nav>${onQuestionPage()?layoutControls():''}<div class="header-right"><span>${practiceTotal?`${done}/${practiceTotal} ${isBank?'trắc nghiệm đã làm':'đã làm'}`:'Chờ nội dung'}</span>${practiceTotal?`<span class="top-progress"><span style="width:${done/practiceTotal*100}%"></span></span>`:''}</div></header>
+  ${onQuestionPage()?panelHandle('sidebar','mục lục','study-menu')+panelHandle('evidence','giải thích','evidence'):''}
   <aside class="sidebar" id="study-menu"><div class="side-head">Lộ trình học</div><div class="source-row">
    ${isBank?`<a class="source-card active" href="/?course=hcm&track=bank"><span><strong>Ngân hàng câu hỏi</strong><small>Sáu tập và đề năm trước</small></span><span class="count">${raw.statistics.uniqueItems}</span></a>`:isHcm?`<button class="source-card ${state.mode!=='exam'?'active':''}" data-source="text"><span><strong>Nội dung bài học</strong><small>${raw.chapters.map(c=>'Chương '+c.id).join(' · ')}</small></span><span class="count">${all.length?`${done}/${all.length}`:'Đang chờ'}</span></button>`:`<button class="source-card ${state.mode!=='exam'&&state.source==='doc'?'active':''}" data-source="doc"><span><strong>01 · Ghi chú</strong><small>Học trước, theo từng ý</small></span><span class="count">${dt.answered}/${dt.all}</span></button>
    <button class="source-card ${state.mode!=='exam'&&state.source==='slide'?'active':''}" data-source="slide"><span><strong>02 · Slide bài giảng</strong><small>Ôn toàn bộ ý chính</small></span><span class="count">${st.answered}/${st.all}</span></button>`}</div>
@@ -625,13 +663,13 @@ function render({position='preserve',resetEvidence=false,keepSearch=false,practi
   </aside>
   <main class="main"><div class="eyebrow">${isBank?'Tư tưởng Hồ Chí Minh · Ngân hàng riêng':isHcm?'Tư tưởng Hồ Chí Minh · Học theo bài giảng':'Ôn thi giữa kỳ · Trắc nghiệm'}</div><h1 class="page-title">${state.mode==='exam'?'Đề giữa kỳ':sourceName}</h1><p class="intro">${isBank?'Luyện toàn bộ không lặp câu hoặc chọn đúng tập, nhóm trong tài liệu của bạn.':isHcm?'Học theo từng ý, luyện câu hỏi và đối chiếu nội dung gốc ngay bên cạnh.':state.mode==='exam'?'Tám đề 30 câu, 15 phút mỗi đề. Đáp án và nguồn chỉ hiện sau khi nộp bài.':state.source==='doc'?'Ưu tiên toàn bộ nội dung tài liệu ghi chú. Mỗi đáp án đều có đoạn nguồn đối chiếu.':'Các ý chính từ bốn bộ slide, gồm cả những nội dung đã gặp trong ghi chú để luyện thêm một lượt.'}</p>
    ${isHcm?`<nav class="study-track-nav" aria-label="Chọn nguồn ôn tập"><a href="/?course=hcm" ${!isBank?'aria-current="page"':''}>Ôn theo slide</a><a href="/?course=hcm&track=bank" ${isBank?'aria-current="page"':''}>Ngân hàng câu hỏi</a></nav>`:''}
-   <div class="toolbar"><button class="tab ${state.mode==='quiz'?'active':''}" data-mode="quiz">Luyện tập</button><button class="tab ${state.mode==='reader'?'active':''}" data-mode="reader">${isBank?'Đọc câu gốc':'Đọc học liệu'}</button>${isBank?'':`<button class="tab ${state.mode==='exam'?'active':''}" data-mode="exam">Thi thử</button>`}${state.mode==='quiz'&&all.length?`<details class="filters"><summary>${state.review==="saved"?"Đã lưu":state.review==="wrong"?"Câu sai":"Bộ lọc"}</summary><div><button class="outline-button" data-review="all">Tất cả</button><button class="outline-button" data-review="wrong">Xem câu sai</button>${scopeQuestions().some(isWrong)?'<button class="outline-button" data-study="direct-wrong">Ôn lại câu sai</button>':''}<button class="outline-button" data-review="saved">Đã lưu</button></div></details>${browsing()?'<button class="outline-button" data-review="all">Bỏ lọc ×</button>':''}`:''}</div>
+   <div class="toolbar"><button class="tab ${state.mode==='quiz'?'active':''}" data-mode="quiz">Luyện tập</button><button class="tab ${state.mode==='recap'?'active':''}" data-mode="recap">Xem lại</button><button class="tab ${state.mode==='reader'?'active':''}" data-mode="reader">${isBank?'Đọc câu gốc':'Đọc học liệu'}</button>${isBank?'':`<button class="tab ${state.mode==='exam'?'active':''}" data-mode="exam">Thi thử</button>`}${onQuestionPage()&&all.length?`<details class="filters"><summary>${state.review==="saved"?"Đã lưu":state.review==="wrong"?"Câu sai":"Bộ lọc"}</summary><div><button class="outline-button" data-review="all">Tất cả</button><button class="outline-button" data-review="wrong">Xem câu sai</button>${state.mode==='quiz'&&scopeQuestions().some(isWrong)?'<button class="outline-button" data-study="direct-wrong">Ôn lại câu sai</button>':''}<button class="outline-button" data-review="saved">Đã lưu</button></div></details>${browsing()?'<button class="outline-button" data-review="all">Bỏ lọc ×</button>':''}`:''}</div>
    ${isBank?renderBankSummary():''}
    ${state.reviewNotice?'<div class="review-notice" role="status"><div><strong>Bộ câu hỏi đã được biên tập lại</strong><p>Bạn bắt đầu lượt luyện mới với các phương án đã sửa. Câu đã lưu và điểm đề trước biên tập vẫn được giữ riêng trên thiết bị này.</p></div><button class="outline-button" data-review-notice-close>Đã hiểu</button></div>':''}
-   ${state.mode==='quiz'?`<div class="practice-body">${state.review==='saved'&&study.undo?'<button class="outline-button" data-study="undo">Đã bỏ lưu · Hoàn tác</button>':''}${renderQuiz(q,qs)}</div>`:state.mode==='reader'?renderReader():renderExam()}
+   ${state.mode==='recap'?`<div class="practice-body">${renderRecap(q,qs)}</div>`:state.mode==='quiz'?`<div class="practice-body">${state.review==='saved'&&study.undo?'<button class="outline-button" data-study="undo">Đã bỏ lưu · Hoàn tác</button>':''}${renderQuiz(q,qs)}</div>`:state.mode==='reader'?renderReader():renderExam()}
   </main>
-  <aside class="evidence" id="evidence"><div class="evidence-head"><h2>Đối chiếu học liệu</h2><span class="muted" style="font-size:11px">${state.mode==='exam'&&attempt&&!attempt.submittedAt?'Sau khi nộp bài':q&&state.mode==='quiz'?'Nguồn gốc':''}</span></div>
-   ${isHcm&&!all.length?'<div class="evidence-placeholder"><strong>Nội dung gốc sẽ hiện tại đây</strong><p>Khi chọn đáp án, bạn sẽ thấy giải thích và đúng đoạn nội dung dùng để biên soạn câu hỏi.</p></div>':state.mode==='exam'?eq&&attempt?.submittedAt?renderEvidence(eq,true):'<div class="evidence-placeholder">Trong lúc làm đề, nội dung nguồn được ẩn. Nộp bài để xem đáp án và đối chiếu từng câu.</div>':state.mode==='quiz'&&q?renderPracticeEvidence(q):'<div class="evidence-placeholder">Chọn một câu hỏi để xem đoạn kiến thức tương ứng tại đây.</div>'}
+  <aside class="evidence" id="evidence"><div class="evidence-head"><h2>Đối chiếu học liệu</h2><span class="muted" style="font-size:11px">${state.mode==='exam'&&attempt&&!attempt.submittedAt?'Sau khi nộp bài':q&&onQuestionPage()?'Nguồn gốc':''}</span></div>
+   ${isHcm&&!all.length?'<div class="evidence-placeholder"><strong>Nội dung gốc sẽ hiện tại đây</strong><p>Khi chọn đáp án, bạn sẽ thấy giải thích và đúng đoạn nội dung dùng để biên soạn câu hỏi.</p></div>':state.mode==='exam'?eq&&attempt?.submittedAt?renderEvidence(eq,true):'<div class="evidence-placeholder">Trong lúc làm đề, nội dung nguồn được ẩn. Nộp bài để xem đáp án và đối chiếu từng câu.</div>':state.mode==='recap'&&q?renderEvidence(q,true):state.mode==='quiz'&&q?renderPracticeEvidence(q):'<div class="evidence-placeholder">Chọn một câu hỏi để xem đoạn kiến thức tương ứng tại đây.</div>'}
   </aside></div>${renderSlideViewer()}`;
  // Keep the active input, scroll container and unrelated navigation intact.
  if((input||practiceOnly)&&$('.mode-quiz')&&document.createElement){
@@ -650,7 +688,7 @@ function render({position='preserve',resetEvidence=false,keepSearch=false,practi
  bind();
  bindStudy();
  const inkQuestion=state.mode==='exam'?eq:q;
- const inkScope=state.mode==='exam'?`exam:${state.examId}:${attempt?.startedAt}`:'practice';
+ const inkScope=state.mode==='exam'?`exam:${state.examId}:${attempt?.startedAt}`:state.mode==='recap'?'recap':'practice';
  mountInk($('.question-card .question-title'),inkQuestion && `${storageKey}:${inkScope}:${inkQuestion.id}`);
  if(focused?.dataset?.bookmark)document.querySelector('[data-bookmark]')?.focus({preventScroll:true});
  restoreScroll(view,position,resetEvidence);
@@ -709,8 +747,8 @@ function renderBankSummary(){
 function bankOccurrenceLabel(record){if(record.setTitle)return `${record.setTitle} · Câu ${String(record.number).padStart(2,'0')}${record.page?' · Trang '+record.page:''}`;return `Tập ${record.document}${record.document===1?record.part==='short'?' · Phần 1':' · Phần 2':record.document===2?` · Nhóm ${record.subgroup.slice(1)}`:''} · Câu ${String(record.number).padStart(2,'0')}${record.page?` · Trang ${record.page}`:''}`;}
 function bankOriginalText(record){return [record.question,...record.choices.map((choice,index)=>`${letters[index]}. ${choice}`),record.providedAnswer?`Đáp án có sẵn trong nguồn: ${record.providedAnswer}`:'',...(record.notes||[])].filter(Boolean).join('\n');}
 function renderBankEvidence(q){
- const shown=state.practiceAnswers[q.id]!==undefined||state.bankRevealed.includes(q.id);
- return `<span class="evidence-label">${q.occurrences.length} vị trí trong ${q.setIds.length} tập</span>${shown?`${renderHcmSlideEvidence(q)}<p class="source-caption">${q.wordExam?'Bản Word không kèm đáp án. Câu luyện tập dùng lời giải và đáp án đã hiệu đính của bộ cuối kỳ 193 câu.':q.rechecked?'Đáp án luyện tập do biên tập chọn, chưa có khóa chính thức của giảng viên.':q.mockExam?'Bản chép từ đề thi thử, có chuẩn hóa chính tả.':q.finalExam?'Bản hiệu đính từ PDF cuối kỳ. Dấu in đậm trong đề là gợi ý, chưa phải khóa chấm chính thức.':q.keyOrigin==='provided'?'Đáp án đúng có trong nguồn; ba phương án nhiễu được bổ sung.':q.kind==='mcq'?'Nguồn không kèm khóa chấm. Đáp án và giải thích do biên tập bổ sung.':q.kind==='essay'?'Câu tự luận · Gợi ý tham khảo, không chấm A/B/C/D.':'Chưa có đủ căn cứ để chấm một đáp án duy nhất.'}</p>${q.editorialNote?`<p class="bank-editorial-note">${escapeHtml(q.editorialNote)}</p>`:''}${q.occurrences.map((record,index)=>`<details class="bank-source-occurrence" ${index===0?'open':''}><summary>${escapeHtml(bankOccurrenceLabel(record))}</summary><div class="evidence-card ${index===0?'focused':''}">${escapeHtml(bankOriginalText(record))}</div></details>`).join('')}${q.source.references.length?`<div class="bank-references"><h3>Tham khảo đối chiếu</h3>${q.source.references.map(ref=>ref.url?`<a class="source-link" href="${escapeHtml(ref.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ref.title)} ↗</a>`:`<details class="source-transcript"><summary>${escapeHtml(ref.title)}</summary><div class="evidence-card">${escapeHtml(ref.text)}</div></details>`).join('')}</div>`:''}`:'<div class="evidence-placeholder">Chọn đáp án để xem câu gốc, giải thích và các vị trí xuất hiện. Với câu tự luận, bấm mở hướng dẫn.</div>'}`;
+ const shown=state.mode==='recap'||state.practiceAnswers[q.id]!==undefined||state.bankRevealed.includes(q.id);
+ return `<span class="evidence-label">${q.occurrences.length} vị trí trong ${q.setIds.length} tập</span>${shown?`${renderHcmSlideEvidence(q)}<p class="source-caption">${q.wordExam?'Bản Word không kèm đáp án. Câu luyện tập dùng lời giải và đáp án đã hiệu đính của bộ cuối kỳ 193 câu.':q.rechecked?'Đáp án luyện tập do biên tập chọn, chưa có khóa chính thức của giảng viên.':q.mockExam?'Bản chép từ đề thi thử, có chuẩn hóa chính tả.':q.finalExam?'Bản hiệu đính từ PDF cuối kỳ. Dấu in đậm trong đề là gợi ý, chưa phải khóa chấm chính thức.':q.keyOrigin==='provided'?'Đáp án đúng có trong nguồn; ba phương án nhiễu được bổ sung.':q.kind==='mcq'?'Nguồn không kèm khóa chấm. Đáp án và giải thích do biên tập bổ sung.':q.kind==='essay'?'Câu tự luận · Gợi ý tham khảo, không chấm A/B/C/D.':'Chưa có đủ căn cứ để chấm một đáp án duy nhất.'}</p>${q.editorialNote?`<p class="bank-editorial-note">${escapeHtml(q.editorialNote)}</p>`:''}${q.occurrences.map((record,index)=>`<details class="bank-source-occurrence" ${index===0&&state.mode!=='recap'?'open':''}><summary>${escapeHtml(bankOccurrenceLabel(record))}</summary><div class="evidence-card ${index===0?'focused':''}">${escapeHtml(bankOriginalText(record))}</div></details>`).join('')}${q.source.references.length?`<div class="bank-references"><h3>Tham khảo đối chiếu</h3>${q.source.references.map(ref=>ref.url?`<a class="source-link" href="${escapeHtml(ref.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ref.title)} ↗</a>`:`<details class="source-transcript"><summary>${escapeHtml(ref.title)}</summary><div class="evidence-card">${escapeHtml(ref.text)}</div></details>`).join('')}</div>`:''}`:'<div class="evidence-placeholder">Chọn đáp án để xem câu gốc, giải thích và các vị trí xuất hiện. Với câu tự luận, bấm mở hướng dẫn.</div>'}`;
 }
 function renderBankReadOnly(q,qs){
  const essay=q.kind==='essay',shown=state.bankRevealed.includes(q.id);
@@ -726,6 +764,46 @@ function renderCoursePreparation(mode){
  return `<section class="course-preparation"><div class="preparation-heading"><span class="preparation-status"><span></span>Chờ nội dung</span><h2>${heading}</h2><p>${description}</p></div><div class="preparation-chapters" aria-label="Các chương dự kiến">${raw.chapters.map(chapter=>`<button class="preparation-chapter ${state.chapter===chapter.id?'active':''}" data-chapter="${chapter.id}" aria-pressed="${state.chapter===chapter.id}"><span class="chapter-kicker">Chương ${String(chapter.id).padStart(2,'0')}</span><strong>${escapeHtml(chapter.title)}</strong><span class="chapter-topic-count">${chapter.topics.length} nhóm nội dung · Chưa có câu hỏi</span><span class="chapter-open">${state.chapter===chapter.id?'Đang xem':'Xem phạm vi chương →'}</span></button>`).join('')}</div><div class="preparation-outline"><h3>${selected?`Phạm vi chương ${selected.id}`:'Nội dung sẽ ôn tập'}</h3>${(selected?[selected]:raw.chapters).map(chapter=>`<div class="outline-chapter"><h4>Chương ${chapter.id}</h4><ul>${chapter.topics.map(topic=>`<li>${escapeHtml(topic)}</li>`).join('')}</ul></div>`).join('')}</div><p class="preparation-footnote">Sau khi có câu hỏi: xem đáp án và giải thích, lưu câu, luyện lại câu sai và theo dõi tiến trình như môn CNXH khoa học.</p></section>`;
 }
 function sourceLabel(q){if(q.finalExam)return q.source.label;return q.source.kind==='bank'?q.generatedDistractors?'Nhiễu bổ sung':'Câu gốc':q.source.kind==='text'?'Bài học':q.source.kind==='doc'?'Ghi chú':'Slide';}
+// Expand combined keys using the source order, even after a shuffled practice round.
+function recapAnswerIds(q){
+ if(!graded(q))return [];
+ const answer=q.choices[q.answer].trim();
+ if(isBank&&q.answer>0){
+  if(/^Cả (?:ba|3) .+ còn lại/iu.test(answer))return q.choices.map((_,i)=>i).filter(i=>i!==q.answer);
+  if(/^(?:Cả (?:ba|3) .+ trên|Cả a(?:,| và b)|Tất cả (?:3|các|những) .+ trên|Nhân dân có tất cả các quyền trên)/iu.test(answer))
+   return q.choices.slice(0,q.answer).map((_,i)=>i);
+ }
+ return [q.answer];
+}
+function recapAnswers(q){return recapAnswerIds(q).map(i=>q.choices[i]);}
+function renderRecap(q,qs){
+ if(!q)return '<div class="empty">Không có câu nào để xem lại. <button class="outline-button" data-review="all">Bỏ lọc</button></div>';
+ const answers=recapAnswerIds(q);
+ return `<article class="question-card">
+  <div class="question-meta">
+   <div class="meta-left"><span class="badge">Câu ${state.index+1} / ${qs.length}</span>
+    ${isBank?'':`<span class="badge neutral">Chương ${q.chapter}</span>`}<span class="badge neutral">${escapeHtml(sourceLabel(q))}</span></div>
+   <div class="question-actions">${positionToggle()}${voiceControls(q)}
+    <button class="outline-button" data-bookmark="${q.id}">${isBookmarked(q)?'★ Đã lưu':'☆ Lưu câu'}</button>
+   </div>
+  </div>
+  <h2 class="question-title">${escapeHtml(q.question)}</h2>
+  ${answers.length?`<section class="recap-answer"><h3>Đáp án đúng</h3>
+    ${answers.map(i=>`<p data-recap-choice="${i}"><span>${escapeHtml(q.choices[i])}</span></p>`).join('')}
+   </section>`:''}
+  <section class="answer-box recap-explanation"><h3>${answers.length?'Giải thích':'Gợi ý trả lời'}</h3>
+   <div>${escapeHtml(q.explanation)}</div>
+  </section>
+  <div class="question-footer">
+   <button class="nav-button" data-nav="-1" ${state.index===0?'disabled':''}>← Trước</button>
+   <button class="nav-button" data-study="grid">Danh sách</button>
+   ${state.index===qs.length-1?'<button class="nav-button primary" data-index="0">Về đầu</button>':'<button class="nav-button primary" data-nav="1">Câu tiếp theo →</button>'}
+  </div>
+ </article>
+ <section class="grid-section practice-grid"><div class="grid-heading">Danh sách câu hỏi</div>
+  <div class="number-grid">${qs.map((item,i)=>`<button data-index="${i}" class="${i===state.index?'current':''}" aria-label="Câu ${i+1}">${i+1}</button>`).join('')}</div>
+ </section>`;
+}
 function renderQuiz(q,qs){
  if(isHcm&&!all.length)return renderCoursePreparation('quiz');
  if(!q)return `<div class="empty">${state.search?'Không tìm thấy câu phù hợp.':state.review==='saved'?'Chưa có câu đã lưu trong nhóm này.':state.review==='wrong'?'Không có câu sai trong nhóm này.':'Không có câu hỏi phù hợp.'} <button class="outline-button" data-review="all">Về bài học</button></div>`;
@@ -760,7 +838,7 @@ function renderExplanationSlideLinks(q){
 function renderHcmSlideEvidence(q){
  const match=q.source.slideMatch,refs=q.source.slides||[];
  if(!match)return '';
- return `<section class="hcm-slide-evidence"><strong class="slide-match-status">${match.status==='direct'?'Căn cứ trong slide gốc':q.rechecked&&match.status==='context'?'Slide liên quan':match.status==='context'?'Slide liên quan · Không đủ chi tiết để chấm':'Không có căn cứ trực tiếp trong sáu PDF'}</strong><p class="source-caption">${escapeHtml(q.rechecked?'Xem lời giải và căn cứ chọn đáp án sau khi hiệu đính.':q.finalExam?(match.status==='direct'?'Nội dung đối chiếu nằm ở trang dưới đây.':match.status==='context'?'Xem giới hạn của dẫn chứng trong lời giải.':'Chưa tìm thấy trang phù hợp trong sáu chương.'):match.reason)}</p>${refs.map((ref,index)=>{const page=slidesByKey[slideKey(ref.file,ref.page)];if(!page)return '';return `<div class="hcm-slide-reference">${state.mode==='quiz'&&graded(q)?`<button class="source-slide-link" data-slide-open="${escapeHtml(slideKey(ref.file,ref.page))}">Chương ${ref.chapter} · Trang ${ref.page} ↗</button>`:`<span class="evidence-label">Slide chương ${ref.chapter} · Trang ${ref.page}</span>`}${index===0||state.mode==='quiz'?renderSlidePreview(page):`<details class="source-transcript"><summary>Xem thêm slide chương ${ref.chapter} · Trang ${ref.page}</summary>${renderSlidePreview(page)}</details>`}</div>`;}).join('')}</section>`;
+ return `<section class="hcm-slide-evidence"><strong class="slide-match-status">${match.status==='direct'?'Căn cứ trong slide gốc':q.rechecked&&match.status==='context'?'Slide liên quan':match.status==='context'?'Slide liên quan · Không đủ chi tiết để chấm':'Không có căn cứ trực tiếp trong sáu PDF'}</strong><p class="source-caption">${escapeHtml(q.rechecked?'Xem lời giải và căn cứ chọn đáp án sau khi hiệu đính.':q.finalExam?(match.status==='direct'?'Nội dung đối chiếu nằm ở trang dưới đây.':match.status==='context'?'Xem giới hạn của dẫn chứng trong lời giải.':'Chưa tìm thấy trang phù hợp trong sáu chương.'):match.reason)}</p>${refs.map((ref,index)=>{const page=slidesByKey[slideKey(ref.file,ref.page)];if(!page)return '';return `<div class="hcm-slide-reference">${onQuestionPage()&&graded(q)?`<button class="source-slide-link" data-slide-open="${escapeHtml(slideKey(ref.file,ref.page))}">Chương ${ref.chapter} · Trang ${ref.page} ↗</button>`:`<span class="evidence-label">Slide chương ${ref.chapter} · Trang ${ref.page}</span>`}${index===0||onQuestionPage()?renderSlidePreview(page):`<details class="source-transcript"><summary>Xem thêm slide chương ${ref.chapter} · Trang ${ref.page}</summary>${renderSlidePreview(page)}</details>`}</div>`;}).join('')}</section>`;
 }
 function renderHcmReaderSlide(section){const page=raw.slidePages.find(p=>p.chapter===section.chapter&&p.slide===section.page);return page?renderSlidePreview(page):'';}
 function renderSlidePreview(page){return `<button class="slide-preview" data-slide-open="${escapeHtml(slideKey(page.file,page.slide))}" aria-label="Phóng to slide chương ${page.chapter}, trang ${page.slide}"><img data-slide-image src="${escapeHtml(page.image)}" width="${page.imageWidth}" height="${page.imageHeight}" loading="lazy" decoding="async" alt="Slide gốc chương ${page.chapter}, trang ${page.slide}"><span>Phóng to slide ↗</span></button>`;}
@@ -822,7 +900,7 @@ function voiceControls(q){
    <span data-speech-label>Đọc</span><kbd>R</kbd>
   </button>
   <select data-speech-rate aria-label="Tốc độ đọc" title="Tốc độ đọc">${speechRates.map(rate=>`<option value="${rate}" ${rate===speechRate?'selected':''}>${String(rate).replace('.',',')}×</option>`).join('')}</select>
-  ${q.choices.length?`<label title="Đọc cả các phương án theo thứ tự hiển thị"><input type="checkbox" data-speech-options ${readOptions?'checked':''}>Cả A–${letters[q.choices.length-1]}</label>`:''}
+  ${q.choices.length?`<label title="${state.mode==='recap'?'Đọc cả đáp án đúng':'Đọc cả các phương án theo thứ tự hiển thị'}"><input type="checkbox" data-speech-options ${readOptions?'checked':''}>${state.mode==='recap'?'Cả đáp án':'Cả A–'+letters[q.choices.length-1]}</label>`:''}
   <small role="status" data-speech-error></small>
  </div>`;
 }
@@ -882,7 +960,9 @@ function readQuestion(q,part=0){
  const synth=window.speechSynthesis;
  const voice=synth?.getVoices().find(v=>/^vi([-_]|$)/i.test(v.lang));
  const lines=[q.question];
- if(readOptions){
+ if(readOptions&&state.mode==='recap'){
+  lines.push(...recapAnswers(q));
+ }else if(readOptions){
   const exam=state.mode==='exam';
   const choices=exam?q.choices:practiceOrder(q).map(i=>practiceChoice(q,i));
   choices.forEach((text,i)=>lines.push(letters[i]+'. '+text));
@@ -948,7 +1028,7 @@ function bind(){
  document.querySelectorAll('[data-review-notice-close]').forEach(el=>el.onclick=()=>{state.reviewNotice=false;render({position:'question'});});
  document.querySelectorAll('[data-source]').forEach(el=>el.onclick=()=>switchScope(()=>{state.source=el.dataset.source;state.chapter=0;}));
  document.querySelectorAll('[data-chapter]').forEach(el=>el.onclick=()=>switchScope(()=>state.chapter=Number(el.dataset.chapter)));
- document.querySelectorAll('[data-mode]').forEach(el=>el.onclick=()=>{state.mode=el.dataset.mode;state.confirmSubmit=false;render({position:state.mode==='quiz'?'question':'top',resetEvidence:true});});
+ document.querySelectorAll('[data-mode]').forEach(el=>el.onclick=()=>switchMode(el.dataset.mode));
  document.querySelectorAll('[data-review]').forEach(el=>el.onclick=()=>reviewFilter(el.dataset.review));
  const search=$('.search');if(search){search.oninput=searchInput;search.oncompositionend=searchInput;}
  document.querySelectorAll('[data-answer]').forEach(el=>el.onclick=()=>answerPractice(Number(el.dataset.answer)));
@@ -995,10 +1075,10 @@ document.addEventListener('keydown',e=>{
     !(letterNav&&focus.matches?.('[data-speech-rate],[data-speech-options]')))return;
  const next=e.key==='ArrowRight'||/^[d]$/i.test(e.key);
  const previousQuestion=e.key==='ArrowLeft'||/^[a]$/i.test(e.key);
- if(state.mode==='quiz'){
+ if(onQuestionPage()){
   if(next&&state.index<visibleQuestions().length-1){e.preventDefault();navigatePractice(state.index+1);}
   if(previousQuestion&&state.index>0){e.preventDefault();navigatePractice(state.index-1);}
-  if(/^[1-5]$/.test(e.key)){e.preventDefault();const q=current();if(q&&Number(e.key)<=q.choices.length)answerPractice(practiceOrder(q)[Number(e.key)-1]);}
+  if(state.mode==='quiz'&&/^[1-5]$/.test(e.key)){e.preventDefault();const q=current();if(q&&Number(e.key)<=q.choices.length)answerPractice(practiceOrder(q)[Number(e.key)-1]);}
  }
  if(state.mode==='exam'&&activeAttempt()&&!activeAttempt().submittedAt){
   if(next&&activeAttempt().current<29){e.preventDefault();navigateExam(activeAttempt().current+1);}

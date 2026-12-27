@@ -48,7 +48,9 @@ Mỗi đề giữa kỳ có **30 câu trong 15 phút**, tự nộp khi hết gi�
 5. **Ôn lại.** Dùng Lưu câu, Làm sai, Luyện lại câu sai, Làm lại câu này hoặc Làm lại nhóm này. Tiến độ đã làm vẫn được giữ khi bắt đầu lượt mới.
 6. **Tự kiểm tra.** Trong phần ôn theo bài học, chọn Đề 30 câu · 15 phút, làm bài và nộp để xem điểm cùng nguồn đối chiếu.
 
-**Ghi chú trên từng câu.** Chọn Bút vẽ để viết tay hoặc kéo Tô chữ qua đoạn cần nhớ trong câu hỏi hay một đáp án. Chọn lại công cụ đang dùng để quay về chế độ trả lời. Nút thùng rác xóa nét của riêng câu đang xem và có thể hoàn tác. Nét được lưu trong trình duyệt bằng IndexedDB, tách riêng theo lượt thi thử và không ảnh hưởng điểm. Lịch sử hoàn tác giữ tối đa 60 thao tác mỗi câu cho đến khi tải lại trang.
+**Xem lại.** Chọn tab Xem lại để đọc từng câu cùng đáp án đúng, giải thích và học liệu gốc, kể cả câu chưa làm. Dùng A/D hoặc ←/→ để chuyển câu, hoặc mở Danh sách để nhảy đến một câu. Bộ lọc cho phép xem riêng câu sai hoặc đã lưu. Bật Cả đáp án rồi nhấn R để nghe cả câu hỏi lẫn đáp án. Khi trở về Luyện tập, bạn tiếp tục ở vị trí trước đó, giữ nguyên điểm và tiến độ.
+
+**Ghi chú trên từng câu.** Chọn Bút vẽ để viết tay hoặc kéo Tô chữ qua đoạn cần nhớ trong câu hỏi hay một đáp án. Chọn lại công cụ đang dùng để quay về chế độ trả lời. Nút thùng rác xóa nét của riêng câu đang xem và có thể hoàn tác. Nét được lưu trong trình duyệt bằng IndexedDB, tách riêng giữa Luyện tập, Xem lại và từng lượt thi thử. Lịch sử hoàn tác giữ tối đa 60 thao tác mỗi câu cho đến khi tải lại trang.
 
 | Phím tắt | Thao tác |
 | --- | --- |

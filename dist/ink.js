@@ -128,10 +128,10 @@ export function mountInk(title,key) {
   area.className='ink-area';
   title.before(bar,area);
   area.append(title);
-  for(const node of card.querySelectorAll('.options,.bank-editorial-note,.bank-original-options'))area.append(node);
+  for(const node of card.querySelectorAll('.options,.bank-editorial-note,.bank-original-options,.recap-answer'))area.append(node);
   const blocks=new Map([['title',title]]);
-  area.querySelectorAll('.option,.bank-original-options li').forEach((node,i)=>{
-    blocks.set(String(node.dataset.answer??node.dataset.examChoice??i),node);
+  area.querySelectorAll('.option,.bank-original-options li,[data-recap-choice]').forEach((node,i)=>{
+    blocks.set(String(node.dataset.answer??node.dataset.examChoice??node.dataset.recapChoice??i),node);
   });
   const ns='http://www.w3.org/2000/svg';
   const svg=document.createElementNS(ns,'svg');
