@@ -64,6 +64,15 @@ async function boot(initial={}, {mobile=false,course='cnxh',data=raw,query='',sh
 }
 
 const first=raw.examForms[0];
+const quiet=await boot();
+quiet.click('[data-position-toggle]');
+assert(quiet.html.includes('Hiện số câu'));
+quiet.key('d');
+const quietReload=await boot(Object.fromEntries(quiet.memory));
+assert(quietReload.html.includes('mode-quiz hide-position'));
+quietReload.click('[data-position-toggle]');
+assert(!quietReload.html.includes('mode-quiz hide-position'));
+assert.equal(quietReload.api.current().id,quiet.api.current().id);
 const spoken=[];
 let stops=0;
 const speech={getVoices:()=>[{lang:'en-US'},{lang:'vi-VN'}],speak:u=>spoken.push(u),cancel:()=>stops++};

@@ -204,6 +204,12 @@
 .voice-controls input{margin:0;accent-color:#21589f}
 .voice-toggle[aria-pressed="true"]{background:#eaf2ff;color:#154d95;border-color:#82a9e1}
 .voice-toggle kbd{font:inherit;font-size:10px;border:1px solid #d6e0ef;border-radius:4px;padding:1px 4px}
+.hide-position .header-right,.hide-position .source-card .count,.hide-position .round-track,
+.hide-position .question-meta .meta-left>.badge:first-child,
+.hide-position .grid-heading span:last-child{display:none}
+.position-toggle[aria-pressed="true"]{background:#edf4ff;color:#21589f;border-color:#a8c4ed}
+.exam-list-toggle>summary{cursor:pointer;font-weight:600;font-size:13px;color:#21589f}
+.exam-list-toggle{margin-top:16px}
 @media (max-width:600px),(pointer:coarse){.voice-toggle kbd{display:none}}
 [data-speech-error]:empty{display:none}
 [data-speech-error]{flex-basis:100%;color:#a03625}
