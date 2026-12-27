@@ -48,9 +48,16 @@ Mỗi đề giữa kỳ có **30 câu trong 15 phút**, tự nộp khi hết gi�
 5. **Ôn lại.** Dùng Lưu câu, Làm sai, Luyện lại câu sai, Làm lại câu này hoặc Làm lại nhóm này. Tiến độ đã làm vẫn được giữ khi bắt đầu lượt mới.
 6. **Tự kiểm tra.** Trong phần ôn theo bài học, chọn Đề 30 câu · 15 phút, làm bài và nộp để xem điểm cùng nguồn đối chiếu.
 
+**Ghi chú trên từng câu.** Chọn Bút vẽ để viết tay hoặc kéo Tô chữ qua đoạn cần nhớ trong câu hỏi hay một đáp án. Chọn lại công cụ đang dùng để quay về chế độ trả lời. Nút thùng rác xóa nét của riêng câu đang xem và có thể hoàn tác. Nét được lưu trong trình duyệt bằng IndexedDB, tách riêng theo lượt thi thử và không ảnh hưởng điểm. Lịch sử hoàn tác giữ tối đa 60 thao tác mỗi câu cho đến khi tải lại trang.
+
 | Phím tắt | Thao tác |
 | --- | --- |
 | `1`, `2`, `3`, `4` | Chọn A, B, C, D khi làm câu hỏi hoặc đề |
+| `P`, `H`, `E` | Bút vẽ, tô chữ, tẩy từng nét |
+| `Esc` hoặc `V` | Trở về chọn đáp án |
+| `Ctrl + Z`, `Ctrl + Y` hoặc `Ctrl + Shift + Z` | Hoàn tác, làm lại nét (dùng Cmd trên Mac) |
+| `Shift + Delete` | Xóa hết nét trên câu hiện tại |
+| `A`, `D`, `R` | Câu trước, câu sau, đọc hoặc dừng đọc |
 | `←`, `→` | Chuyển câu; khi mở khung slide thì chuyển trang slide |
 
 Tiến trình lưu bằng **localStorage trên trình duyệt đang dùng**, chưa có đồng bộ tài khoản giữa các thiết bị. Xóa dữ liệu website hoặc dùng trình duyệt khác sẽ không mang theo tiến trình cũ.

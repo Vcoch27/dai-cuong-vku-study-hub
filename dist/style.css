@@ -220,3 +220,31 @@
  .question-actions .outline-button{padding-inline:5px}
  .voice-controls select{padding-inline:1px}
 }
+
+/* Annotations share the question's layout and never intercept clicks in select mode. */
+.ink-bar,.ink-tools,.ink-colors:not([hidden]),.ink-bar button{display:flex;align-items:center}
+.ink-bar{gap:6px;flex-wrap:wrap;margin:0 0 12px;container-type:inline-size}
+.ink-tools,.ink-colors{gap:2px}
+.ink-tools{padding:2px;border:1px solid #dfe7f0;border-radius:9px;background:#f8fafc}
+.ink-bar button{justify-content:center;gap:6px;border:1px solid transparent;border-radius:6px;background:transparent;color:#435b76;padding:4px 7px;min-width:32px;min-height:31px;font-size:12px;font-weight:600;touch-action:manipulation}
+.ink-bar button:hover:enabled{background:#eaf1fa;color:#174f99}
+.ink-bar button:disabled{opacity:.36;cursor:default}
+.ink-bar [data-ink][aria-pressed=true]{border-color:#c7dcfa;background:#e6f0ff;color:#184f9e}
+.ink-bar [data-ink=clear]:hover:enabled{background:#fcecec;color:#b33030}
+.ink-bar kbd{font:inherit;font-size:10px;color:#6a7f9b}
+.ink-colors button{padding:5px;min-width:29px}
+.ink-colors button:before{content:"";width:15px;height:15px;background:var(--swatch);border-radius:50%;box-shadow:inset 0 0 0 1px #1b385518}
+.ink-colors [aria-pressed=true]:before{outline:1.5px solid #435b76;outline-offset:2px}
+.ink-bar small{font-size:11px;line-height:1.4;color:#516782}
+.ink-bar small:empty{display:none}
+.ink-area{position:relative;isolation:isolate}
+.ink-area>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:multiply;z-index:1}
+.ink-area:not([data-ink-mode=select]){user-select:none;-webkit-user-select:none}
+.ink-area:not([data-ink-mode=select])>svg{pointer-events:auto;touch-action:none;cursor:crosshair}
+.ink-area[data-ink-mode=erase]>svg{cursor:default}
+.ink-area[data-ink-mode=erase] [data-mark]{cursor:pointer}
+.ink-area[data-ink-mode=erase] :is(polyline,line){stroke-width:5}
+.ink-area[data-ink-mode=highlight]>svg{cursor:text}
+@container (max-width:540px){.ink-bar button kbd{display:none}.ink-bar button{padding-inline:5px}}
+@container (max-width:395px){.ink-bar button span{display:none}.ink-bar button{min-width:30px}.ink-colors{order:1}.ink-bar small{order:2}}
+@media(pointer:coarse){.ink-bar button{min-height:38px;min-width:36px}.ink-bar kbd{display:none}}

@@ -1,3 +1,5 @@
+import { mountInk, inkShortcut } from './ink.js';
+
 const $ = (s, root = document) => root.querySelector(s);
 const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const isHcm = (window.location?.search || '').replace(/^\?/, '').split('&').includes('course=hcm');
@@ -647,6 +649,9 @@ function render({position='preserve',resetEvidence=false,keepSearch=false,practi
  updatePanels();
  bind();
  bindStudy();
+ const inkQuestion=state.mode==='exam'?eq:q;
+ const inkScope=state.mode==='exam'?`exam:${state.examId}:${attempt?.startedAt}`:'practice';
+ mountInk($('.question-card .question-title'),inkQuestion && `${storageKey}:${inkScope}:${inkQuestion.id}`);
  if(focused?.dataset?.bookmark)document.querySelector('[data-bookmark]')?.focus({preventScroll:true});
  restoreScroll(view,position,resetEvidence);
  if(state.mode==='reader'&&position==='top'){
@@ -974,6 +979,7 @@ function bind(){
 document.addEventListener('keydown',e=>{
  if(slideViewer){if(e.key==='ArrowRight'){e.preventDefault();changeSlide(1);}if(e.key==='ArrowLeft'){e.preventDefault();changeSlide(-1);}return;}
  if($('.study-dialog')?.open)return;
+ if(inkShortcut(e))return;
  if((e.key==='r'||e.key==='R')&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!e.repeat&&!e.isComposing){
   const focus=document.activeElement;
   if(focus?.isContentEditable||focus?.matches?.('textarea,input:not([type=checkbox]),select:not([data-speech-rate])'))return;

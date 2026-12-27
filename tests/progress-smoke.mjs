@@ -54,7 +54,10 @@ async function boot(initial={}, {mobile=false,course='cnxh',data=raw,query='',sh
   fetch:async url=>{assert.equal(url,course==='bank'?'/hcm-bank-data.json':course==='hcm'?'/hcm-data.json':'/data.json');return {ok:true,json:async()=>structuredClone(data)};},setInterval(){},
  });
  const module=new vm.SourceTextModule(app+'\nexport {state,render,current,visibleQuestions,storageKey,previousExamScores,latestAnswer,overall};',{context});
- await module.link(()=>{throw Error('Unexpected import');});await module.evaluate();
+ await module.link(async name=>{
+  assert.equal(name,'./ink.js');
+  return new vm.SourceTextModule(await fs.readFile(new URL('../dist/ink.js',import.meta.url),'utf8'),{context});
+ });await module.evaluate();
  return {api:module.namespace,memory,document,window,get html(){return html;},
   key(key){let prevented=false;events.keydown({key,preventDefault(){prevented=true;}});return prevented;},
   click(selector,value){
