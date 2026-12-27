@@ -1,6 +1,7 @@
 # Tư tưởng Hồ Chí Minh — nhận nội dung văn bản
 
-Phạm vi hiện tại: chương 1, 2 và 3. Giao diện nằm tại `/?course=hcm`.
+Phạm vi hiện tại gồm sáu chương tại `/?course=hcm`. [Bản ôn theo trọng tâm](theory-review.md) có 360 câu và 12 đề.
+Kho gốc 480 câu được giữ riêng để đối chiếu và duy trì ID. Các thống kê từng đợt ở cuối trang mô tả kho gốc.
 Người học gửi nội dung đã trích xuất trong chat hoặc dưới dạng tệp văn bản;
 không cần đúng khuôn JSON. Giữ tiêu đề chương, mục và số trang nếu có.
 Không cần phân tích lại PDF/PowerPoint.
@@ -12,8 +13,10 @@ Không cần phân tích lại PDF/PowerPoint.
 2. Biên soạn câu hỏi theo `writing-block.md` và các yêu cầu biên tập đã thống nhất:
    hỏi trực tiếp kiến thức; không dẫn “theo slide/ghi chú”; nhiễu gần nghĩa;
    không lộ đáp án qua từ tuyệt đối, độ dài hoặc phương án không liên quan.
-3. Thêm các câu hỏi vào `questions.json`. Mỗi câu trỏ đến `sectionId` của
-   đúng đoạn gốc. Một mục có thể có nhiều câu kiểm tra các khía cạnh khác nhau.
+3. Dùng tệp `authored_*.txt` và chạy `python compile_hcm_bank.py` để sửa kho slide gốc.
+   Với bản ôn trọng tâm, chọn mã cũ ở `theory-keep.json` hoặc thêm mã mới vào `theory-questions.txt`.
+   Ghi trang lý thuyết và trang slide riêng. Dùng 0 nếu chưa có slide tương ứng.
+   Cập nhật vị trí đáp án và phân bố đề trong `hcm_theory.py` khi đổi số câu.
 4. Kiểm tra tính đúng duy nhất và giải thích, rồi chạy `python build_hcm_data.py`.
    Trình dựng ghép dữ liệu, kiểm tra tham chiếu và xuất `dist/hcm-data.json`;
    không tự sinh câu hỏi hay suy diễn nội dung chưa được cung cấp.
@@ -57,7 +60,7 @@ Một phần tử của `examForms` gồm `id` (bắt đầu `hcm-`), `title`, `
 `durationSeconds: 900` và `questionIds` (30 ID không trùng nhau).
 
 Môn HCM dùng khóa lưu riêng `dai-cuong-hcm-v1`; CNXHKH giữ nguyên khóa cũ.
-## Nội dung đã xuất bản
+## Các đợt biên soạn kho slide gốc
 
 ### Bổ sung chương 3
 
@@ -69,7 +72,7 @@ Môn HCM dùng khóa lưu riêng `dai-cuong-hcm-v1`; CNXHKH giữ nguyên khóa 
   vẫn đọc được nhưng không ép thành câu hỏi ghi nhớ hình ảnh.
 - Bốn đề chương 3, 30 câu/900 giây; đủ 120 câu không trùng ID giữa bốn đề.
   Phân bổ xen kẽ các chủ đề, không chia mỗi đề thành một phần đầu/cuối chương.
-- Tổng hiện tại: 480 câu, 254 trang đọc, 16 đề. Chương 1–2, bốn đề cũ,
+- Kho slide trước khi lọc gồm 480 câu, 254 trang đọc, 16 đề. Chương 1–2, bốn đề cũ,
   ID, thứ tự lựa chọn, phiên bản dữ liệu và khóa tiến trình giữ nguyên.
 - Không thay đổi ngân hàng HCM từ sáu tập; đó là tuyến học riêng.
 

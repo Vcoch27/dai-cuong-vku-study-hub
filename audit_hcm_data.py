@@ -7,8 +7,7 @@ from audit_questions import metrics
 ROOT = Path(__file__).parent
 
 
-def audit():
-    data = json.loads((ROOT / 'dist/hcm-data.json').read_text(encoding='utf-8'))
+def audit_original(data):
     source = json.loads((ROOT / 'content/hcm/content.json').read_text(encoding='utf-8'))
     sections = {section['id']: section for section in source['sections']}
     assert len(sections) == 254 and data['studySections'] == source['sections']
@@ -92,6 +91,58 @@ def audit():
     result['difficulty'] = dict(Counter(q['difficulty'] for q in questions))
     result['types'] = dict(Counter(q['type'] for q in questions))
     result['exam_forms'] = len(data['examForms'])
+    return result
+
+
+def audit():
+    from hcm_theory import retained_pages, apply_theory
+    from build_hcm_data import build
+
+    data = json.loads((ROOT / 'dist/hcm-data.json').read_text(encoding='utf-8'))
+    original = build(original=True)
+    audit_original(original)
+    old = {q['id']: q for q in original['questions']}
+    keep = retained_pages()
+    qs = data['questions']
+    by_id = {q['id']: q for q in qs}
+    assert len(by_id) == len(qs) == len({q['question'].strip().casefold() for q in qs}) == 360
+    assert set(old) & set(by_id) == set(keep)
+    assert Counter(q['chapter'] for q in qs) == {1:18, 2:90, 3:72, 4:78, 5:54, 6:48}
+    assert Counter(q['answer'] for q in qs) == {i:90 for i in range(4)}
+    assert {q['source']['theoryPage'] for q in qs} == set(range(1, 38)) - {30}
+    assert data['studySections'] == original['studySections']
+    ranges = [(1,3), (4,10), (11,17), (18,23), (24,29), (31,35)]
+    for q in qs:
+        qid, source = q['id'], q['source']
+        start, end = ranges[q['chapter'] - 1]
+        page = source['theoryPage']
+        assert start <= page <= end or page in {36,37}, qid
+        assert data['theoryNotes'][str(page)].strip() and q['explanation'].strip(), qid
+        assert len(q['choices']) == len({s.strip().casefold() for s in q['choices'] if s.strip()}) == 4, qid
+        assert 0 <= q['answer'] < 4 and source['kind'] == 'text', qid
+        assert all(r['chapter'] != 6 or r['page'] > 9 for r in source['slides']), qid
+        if qid in keep:
+            assert all(q[k] == old[qid][k] for k in ('choices','answer','question','chapter')), qid
+        else:
+            assert '-n' in qid and source['slideMatch']['status'] in ('context','none')
+    forms = data['examForms']
+    assert len(forms) == len({f['id'] for f in forms}) == 12
+    assert {f['id'] for f in forms}.isdisjoint(f['id'] for f in original['examForms'])
+    assert Counter(i for f in forms for i in f['questionIds']) == Counter(by_id.keys())
+    for n, form in enumerate(forms):
+        ids = form['questionIds']
+        assert len(ids) == 30 and form['durationSeconds'] == 900
+        assert sorted(Counter(by_id[i]['answer'] for i in ids).values()) == [7,7,8,8], form['id']
+        assert len({by_id[i]['chapter'] for i in ids}) == (2 if n < 3 else 1 if n < 9 else 6)
+    result = metrics(qs)
+    assert not result['length_review_ids'] and not result['distractor_cue_ids'], result
+    for chapter in range(1, 7):
+        stats = metrics([q for q in qs if q['chapter'] == chapter])
+        for cue in ('pick_longest_accuracy_percent','pick_shortest_accuracy_percent'):
+            assert 20 <= stats[cue] <= 30, (chapter, stats)
+        result[f'chapter{chapter}'] = stats
+    apply_theory(original)
+    assert original == data, 'Rebuild dist/hcm-data.json'
     return result
 
 

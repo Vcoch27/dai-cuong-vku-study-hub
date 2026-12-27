@@ -299,21 +299,24 @@ const reviewed=await boot({}, {course:'hcm',data:hcm});
 for(const chapter of [1,2,3]){
  reviewed.click('[data-chapter]',String(chapter));
  const items=reviewed.api.visibleQuestions();
- assert.equal(items.length,[0,30,90,120][chapter]);
+ assert.equal(items.length,[0,18,90,72][chapter]);
  for(const [i,q] of items.entries()){
   reviewed.click('[data-index]',String(i));
   assert(!reviewed.html.includes('data-slide-image'));
+  assert(!reviewed.html.includes('Lý thuyết · trang '),q.id);
   reviewed.click('[data-answer]',String(q.answer));
   assert(reviewed.html.includes('Chính xác · Đáp án'),q.id);
+  assert(reviewed.html.includes('Lý thuyết · trang '+q.source.theoryPage),q.id);
+  if(q.source.reference)assert(reviewed.html.includes(q.source.reference.url));
   for(const ref of q.source.slides){
    assert(reviewed.html.includes('Chương '+ref.chapter+' · Trang '+ref.page+' ↗'),q.id);
    assert(reviewed.html.includes('/hcm-slides/chapter-'+ref.chapter+'/page-'+String(ref.page).padStart(3,'0')+'.webp'),q.id);
   }
  }
 }
-console.log('PASS: 240 questions in chapters 1–3, including secondary slide references');
+console.log('PASS: 180 questions in chapters 1–3, including secondary slide references');
 const liveHcm=await boot({[existingKey]:existingWork},{course:'hcm',data:hcm});
-assert.equal(liveHcm.api.visibleQuestions().length,480);
+assert.equal(liveHcm.api.visibleQuestions().length,360);
 assert.equal(liveHcm.api.current().chapter,1);
 assert(!liveHcm.html.includes('Chờ nội dung'));
 liveHcm.click('[data-chapter]','2');
@@ -330,11 +333,14 @@ liveHcm.click('[data-answer]',String(target.answer));
 assert.equal(liveHcm.api.state.answers[target.id],target.answer);
 liveHcm.click('[data-mode]','reader');
 assert.equal([...liveHcm.html.matchAll(/class="reader-item"/g)].length,54,'Chapter 2 reader includes all supplied pages');
+assert.equal([...liveHcm.html.matchAll(/class="theory-outline"/g)].length,1);
+assert(liveHcm.html.includes('Trọng tâm chương 2')&&liveHcm.html.includes('Trang 36</strong>'));
 liveHcm.click('[data-chapter]','0');
 liveHcm.click('[data-mode]','reader');
 assert.equal([...liveHcm.html.matchAll(/class="reader-item"/g)].length,254,'Reader preserves all supplied text pages through chapter 6');
+assert.equal([...liveHcm.html.matchAll(/class="theory-outline"/g)].length,6);
 liveHcm.click('[data-mode]','exam');
-assert.equal(liveHcm.document.querySelectorAll('[data-exam-start]').length,16);
+assert.equal(liveHcm.document.querySelectorAll('[data-exam-start]').length,12);
 const hcmForm=hcm.examForms[0];
 liveHcm.click('[data-exam-start]',hcmForm.id);
 assert(!liveHcm.html.includes('evidence-card focused'),'Unsubmitted HCM exam keeps source hidden');
@@ -354,7 +360,7 @@ const beforeChapter3=JSON.parse(liveHcm.memory.get(hcmStorageKey));
 liveHcm.click('[data-mode]','quiz');
 liveHcm.click('[data-review]','all');
 liveHcm.click('[data-chapter]','3');
-assert.equal(liveHcm.api.visibleQuestions().length,120);
+assert.equal(liveHcm.api.visibleQuestions().length,72);
 assert(liveHcm.api.visibleQuestions().every(q=>q.chapter===3));
 assert(liveHcm.html.includes('Chương 3'));
 const chapter3Question=liveHcm.api.current();
@@ -371,7 +377,7 @@ for(const [id,value] of Object.entries(beforeChapter3.answers))assert.equal(live
 assert.equal(JSON.stringify(liveHcm.api.state.examHistory),JSON.stringify(beforeChapter3.examHistory));
 assert.equal(JSON.stringify(liveHcm.api.state.examAttempts[hcmForm.id]),JSON.stringify(beforeChapter3.examAttempts[hcmForm.id]));
 liveHcm.click('[data-mode]','exam');
-const chapter3Form=hcm.examForms.find(form=>form.id==='hcm-chapter3-1');
+const chapter3Form=hcm.examForms.find(form=>form.questionIds.every(id=>hcmById[id].chapter===3));
 assert(chapter3Form.questionIds.every(id=>hcmById[id].chapter===3));
 liveHcm.click('[data-exam-back]');
 liveHcm.click('[data-exam-start]',chapter3Form.id);
@@ -564,7 +570,7 @@ assert.equal([...word.html.matchAll(/class="reader-item"/g)].length,191);
 console.log('PASS: 191 Word positions, reviewed answers, source ordering and slide reveal');
 const c6=await boot({}, {course:'hcm',data:hcm});
 c6.click('[data-chapter]','6');
-assert.equal(c6.api.visibleQuestions().length,90);
+assert.equal(c6.api.visibleQuestions().length,48);
 for(const [i,q] of c6.api.visibleQuestions().entries()){
  c6.click('[data-index]',String(i));
  assert(!c6.html.includes('data-slide-image'));
@@ -572,6 +578,8 @@ for(const [i,q] of c6.api.visibleQuestions().entries()){
  const page=Number(q.source.sectionId.split('-p')[1]);
  assert(c6.html.includes('Chính xác · Đáp án'));
  assert(c6.html.includes(q.explanation),q.id);
+ assert(c6.html.includes('Lý thuyết · trang '+q.source.theoryPage),q.id);
+ if(!q.source.slides.length){assert(!c6.html.includes('data-slide-image'));continue;}
  assert(c6.html.includes('Chương 6 · Trang '+page+' ↗'));
  assert(c6.html.includes('/hcm-slides/chapter-6/page-'+String(page).padStart(3,'0')+'.webp'));
  assert(c6.html.includes('Bản chữ đã hiệu đính'));
@@ -587,7 +595,7 @@ assert.equal(c6.document.querySelectorAll('[data-slide-open]').length,49);
 console.log('PASS: chapter 6 explanations, slide links, reader and corrected text');
 const c5=await boot({}, {course:'hcm',data:hcm});
 c5.click('[data-chapter]','5');
-assert.equal(c5.api.visibleQuestions().length,60);
+assert.equal(c5.api.visibleQuestions().length,54);
 for(const [i,q] of c5.api.visibleQuestions().entries()){
  c5.click('[data-index]',String(i));
  assert(!c5.html.includes('data-slide-image'));
@@ -595,6 +603,8 @@ for(const [i,q] of c5.api.visibleQuestions().entries()){
  const page=Number(q.source.sectionId.split('-p')[1]);
  assert(c5.html.includes('Chính xác · Đáp án'));
  assert(c5.html.includes(q.explanation));
+ assert(c5.html.includes('Lý thuyết · trang '+q.source.theoryPage),q.id);
+ if(!q.source.slides.length){assert(!c5.html.includes('data-slide-image'));continue;}
  assert(c5.html.includes('Chương 5 · Trang '+page+' ↗'));
  assert(c5.html.includes('/hcm-slides/chapter-5/page-'+String(page).padStart(3,'0')+'.webp'));
  assert(c5.html.includes('Bản chữ đã hiệu đính'));
@@ -610,13 +620,15 @@ assert.equal(c5.document.querySelectorAll('[data-slide-open]').length,30);
 console.log('PASS: all chapter 5 explanations, slide links, reader and diagram viewer');
 const c4=await boot({}, {course:'hcm',data:hcm});
 c4.click('[data-chapter]','4');
-assert.equal(c4.api.visibleQuestions().length,90);
+assert.equal(c4.api.visibleQuestions().length,78);
 for(const [i,q] of c4.api.visibleQuestions().entries()){
  c4.click('[data-index]',String(i));
  assert(!c4.html.includes('data-slide-image'));
  c4.click('[data-answer]',String(q.answer));
  const page=Number(q.source.sectionId.split('-p')[1]);
  assert(c4.html.includes('Chính xác · Đáp án'));
+ assert(c4.html.includes('Lý thuyết · trang '+q.source.theoryPage),q.id);
+ if(!q.source.slides.length){assert(!c4.html.includes('data-slide-image'));continue;}
  assert(c4.html.includes('Chương 4 · Trang '+page+' ↗'));
  assert(c4.html.includes('/hcm-slides/chapter-4/page-'+String(page).padStart(3,'0')+'.webp'));
  assert(c4.html.includes('Bản chữ đã hiệu đính'));
@@ -673,7 +685,7 @@ const answerCurrent=(ui,wrong=false)=>{
  ui.click('[data-answer]',String(wrong?(q.answer+1)%q.choices.length:q.answer));
 };
 const reloadSession=async ui=>studyBoot(Object.fromEntries(ui.memory));
-for(const [size,misses] of [[30,8],[8,3],[3,1],[1,0]]){
+for(const [size,misses] of [[18,8],[8,3],[3,1],[1,0]]){
  const ids=Array.from(session.api.visibleQuestions(),q=>q.id);
  assert.equal(ids.length,size);
  for(let i=0;i<size;i++){
@@ -693,15 +705,15 @@ for(const [size,misses] of [[30,8],[8,3],[3,1],[1,0]]){
  assert.equal(session.api.state.practiceAnswers[next[0]],undefined);
 }
 assert(session.html.includes('Đã sửa hết câu sai'));
-assert.deepEqual(Array.from(session.api.state.study.history,h=>h.correct),[1,2,5,22]);
+assert.deepEqual(Array.from(session.api.state.study.history,h=>h.correct),[1,2,5,10]);
 session.click('[data-study]','mixed');
 const mixedIds=Array.from(session.api.visibleQuestions(),q=>q.id);
 assert.notDeepEqual(mixedIds,originalIds);
 assert.deepEqual(mixedIds.slice().sort(),originalIds.slice().sort());
-assert.equal(session.api.overall(),30);
+assert.equal(session.api.overall(),18);
 assert.equal(session.api.state.bookmarks[0],originalIds[0]);
 assert(mixedIds.every(id=>session.api.state.practiceAnswers[id]===undefined));
-session.click('[data-index]','29');
+session.click('[data-index]','17');
 answerCurrent(session);
 session.click('[data-study]','missing');
 assert.equal(session.api.current().id,mixedIds[0]);
@@ -714,9 +726,9 @@ assert.equal(session.api.visibleQuestions().length,10);
 session=await reloadSession(session);
 session.click('[data-study]','resume');
 assert.equal(session.api.current().id,mixedIds[11]);
-assert.equal(session.api.state.practiceAnswers[mixedIds[29]],hcmById[mixedIds[29]].answer);
-assert.equal(session.api.state.study.history.at(-1).correct,22);
-console.log('PASS: 30 → 8 → 3 → 1 → 0, immutable first score, shuffled restart, skipped questions, saved filter and resumed quick practice');
+assert.equal(session.api.state.practiceAnswers[mixedIds[17]],hcmById[mixedIds[17]].answer);
+assert.equal(session.api.state.study.history.at(-1).correct,10);
+console.log('PASS: 18 → 8 → 3 → 1 → 0, immutable first score, shuffled restart, skipped questions, saved filter and resumed quick practice');
 
 const legacyIds=originalIds.slice(0,8);
 const legacyAnswers=Object.fromEntries(originalIds.map(id=>[id,hcmById[id].answer]));
@@ -725,10 +737,10 @@ let migrated=await studyBoot({[session.api.storageKey]:JSON.stringify({chapter:1
  practiceAnswers:Object.fromEntries(originalIds.slice(8).map(id=>[id,legacyAnswers[id]])),
  review:'wrong',reviewIds:legacyIds,bookmarks:[originalIds[9]]})});
 assert.equal(migrated.api.visibleQuestions().length,8);
-assert.equal(migrated.api.overall(),30);
+assert.equal(migrated.api.overall(),18);
 assert(migrated.html.includes('Sửa sai · Vòng 1 · 0/8'));
 migrated.click('[data-practice-retry]','visible');
-assert.equal(migrated.api.visibleQuestions().length,30);
+assert.equal(migrated.api.visibleQuestions().length,18);
 assert.equal(migrated.api.state.study.history.length,0);
 assert.equal(migrated.api.state.bookmarks[0],originalIds[9]);
 assert.deepEqual({...migrated.api.state.study.legacy},legacyAnswers);
@@ -799,3 +811,25 @@ for(const [course,data] of [['cnxh',raw],['hcm',hcm],['bank',bank]]){
  assert.equal(scores(again.api.state),previousScores);
 }
 console.log('PASS: read-only recap across both courses and bank, filters, combined answers, essays and practice restoration');
+
+const keptId='hcm-c1-q001',retiredId='hcm-c1-q002';
+const oldSession={
+ chapter:1,index:29,answers:{[keptId]:2,[retiredId]:1},bookmarks:[keptId,retiredId],
+ examId:'hcm-chapter3-1',examHistory:{'hcm-chapter3-1':[{score:24}]},
+ study:{slots:{'text/1':{ids:[retiredId,keptId]}},cards:{[keptId]:{misses:2}},history:[],serial:1,readers:{}}
+};
+const revised=await studyBoot({[hcmStorageKey]:JSON.stringify(oldSession)});
+assert.equal(revised.api.visibleQuestions().length,18);
+assert.equal(revised.api.overall(),1);
+assert.equal(revised.api.current().id,keptId);
+assert.deepEqual([...revised.api.state.bookmarks],[keptId]);
+assert.equal(revised.api.state.study.cards[keptId].misses,2);
+assert.equal(revised.api.state.examId,null);
+assert.equal(revised.api.state.examHistory['hcm-chapter3-1'][0].score,24);
+revised.click('[data-mode]','recap');
+const noteIndex=revised.api.visibleQuestions().findIndex(q=>q.id==='hcm-c1-n001');
+revised.click('[data-index]',String(noteIndex));
+assert(revised.html.includes('Lý thuyết · trang 3'));
+assert(!revised.html.includes('data-slide-image'));
+assert.equal(revised.api.overall(),1);
+console.log('PASS: revised syllabus preserves retained progress, isolates old tests and reveals note-only evidence in recap');

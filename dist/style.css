@@ -156,6 +156,10 @@
 .practice-explanation{font-size:15px;line-height:1.7;color:#243954;margin-bottom:18px}
 .practice-explanation h2{font-size:17px;color:#164f99;margin-bottom:8px}
 .practice-explanation+.hcm-slide-evidence{padding-top:14px;border-top:1px solid #dce4ec}
+.evidence-card~.hcm-slide-evidence{margin-top:18px}
+.theory-outline{padding:13px 16px;border:1px solid #c6daf8;border-radius:9px;background:#f3f8ff;color:#294361;font-size:13px;line-height:1.65}
+.theory-outline summary{font-weight:600;color:#1d5496;cursor:pointer}
+.theory-outline p{padding-top:10px;margin:10px 0 0;border-top:1px solid #d9e5f5}
 .hcm-slide-reference>.source-slide-link{margin-bottom:8px}
 .practice-explanation~.hcm-slide-evidence .source-caption{font-size:12px;color:#526783;margin:6px 0 12px}
 @media(min-width:861px){

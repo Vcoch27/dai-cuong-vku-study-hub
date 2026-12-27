@@ -32,6 +32,10 @@ def audit():
             p=index[(ref['file'],ref['page'])]
             assert p['chapter']==ref['chapter']
         if source['kind']=='text':
+            if not source['slides']:
+                assert source['sectionId']==f"theory-{source['theoryPage']}"
+                assert source['evidence']==course['theoryNotes'][str(source['theoryPage'])]
+                continue
             ref=source['slides'][0]
             assert ref['chapter']==q['chapter'] and ref['page']==int(source['sectionId'].split('-p')[1])
     past=[q for q in bank['questions'] if q.get('pastExam')]
@@ -50,10 +54,12 @@ def audit():
         source=q['source']
         refs=', '.join(f"C{r['chapter']} tr.{r['page']}" for r in source['slides']) or '—'
         report.append(f"| {q['id']} | {q['question'].replace('|','/')} | {source['slideMatch']['status']} | {refs} | {source['slideMatch']['reason']} |")
-    report+=['','## Ôn theo slide','',f"480/480 câu giữ ánh xạ sectionId sang đúng trang PDF của chương 1–6. Có {len(course['slidePages'])} ảnh trang trong phần đọc.",
+    total=len(course['questions'])
+    linked=sum(bool(q['source']['slides']) for q in course['questions'])
+    report+=['','## Ôn theo slide','',f"{total} câu có trang lý thuyết, {linked} câu có thêm slide. Phần đọc giữ {len(pages)} ảnh trang gốc.",
              '',f'Ngân hàng: {dict(counts)}. Mỗi câu có quyết định đối chiếu riêng, không có ánh xạ theo tìm từ khóa tự động.']
     (ROOT/'content/hcm-bank/slide-review-report.md').write_text('\n'.join(report)+'\n',encoding='utf-8')
-    return {'originalPDFs':6,'renderedPages':254,'slideCourseQuestions':480,'reviewedBankPositions':603,'allDeduplicated':348,'slideMatch':dict(counts)}
+    return {'originalPDFs':6,'renderedPages':254,'slideCourseQuestions':total,'withSlides':linked,'reviewedBankPositions':603,'allDeduplicated':348,'slideMatch':dict(counts)}
 
 
 if __name__=='__main__': print(json.dumps(audit(),ensure_ascii=False,indent=2))

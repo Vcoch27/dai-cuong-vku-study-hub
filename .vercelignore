@@ -4,5 +4,7 @@ __pycache__/
 slidegk/
 sources/
 tests/
+tmp/
+output/
 *.py
 *.ps1

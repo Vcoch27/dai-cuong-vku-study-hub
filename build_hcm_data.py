@@ -7,7 +7,7 @@ ROOT = Path(__file__).parent
 INPUT = ROOT / 'content' / 'hcm'
 
 
-def build():
+def build(original=False):
     content = json.loads((INPUT / 'content.json').read_text(encoding='utf-8-sig'))
     bank = json.loads((INPUT / 'questions.json').read_text(encoding='utf-8-sig'))
     chapters = {item['id']: item for item in content['chapters']}
@@ -49,9 +49,13 @@ def build():
     }
     target = ROOT / 'dist' / 'hcm-data.json'
     from hcm_slide_sources import attach_course
+    from hcm_theory import apply_theory
     attach_course(output)
+    if original:
+        return output
+    apply_theory(output)
     target.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding='utf-8')
-    print(f'HCM: {len(chapters)} chapters, {len(sections)} text sections, {len(questions)} questions, {len(forms)} exams')
+    print(f"HCM: {len(chapters)} chapters, {len(sections)} text sections, {len(output['questions'])} questions, {len(output['examForms'])} exams")
     return output
 
 
