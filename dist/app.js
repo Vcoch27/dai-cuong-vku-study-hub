@@ -248,16 +248,82 @@ function activeChapters(){
  return Object.fromEntries(Object.entries(chapterNames).filter(([k])=>available.has(Number(k))));
 }
 function nextChapter(){return Object.keys(activeChapters()).map(Number).find(n=>n>state.chapter);}
+// A stage only changes presentation and forward navigation. Keep the whole
+// round intact for scoring, skipped questions, retries and saved progress.
+function focusSize(){
+ return study.focusSize??(fullCourse?5:0);
+}
+function focusing(){
+ return state.mode==='quiz'&&!browsing()&&focusSize()>0;
+}
+function localDay(){
+ const now=new Date();
+ return [now.getFullYear(),now.getMonth()+1,now.getDate()].join('-');
+}
+function countToday(q){
+ const date=localDay();
+ if(study.today?.date!==date)study.today={date,ids:{}};
+ study.today.ids[canonicalId(q)]=true;
+}
+function todayCount(){
+ return study.today?.date===localDay()?Object.keys(study.today.ids).length:0;
+}
+function stageProgress(r,q){
+ const size=focusSize(),mark=slot().milestone;
+ const finished=r.complete||!!(mark&&mark.id===q.id&&mark.size===size&&mark.done===r.done&&state.practiceAnswers[q.id]!==undefined);
+ const start=Math.floor(Math.max(0,r.done-(finished?1:0))/size)*size;
+ return {done:r.done-start,total:Math.min(size,r.total-start),finished};
+}
+function renderStage(stage){
+ const {done,total}=stage;
+ const text=done===total?'Xong chặng':done?'Còn '+(total-done)+' câu trong chặng':'Chặng mới';
+ return `<div class="focus-stage">
+  <div class="stage-heading"><strong aria-live="polite">${text}</strong><small>Hôm nay · ${todayCount()} câu</small><span>${done}/${total}</span></div>
+  <div class="stage-steps" aria-hidden="true">${Array.from({length:total},(_,i)=>`<i class="${i<done?'filled':''}"></i>`).join('')}</div>
+ </div>`;
+}
+function renderPace(){
+ return `<select class="pace" aria-label="Số câu mỗi chặng" title="Chia chặng để học hết lượt, giữ nguyên tiến độ">
+  ${[5,10,15,0].map(n=>`<option value="${n}" ${focusSize()===n?'selected':''}>${n?n+' câu/chặng':'Toàn lượt'}</option>`).join('')}
+ </select>`;
+}
+function nextUnanswered(qs){
+ const missing=new Set(roundInfo(qs).missing);
+ const next=qs.findIndex((q,i)=>i>state.index&&missing.has(q));
+ return next>=0?next:qs.findIndex(q=>missing.has(q));
+}
+function advancePractice(){
+ const qs=visibleQuestions();
+ if(focusing()&&state.practiceAnswers[qs[state.index]?.id]!==undefined){
+  const next=nextUnanswered(qs);
+  if(next>=0)return navigatePractice(next);
+ }
+ if(state.index<qs.length-1)navigatePractice(state.index+1);
+}
+function takeBreak(){
+ stopReading();
+ const dialog=$('.focus-break'),end=Date.now()+60000;
+ dialog.showModal();
+ const timer=setInterval(()=>{
+  if(!dialog.isConnected)return clearInterval(timer);
+  const left=Math.max(0,Math.ceil((end-Date.now())/1000));
+  dialog.querySelector('output').textContent=left?clockText(left):'Sẵn sàng khi bạn muốn';
+  if(!left)clearInterval(timer);
+ },250);
+ dialog.onclose=()=>clearInterval(timer);
+}
 function renderStudyTools(qs){
  const chapters=activeChapters();
  const s=slot(),r=roundInfo(qs),quick=quickPool(false);
  const due=quick.filter(q=>study.cards[canonicalId(q)]?.due<=Date.now()).length;
+ const stage=focusing()&&r.total?stageProgress(r,qs[state.index]):null;
  const label=browsing()?'Tra cứu':s.round?'Sửa sai · Vòng '+s.round:s.mixed?'Luyện trộn':'Luyện tập';
  const pool=browsing()?qs.filter(graded):scopeQuestions().filter(graded);
  const log=study.history.map(h=>`<li><span>Buổi ${h.session} · ${escapeHtml(h.label)} · ${h.round?'Sửa sai '+h.round:h.mixed?'Luyện trộn':'Lượt đầu'}<small>${new Date(h.when).toLocaleString('vi-VN')}</small></span><b>${h.correct}/${h.total}</b></li>`).join('');
  return `<div class="practice-tools">
-  <span aria-live="polite">${label} · ${hidePosition?`${r.total} câu`:`${r.done}/${r.total}`}</span>
-  <div>${positionToggle()}${s.paused.length?'<button class="outline-button" data-study="resume">Về lượt dở</button>':''}
+  ${!browsing()?renderPace():''}
+  ${stage?'':`<span aria-live="polite">${label} · ${hidePosition?`${r.total} câu`:`${r.done}/${r.total}`}</span>`}
+  <div>${stage?'':positionToggle()}${s.paused.length?'<button class="outline-button" data-study="resume">Về lượt dở</button>':''}
   <button class="outline-button" data-study="open">Lượt mới</button>
   <button class="outline-button" data-study="history">Lịch sử</button></div></div>
   <dialog class="study-dialog" aria-label="Lượt luyện tập">
@@ -282,9 +348,9 @@ function renderStudyTools(qs){
    <ul>${log||'<li>Chưa có điểm từng lượt. Tiến độ cũ vẫn được giữ.</li>'}</ul></section>
   </dialog>
   ${due&&!s.round&&!browsing()?`<button class="due" data-study="due">Ôn ${due} câu đến hạn →</button>`:''}
-   ${!browsing()&&r.done&&r.missing.length&&state.practiceAnswers[qs[state.index].id]!==undefined&&!s.round&&offerResume?`<button class="continue-missing" data-study="missing">Tiếp tục ${r.missing.length} câu còn lại →</button>`:''}
+   ${!browsing()&&r.done&&r.missing.length&&state.practiceAnswers[qs[state.index].id]!==undefined&&!s.round&&offerResume&&!stage?.finished?`<button class="continue-missing" data-study="missing">${stage?'Tiếp tục chặng đang học →':`Tiếp tục ${r.missing.length} câu còn lại →`}</button>`:''}
   ${state.review==='wrong'&&qs.some(isWrong)?`<button class="nav-button primary start-repair" data-study="wrong-filter">Ôn lại ${qs.filter(isWrong).length} câu sai →</button>`:''}
-  <div class="round-track"><i style="width:${r.total?r.done/r.total*100:0}%"></i></div>`;
+  ${stage?renderStage(stage):`<div class="round-track"><i style="width:${r.total?r.done/r.total*100:0}%"></i></div>`}`;
 }
 function roundFooter(qs,q){
  const s=slot(),r=roundInfo(qs),last=state.index===qs.length-1;
@@ -299,6 +365,21 @@ function roundFooter(qs,q){
    ${wrong?'<button class="outline-button" data-study="history">Xem kết quả</button>':'<button class="outline-button" data-study="mixed">Luyện trộn</button>'}
    <button class="outline-button" data-study="rest">Nghỉ tại đây</button></section>`;
   next=wrong?`<button class="nav-button primary" data-study="repair">Ôn lại ${wrong} câu sai →</button>`:s.paused.length?'<button class="nav-button primary" data-study="resume">Về lượt dở →</button>':!isBank&&state.chapter&&nextChapter()?'<button class="nav-button primary" data-study="chapter">Chương tiếp →</button>':'<button class="nav-button primary" data-study="open">Luyện lại từ đầu →</button>';
+ }else if(focusing()&&r.missing.length&&state.practiceAnswers[q.id]!==undefined){
+  const stage=stageProgress(r,q);
+  if(stage.finished){
+   summary=`<section class="stage-end" role="status">
+    <div><strong>Đã hoàn thành ${stage.total} câu</strong><span>Chặng tiếp theo có ${Math.min(focusSize(),r.missing.length)} câu.</span></div>
+    <button class="outline-button" data-study="break">Nghỉ 1 phút</button>
+   </section>
+   <dialog class="focus-break" aria-label="Nghỉ giữa chặng">
+    <h2>Nghỉ một chút</h2><output>01:00</output>
+    <p>Thả lỏng vai, nhìn ra xa. Bạn có thể quay lại bất cứ lúc nào.</p>
+    <button class="nav-button primary" data-study="continue">Học tiếp →</button>
+    <form method="dialog"><button class="outline-button">Xem lại câu vừa làm</button></form>
+   </dialog>`;
+  }
+  next=`<button class="nav-button primary" data-nav="1">${stage.finished?'Chặng tiếp':'Câu tiếp theo'} →</button>`;
  }else if(last&&r.missing.length&&state.practiceAnswers[q.id]!==undefined){
   next=`<button class="nav-button primary" data-study="missing">Làm tiếp ${r.missing.length} câu →</button>`;
  }else if(last&&r.complete&&!browsing())next='<button class="nav-button primary" data-study="result">Xem tổng kết</button>';
@@ -331,7 +412,9 @@ function studyAction(action,el){
  if(action==='resume')return resumeRound();
  if(action==='chapter')return switchScope(()=>state.chapter=nextChapter());
  if(action==='result')return navigatePractice(Math.max(0,qs.findIndex(x=>s.finishedAt?x.id===s.finishedAt:graded(x))));
- if(action==='missing')return navigatePractice(qs.indexOf(roundInfo(qs).missing[0]));
+ if(action==='break')return takeBreak();
+ if(action==='continue'){$('.focus-break').close();return advancePractice();}
+ if(action==='missing')return navigatePractice(focusing()?nextUnanswered(qs):qs.indexOf(roundInfo(qs).missing[0]));
  if(action==='unsure'){
   const card=study.cards[canonicalId(q)]??={misses:0};
   card.unsure=!card.unsure;
@@ -409,6 +492,13 @@ function customIds(){
  });
 }
 function bindStudy(){
+ const pace=$('.pace');
+ if(pace)pace.onchange=()=>{
+  study.focusSize=Number(pace.value);
+  delete slot().milestone;
+  render();
+  $('.pace')?.focus?.({preventScroll:true});
+ };
  const form=$('.study-dialog');
  if(form)form.onchange=()=>{
   const count=customIds().length;
@@ -630,9 +720,22 @@ function placeExplanation(){
 }
 inlineExplanation?.addEventListener('change',placeExplanation);
 
-function answerPractice(choice){const q=current();if(!q||!Number.isInteger(q.answer)||state.practiceAnswers[q.id]!==undefined)return;recordChoice(q,choice);state.practiceAnswers[q.id]=choice;state.answers[q.id]=choice;if(isBank)(state.bankResults??={})[canonicalId(q)]=choice===q.answer;rememberScore(visibleQuestions());render({resetEvidence:true,practiceOnly:true});
+function answerPractice(choice){const q=current();if(!q||!Number.isInteger(q.answer)||state.practiceAnswers[q.id]!==undefined)return;
+ const fresh=slot().first[q.id]===undefined;
+ recordChoice(q,choice);
+ state.practiceAnswers[q.id]=choice;
+ state.answers[q.id]=choice;
+ countToday(q);
+ if(isBank)(state.bankResults??={})[canonicalId(q)]=choice===q.answer;
+ const qs=visibleQuestions();
+ if(focusing()&&fresh){
+  const {done}=roundInfo(qs);
+  if(done%focusSize()===0)slot().milestone={id:q.id,done,size:focusSize()};
+ }
+ rememberScore(qs);
+ render({resetEvidence:true,practiceOnly:true});
  if(inlineExplanation?.matches)$('.answer-box')?.scrollIntoView({block:'start'});
- else if(document.createElement&&$('.round-result'))$('.round-result').scrollIntoView({block:'nearest'});
+ else if(document.createElement&&$('.round-result,.stage-end'))$('.round-result,.stage-end').scrollIntoView({block:'nearest'});
 }
 function retryPractice(kind){
  const qs=visibleQuestions(),s=slot();
@@ -694,8 +797,9 @@ function render({position='preserve',resetEvidence=false,keepSearch=false,practi
    if(item.id===state.examId)state.confirmSubmit=false;
   }
  }
- const html=`<div class="app ${state.mode==='recap'?'mode-quiz mode-recap':'mode-'+state.mode}${hidePosition&&state.mode!=='reader'?' hide-position':''}"><div id="save-error" role="alert" hidden>Không lưu được tiến độ. Hãy kiểm tra dung lượng trình duyệt.</div>
-  <header class="topbar"><div class="brand-group"><span class="brand"><img class="brand-mark" src="/frog-180.png" alt="" width="46" height="46"><span>Đại cương</span></span><span class="course-name">/ ${escapeHtml(courseName)}</span></div><nav class="course-nav" aria-label="Chọn môn học"><a href="/" ${!isHcm?'aria-current="page"':''}>CNXH khoa học</a><a href="/?course=hcm" ${isHcm?'aria-current="page"':''}>Tư tưởng Hồ Chí Minh</a></nav>${onQuestionPage()?layoutControls():''}<div class="header-right"><span>${practiceTotal?`${done}/${practiceTotal} ${isBank?'trắc nghiệm đã làm':'đã làm'}`:'Chờ nội dung'}</span>${practiceTotal?`<span class="top-progress"><span style="width:${done/practiceTotal*100}%"></span></span>`:''}</div></header>
+ const today=todayCount();
+ const html=`<div class="app ${focusing()?'focus-mode ':''}${state.mode==='recap'?'mode-quiz mode-recap':'mode-'+state.mode}${hidePosition&&state.mode!=='reader'?' hide-position':''}"><div id="save-error" role="alert" hidden>Không lưu được tiến độ. Hãy kiểm tra dung lượng trình duyệt.</div>
+  <header class="topbar"><div class="brand-group"><span class="brand"><img class="brand-mark" src="/frog-180.png" alt="" width="46" height="46"><span>Đại cương</span></span><span class="course-name">/ ${escapeHtml(courseName)}</span></div><nav class="course-nav" aria-label="Chọn môn học"><a href="/" ${!isHcm?'aria-current="page"':''}>CNXH khoa học</a><a href="/?course=hcm" ${isHcm?'aria-current="page"':''}>Tư tưởng Hồ Chí Minh</a></nav>${onQuestionPage()?layoutControls():''}<div class="header-right">${focusing()?`<span class="today-count">Hôm nay · ${today} câu</span>`:`<span>${practiceTotal?`${done}/${practiceTotal} ${isBank?'trắc nghiệm đã làm':'đã làm'}`:'Chờ nội dung'}</span>${practiceTotal?`<span class="top-progress"><span style="width:${done/practiceTotal*100}%"></span></span>`:''}`}</div></header>
   ${onQuestionPage()?panelHandle('sidebar','mục lục','study-menu')+panelHandle('evidence','giải thích','evidence'):''}
   <aside class="sidebar" id="study-menu"><div class="side-head">Lộ trình học</div><div class="source-row${fullCourse?" cnxh-tracks":""}">
    ${isBank?`<a class="source-card active" href="/?course=hcm&track=bank"><span><strong>Ngân hàng câu hỏi</strong><small>Sáu tập và đề năm trước</small></span><span class="count">${raw.statistics.uniqueItems}</span></a>`:isHcm?`<button class="source-card ${state.mode!=='exam'?'active':''}" data-source="text"><span><strong>Nội dung bài học</strong><small>${raw.chapters.map(c=>'Chương '+c.id).join(' · ')}</small></span><span class="count">${all.length?`${done}/${all.length}`:'Đang chờ'}</span></button>`:fullCourse?renderCnxhTracks():`<button class="source-card ${state.mode!=='exam'&&state.source==='doc'?'active':''}" data-source="doc"><span><strong>01 · Ghi chú</strong><small>Học trước, theo từng ý</small></span><span class="count">${dt.answered}/${dt.all}</span></button>
@@ -723,6 +827,7 @@ function render({position='preserve',resetEvidence=false,keepSearch=false,practi
   const template=document.createElement('template');
   template.innerHTML=html;
   const updated=template.content;
+  if(input)$('.app').classList.toggle('focus-mode',focusing());
   for(const selector of ['.practice-body','.evidence','.header-right',...(input?['.toolbar']:[])]){
    $(selector).replaceWith(updated.querySelector(selector));
   }
@@ -1125,7 +1230,7 @@ function bind(){
  const search=$('.search');if(search){search.oninput=searchInput;search.oncompositionend=searchInput;}
  document.querySelectorAll('[data-answer]').forEach(el=>el.onclick=()=>answerPractice(Number(el.dataset.answer)));
  document.querySelectorAll('[data-practice-retry]').forEach(el=>el.onclick=()=>retryPractice(el.dataset.practiceRetry));
- document.querySelectorAll('[data-nav]').forEach(el=>el.onclick=()=>navigatePractice(state.index+Number(el.dataset.nav)));
+ document.querySelectorAll('[data-nav]').forEach(el=>el.onclick=()=>el.dataset.nav==='1'?advancePractice():navigatePractice(state.index-1));
  document.querySelectorAll('[data-index]').forEach(el=>el.onclick=()=>navigatePractice(Number(el.dataset.index)));
  document.querySelectorAll('[data-bookmark]').forEach(el=>el.onclick=()=>{const q=byId[el.dataset.bookmark],id=isBank?canonicalId(q):q.id;state.bookmarks=isBookmarked(q)?state.bookmarks.filter(x=>!byId[x]||canonicalId(byId[x])!==id):[...state.bookmarks,id];
   if(state.review==='saved'){study.undo=id;render();return;}
@@ -1150,7 +1255,7 @@ function bind(){
 }
 document.addEventListener('keydown',e=>{
  if(slideViewer){if(e.key==='ArrowRight'){e.preventDefault();changeSlide(1);}if(e.key==='ArrowLeft'){e.preventDefault();changeSlide(-1);}return;}
- if($('.study-dialog')?.open)return;
+ if($('.study-dialog')?.open||$('.focus-break')?.open)return;
  if(inkShortcut(e))return;
  if((e.key==='r'||e.key==='R')&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!e.repeat&&!e.isComposing){
   const focus=document.activeElement;
@@ -1168,7 +1273,7 @@ document.addEventListener('keydown',e=>{
  const next=e.key==='ArrowRight'||/^[d]$/i.test(e.key);
  const previousQuestion=e.key==='ArrowLeft'||/^[a]$/i.test(e.key);
  if(onQuestionPage()){
-  if(next&&state.index<visibleQuestions().length-1){e.preventDefault();navigatePractice(state.index+1);}
+  if(next){e.preventDefault();advancePractice();}
   if(previousQuestion&&state.index>0){e.preventDefault();navigatePractice(state.index-1);}
   if(state.mode==='quiz'&&/^[1-5]$/.test(e.key)){e.preventDefault();const q=current();if(q&&Number(e.key)<=q.choices.length)answerPractice(practiceOrder(q)[Number(e.key)-1]);}
  }

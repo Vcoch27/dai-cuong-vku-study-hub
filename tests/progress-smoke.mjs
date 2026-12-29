@@ -867,3 +867,35 @@ console.log('PASS: revised syllabus preserves retained progress, isolates old te
  assert.equal(full.api.overall(),3);
  console.log('PASS: CNXH course, archive isolation, source and chapter filters, all evidence images');
 }
+
+{
+ const data=JSON.parse(await fs.readFile(new URL('../dist/cnxh-data.json',import.meta.url),'utf8'));
+ const opts={course:'full',data};
+ let page=await boot({},opts);
+ page.click('[data-chapter]','1');
+ const firstId=page.api.current().id;
+ page.click('[data-nav]','1');
+ for(let i=0;i<5;i++){
+  page.click('[data-answer]','0');
+  if(!i){
+   page.click('[data-practice-retry]','question');
+   page.click('[data-answer]','1');
+   assert(page.html.includes('Hôm nay · 1 câu'));
+  }
+  if(i<4)page.click('[data-nav]','1');
+ }
+ assert(page.html.includes('Nghỉ 1 phút'));
+ assert.equal(page.api.state.study.history.length,0);
+ page=await boot(Object.fromEntries(page.memory),opts);
+ assert(page.html.includes('Chặng tiếp theo có 2 câu'));
+ page.click('[data-nav]','1');
+ assert(page.html.includes('0/2'));
+ page.click('[data-answer]','0');
+ page.key('ArrowRight');
+ assert.equal(page.api.current().id,firstId);
+ page.click('[data-answer]','0');
+ assert.equal(page.api.state.study.history.length,1);
+ assert.equal(page.api.state.study.history[0].total,7);
+ assert(page.html.includes('Hôm nay · 7 câu'));
+ console.log('PASS: focus stages, retries, daily count, resume, skipped questions and full-round scoring');
+}
