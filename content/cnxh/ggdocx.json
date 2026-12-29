@@ -1,0 +1,3654 @@
+{
+  "title": "Trắc nghiệm Chủ nghĩa xã hội khoa học",
+  "source_document": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0",
+  "tab": "Vở và slide",
+  "instructions": "Mỗi câu chọn một đáp án đúng. Tra đáp án theo id trong answer_key. Mở source.url để đến đề mục, tìm đoạn quote trong mục đó. index đếm đoạn từ 1, gồm cả tiêu đề và dòng trống.",
+  "total": 115,
+  "chapter_counts": {
+    "1": 7,
+    "2": 20,
+    "3": 25,
+    "4": 28,
+    "5": 4,
+    "6": 21,
+    "7": 10
+  },
+  "questions": [
+    {
+      "id": 1,
+      "chapter": 1,
+      "question": "Việt Nam hiện ở giai đoạn nào theo sơ đồ trong tài liệu?",
+      "options": {
+        "A": "Thời kỳ quá độ từ CNXH lên giai đoạn cao",
+        "B": "Giai đoạn đã hoàn thành xây dựng CNXH",
+        "C": "Thời kỳ quá độ lên CNXH",
+        "D": "Giai đoạn cao của CNCS"
+      }
+    },
+    {
+      "id": 2,
+      "chapter": 1,
+      "question": "CNXH giữ vị trí nào trong hình thái kinh tế – xã hội cộng sản chủ nghĩa?",
+      "options": {
+        "A": "Thời kỳ trước khi hình thái này xuất hiện",
+        "B": "Giai đoạn đầu, tức giai đoạn thấp",
+        "C": "Giai đoạn cuối, tức giai đoạn cao",
+        "D": "Toàn bộ các giai đoạn của hình thái này"
+      }
+    },
+    {
+      "id": 3,
+      "chapter": 1,
+      "question": "Tác phẩm và năm công bố nào đánh dấu sự ra đời của CNXH khoa học, được xem là kim chỉ nam của bộ môn?",
+      "options": {
+        "A": "Tuyên ngôn của Đảng Cộng sản (1847)",
+        "B": "Tuyên ngôn của Đảng Cộng sản (1848)",
+        "C": "Cương lĩnh của Đảng Cộng sản (1847)",
+        "D": "Cương lĩnh của Đảng Cộng sản (1848)"
+      }
+    },
+    {
+      "id": 4,
+      "chapter": 1,
+      "question": "Nhóm nào gồm đúng ba phát kiến khoa học tự nhiên làm tiền đề cho CNXH khoa học?",
+      "options": {
+        "A": "Triết học cổ điển, thuyết tiến hóa, định luật bảo toàn năng lượng",
+        "B": "Thuyết tế bào, thuyết tiến hóa, học thuyết giá trị thặng dư",
+        "C": "Thuyết tế bào, thuyết tiến hóa, định luật bảo toàn năng lượng",
+        "D": "Thuyết tế bào, kinh tế chính trị học, định luật bảo toàn năng lượng"
+      }
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "question": "Cặp nào ghép đúng hai tiền đề lý luận của CNXH khoa học với quốc gia tương ứng?",
+      "options": {
+        "A": "Triết học cổ điển Anh và kinh tế chính trị học cổ điển Anh",
+        "B": "Triết học cổ điển Đức và kinh tế chính trị học cổ điển Anh",
+        "C": "Triết học cổ điển Đức và kinh tế chính trị học cổ điển Đức",
+        "D": "Triết học cổ điển Anh và kinh tế chính trị học cổ điển Đức"
+      }
+    },
+    {
+      "id": 6,
+      "chapter": 1,
+      "question": "Ngoài triết học và kinh tế chính trị học cổ điển, tiền đề lý luận còn lại là gì?",
+      "options": {
+        "A": "Chủ nghĩa xã hội không tưởng phê phán",
+        "B": "Chủ nghĩa cộng sản khoa học",
+        "C": "Chủ nghĩa xã hội hiện thực",
+        "D": "Chủ nghĩa xã hội khoa học"
+      }
+    },
+    {
+      "id": 7,
+      "chapter": 1,
+      "question": "Phát hiện quan trọng của CNXH khoa học xác định lực lượng nào có thể xóa bỏ CNTB và xây dựng CNXH?",
+      "options": {
+        "A": "Giai cấp tư sản",
+        "B": "Giai cấp nông dân",
+        "C": "Đội ngũ trí thức",
+        "D": "Giai cấp công nhân"
+      }
+    },
+    {
+      "id": 8,
+      "chapter": 2,
+      "question": "Giai cấp công nhân là “con đẻ” của nền sản xuất nào?",
+      "options": {
+        "A": "Nền kinh tế tri thức",
+        "B": "Nền công nghiệp hiện đại",
+        "C": "Nền kinh tế nhiều thành phần",
+        "D": "Nền kinh tế thị trường"
+      }
+    },
+    {
+      "id": 9,
+      "chapter": 2,
+      "question": "Vì sao công nhân trong CNTB phải bán sức lao động?",
+      "options": {
+        "A": "Không tham gia phân công lao động",
+        "B": "Không tạo ra giá trị thặng dư",
+        "C": "Không sở hữu tư liệu sản xuất",
+        "D": "Không tham gia sản xuất vật chất"
+      }
+    },
+    {
+      "id": 10,
+      "chapter": 2,
+      "question": "Quan hệ lợi ích cơ bản giữa công nhân và tư sản trong CNTB được lý giải thế nào?",
+      "options": {
+        "A": "Đối lập do công nhân bị bóc lột giá trị thặng dư",
+        "B": "Thống nhất do hai bên cùng sở hữu tư liệu sản xuất",
+        "C": "Đối lập do công nhân sở hữu tư liệu sản xuất",
+        "D": "Thống nhất do công nhân tạo ra giá trị thặng dư"
+      }
+    },
+    {
+      "id": 11,
+      "chapter": 2,
+      "question": "Đặc điểm nổi bật nhất của giai cấp công nhân là gì?",
+      "options": {
+        "A": "Có tính tổ chức và kỷ luật lao động",
+        "B": "Đại diện cho lực lượng sản xuất tiên tiến",
+        "C": "Lao động bằng phương thức công nghiệp",
+        "D": "Có tinh thần hợp tác trong lao động"
+      }
+    },
+    {
+      "id": 12,
+      "chapter": 2,
+      "question": "Nhóm phẩm chất nào gắn với tâm lý lao động công nghiệp và khả năng lãnh đạo cách mạng của công nhân?",
+      "options": {
+        "A": "Tính tổ chức, kỷ luật lao động, địa vị kinh tế",
+        "B": "Tính tổ chức, kỷ luật lao động, tinh thần hợp tác",
+        "C": "Tính tổ chức, quyền sở hữu, tinh thần hợp tác",
+        "D": "Tính tự quyết, kỷ luật lao động, tinh thần hợp tác"
+      }
+    },
+    {
+      "id": 13,
+      "chapter": 2,
+      "question": "Cặp yếu tố nào quy định khách quan sứ mệnh lịch sử của công nhân?",
+      "options": {
+        "A": "Địa vị chính trị và liên minh công – nông",
+        "B": "Số lượng công nhân và chất lượng đội ngũ",
+        "C": "Địa vị kinh tế và sự lãnh đạo của Đảng",
+        "D": "Địa vị kinh tế và địa vị chính trị – xã hội"
+      }
+    },
+    {
+      "id": 14,
+      "chapter": 2,
+      "question": "Điều kiện chủ quan quan trọng nhất để thực hiện sứ mệnh lịch sử của công nhân là gì?",
+      "options": {
+        "A": "Sự phát triển về số lượng công nhân",
+        "B": "Sự nâng cao chất lượng công nhân",
+        "C": "Sự lãnh đạo của Đảng Cộng sản",
+        "D": "Liên minh với nông dân và người lao động khác"
+      }
+    },
+    {
+      "id": 15,
+      "chapter": 2,
+      "question": "Ngoài vai trò của Đảng, phương án nào nêu đủ hai điều kiện chủ quan còn lại?",
+      "options": {
+        "A": "Phát triển chất lượng và địa vị chính trị, liên minh với nông dân và trí thức",
+        "B": "Phát triển cả số lượng và chất lượng, thay đổi địa vị kinh tế của công nhân",
+        "C": "Phát triển cả số lượng và chất lượng, liên minh với nông dân và lao động khác",
+        "D": "Phát triển số lượng và địa vị kinh tế, liên minh với nông dân và lao động khác"
+      }
+    },
+    {
+      "id": 16,
+      "chapter": 2,
+      "question": "Giai cấp công nhân Việt Nam ra đời vào thời điểm nào theo bản tổng hợp?",
+      "options": {
+        "A": "Đầu thế kỷ XX",
+        "B": "Đầu thế kỷ XIX",
+        "C": "Cuối thế kỷ XX",
+        "D": "Cuối thế kỷ XIX"
+      }
+    },
+    {
+      "id": 17,
+      "chapter": 2,
+      "question": "Theo công thức chung trong tài liệu, Đảng Cộng sản ra đời từ sự kết hợp nào?",
+      "options": {
+        "A": "Phong trào công nhân và chủ nghĩa Mác – Lênin",
+        "B": "Phong trào công nhân và chủ nghĩa yêu nước",
+        "C": "Phong trào công nhân và CNXH không tưởng phê phán",
+        "D": "Phong trào nông dân và chủ nghĩa Mác – Lênin"
+      }
+    },
+    {
+      "id": 18,
+      "chapter": 2,
+      "question": "Về kinh tế, công nhân thực hiện sứ mệnh lịch sử với tư cách nào?",
+      "options": {
+        "A": "Lực lượng tổ chức chủ yếu việc tiêu dùng xã hội",
+        "B": "Lực lượng chủ yếu phân phối lại tư liệu sản xuất",
+        "C": "Lực lượng sản xuất cơ bản tạo ra của cải vật chất",
+        "D": "Lực lượng sở hữu chủ yếu các tư liệu sản xuất"
+      }
+    },
+    {
+      "id": 19,
+      "chapter": 2,
+      "question": "Giành chính quyền và xây dựng nhà nước của nhân dân thuộc mặt nào của sứ mệnh lịch sử?",
+      "options": {
+        "A": "Kinh tế",
+        "B": "Kinh tế và văn hóa",
+        "C": "Chính trị – xã hội",
+        "D": "Văn hóa – tư tưởng"
+      }
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "question": "Xây dựng con người mới theo tư tưởng, đạo đức XHCN dựa trên nền tảng nào?",
+      "options": {
+        "A": "Triết học cổ điển Đức",
+        "B": "CNXH không tưởng phê phán",
+        "C": "Chủ nghĩa Mác – Lênin",
+        "D": "Kinh tế chính trị học cổ điển Anh"
+      }
+    },
+    {
+      "id": 21,
+      "chapter": 2,
+      "question": "Điểm nào của công nhân hiện đại tương đồng với công nhân thế kỷ XIX?",
+      "options": {
+        "A": "Hình thành đội ngũ công nhân tri thức",
+        "B": "Vẫn là lực lượng sản xuất hàng đầu",
+        "C": "Tham gia vào sở hữu theo xu hướng trung lưu hóa",
+        "D": "Xuất hiện hình thức xã hội hóa lao động mới"
+      }
+    },
+    {
+      "id": 22,
+      "chapter": 2,
+      "question": "Khi so sánh công nhân hiện đại với thế kỷ XIX, nhận định nào thuộc nhóm biến đổi về chính trị?",
+      "options": {
+        "A": "Lãnh đạo ở một số nước XHCN thông qua Đảng Cộng sản",
+        "B": "Tiếp tục là lực lượng sản xuất hàng đầu của xã hội",
+        "C": "Tiếp tục bị bóc lột giá trị thặng dư trong CNTB",
+        "D": "Đi đầu đấu tranh chống CNTB do đối lập lợi ích với tư sản"
+      }
+    },
+    {
+      "id": 23,
+      "chapter": 2,
+      "question": "Tài liệu nêu bao nhiêu biến đổi của công nhân hiện đại?",
+      "options": {
+        "A": "6",
+        "B": "4",
+        "C": "3",
+        "D": "5"
+      }
+    },
+    {
+      "id": 24,
+      "chapter": 2,
+      "question": "Ghép đúng biểu hiện với xu hướng tương ứng theo thứ tự “trí tuệ hóa – trung lưu hóa”.",
+      "options": {
+        "A": "Tham gia sở hữu – hình thành công nhân tri thức",
+        "B": "Hình thành công nhân tri thức – tham gia sở hữu",
+        "C": "Xã hội hóa lao động – tham gia sở hữu",
+        "D": "Hình thành công nhân tri thức – xã hội hóa lao động"
+      }
+    },
+    {
+      "id": 25,
+      "chapter": 2,
+      "question": "Ở một số nước XHCN, công nhân thực hiện vai trò lãnh đạo thông qua tổ chức nào?",
+      "options": {
+        "A": "Đảng Cộng sản",
+        "B": "Liên minh các dân tộc",
+        "C": "Các tổ chức sản xuất",
+        "D": "Nhà nước tư sản"
+      }
+    },
+    {
+      "id": 26,
+      "chapter": 2,
+      "question": "Trong ba mặt thực hiện sứ mệnh hiện nay, nhiệm vụ chính trị ở nước tư bản là gì?",
+      "options": {
+        "A": "Lãnh đạo nhân dân xây dựng CNXH",
+        "B": "Xây dựng nền văn hóa tiến bộ, bình đẳng",
+        "C": "Đi đầu đấu tranh chống áp bức, bất công",
+        "D": "Giữ vai trò chủ yếu trong sản xuất vật chất"
+      }
+    },
+    {
+      "id": 27,
+      "chapter": 2,
+      "question": "Nền văn hóa tiến bộ mà công nhân góp phần xây dựng hiện nay hướng tới những giá trị nào?",
+      "options": {
+        "A": "Công bằng, kỷ luật và quyền tự quyết",
+        "B": "Đoàn kết, tự chủ và quyền dân tộc",
+        "C": "Công bằng, bình đẳng và quyền con người",
+        "D": "Bình đẳng, hợp tác và quyền sở hữu"
+      }
+    },
+    {
+      "id": 28,
+      "chapter": 3,
+      "question": "Mâu thuẫn kinh tế làm xuất hiện điều kiện ra đời CNXH trong lòng CNTB là gì?",
+      "options": {
+        "A": "Quan hệ sản xuất và kiến trúc thượng tầng",
+        "B": "Lực lượng sản xuất và quan hệ sản xuất",
+        "C": "Giai cấp công nhân và giai cấp nông dân",
+        "D": "Giai cấp công nhân và giai cấp tư sản"
+      }
+    },
+    {
+      "id": 29,
+      "chapter": 3,
+      "question": "Mâu thuẫn chính trị nào dẫn đến cách mạng XHCN và việc thiết lập chuyên chính vô sản?",
+      "options": {
+        "A": "Tư sản với trí thức",
+        "B": "Công nhân với nông dân",
+        "C": "Công nhân với tư sản",
+        "D": "Nông dân với trí thức"
+      }
+    },
+    {
+      "id": 30,
+      "chapter": 3,
+      "question": "Theo tài liệu, cách mạng vô sản được thực hiện bằng con đường nào?",
+      "options": {
+        "A": "Cải cách quan hệ sở hữu",
+        "B": "Chuyển giao quyền lực từng bước",
+        "C": "Bạo lực cách mạng",
+        "D": "Cải cách thể chế kinh tế"
+      }
+    },
+    {
+      "id": 31,
+      "chapter": 3,
+      "question": "Khi nêu đặc trưng bản chất của CNXH nói chung, yếu tố nào đi cùng lực lượng sản xuất hiện đại?",
+      "options": {
+        "A": "Công hữu về tư liệu sản xuất chủ yếu",
+        "B": "Sở hữu tập thể về mọi sản phẩm lao động",
+        "C": "Tư hữu về tư liệu sản xuất chủ yếu",
+        "D": "Công hữu về mọi tư liệu tiêu dùng"
+      }
+    },
+    {
+      "id": 32,
+      "chapter": 3,
+      "question": "Sự kiện nào được tài liệu gắn với sự xuất hiện của nhà nước XHCN đầu tiên và nền dân chủ XHCN?",
+      "options": {
+        "A": "Thắng lợi của Cách mạng Tháng Mười Nga năm 1918",
+        "B": "Thắng lợi của Cách mạng Tháng Mười Nga năm 1917",
+        "C": "Thắng lợi của Cách mạng Tháng Mười Nga năm 1921",
+        "D": "Thắng lợi của Cách mạng Tháng Mười Nga năm 1916"
+      }
+    },
+    {
+      "id": 33,
+      "chapter": 3,
+      "question": "Thời kỳ quá độ lên CNXH là tất yếu đối với phạm vi nào?",
+      "options": {
+        "A": "Riêng các nước bỏ qua chế độ tư bản",
+        "B": "Tất cả các nước xây dựng CNXH",
+        "C": "Riêng các nước tư bản phát triển",
+        "D": "Riêng các nước chưa qua CNTB phát triển"
+      }
+    },
+    {
+      "id": 34,
+      "chapter": 3,
+      "question": "Theo phần ghi chú về Lênin, hình ảnh “đau đẻ kéo dài” nhấn mạnh điều gì?",
+      "options": {
+        "A": "Tính đồng đều trong phát triển giữa các nước",
+        "B": "Tính ổn định của giai đoạn cao của CNCS",
+        "C": "Tính lặp lại của các giai đoạn quá độ",
+        "D": "Tính khó khăn, kéo dài của thời kỳ quá độ"
+      }
+    },
+    {
+      "id": 35,
+      "chapter": 3,
+      "question": "Theo Mác, quá độ trực tiếp lên CNCS có xuất phát điểm nào?",
+      "options": {
+        "A": "CNTB ở các nước tư bản phát triển",
+        "B": "Xã hội chưa qua giai đoạn CNTB phát triển",
+        "C": "CNXH ở các nước đã hoàn thành quá độ",
+        "D": "Nền kinh tế của các nước tiền tư bản"
+      }
+    },
+    {
+      "id": 36,
+      "chapter": 3,
+      "question": "Việt Nam được nêu là ví dụ cho kiểu quá độ nào và gắn với ai?",
+      "options": {
+        "A": "Trực tiếp theo Mác",
+        "B": "Gián tiếp theo Lênin",
+        "C": "Trực tiếp theo Lênin",
+        "D": "Gián tiếp theo Mác"
+      }
+    },
+    {
+      "id": 37,
+      "chapter": 3,
+      "question": "Trình tự phân kỳ nào thể hiện cách trình bày của Lênin?",
+      "options": {
+        "A": "CNXH → giai đoạn cao của CNCS → thời kỳ quá độ",
+        "B": "Thời kỳ quá độ → giai đoạn cao của CNCS → CNXH",
+        "C": "CNXH → thời kỳ quá độ → giai đoạn cao của CNCS",
+        "D": "Thời kỳ quá độ → CNXH → giai đoạn cao của CNCS"
+      }
+    },
+    {
+      "id": 38,
+      "chapter": 3,
+      "question": "Vì sao theo C. Mác, xã hội trong thời kỳ quá độ còn mang dấu vết của xã hội cũ?",
+      "options": {
+        "A": "Đã phát triển trên cơ sở riêng, chưa hình thành xã hội cũ",
+        "B": "Đã hoàn thành quá độ, đang bước vào giai đoạn cao",
+        "C": "Vừa thoát thai từ xã hội cũ, chưa phát triển trên cơ sở riêng",
+        "D": "Vừa hình thành trên cơ sở riêng, đã thay thế quan hệ cũ"
+      }
+    },
+    {
+      "id": 39,
+      "chapter": 3,
+      "question": "Nền kinh tế trong thời kỳ quá độ lên CNXH có đặc điểm gì?",
+      "options": {
+        "A": "Một thành phần, dựa vào sở hữu tập thể",
+        "B": "Nhiều thành phần, do quan hệ tư bản thống trị",
+        "C": "Nhiều thành phần, vận động theo định hướng XHCN",
+        "D": "Một thành phần, vận động theo định hướng XHCN"
+      }
+    },
+    {
+      "id": 40,
+      "chapter": 3,
+      "question": "Trong thời kỳ quá độ, giai cấp công nhân sử dụng quyền lực nhà nước để làm gì?",
+      "options": {
+        "A": "Củng cố địa vị tư sản, tăng cường chuyên chính vô sản",
+        "B": "Trấn áp giai cấp tư sản, tăng cường chuyên chính vô sản",
+        "C": "Trấn áp giai cấp tư sản, chấm dứt chuyên chính vô sản",
+        "D": "Củng cố địa vị tư sản, duy trì phân hóa giai cấp"
+      }
+    },
+    {
+      "id": 41,
+      "chapter": 3,
+      "question": "Việc tăng cường chuyên chính vô sản trong thời kỳ quá độ hướng tới xây dựng xã hội nào?",
+      "options": {
+        "A": "Xã hội không còn giai cấp",
+        "B": "Xã hội duy trì phân hóa giai cấp",
+        "C": "Xã hội do giai cấp tư sản lãnh đạo",
+        "D": "Xã hội phân chia quyền lực theo giai cấp"
+      }
+    },
+    {
+      "id": 42,
+      "chapter": 3,
+      "question": "Đặc điểm tư tưởng, văn hóa trong thời kỳ quá độ là gì?",
+      "options": {
+        "A": "Nhiều tư tưởng cùng tồn tại trong một nền văn hóa duy nhất",
+        "B": "Các tư tưởng và nền văn hóa cũ đã được thay thế đồng loạt",
+        "C": "Một hệ tư tưởng duy nhất tồn tại trong nhiều nền văn hóa",
+        "D": "Nhiều tư tưởng và nền văn hóa cùng tồn tại"
+      }
+    },
+    {
+      "id": 43,
+      "chapter": 3,
+      "question": "Việt Nam bỏ qua chế độ tư bản chủ nghĩa được hiểu chính xác là bỏ qua điều gì?",
+      "options": {
+        "A": "Việc xác lập địa vị thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản",
+        "B": "Việc hình thành mọi quan hệ sản xuất và mọi hình thức sở hữu tư bản",
+        "C": "Việc phát triển lực lượng sản xuất và cơ sở vật chất của công nghiệp hiện đại",
+        "D": "Việc xây dựng nền kinh tế nhiều thành phần và thể chế kinh tế thị trường"
+      }
+    },
+    {
+      "id": 44,
+      "chapter": 3,
+      "question": "Theo thứ tự đặc trưng, phương hướng, trụ cột phát triển và khâu đột phá ở Việt Nam, bộ số nào đúng?",
+      "options": {
+        "A": "8 – 8 – 4 – 3",
+        "B": "8 – 8 – 3 – 4",
+        "C": "8 – 3 – 4 – 8",
+        "D": "8 – 4 – 8 – 3"
+      }
+    },
+    {
+      "id": 45,
+      "chapter": 3,
+      "question": "Đặc trưng nào thể hiện trực tiếp chủ thể làm chủ xã hội XHCN ở Việt Nam?",
+      "options": {
+        "A": "Do Đảng Cộng sản lãnh đạo",
+        "B": "Do nhân dân làm chủ",
+        "C": "Do Nhà nước pháp quyền quản lý",
+        "D": "Do giai cấp công nhân tổ chức"
+      }
+    },
+    {
+      "id": 46,
+      "chapter": 3,
+      "question": "Điền phần còn thiếu trong đặc trưng kinh tế của CNXH ở Việt Nam. Nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và…",
+      "options": {
+        "A": "quan hệ sản xuất đồng nhất, ổn định",
+        "B": "quan hệ phân phối tiến bộ, phù hợp",
+        "C": "quan hệ sở hữu thống nhất, đồng bộ",
+        "D": "quan hệ sản xuất tiến bộ, phù hợp"
+      }
+    },
+    {
+      "id": 47,
+      "chapter": 3,
+      "question": "Cặp nào ghép đúng đặc trưng về văn hóa và đời sống con người ở Việt Nam?",
+      "options": {
+        "A": "Tiên tiến, đồng nhất giữa các dân tộc – ấm no, tự do, hạnh phúc",
+        "B": "Tiên tiến, đậm đà bản sắc dân tộc – ấm no, tự do, hạnh phúc",
+        "C": "Tiên tiến, đậm đà bản sắc dân tộc – bình đẳng, đoàn kết, hợp tác",
+        "D": "Tiên tiến, đồng nhất giữa các dân tộc – dân chủ, công bằng, văn minh"
+      }
+    },
+    {
+      "id": 48,
+      "chapter": 3,
+      "question": "Cặp nào lần lượt mô tả quan hệ giữa các dân tộc trong nước và quan hệ với các nước trên thế giới?",
+      "options": {
+        "A": "Bình đẳng, đoàn kết, tôn trọng, giúp nhau phát triển – tách ra, tự quyết",
+        "B": "Tự quyết, lựa chọn chế độ chính trị – hữu nghị, hợp tác",
+        "C": "Hữu nghị, hợp tác – bình đẳng, đoàn kết, tôn trọng, giúp nhau phát triển",
+        "D": "Bình đẳng, đoàn kết, tôn trọng, giúp nhau phát triển – hữu nghị, hợp tác"
+      }
+    },
+    {
+      "id": 49,
+      "chapter": 3,
+      "question": "Nhà nước pháp quyền XHCN Việt Nam do Đảng Cộng sản Việt Nam lãnh đạo, tôn trọng quyền con người và tổ chức theo nguyên tắc nào?",
+      "options": {
+        "A": "Tự quyết dân tộc",
+        "B": "Liên minh giai cấp",
+        "C": "Phân lập quyền lực",
+        "D": "Tập trung dân chủ"
+      }
+    },
+    {
+      "id": 50,
+      "chapter": 3,
+      "question": "Trong bốn trụ cột, nhiệm vụ nào giữ vị trí trung tâm?",
+      "options": {
+        "A": "Xây dựng Đảng",
+        "B": "Phát triển kinh tế – xã hội",
+        "C": "Củng cố quốc phòng, an ninh",
+        "D": "Phát triển văn hóa, con người"
+      }
+    },
+    {
+      "id": 51,
+      "chapter": 3,
+      "question": "Xây dựng Đảng, phát triển văn hóa và con người, củng cố quốc phòng và an ninh lần lượt có vai trò nào?",
+      "options": {
+        "A": "Then chốt – nền tảng tinh thần – trọng yếu, thường xuyên",
+        "B": "Then chốt – trọng yếu, thường xuyên – nền tảng tinh thần",
+        "C": "Trung tâm – nền tảng tinh thần – then chốt",
+        "D": "Nền tảng tinh thần – then chốt – trọng yếu, thường xuyên"
+      }
+    },
+    {
+      "id": 52,
+      "chapter": 3,
+      "question": "Nội dung nào KHÔNG thuộc ba khâu đột phá trong thời kỳ quá độ ở Việt Nam?",
+      "options": {
+        "A": "Phát triển nguồn nhân lực chất lượng cao",
+        "B": "Phát triển kết cấu hạ tầng đồng bộ",
+        "C": "Củng cố quốc phòng, an ninh thường xuyên",
+        "D": "Hoàn thiện thể chế kinh tế thị trường định hướng XHCN"
+      }
+    },
+    {
+      "id": 53,
+      "chapter": 4,
+      "question": "Trong thuật ngữ dân chủ, demos và kratos lần lượt có nghĩa gì?",
+      "options": {
+        "A": "Nhân dân và nhà nước",
+        "B": "Quyền lực và nhân dân",
+        "C": "Nhà nước và quyền lực",
+        "D": "Nhân dân và quyền lực"
+      }
+    },
+    {
+      "id": 54,
+      "chapter": 4,
+      "question": "Thuật ngữ dân chủ ra đời vào khoảng thời gian nào?",
+      "options": {
+        "A": "Thế kỷ VIII–VII trước Công nguyên",
+        "B": "Thế kỷ VII–VI trước Công nguyên",
+        "C": "Thế kỷ VI–V trước Công nguyên",
+        "D": "Thế kỷ VII–VI sau Công nguyên"
+      }
+    },
+    {
+      "id": 55,
+      "chapter": 4,
+      "question": "Ai nêu nhận định “Dân chủ quân sự tồn tại ở hình thái nguyên thủy”?",
+      "options": {
+        "A": "C. Mác",
+        "B": "Hồ Chí Minh",
+        "C": "V.I. Lênin",
+        "D": "Ph. Ăngghen"
+      }
+    },
+    {
+      "id": 56,
+      "chapter": 4,
+      "question": "Xét lần lượt trên phương diện quản lý xã hội, quyền lực và chế độ chính trị, dân chủ được hiểu thế nào?",
+      "options": {
+        "A": "Quyền lực thuộc về nhân dân – nguyên tắc – hình thức nhà nước",
+        "B": "Hình thức nhà nước – quyền lực thuộc về nhân dân – nguyên tắc",
+        "C": "Nguyên tắc – hình thức nhà nước – quyền lực thuộc về nhân dân",
+        "D": "Nguyên tắc – quyền lực thuộc về nhân dân – hình thức nhà nước"
+      }
+    },
+    {
+      "id": 57,
+      "chapter": 4,
+      "question": "Theo chủ nghĩa Mác – Lênin, dân chủ là hình thức tổ chức nhà nước của giai cấp nào?",
+      "options": {
+        "A": "Giai cấp tư sản trong mọi chế độ",
+        "B": "Giai cấp công nhân trong mọi chế độ",
+        "C": "Giai cấp thống trị",
+        "D": "Giai cấp bị trị"
+      }
+    },
+    {
+      "id": 58,
+      "chapter": 4,
+      "question": "“Dân chủ là sự thống trị của đa số” là cách diễn đạt của ai?",
+      "options": {
+        "A": "V.I. Lênin",
+        "B": "C. Mác",
+        "C": "Ph. Ăngghen",
+        "D": "Hồ Chí Minh"
+      }
+    },
+    {
+      "id": 59,
+      "chapter": 4,
+      "question": "Cách diễn đạt nào nêu đủ hai vế về dân chủ theo Hồ Chí Minh?",
+      "options": {
+        "A": "Nhà nước là chủ, dân làm chủ",
+        "B": "Dân làm chủ, Đảng là chủ",
+        "C": "Dân là chủ, Nhà nước làm chủ",
+        "D": "Dân là chủ, dân làm chủ"
+      }
+    },
+    {
+      "id": 60,
+      "chapter": 4,
+      "question": "Trong bốn phương diện của dân chủ, việc phản ánh các quyền cơ bản của con người thể hiện phương diện nào?",
+      "options": {
+        "A": "Phạm trù chính trị",
+        "B": "Phạm trù lịch sử",
+        "C": "Giá trị xã hội",
+        "D": "Nguyên tắc hoạt động"
+      }
+    },
+    {
+      "id": 61,
+      "chapter": 4,
+      "question": "Một tổ chức chính trị – xã hội để các thành viên cùng bàn bạc và biểu quyết công việc chung. Dân chủ ở đây thể hiện phương diện nào?",
+      "options": {
+        "A": "Phạm trù lịch sử",
+        "B": "Phạm trù chính trị",
+        "C": "Giá trị xã hội",
+        "D": "Nguyên tắc hoạt động"
+      }
+    },
+    {
+      "id": 62,
+      "chapter": 4,
+      "question": "Khi gắn dân chủ với quá trình phát triển của xã hội loài người, ta đang xét dân chủ ở phương diện nào?",
+      "options": {
+        "A": "Phạm trù chính trị",
+        "B": "Nguyên tắc hoạt động",
+        "C": "Giá trị xã hội",
+        "D": "Phạm trù lịch sử"
+      }
+    },
+    {
+      "id": 63,
+      "chapter": 4,
+      "question": "Trình tự nào đúng trong sơ đồ lịch sử các hình thức nhà nước và dân chủ?",
+      "options": {
+        "A": "Dân chủ chủ nô → quân chủ phong kiến → dân chủ tư sản → dân chủ XHCN",
+        "B": "Dân chủ chủ nô → quân chủ phong kiến → dân chủ XHCN → dân chủ tư sản",
+        "C": "Dân chủ chủ nô → dân chủ tư sản → quân chủ phong kiến → dân chủ XHCN",
+        "D": "Quân chủ phong kiến → dân chủ chủ nô → dân chủ tư sản → dân chủ XHCN"
+      }
+    },
+    {
+      "id": 64,
+      "chapter": 4,
+      "question": "Theo Lênin, điền hai giai đoạn giữa trong chuỗi “chuyên chế → … → … → không còn dân chủ nữa”.",
+      "options": {
+        "A": "Dân chủ tư sản → dân chủ chủ nô",
+        "B": "Dân chủ tư sản → dân chủ vô sản",
+        "C": "Dân chủ vô sản → dân chủ tư sản",
+        "D": "Dân chủ chủ nô → dân chủ tư sản"
+      }
+    },
+    {
+      "id": 65,
+      "chapter": 4,
+      "question": "Hai giai đoạn ra đời của dân chủ XHCN diễn ra theo thứ tự nào?",
+      "options": {
+        "A": "Làm cách mạng giành dân chủ → dùng dân chủ tổ chức nhà nước của giai cấp tư sản",
+        "B": "Tổ chức nhà nước của công nhân và nhân dân lao động → thay thế dân chủ bằng chuyên chế",
+        "C": "Dùng dân chủ tổ chức nhà nước của công nhân và nhân dân lao động → làm cách mạng giành dân chủ",
+        "D": "Làm cách mạng giành dân chủ → dùng dân chủ tổ chức nhà nước của công nhân và nhân dân lao động"
+      }
+    },
+    {
+      "id": 66,
+      "chapter": 4,
+      "question": "Bản chất giai cấp, lực lượng lãnh đạo và chủ thể quyền lực nhà nước trong dân chủ XHCN lần lượt là gì?",
+      "options": {
+        "A": "Đảng Cộng sản – giai cấp công nhân – nhân dân",
+        "B": "Nhân dân – Đảng Cộng sản – giai cấp công nhân",
+        "C": "Giai cấp công nhân – nhân dân – Đảng Cộng sản",
+        "D": "Giai cấp công nhân – Đảng Cộng sản – nhân dân"
+      }
+    },
+    {
+      "id": 67,
+      "chapter": 4,
+      "question": "Yếu tố nào thể hiện tính nhất nguyên chính trị của dân chủ XHCN?",
+      "options": {
+        "A": "Sự thống nhất của chế độ sở hữu",
+        "B": "Sự lãnh đạo của Đảng Cộng sản",
+        "C": "Sự thống nhất của quyền lực nhà nước",
+        "D": "Sự thống nhất giữa dân chủ và pháp luật"
+      }
+    },
+    {
+      "id": 68,
+      "chapter": 4,
+      "question": "Bản chất kinh tế của dân chủ XHCN xác định chế độ sở hữu và chủ thể thụ hưởng thế nào?",
+      "options": {
+        "A": "Sở hữu xã hội về tư liệu sản xuất chủ yếu, nhân dân thụ hưởng",
+        "B": "Sở hữu tập thể về tư liệu tiêu dùng chủ yếu, riêng công nhân thụ hưởng",
+        "C": "Sở hữu xã hội về tư liệu sản xuất chủ yếu, riêng công nhân thụ hưởng",
+        "D": "Sở hữu xã hội về tư liệu tiêu dùng chủ yếu, nhân dân thụ hưởng"
+      }
+    },
+    {
+      "id": 69,
+      "chapter": 4,
+      "question": "Nội dung nào thuộc bản chất tư tưởng, văn hóa – xã hội của dân chủ XHCN?",
+      "options": {
+        "A": "Tổ chức quyền lực thống nhất, phân công và kiểm soát quyền lực",
+        "B": "Xác lập vai trò lãnh đạo và chủ thể của quyền lực nhà nước",
+        "C": "Thực hiện sở hữu xã hội, phát triển lực lượng sản xuất hiện đại",
+        "D": "Kế thừa giá trị văn hóa, giải phóng và phát triển toàn diện con người"
+      }
+    },
+    {
+      "id": 70,
+      "chapter": 4,
+      "question": "Khi so sánh dân chủ XHCN với nhà nước XHCN về tư tưởng, điểm chung nào được nêu cho cả hai?",
+      "options": {
+        "A": "Chủ nghĩa Mác – Lênin giữ vai trò chủ đạo",
+        "B": "CNXH không tưởng phê phán giữ vai trò chủ đạo",
+        "C": "Chủ nghĩa yêu nước giữ vai trò chủ đạo",
+        "D": "Triết học cổ điển Đức giữ vai trò chủ đạo"
+      }
+    },
+    {
+      "id": 71,
+      "chapter": 4,
+      "question": "Theo khái niệm trong tài liệu, dân chủ XHCN khác dân chủ tư sản như thế nào?",
+      "options": {
+        "A": "Tương đồng về chất, khác về thời điểm",
+        "B": "Cao hơn về số lượng hình thức",
+        "C": "Cao hơn về chất",
+        "D": "Tương đồng về chất, khác về quy mô"
+      }
+    },
+    {
+      "id": 72,
+      "chapter": 4,
+      "question": "Dân chủ XHCN gắn với pháp luật và được thực hiện qua thiết chế nào?",
+      "options": {
+        "A": "Thay thế pháp luật, thông qua các tổ chức chính trị – xã hội",
+        "B": "Thống nhất với pháp luật, thông qua nhà nước pháp quyền XHCN",
+        "C": "Độc lập với pháp luật, thông qua nhà nước pháp quyền XHCN",
+        "D": "Thống nhất với pháp luật, thông qua riêng các tổ chức xã hội"
+      }
+    },
+    {
+      "id": 73,
+      "chapter": 4,
+      "question": "Trong mục “dân giàu, nước mạnh, dân chủ, công bằng, văn minh”, dân chủ được xác định là gì?",
+      "options": {
+        "A": "Bản chất của chế độ XHCN",
+        "B": "Mục tiêu của chế độ XHCN",
+        "C": "Động lực xây dựng CNXH",
+        "D": "Nguyên tắc quản lý xã hội"
+      }
+    },
+    {
+      "id": 74,
+      "chapter": 4,
+      "question": "Hai ý “quyền lực thuộc về nhân dân” và “phát huy sức mạnh của nhân dân, dân tộc” lần lượt nói đến vai trò nào của dân chủ?",
+      "options": {
+        "A": "Động lực – bản chất",
+        "B": "Bản chất – động lực",
+        "C": "Bản chất – mục tiêu",
+        "D": "Mục tiêu – động lực"
+      }
+    },
+    {
+      "id": 75,
+      "chapter": 4,
+      "question": "Yêu cầu nào đúng về thực hiện dân chủ XHCN ở Việt Nam?",
+      "options": {
+        "A": "Tách khỏi kỷ luật, kỷ cương ở mọi cấp và mọi lĩnh vực",
+        "B": "Gắn với kỷ luật, kỷ cương ở riêng cấp cơ sở",
+        "C": "Gắn với kỷ luật, kỷ cương ở mọi cấp và mọi lĩnh vực",
+        "D": "Gắn với kỷ luật, kỷ cương trong riêng lĩnh vực chính trị"
+      }
+    },
+    {
+      "id": 76,
+      "chapter": 4,
+      "question": "Tên gọi nào cùng với “nhà nước kiểu mới” và “nhà nước nửa nhà nước” tạo thành bộ ba tên gọi nhà nước XHCN trong mục 4.2.1?",
+      "options": {
+        "A": "Nhà nước không còn nguyên nghĩa",
+        "B": "Nhà nước giữ nguyên nghĩa",
+        "C": "Nhà nước trở lại nguyên nghĩa",
+        "D": "Nhà nước chưa có nguyên nghĩa"
+      }
+    },
+    {
+      "id": 77,
+      "chapter": 4,
+      "question": "Nội dung chủ yếu và mục đích cuối cùng của nhà nước XHCN là gì?",
+      "options": {
+        "A": "Cải tạo xã hội cũ và xây dựng thành công xã hội mới",
+        "B": "Tổ chức sản xuất và phát triển lực lượng sản xuất",
+        "C": "Giành chính quyền và thiết lập chuyên chính vô sản",
+        "D": "Thực thi pháp luật và kiểm soát quyền lực nhà nước"
+      }
+    },
+    {
+      "id": 78,
+      "chapter": 4,
+      "question": "Nâng cao đời sống vật chất của nhân dân và xóa bỏ phân hóa giai cấp, tầng lớp lần lượt thuộc mặt nào của nhà nước XHCN?",
+      "options": {
+        "A": "Tư tưởng, văn hóa và xã hội – chính trị",
+        "B": "Chính trị – kinh tế",
+        "C": "Kinh tế – chính trị",
+        "D": "Kinh tế – tư tưởng, văn hóa và xã hội"
+      }
+    },
+    {
+      "id": 79,
+      "chapter": 4,
+      "question": "Trong nhà nước pháp quyền XHCN, công dân và Nhà nước có trách nhiệm tương ứng nào?",
+      "options": {
+        "A": "Công dân hiểu và tuân thủ luật, Nhà nước thực thi luật nghiêm minh",
+        "B": "Công dân thực hiện quyền tư pháp, Nhà nước thực hiện quyền lập pháp",
+        "C": "Công dân ban hành luật, Nhà nước tổ chức giám sát nhân dân",
+        "D": "Công dân thực hiện quyền hành pháp, Nhà nước thực hiện quyền tư pháp"
+      }
+    },
+    {
+      "id": 80,
+      "chapter": 4,
+      "question": "Quan hệ giữa lập pháp, hành pháp và tư pháp ở Việt Nam được mô tả đúng nhất như thế nào?",
+      "options": {
+        "A": "Quyền lực thống nhất, có phân công, phối hợp và kiểm soát",
+        "B": "Quyền lực thống nhất, có phân công, phối hợp và thay thế",
+        "C": "Quyền lực phân lập, có phân công, ủy quyền và thay thế",
+        "D": "Quyền lực phân lập, có phân công, phối hợp và kiểm soát"
+      }
+    },
+    {
+      "id": 81,
+      "chapter": 5,
+      "question": "Sự biến đổi của cơ cấu xã hội – giai cấp tác động đến phạm vi nào?",
+      "options": {
+        "A": "Các tầng lớp lao động trong một ngành sản xuất",
+        "B": "Riêng cơ cấu kinh tế và cơ cấu ngành nghề",
+        "C": "Riêng các giai cấp trong sản xuất vật chất",
+        "D": "Các cơ cấu xã hội khác và toàn bộ cơ cấu xã hội"
+      }
+    },
+    {
+      "id": 82,
+      "chapter": 5,
+      "question": "Lực lượng nào được gọi là “lực lượng lao động sáng tạo đặc biệt quan trọng” trong công nghiệp hóa, hiện đại hóa Việt Nam?",
+      "options": {
+        "A": "Đội ngũ công nhân công nghiệp",
+        "B": "Đội ngũ trí thức",
+        "C": "Giai cấp công nhân",
+        "D": "Giai cấp nông dân"
+      }
+    },
+    {
+      "id": 83,
+      "chapter": 5,
+      "question": "Trong ba nội dung của liên minh giai cấp, nội dung nào là cơ bản, quyết định nhất?",
+      "options": {
+        "A": "Văn hóa – tư tưởng",
+        "B": "Tổ chức – quản lý",
+        "C": "Chính trị",
+        "D": "Kinh tế"
+      }
+    },
+    {
+      "id": 84,
+      "chapter": 5,
+      "question": "Sự biến đổi của cơ cấu xã hội – giai cấp gắn liền và bị quy định bởi yếu tố nào?",
+      "options": {
+        "A": "Cơ cấu dân tộc trong thời kỳ quá độ",
+        "B": "Cơ cấu tôn giáo trong thời kỳ quá độ",
+        "C": "Cơ cấu gia đình trong thời kỳ quá độ",
+        "D": "Cơ cấu kinh tế trong thời kỳ quá độ"
+      }
+    },
+    {
+      "id": 85,
+      "chapter": 6,
+      "question": "Thứ tự phát triển của các cộng đồng người trong lịch sử là gì?",
+      "options": {
+        "A": "Thị tộc → Bộ lạc → Bộ tộc → Dân tộc",
+        "B": "Bộ tộc → Bộ lạc → Thị tộc → Dân tộc",
+        "C": "Thị tộc → Bộ tộc → Bộ lạc → Dân tộc",
+        "D": "Bộ lạc → Thị tộc → Bộ tộc → Dân tộc"
+      }
+    },
+    {
+      "id": 86,
+      "chapter": 6,
+      "question": "Theo nghĩa rộng, “dân tộc Việt Nam” chỉ cộng đồng nào?",
+      "options": {
+        "A": "Cộng đồng người cùng ngôn ngữ ở nhiều nước",
+        "B": "Cộng đồng người có cùng tôn giáo trong một lãnh thổ",
+        "C": "Cộng đồng người ổn định hợp thành nhân dân một nước",
+        "D": "Cộng đồng người có chung huyết thống trong một nước"
+      }
+    },
+    {
+      "id": 87,
+      "chapter": 6,
+      "question": "Theo Lênin, so với sự hình thành CNTB ở từng khu vực, dân tộc xuất hiện khi nào?",
+      "options": {
+        "A": "Phương Tây cùng lúc, phương Đông trước đó",
+        "B": "Phương Tây trước đó, phương Đông cùng lúc",
+        "C": "Phương Tây sau đó, phương Đông trước đó",
+        "D": "Phương Tây cùng lúc, phương Đông sau đó"
+      }
+    },
+    {
+      "id": 88,
+      "chapter": 6,
+      "question": "Ở phương Tây, dân tộc xuất hiện khi CNTB hình thành. Ở phương Đông, dân tộc xuất hiện trước khi CNTB hình thành. Có thể dựa vào hai ý trên để kết luận dân tộc ở phương Đông xuất hiện trước dân tộc ở phương Tây không?",
+      "options": {
+        "A": "Có vì quan hệ trước và cùng lúc cho biết thứ tự giữa hai nơi",
+        "B": "Chưa đủ căn cứ vì chưa biết dân tộc phương Tây có trước hay sau CNTB",
+        "C": "Chưa đủ căn cứ vì mỗi nơi có mốc hình thành CNTB riêng",
+        "D": "Có vì có thể coi thời điểm hình thành CNTB là mốc chung"
+      }
+    },
+    {
+      "id": 89,
+      "chapter": 6,
+      "question": "Đặc trưng nào cơ bản nhất, quan trọng nhất, là cơ sở gắn kết các bộ phận và các thành viên trong dân tộc?",
+      "options": {
+        "A": "Chung văn hóa, tâm lý và tính cách",
+        "B": "Chung ngôn ngữ",
+        "C": "Chung sinh hoạt kinh tế",
+        "D": "Chung lãnh thổ"
+      }
+    },
+    {
+      "id": 90,
+      "chapter": 6,
+      "question": "Đâu là tiêu chí cơ bản để phân biệt các tộc người khác nhau, được các dân tộc quan tâm gìn giữ?",
+      "options": {
+        "A": "Sinh hoạt kinh tế",
+        "B": "Tính cách",
+        "C": "Ngôn ngữ",
+        "D": "Lãnh thổ"
+      }
+    },
+    {
+      "id": 91,
+      "chapter": 6,
+      "question": "Trong bốn đặc trưng dân tộc, ngoài kinh tế, ngôn ngữ và lãnh thổ, nhóm đặc trưng còn lại là gì?",
+      "options": {
+        "A": "Văn hóa, huyết thống và tâm lý",
+        "B": "Tâm lý, huyết thống và tôn giáo",
+        "C": "Văn hóa, tôn giáo và tính cách",
+        "D": "Văn hóa, tâm lý và tính cách"
+      }
+    },
+    {
+      "id": 92,
+      "chapter": 6,
+      "question": "Phong trào đấu tranh giành độc lập của các dân tộc thuộc địa và phụ thuộc, muốn thoát khỏi sự áp bức, bóc lột của thực dân, đế quốc, thể hiện xu hướng nào?",
+      "options": {
+        "A": "Xu hướng thứ nhất – liên hiệp",
+        "B": "Xu hướng thứ hai – liên hiệp",
+        "C": "Xu hướng thứ hai – tách ra",
+        "D": "Xu hướng thứ nhất – tách ra"
+      }
+    },
+    {
+      "id": 93,
+      "chapter": 6,
+      "question": "Sự phát triển của khoa học, công nghệ và giao lưu kinh tế, văn hóa làm xuất hiện nhu cầu xóa bỏ hàng rào ngăn cách giữa các dân tộc, thúc đẩy các dân tộc xích lại gần nhau. Đây là xu hướng nào?",
+      "options": {
+        "A": "Xu hướng thứ nhất – liên hiệp",
+        "B": "Xu hướng thứ hai – liên hiệp",
+        "C": "Xu hướng thứ hai – tách ra",
+        "D": "Xu hướng thứ nhất – tách ra"
+      }
+    },
+    {
+      "id": 94,
+      "chapter": 6,
+      "question": "Một dân tộc tự lựa chọn chế độ chính trị và con đường phát triển của mình đang thực hiện quyền nào?",
+      "options": {
+        "A": "Quyền bình đẳng dân tộc",
+        "B": "Quyền liên hiệp giữa các dân tộc",
+        "C": "Quyền dân tộc tự quyết",
+        "D": "Quyền hợp tác giữa các dân tộc"
+      }
+    },
+    {
+      "id": 95,
+      "chapter": 6,
+      "question": "Theo mục 6.1.2, quyền thiêng liêng nhất của các dân tộc, không phân biệt giàu nghèo hay trình độ phát triển, là gì?",
+      "options": {
+        "A": "Quyền hoàn toàn bình đẳng",
+        "B": "Quyền tự quyết vận mệnh",
+        "C": "Quyền tách ra thành quốc gia độc lập",
+        "D": "Quyền lựa chọn chế độ chính trị"
+      }
+    },
+    {
+      "id": 96,
+      "chapter": 6,
+      "question": "Liên hiệp công nhân tất cả các dân tộc phản ánh sự thống nhất giữa hai quá trình nào?",
+      "options": {
+        "A": "Giải phóng giai cấp và phân hóa dân tộc",
+        "B": "Giải phóng dân tộc và giải phóng giai cấp",
+        "C": "Giải phóng giai cấp và tách biệt dân tộc",
+        "D": "Giải phóng dân tộc và phân hóa giai cấp"
+      }
+    },
+    {
+      "id": 97,
+      "chapter": 6,
+      "question": "Liên hiệp công nhân tất cả các dân tộc gắn tinh thần yêu nước với yếu tố nào?",
+      "options": {
+        "A": "Chủ nghĩa quốc tế chân chính",
+        "B": "Quyền lựa chọn chế độ chính trị",
+        "C": "Quyền tự quyết định vận mệnh",
+        "D": "Quyền tách ra của mỗi dân tộc"
+      }
+    },
+    {
+      "id": 98,
+      "chapter": 6,
+      "question": "Xét quan điểm của chủ nghĩa Mác – Lênin. Nội dung nổi bật trong quan điểm này về tôn giáo là gì?",
+      "options": {
+        "A": "Phản ánh trực tiếp hiện thực chủ quan",
+        "B": "Phản ánh hư ảo hiện thực chủ quan",
+        "C": "Phản ánh hư ảo hiện thực khách quan",
+        "D": "Phản ánh khoa học hiện thực khách quan"
+      }
+    },
+    {
+      "id": 99,
+      "chapter": 6,
+      "question": "Theo chủ nghĩa Mác – Lênin, bộ ba nào mô tả bản chất tôn giáo?",
+      "options": {
+        "A": "Hình thái ý thức xã hội, hiện tượng xã hội – văn hóa, thế giới quan duy tâm",
+        "B": "Hình thái ý thức xã hội, hiện tượng kinh tế – chính trị, thế giới quan duy vật",
+        "C": "Hình thái tồn tại xã hội, hiện tượng xã hội – văn hóa, thế giới quan duy tâm",
+        "D": "Hình thái ý thức xã hội, hiện tượng xã hội – văn hóa, thế giới quan duy vật"
+      }
+    },
+    {
+      "id": 100,
+      "chapter": 6,
+      "question": "Theo gợi ý trong bản ghi chép, hãy chọn cách hiểu phù hợp. C. Mác có câu nói “Tôn giáo là thuốc phiện của nhân dân”. Các bạn hình dung câu này có nghĩa là gì?",
+      "options": {
+        "A": "Giải thích khoa học các hiện tượng tự nhiên",
+        "B": "Xóa bỏ sự phân chia giai cấp trong xã hội",
+        "C": "Xoa dịu nỗi đau, tạo chỗ dựa tinh thần",
+        "D": "Xóa bỏ nguyên nhân kinh tế gây đau khổ"
+      }
+    },
+    {
+      "id": 101,
+      "chapter": 6,
+      "question": "Tôn giáo có những nguồn gốc nào?",
+      "options": {
+        "A": "Kinh tế – xã hội, nhận thức, tâm lý",
+        "B": "Kinh tế – xã hội, nhận thức, quần chúng",
+        "C": "Kinh tế – xã hội, lịch sử, tâm lý",
+        "D": "Chính trị, nhận thức, tâm lý"
+      }
+    },
+    {
+      "id": 102,
+      "chapter": 6,
+      "question": "Phân chia giai cấp và áp bức, chưa giải thích được tự nhiên, sợ hãi khi bệnh tật lần lượt ứng với nguồn gốc nào của tôn giáo?",
+      "options": {
+        "A": "Nhận thức, kinh tế – xã hội, tâm lý",
+        "B": "Kinh tế – xã hội, nhận thức, tâm lý",
+        "C": "Tâm lý, nhận thức, kinh tế – xã hội",
+        "D": "Kinh tế – xã hội, tâm lý, nhận thức"
+      }
+    },
+    {
+      "id": 103,
+      "chapter": 6,
+      "question": "Tôn giáo có những tính chất nào?",
+      "options": {
+        "A": "Lịch sử, quần chúng, chính trị",
+        "B": "Tâm lý, quần chúng, chính trị",
+        "C": "Lịch sử, nhận thức, chính trị",
+        "D": "Lịch sử, quần chúng, kinh tế"
+      }
+    },
+    {
+      "id": 104,
+      "chapter": 6,
+      "question": "Tôn giáo phát triển theo từng giai đoạn, có mặt ở hầu hết quốc gia và có thể bị giai cấp thống trị lợi dụng. Ba biểu hiện lần lượt là gì?",
+      "options": {
+        "A": "Tính quần chúng, tính lịch sử, tính chính trị",
+        "B": "Tính lịch sử, tính quần chúng, tính chính trị",
+        "C": "Tính lịch sử, tính chính trị, tính quần chúng",
+        "D": "Tính chính trị, tính quần chúng, tính lịch sử"
+      }
+    },
+    {
+      "id": 105,
+      "chapter": 6,
+      "question": "Tôn giáo khác với tín ngưỡng và mê tín dị đoan ở chỗ nào?",
+      "options": {
+        "A": "Giáo lý, giáo luật, chức sắc",
+        "B": "Nghi lễ, giáo luật, chức sắc",
+        "C": "Giáo lý, giáo luật, tín ngưỡng",
+        "D": "Giáo lý, niềm tin, chức sắc"
+      }
+    },
+    {
+      "id": 106,
+      "chapter": 7,
+      "question": "Gia đình là cộng đồng xã hội đặc biệt được hình thành, duy trì và củng cố chủ yếu trên cơ sở nào?",
+      "options": {
+        "A": "Hôn nhân, huyết thống và nuôi dưỡng",
+        "B": "Huyết thống, giáo dục và tình cảm",
+        "C": "Hôn nhân, huyết thống và giáo dục",
+        "D": "Hôn nhân, nuôi dưỡng và tiêu dùng"
+      }
+    },
+    {
+      "id": 107,
+      "chapter": 7,
+      "question": "Bốn hình thức gia đình trong lịch sử được sắp xếp theo thứ tự nào?",
+      "options": {
+        "A": "Huyết tộc → Pu-na-lu-an → cá thể → cặp đôi",
+        "B": "Huyết tộc → cặp đôi → Pu-na-lu-an → cá thể",
+        "C": "Pu-na-lu-an → huyết tộc → cặp đôi → cá thể",
+        "D": "Huyết tộc → Pu-na-lu-an → cặp đôi → cá thể"
+      }
+    },
+    {
+      "id": 108,
+      "chapter": 7,
+      "question": "Hình thức nào KHÔNG được xếp vào gia đình tập thể trong bản tổng hợp?",
+      "options": {
+        "A": "Gia đình huyết tộc",
+        "B": "Gia đình một vợ, một chồng",
+        "C": "Gia đình cặp đôi",
+        "D": "Gia đình Pu-na-lu-an"
+      }
+    },
+    {
+      "id": 109,
+      "chapter": 7,
+      "question": "Gia đình hạt nhân còn được gọi là gì?",
+      "options": {
+        "A": "Gia đình cặp đôi",
+        "B": "Gia đình tập thể",
+        "C": "Gia đình huyết tộc",
+        "D": "Gia đình đơn"
+      }
+    },
+    {
+      "id": 110,
+      "chapter": 7,
+      "question": "Ba vị trí của gia đình trong xã hội được khái quát bằng những hình ảnh nào?",
+      "options": {
+        "A": "Tế bào xã hội, cầu nối cá nhân với xã hội, đơn vị tiêu dùng",
+        "B": "Đơn vị sản xuất, cầu nối cá nhân với xã hội, tổ ấm",
+        "C": "Tế bào xã hội, đơn vị giáo dục, tổ ấm",
+        "D": "Tế bào xã hội, cầu nối cá nhân với xã hội, tổ ấm"
+      }
+    },
+    {
+      "id": 111,
+      "chapter": 7,
+      "question": "Khi giúp một cá nhân gắn kết với cộng đồng xã hội rộng lớn hơn, gia đình thể hiện vị trí nào?",
+      "options": {
+        "A": "Tế bào cấu thành xã hội",
+        "B": "Cầu nối giữa cá nhân và xã hội",
+        "C": "Đơn vị tổ chức tiêu dùng",
+        "D": "Tổ ấm của các thành viên"
+      }
+    },
+    {
+      "id": 112,
+      "chapter": 7,
+      "question": "Cụm nào diễn đạt chức năng gia đình, thay vì mô tả vị trí của gia đình trong xã hội?",
+      "options": {
+        "A": "Là tổ ấm mang lại hạnh phúc cho thành viên",
+        "B": "Là tế bào cấu thành nên xã hội",
+        "C": "Là cầu nối giữa từng cá nhân với xã hội",
+        "D": "Thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm"
+      }
+    },
+    {
+      "id": 113,
+      "chapter": 7,
+      "question": "Trong bốn chức năng cơ bản, chức năng nào là riêng có của gia đình?",
+      "options": {
+        "A": "Kinh tế và tổ chức tiêu dùng",
+        "B": "Thỏa mãn nhu cầu tâm sinh lý",
+        "C": "Nuôi dưỡng và giáo dục",
+        "D": "Sinh đẻ, tái sản xuất con người"
+      }
+    },
+    {
+      "id": 114,
+      "chapter": 7,
+      "question": "Một gia đình cùng lập kế hoạch chi tiêu và phân bổ thu nhập. Hoạt động này trực tiếp thể hiện chức năng gì?",
+      "options": {
+        "A": "Duy trì tình cảm gia đình",
+        "B": "Tái sản xuất con người",
+        "C": "Kinh tế và tổ chức tiêu dùng",
+        "D": "Nuôi dưỡng và giáo dục"
+      }
+    },
+    {
+      "id": 115,
+      "chapter": 7,
+      "question": "Cha mẹ chăm sóc và hướng dẫn con hình thành thói quen học tập. Chức năng nào được thể hiện trực tiếp nhất?",
+      "options": {
+        "A": "Thỏa mãn nhu cầu tâm sinh lý",
+        "B": "Kinh tế, tổ chức tiêu dùng",
+        "C": "Nuôi dưỡng, giáo dục",
+        "D": "Tái sản xuất con người"
+      }
+    }
+  ],
+  "answer_key": [
+    {
+      "id": 1,
+      "correct_answer": "C",
+      "answer_text": "Thời kỳ quá độ lên CNXH",
+      "explanation": "Cụm “lên CNXH” xác định đích đến của giai đoạn hiện tại.",
+      "source": {
+        "section": "Chương 1: Nhập môn chủ nghĩa xã hội khoa học",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.p89570zhigt",
+        "paragraphs": [
+          {
+            "index": 3,
+            "quote": "VỞ  │  Sơ đồ các giai đoạn:  chủ nghĩa xã hội (giai đoạn thấp/thời kỳ quá độ lên CSCN) → cộng sản chủ nghĩa (giai đoạn cao). Việt Nam đang trong thời kỳ quá độ lên chủ nghĩa xã hội."
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "correct_answer": "B",
+      "answer_text": "Giai đoạn đầu, tức giai đoạn thấp",
+      "explanation": "CNXH là giai đoạn thấp, còn giai đoạn cao là cộng sản chủ nghĩa.",
+      "source": {
+        "section": "Chương 1: Nhập môn chủ nghĩa xã hội khoa học",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.p89570zhigt",
+        "paragraphs": [
+          {
+            "index": 3,
+            "quote": "VỞ  │  Sơ đồ các giai đoạn:  chủ nghĩa xã hội (giai đoạn thấp/thời kỳ quá độ lên CSCN) → cộng sản chủ nghĩa (giai đoạn cao). Việt Nam đang trong thời kỳ quá độ lên chủ nghĩa xã hội."
+          },
+          {
+            "index": 43,
+            "quote": "VỞ  │  3.1.1. Chủ nghĩa xã hội, giai đoạn đầu của hình thái kinh tế xã hội cộng sản chủ nghĩa"
+          },
+          {
+            "index": 58,
+            "quote": "SLIDE  │  Phân kỳ theo Mác – Ăngghen — Giai đoạn thấp (quá độ lên CNCS) → giai đoạn cao. Theo Lênin — Thời kỳ quá độ → CNXH → giai đoạn cao của CNCS."
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "correct_answer": "B",
+      "answer_text": "Tuyên ngôn của Đảng Cộng sản (1848)",
+      "explanation": "Tên tác phẩm kết hợp “Tuyên ngôn” với “Đảng Cộng sản”.",
+      "source": {
+        "section": "Chương 1: Nhập môn chủ nghĩa xã hội khoa học",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.p89570zhigt",
+        "paragraphs": [
+          {
+            "index": 4,
+            "quote": "VỞ  │  Tác phẩm đánh dấu sự ra đời của chủ nghĩa xã hội khoa học, là kim chỉ nam của chủ nghĩa xã hội khoa học: Tuyên ngôn của Đảng Cộng sản (ra đời năm 1848)."
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "correct_answer": "C",
+      "answer_text": "Thuyết tế bào, thuyết tiến hóa, định luật bảo toàn năng lượng",
+      "explanation": "Hai học thuyết đi cùng một định luật về bảo toàn năng lượng.",
+      "source": {
+        "section": "Chương 1: Nhập môn chủ nghĩa xã hội khoa học",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.p89570zhigt",
+        "paragraphs": [
+          {
+            "index": 5,
+            "quote": "VỞ  │  Tiền đề khoa học tự nhiên cho sự ra đời của chủ nghĩa xã hội khoa học: ba phát kiến vĩ đại gồm thuyết tế bào, thuyết tiến hóa và định luật bảo toàn năng lượng."
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "correct_answer": "B",
+      "answer_text": "Triết học cổ điển Đức và kinh tế chính trị học cổ điển Anh",
+      "explanation": "Ghi nhớ Đức gắn với triết học, Anh gắn với kinh tế chính trị học.",
+      "source": {
+        "section": "Chương 1: Nhập môn chủ nghĩa xã hội khoa học",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.p89570zhigt",
+        "paragraphs": [
+          {
+            "index": 6,
+            "quote": "VỞ  │  Tiền đề lý luận cho sự ra đời của chủ nghĩa xã hội khoa học: triết học cổ điển Đức, kinh tế chính trị học cổ điển Anh, chủ nghĩa xã hội không tưởng phê phán."
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "correct_answer": "A",
+      "answer_text": "Chủ nghĩa xã hội không tưởng phê phán",
+      "explanation": "Từ khóa phân biệt tiền đề với học thuyết ra đời sau đó là “không tưởng phê phán”.",
+      "source": {
+        "section": "Chương 1: Nhập môn chủ nghĩa xã hội khoa học",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.p89570zhigt",
+        "paragraphs": [
+          {
+            "index": 6,
+            "quote": "VỞ  │  Tiền đề lý luận cho sự ra đời của chủ nghĩa xã hội khoa học: triết học cổ điển Đức, kinh tế chính trị học cổ điển Anh, chủ nghĩa xã hội không tưởng phê phán."
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "correct_answer": "D",
+      "answer_text": "Giai cấp công nhân",
+      "explanation": "Hai nhiệm vụ xóa bỏ CNTB và xây dựng CNXH hợp thành sứ mệnh lịch sử của công nhân.",
+      "source": {
+        "section": "Chương 1: Nhập môn chủ nghĩa xã hội khoa học",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.p89570zhigt",
+        "paragraphs": [
+          {
+            "index": 7,
+            "quote": "VỞ  │  Một nội dung cơ bản, quan trọng nhất đối với chủ nghĩa xã hội khoa học là phát hiện giai cấp công nhân là lực lượng có thể xóa bỏ chủ nghĩa tư bản, xây dựng chủ nghĩa xã hội."
+          },
+          {
+            "index": 17,
+            "quote": "VỞ  │  -> Xóa bỏ chủ nghĩa tư bản; xây dựng chủ nghĩa xã hội."
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "correct_answer": "B",
+      "answer_text": "Nền công nghiệp hiện đại",
+      "explanation": "Sự hình thành giai cấp này gắn với công nghiệp và sản xuất vật chất hiện đại.",
+      "source": {
+        "section": "2.1.1. Khái niệm và đặc điểm của giai cấp công nhân",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.un5gxsyvpbt0",
+        "paragraphs": [
+          {
+            "index": 11,
+            "quote": "VỞ  │  Giai cấp công nhân"
+          },
+          {
+            "index": 12,
+            "quote": "VỞ  │  + Gắn với công nghiệp hiện đại và quá trình sản xuất vật chất hiện đại."
+          },
+          {
+            "index": 14,
+            "quote": "VỞ  │  - Giai cấp công nhân là con đẻ của nền công nghiệp."
+          },
+          {
+            "index": 15,
+            "quote": "VỞ  │  - Tổng phẩm chất cần thiết để giai cấp công nhân có vai trò lãnh đạo cách mạng: lao động bằng phương thức công nghiệp (đặc điểm nổi bật nhất), là đại biểu cho lực lượng sản xuất tiên tiến, tính tổ chức, kỷ luật lao động, tinh thần hợp tác và tâm lý lao động công nghiệp."
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "correct_answer": "C",
+      "answer_text": "Không sở hữu tư liệu sản xuất",
+      "explanation": "Địa vị của người làm thuê bắt nguồn từ quan hệ sở hữu tư liệu sản xuất.",
+      "source": {
+        "section": "2.1.1. Khái niệm và đặc điểm của giai cấp công nhân",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.un5gxsyvpbt0",
+        "paragraphs": [
+          {
+            "index": 13,
+            "quote": "VỞ  │  + Trong chủ nghĩa tư bản, công nhân không sở hữu tư liệu sản xuất, phải bán sức lao động và bị bóc lột giá trị thặng dư. Lợi ích cơ bản của họ đối lập với giai cấp tư sản."
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "correct_answer": "A",
+      "answer_text": "Đối lập do công nhân bị bóc lột giá trị thặng dư",
+      "explanation": "Điểm quyết định là việc tư sản chiếm đoạt giá trị thặng dư do công nhân tạo ra.",
+      "source": {
+        "section": "2.1.1. Khái niệm và đặc điểm của giai cấp công nhân",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.un5gxsyvpbt0",
+        "paragraphs": [
+          {
+            "index": 13,
+            "quote": "VỞ  │  + Trong chủ nghĩa tư bản, công nhân không sở hữu tư liệu sản xuất, phải bán sức lao động và bị bóc lột giá trị thặng dư. Lợi ích cơ bản của họ đối lập với giai cấp tư sản."
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "correct_answer": "C",
+      "answer_text": "Lao động bằng phương thức công nghiệp",
+      "explanation": "Cả bốn đều là đặc điểm được nêu, nhưng tài liệu nhấn mạnh phương thức lao động.",
+      "source": {
+        "section": "2.1.1. Khái niệm và đặc điểm của giai cấp công nhân",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.un5gxsyvpbt0",
+        "paragraphs": [
+          {
+            "index": 15,
+            "quote": "VỞ  │  - Tổng phẩm chất cần thiết để giai cấp công nhân có vai trò lãnh đạo cách mạng: lao động bằng phương thức công nghiệp (đặc điểm nổi bật nhất), là đại biểu cho lực lượng sản xuất tiên tiến, tính tổ chức, kỷ luật lao động, tinh thần hợp tác và tâm lý lao động công nghiệp."
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "correct_answer": "B",
+      "answer_text": "Tính tổ chức, kỷ luật lao động, tinh thần hợp tác",
+      "explanation": "Kỷ luật và hợp tác là phẩm chất trong lao động. Địa vị và sở hữu mô tả quan hệ kinh tế.",
+      "source": {
+        "section": "2.1.1. Khái niệm và đặc điểm của giai cấp công nhân",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.un5gxsyvpbt0",
+        "paragraphs": [
+          {
+            "index": 15,
+            "quote": "VỞ  │  - Tổng phẩm chất cần thiết để giai cấp công nhân có vai trò lãnh đạo cách mạng: lao động bằng phương thức công nghiệp (đặc điểm nổi bật nhất), là đại biểu cho lực lượng sản xuất tiên tiến, tính tổ chức, kỷ luật lao động, tinh thần hợp tác và tâm lý lao động công nghiệp."
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "correct_answer": "D",
+      "answer_text": "Địa vị kinh tế và địa vị chính trị – xã hội",
+      "explanation": "Điều kiện khách quan nằm ở địa vị của giai cấp trên hai phương diện.",
+      "source": {
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bqmwemzcxwhz",
+        "paragraphs": [
+          {
+            "index": 18,
+            "quote": "VỞ  │  Điều kiện khách quan quy định sứ mệnh lịch sử của giai cấp công nhân: do địa vị kinh tế và địa vị chính trị xã hội của giai cấp công nhân quy định."
+          }
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "correct_answer": "C",
+      "answer_text": "Sự lãnh đạo của Đảng Cộng sản",
+      "explanation": "Sự phát triển của đội ngũ và liên minh giai cấp là hai điều kiện chủ quan còn lại.",
+      "source": {
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bqmwemzcxwhz",
+        "paragraphs": [
+          {
+            "index": 19,
+            "quote": "VỞ  │  Điều kiện chủ quan quan trọng nhất — Sự lãnh đạo của Đảng Cộng sản."
+          },
+          {
+            "index": 20,
+            "quote": "SLIDE  │  Hai điều kiện chủ quan còn lại"
+          },
+          {
+            "index": 21,
+            "quote": "1. Giai cấp công nhân phát triển về số lượng và chất lượng."
+          },
+          {
+            "index": 22,
+            "quote": "2. Liên minh với nông dân và các tầng lớp lao động khác."
+          }
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "correct_answer": "C",
+      "answer_text": "Phát triển cả số lượng và chất lượng, liên minh với nông dân và lao động khác",
+      "explanation": "Một điều kiện thuộc nội bộ giai cấp, điều kiện kia là liên minh với các lực lượng khác.",
+      "source": {
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bqmwemzcxwhz",
+        "paragraphs": [
+          {
+            "index": 21,
+            "quote": "1. Giai cấp công nhân phát triển về số lượng và chất lượng."
+          },
+          {
+            "index": 22,
+            "quote": "2. Liên minh với nông dân và các tầng lớp lao động khác."
+          }
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "correct_answer": "A",
+      "answer_text": "Đầu thế kỷ XX",
+      "explanation": "Ghi chú dùng mốc đầu thế kỷ XX cho Việt Nam.",
+      "source": {
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bqmwemzcxwhz",
+        "paragraphs": [
+          {
+            "index": 23,
+            "quote": "VỞ  │  Giai cấp công nhân ở Việt Nam ra đời vào đầu thế kỷ XX."
+          }
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "correct_answer": "A",
+      "answer_text": "Phong trào công nhân và chủ nghĩa Mác – Lênin",
+      "explanation": "Công thức ghép phong trào của công nhân với lý luận Mác – Lênin.",
+      "source": {
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bqmwemzcxwhz",
+        "paragraphs": [
+          {
+            "index": 24,
+            "quote": "VỞ  │  Đảng Cộng sản = phong trào công nhân + chủ nghĩa Mác Lênin."
+          }
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "correct_answer": "C",
+      "answer_text": "Lực lượng sản xuất cơ bản tạo ra của cải vật chất",
+      "explanation": "Vai trò chủ yếu nằm ở khâu sản xuất vật chất.",
+      "source": {
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bqmwemzcxwhz",
+        "paragraphs": [
+          {
+            "index": 25,
+            "quote": "SLIDE  │  Sứ mệnh lịch sử về kinh tế — Công nhân là lực lượng sản xuất cơ bản, tạo ra của cải cho xã hội."
+          },
+          {
+            "index": 38,
+            "quote": "Kinh tế — Giữ vai trò chủ yếu trong sản xuất vật chất."
+          }
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "correct_answer": "C",
+      "answer_text": "Chính trị – xã hội",
+      "explanation": "Dấu hiệu nhận diện là quyền lực chính trị và việc tổ chức nhà nước.",
+      "source": {
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bqmwemzcxwhz",
+        "paragraphs": [
+          {
+            "index": 26,
+            "quote": "SLIDE  │  Chính trị – xã hội — Dưới sự lãnh đạo của Đảng Cộng sản, công nhân giành chính quyền, xây dựng nhà nước của nhân dân."
+          },
+          {
+            "index": 27,
+            "quote": "SLIDE  │  Văn hóa, tư tưởng — Xây dựng nền văn hóa và con người mới theo tư tưởng, đạo đức XHCN. Nền tảng là chủ nghĩa Mác – Lênin."
+          },
+          {
+            "index": 25,
+            "quote": "SLIDE  │  Sứ mệnh lịch sử về kinh tế — Công nhân là lực lượng sản xuất cơ bản, tạo ra của cải cho xã hội."
+          }
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "correct_answer": "C",
+      "answer_text": "Chủ nghĩa Mác – Lênin",
+      "explanation": "Nền tảng tư tưởng được nêu cho việc xây dựng văn hóa và con người mới là chủ nghĩa Mác – Lênin.",
+      "source": {
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bqmwemzcxwhz",
+        "paragraphs": [
+          {
+            "index": 27,
+            "quote": "SLIDE  │  Văn hóa, tư tưởng — Xây dựng nền văn hóa và con người mới theo tư tưởng, đạo đức XHCN. Nền tảng là chủ nghĩa Mác – Lênin."
+          },
+          {
+            "index": 40,
+            "quote": "Văn hóa – xã hội — Xây dựng nền văn hóa tiến bộ vì công bằng, bình đẳng và quyền con người."
+          }
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "correct_answer": "B",
+      "answer_text": "Vẫn là lực lượng sản xuất hàng đầu",
+      "explanation": "Vai trò sản xuất được duy trì, ba biểu hiện còn lại thuộc nhóm biến đổi.",
+      "source": {
+        "section": "2.2.1. Giai cấp công nhân hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.oscqqaf6rrwl",
+        "paragraphs": [
+          {
+            "index": 30,
+            "quote": "SLIDE  │  Điểm chung với công nhân thế kỷ XIX — Lực lượng sản xuất hàng đầu, bị bóc lột giá trị thặng dư, đối lập lợi ích với giai cấp tư sản và đi đầu đấu tranh chống chủ nghĩa tư bản."
+          },
+          {
+            "index": 32,
+            "quote": "1. Trí tuệ hóa — Hình thành đội ngũ công nhân tri thức."
+          },
+          {
+            "index": 33,
+            "quote": "2. Trung lưu hóa — Công nhân tham gia vào sở hữu."
+          },
+          {
+            "index": 34,
+            "quote": "3. Xã hội hóa lao động có những biểu hiện mới."
+          }
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "correct_answer": "A",
+      "answer_text": "Lãnh đạo ở một số nước XHCN thông qua Đảng Cộng sản",
+      "explanation": "Việc trở thành giai cấp lãnh đạo ở một số nước XHCN được nêu trong nhóm biến đổi. Ba ý còn lại là điểm chung.",
+      "source": {
+        "section": "2.2.1. Giai cấp công nhân hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.oscqqaf6rrwl",
+        "paragraphs": [
+          {
+            "index": 30,
+            "quote": "SLIDE  │  Điểm chung với công nhân thế kỷ XIX — Lực lượng sản xuất hàng đầu, bị bóc lột giá trị thặng dư, đối lập lợi ích với giai cấp tư sản và đi đầu đấu tranh chống chủ nghĩa tư bản."
+          },
+          {
+            "index": 35,
+            "quote": "4. Ở một số nước XHCN, công nhân lãnh đạo thông qua Đảng Cộng sản."
+          }
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "correct_answer": "B",
+      "answer_text": "4",
+      "explanation": "Gồm trí tuệ hóa, trung lưu hóa, biểu hiện mới của xã hội hóa lao động và vai trò lãnh đạo ở một số nước XHCN.",
+      "source": {
+        "section": "2.2.1. Giai cấp công nhân hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.oscqqaf6rrwl",
+        "paragraphs": [
+          {
+            "index": 31,
+            "quote": "SLIDE  │  Bốn biến đổi của giai cấp công nhân hiện đại"
+          },
+          {
+            "index": 32,
+            "quote": "1. Trí tuệ hóa — Hình thành đội ngũ công nhân tri thức."
+          },
+          {
+            "index": 33,
+            "quote": "2. Trung lưu hóa — Công nhân tham gia vào sở hữu."
+          },
+          {
+            "index": 34,
+            "quote": "3. Xã hội hóa lao động có những biểu hiện mới."
+          },
+          {
+            "index": 35,
+            "quote": "4. Ở một số nước XHCN, công nhân lãnh đạo thông qua Đảng Cộng sản."
+          }
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "correct_answer": "B",
+      "answer_text": "Hình thành công nhân tri thức – tham gia sở hữu",
+      "explanation": "Trí tuệ hóa gắn với tri thức, trung lưu hóa gắn với sở hữu.",
+      "source": {
+        "section": "2.2.1. Giai cấp công nhân hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.oscqqaf6rrwl",
+        "paragraphs": [
+          {
+            "index": 32,
+            "quote": "1. Trí tuệ hóa — Hình thành đội ngũ công nhân tri thức."
+          },
+          {
+            "index": 33,
+            "quote": "2. Trung lưu hóa — Công nhân tham gia vào sở hữu."
+          }
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "correct_answer": "A",
+      "answer_text": "Đảng Cộng sản",
+      "explanation": "Đảng Cộng sản là đội tiên phong qua đó công nhân thực hiện vai trò lãnh đạo.",
+      "source": {
+        "section": "2.2.1. Giai cấp công nhân hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.oscqqaf6rrwl",
+        "paragraphs": [
+          {
+            "index": 35,
+            "quote": "4. Ở một số nước XHCN, công nhân lãnh đạo thông qua Đảng Cộng sản."
+          },
+          {
+            "index": 39,
+            "quote": "Chính trị — Ở các nước định hướng XHCN, lãnh đạo nhân dân xây dựng CNXH. Ở các nước tư bản, đi đầu đấu tranh chống áp bức, bất công."
+          }
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "correct_answer": "C",
+      "answer_text": "Đi đầu đấu tranh chống áp bức, bất công",
+      "explanation": "Lãnh đạo xây dựng CNXH là nhiệm vụ được nêu cho các nước định hướng XHCN.",
+      "source": {
+        "section": "2.2.2. Thực hiện sứ mệnh lịch sử của giai cấp công nhân trên thế giới hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.1vv1ce389m4",
+        "paragraphs": [
+          {
+            "index": 37,
+            "quote": "Ba mặt thực hiện sứ mệnh lịch sử hiện nay"
+          },
+          {
+            "index": 38,
+            "quote": "Kinh tế — Giữ vai trò chủ yếu trong sản xuất vật chất."
+          },
+          {
+            "index": 39,
+            "quote": "Chính trị — Ở các nước định hướng XHCN, lãnh đạo nhân dân xây dựng CNXH. Ở các nước tư bản, đi đầu đấu tranh chống áp bức, bất công."
+          },
+          {
+            "index": 40,
+            "quote": "Văn hóa – xã hội — Xây dựng nền văn hóa tiến bộ vì công bằng, bình đẳng và quyền con người."
+          }
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "correct_answer": "C",
+      "answer_text": "Công bằng, bình đẳng và quyền con người",
+      "explanation": "Bộ ba ở mặt văn hóa – xã hội kết thúc bằng quyền con người.",
+      "source": {
+        "section": "2.2.2. Thực hiện sứ mệnh lịch sử của giai cấp công nhân trên thế giới hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.1vv1ce389m4",
+        "paragraphs": [
+          {
+            "index": 40,
+            "quote": "Văn hóa – xã hội — Xây dựng nền văn hóa tiến bộ vì công bằng, bình đẳng và quyền con người."
+          }
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "correct_answer": "B",
+      "answer_text": "Lực lượng sản xuất và quan hệ sản xuất",
+      "explanation": "Mâu thuẫn giữa hai giai cấp công nhân và tư sản được xếp vào điều kiện chính trị.",
+      "source": {
+        "section": "3.1.2. Điều kiện ra đời chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.dcoekij5b7z0",
+        "paragraphs": [
+          {
+            "index": 45,
+            "quote": "SLIDE  │  Kinh tế — Lực lượng sản xuất mâu thuẫn với quan hệ sản xuất trong lòng chủ nghĩa tư bản."
+          },
+          {
+            "index": 46,
+            "quote": "SLIDE  │  Chính trị — Giai cấp công nhân mâu thuẫn với giai cấp tư sản."
+          }
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "correct_answer": "C",
+      "answer_text": "Công nhân với tư sản",
+      "explanation": "Hai giai cấp đối lập là công nhân và tư sản. Công nhân giành chính quyền trong cuộc cách mạng này.",
+      "source": {
+        "section": "3.1.2. Điều kiện ra đời chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.dcoekij5b7z0",
+        "paragraphs": [
+          {
+            "index": 46,
+            "quote": "SLIDE  │  Chính trị — Giai cấp công nhân mâu thuẫn với giai cấp tư sản."
+          },
+          {
+            "index": 47,
+            "quote": "Trong cuộc cách mạng xã hội chủ nghĩa, giai cấp công nhân giành chính quyền và thiết lập chuyên chính vô sản."
+          }
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "correct_answer": "C",
+      "answer_text": "Bạo lực cách mạng",
+      "explanation": "Tài liệu xác định con đường giành chính quyền là bạo lực cách mạng.",
+      "source": {
+        "section": "3.1.2. Điều kiện ra đời chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.dcoekij5b7z0",
+        "paragraphs": [
+          {
+            "index": 47,
+            "quote": "Trong cuộc cách mạng xã hội chủ nghĩa, giai cấp công nhân giành chính quyền và thiết lập chuyên chính vô sản."
+          },
+          {
+            "index": 51,
+            "quote": "VỞ  │  Cách mạng vô sản là cuộc cách mạng được thực hiện bằng con đường bạo lực cách mạng."
+          }
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "correct_answer": "A",
+      "answer_text": "Công hữu về tư liệu sản xuất chủ yếu",
+      "explanation": "Phạm vi công hữu được xác định là tư liệu sản xuất chủ yếu.",
+      "source": {
+        "section": "3.1.3. Những đặc trưng cơ bản của chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.5g9xtpvluru3",
+        "paragraphs": [
+          {
+            "index": 49,
+            "quote": "VỞ  │  Đặc trưng bản chất của chủ nghĩa xã hội: có nền kinh tế phát triển cao, dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu."
+          },
+          {
+            "index": 71,
+            "quote": "3. Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ, phù hợp."
+          }
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "correct_answer": "B",
+      "answer_text": "Thắng lợi của Cách mạng Tháng Mười Nga năm 1917",
+      "explanation": "Mốc chung cho hai nội dung là thắng lợi ở Nga năm 1917.",
+      "source": {
+        "section": "3.1.3. Những đặc trưng cơ bản của chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.5g9xtpvluru3",
+        "paragraphs": [
+          {
+            "index": 50,
+            "quote": "VỞ  │  Nhà nước chủ nghĩa xã hội đầu tiên xuất hiện trong thực tiễn: Liên Xô cũ sau Cách mạng Tháng Mười Nga năm 1917."
+          },
+          {
+            "index": 111,
+            "quote": "Mốc ra đời — Sau thắng lợi của Cách mạng Tháng Mười Nga (1917)."
+          }
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "correct_answer": "B",
+      "answer_text": "Tất cả các nước xây dựng CNXH",
+      "explanation": "Cách thức quá độ khác nhau nhưng tính tất yếu áp dụng cho mọi nước xây dựng CNXH.",
+      "source": {
+        "section": "3.2. Thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.ytc66e1h6r96",
+        "paragraphs": [
+          {
+            "index": 53,
+            "quote": "VỞ  │  Thời kỳ quá độ lên chủ nghĩa xã hội là tất yếu đối với tất cả các nước xây dựng chủ nghĩa xã hội."
+          }
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "correct_answer": "D",
+      "answer_text": "Tính khó khăn, kéo dài của thời kỳ quá độ",
+      "explanation": "Ghi chú dùng hình ảnh này để nhấn mạnh mức độ khó khăn của thời kỳ chuyển tiếp.",
+      "source": {
+        "section": "3.2. Thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.ytc66e1h6r96",
+        "paragraphs": [
+          {
+            "index": 54,
+            "quote": "VỞ  │  Theo Lênin, thời kỳ quá độ là “những con đau đẻ kéo dài”.(CỰC KÌ KHÓ KHĂN)"
+          }
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "correct_answer": "A",
+      "answer_text": "CNTB ở các nước tư bản phát triển",
+      "explanation": "Điều kiện nhận diện kiểu trực tiếp là CNTB đã phát triển.",
+      "source": {
+        "section": "3.2.1. Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bt89evz5d5ci",
+        "paragraphs": [
+          {
+            "index": 56,
+            "quote": "SLIDE  │  Theo Mác, quá độ trực tiếp từ chủ nghĩa tư bản lên chủ nghĩa cộng sản ở các nước tư bản phát triển."
+          },
+          {
+            "index": 57,
+            "quote": "SLIDE  │  Theo Lênin, quá độ gián tiếp từ các nước tiền tư bản hoặc chưa qua chủ nghĩa tư bản phát triển. Ví dụ Việt Nam."
+          }
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "correct_answer": "B",
+      "answer_text": "Gián tiếp theo Lênin",
+      "explanation": "Lênin gắn quá độ gián tiếp với các nước tiền tư bản hoặc chưa qua CNTB phát triển.",
+      "source": {
+        "section": "3.2.1. Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bt89evz5d5ci",
+        "paragraphs": [
+          {
+            "index": 57,
+            "quote": "SLIDE  │  Theo Lênin, quá độ gián tiếp từ các nước tiền tư bản hoặc chưa qua chủ nghĩa tư bản phát triển. Ví dụ Việt Nam."
+          },
+          {
+            "index": 65,
+            "quote": "VỞ  │  Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "correct_answer": "D",
+      "answer_text": "Thời kỳ quá độ → CNXH → giai đoạn cao của CNCS",
+      "explanation": "Sơ đồ của Lênin tách thời kỳ quá độ ra trước CNXH. Sơ đồ Mác – Ăngghen nêu giai đoạn thấp và cao.",
+      "source": {
+        "section": "3.2.1. Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bt89evz5d5ci",
+        "paragraphs": [
+          {
+            "index": 58,
+            "quote": "SLIDE  │  Phân kỳ theo Mác – Ăngghen — Giai đoạn thấp (quá độ lên CNCS) → giai đoạn cao. Theo Lênin — Thời kỳ quá độ → CNXH → giai đoạn cao của CNCS."
+          }
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "correct_answer": "C",
+      "answer_text": "Vừa thoát thai từ xã hội cũ, chưa phát triển trên cơ sở riêng",
+      "explanation": "Nguồn gốc từ xã hội cũ giải thích sự đan xen yếu tố cũ và mới trên mọi lĩnh vực.",
+      "source": {
+        "section": "3.2.2. Đặc điểm của thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.nsk85kdeq4za",
+        "paragraphs": [
+          {
+            "index": 60,
+            "quote": "SLIDE  │  Đặc điểm chung — Yếu tố cũ và mới đan xen trên mọi lĩnh vực."
+          },
+          {
+            "index": 66,
+            "quote": "VỞ  │  Theo C. Mác, xã hội của thời kỳ quá độ là xã hội vừa thoát thai từ xã hội tư bản chủ nghĩa, xã hội chưa phát triển trên cơ sở của chính nó, còn mang những dấu vết của xã hội cũ để lại."
+          }
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "correct_answer": "C",
+      "answer_text": "Nhiều thành phần, vận động theo định hướng XHCN",
+      "explanation": "Cần nhớ đồng thời tính đa thành phần và định hướng XHCN.",
+      "source": {
+        "section": "3.2.2. Đặc điểm của thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.nsk85kdeq4za",
+        "paragraphs": [
+          {
+            "index": 61,
+            "quote": "1. Về kinh tế, tồn tại nền kinh tế nhiều thành phần vận động theo định hướng xã hội chủ nghĩa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 40,
+      "correct_answer": "B",
+      "answer_text": "Trấn áp giai cấp tư sản, tăng cường chuyên chính vô sản",
+      "explanation": "Trong kết cấu xã hội phức tạp, mục tiêu lâu dài là xây dựng xã hội không còn giai cấp.",
+      "source": {
+        "section": "3.2.2. Đặc điểm của thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.nsk85kdeq4za",
+        "paragraphs": [
+          {
+            "index": 62,
+            "quote": "2. Chính trị — Kết cấu xã hội đa dạng, phức tạp. Giai cấp công nhân sử dụng quyền lực nhà nước để trấn áp giai cấp tư sản, tăng cường chuyên chính vô sản và xây dựng xã hội không còn giai cấp."
+          }
+        ]
+      }
+    },
+    {
+      "id": 41,
+      "correct_answer": "A",
+      "answer_text": "Xã hội không còn giai cấp",
+      "explanation": "Cần phân biệt kết cấu đa dạng trong quá độ với mục tiêu lâu dài là xã hội không còn giai cấp.",
+      "source": {
+        "section": "3.2.2. Đặc điểm của thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.nsk85kdeq4za",
+        "paragraphs": [
+          {
+            "index": 62,
+            "quote": "2. Chính trị — Kết cấu xã hội đa dạng, phức tạp. Giai cấp công nhân sử dụng quyền lực nhà nước để trấn áp giai cấp tư sản, tăng cường chuyên chính vô sản và xây dựng xã hội không còn giai cấp."
+          }
+        ]
+      }
+    },
+    {
+      "id": 42,
+      "correct_answer": "D",
+      "answer_text": "Nhiều tư tưởng và nền văn hóa cùng tồn tại",
+      "explanation": "Sự đa dạng thể hiện ở cả tư tưởng và văn hóa.",
+      "source": {
+        "section": "3.2.2. Đặc điểm của thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.nsk85kdeq4za",
+        "paragraphs": [
+          {
+            "index": 63,
+            "quote": "3. Về tư tưởng, văn hóa và xã hội, nhiều tư tưởng và nền văn hóa khác nhau cùng tồn tại."
+          }
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "correct_answer": "A",
+      "answer_text": "Việc xác lập địa vị thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản",
+      "explanation": "Từ khóa giới hạn phạm vi là “vị trí thống trị” của hai yếu tố thuộc chế độ tư bản.",
+      "source": {
+        "section": "3.3. Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.apucdmtnl7hu",
+        "paragraphs": [
+          {
+            "index": 65,
+            "quote": "VỞ  │  Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 44,
+      "correct_answer": "A",
+      "answer_text": "8 – 8 – 4 – 3",
+      "explanation": "Đặc trưng và phương hướng cùng có tám. Trụ cột có bốn và đột phá có ba.",
+      "source": {
+        "section": "3.3.2. Những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.sgpgimbg25v3",
+        "paragraphs": [
+          {
+            "index": 68,
+            "quote": "SLIDE  │  Tám đặc trưng của chủ nghĩa xã hội ở Việt Nam"
+          },
+          {
+            "index": 77,
+            "quote": "SLIDE  │  Tám phương hướng xây dựng chủ nghĩa xã hội trong thời kỳ quá độ ở Việt Nam"
+          },
+          {
+            "index": 78,
+            "quote": "SLIDE  │  Bốn trụ cột phát triển trong thời kỳ quá độ"
+          },
+          {
+            "index": 83,
+            "quote": "SLIDE  │  Ba khâu đột phá"
+          }
+        ]
+      }
+    },
+    {
+      "id": 45,
+      "correct_answer": "B",
+      "answer_text": "Do nhân dân làm chủ",
+      "explanation": "Câu hỏi hướng đến chủ thể làm chủ. Đảng giữ vai trò lãnh đạo.",
+      "source": {
+        "section": "3.3.2. Những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.sgpgimbg25v3",
+        "paragraphs": [
+          {
+            "index": 69,
+            "quote": "1. Dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
+          },
+          {
+            "index": 70,
+            "quote": "2. Do nhân dân làm chủ."
+          },
+          {
+            "index": 75,
+            "quote": "7. Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân, do Đảng Cộng sản lãnh đạo."
+          }
+        ]
+      }
+    },
+    {
+      "id": 46,
+      "correct_answer": "D",
+      "answer_text": "quan hệ sản xuất tiến bộ, phù hợp",
+      "explanation": "Cụm bổ sung cho lực lượng sản xuất là quan hệ sản xuất với hai thuộc tính tiến bộ và phù hợp.",
+      "source": {
+        "section": "3.3.2. Những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.sgpgimbg25v3",
+        "paragraphs": [
+          {
+            "index": 71,
+            "quote": "3. Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ, phù hợp."
+          }
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "correct_answer": "B",
+      "answer_text": "Tiên tiến, đậm đà bản sắc dân tộc – ấm no, tự do, hạnh phúc",
+      "explanation": "Văn hóa giữ bản sắc dân tộc. Con người có cuộc sống ấm no, tự do, hạnh phúc và điều kiện phát triển toàn diện.",
+      "source": {
+        "section": "3.3.2. Những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.sgpgimbg25v3",
+        "paragraphs": [
+          {
+            "index": 72,
+            "quote": "4. Có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc."
+          },
+          {
+            "index": 73,
+            "quote": "5. Con người có cuộc sống ấm no, tự do, hạnh phúc và có điều kiện phát triển toàn diện."
+          }
+        ]
+      }
+    },
+    {
+      "id": 48,
+      "correct_answer": "D",
+      "answer_text": "Bình đẳng, đoàn kết, tôn trọng, giúp nhau phát triển – hữu nghị, hợp tác",
+      "explanation": "Tài liệu phân biệt quan hệ giữa các dân tộc trong một nước và quan hệ đối ngoại.",
+      "source": {
+        "section": "3.3.2. Những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.sgpgimbg25v3",
+        "paragraphs": [
+          {
+            "index": 74,
+            "quote": "6. Các dân tộc bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển."
+          },
+          {
+            "index": 76,
+            "quote": "8. Có quan hệ hữu nghị, hợp tác với các nước trên thế giới."
+          }
+        ]
+      }
+    },
+    {
+      "id": 49,
+      "correct_answer": "D",
+      "answer_text": "Tập trung dân chủ",
+      "explanation": "Tập trung dân chủ là nguyên tắc tổ chức được nêu trong mục 4.3.",
+      "source": {
+        "section": "3.3.2. Những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.sgpgimbg25v3",
+        "paragraphs": [
+          {
+            "index": 75,
+            "quote": "7. Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân, do Đảng Cộng sản lãnh đạo."
+          },
+          {
+            "index": 136,
+            "quote": "3. Đảng Cộng sản Việt Nam lãnh đạo. Tôn trọng quyền con người và thực hiện nguyên tắc tập trung dân chủ."
+          }
+        ]
+      }
+    },
+    {
+      "id": 50,
+      "correct_answer": "B",
+      "answer_text": "Phát triển kinh tế – xã hội",
+      "explanation": "Kinh tế – xã hội giữ vị trí trung tâm. Xây dựng Đảng là then chốt.",
+      "source": {
+        "section": "3.3.2. Những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.sgpgimbg25v3",
+        "paragraphs": [
+          {
+            "index": 79,
+            "quote": "1. Phát triển kinh tế – xã hội là trung tâm."
+          },
+          {
+            "index": 80,
+            "quote": "2. Xây dựng Đảng là then chốt."
+          },
+          {
+            "index": 81,
+            "quote": "3. Phát triển văn hóa, con người là nền tảng tinh thần."
+          },
+          {
+            "index": 82,
+            "quote": "4. Củng cố quốc phòng, an ninh là nhiệm vụ trọng yếu và thường xuyên."
+          }
+        ]
+      }
+    },
+    {
+      "id": 51,
+      "correct_answer": "A",
+      "answer_text": "Then chốt – nền tảng tinh thần – trọng yếu, thường xuyên",
+      "explanation": "Nhớ ba cặp Đảng với then chốt, văn hóa với tinh thần, quốc phòng với trọng yếu và thường xuyên.",
+      "source": {
+        "section": "3.3.2. Những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.sgpgimbg25v3",
+        "paragraphs": [
+          {
+            "index": 80,
+            "quote": "2. Xây dựng Đảng là then chốt."
+          },
+          {
+            "index": 81,
+            "quote": "3. Phát triển văn hóa, con người là nền tảng tinh thần."
+          },
+          {
+            "index": 82,
+            "quote": "4. Củng cố quốc phòng, an ninh là nhiệm vụ trọng yếu và thường xuyên."
+          }
+        ]
+      }
+    },
+    {
+      "id": 52,
+      "correct_answer": "C",
+      "answer_text": "Củng cố quốc phòng, an ninh thường xuyên",
+      "explanation": "Quốc phòng và an ninh thuộc bốn trụ cột. Ba khâu đột phá là thể chế, nhân lực và hạ tầng.",
+      "source": {
+        "section": "3.3.2. Những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam hiện nay",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.sgpgimbg25v3",
+        "paragraphs": [
+          {
+            "index": 83,
+            "quote": "SLIDE  │  Ba khâu đột phá"
+          },
+          {
+            "index": 84,
+            "quote": "1. Hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa."
+          },
+          {
+            "index": 85,
+            "quote": "2. Phát triển nguồn nhân lực chất lượng cao."
+          },
+          {
+            "index": 86,
+            "quote": "3. Phát triển kết cấu hạ tầng đồng bộ."
+          }
+        ]
+      }
+    },
+    {
+      "id": 53,
+      "correct_answer": "D",
+      "answer_text": "Nhân dân và quyền lực",
+      "explanation": "Demos chỉ nhân dân, kratos chỉ quyền lực.",
+      "source": {
+        "section": "4.1.1. Dân chủ và sự ra đời, phát triển của dân chủ",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bdox8ylxx88j",
+        "paragraphs": [
+          {
+            "index": 90,
+            "quote": "VỞ  │  Dân chủ = demos (nhân dân) + kratos (quyền lực)."
+          }
+        ]
+      }
+    },
+    {
+      "id": 54,
+      "correct_answer": "B",
+      "answer_text": "Thế kỷ VII–VI trước Công nguyên",
+      "explanation": "Khoảng cần nhớ là VII–VI và mốc trước Công nguyên.",
+      "source": {
+        "section": "4.1.1. Dân chủ và sự ra đời, phát triển của dân chủ",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bdox8ylxx88j",
+        "paragraphs": [
+          {
+            "index": 91,
+            "quote": "VỞ  │  Thuật ngữ dân chủ ra đời vào thế kỷ VII–VI trước Công nguyên."
+          }
+        ]
+      }
+    },
+    {
+      "id": 55,
+      "correct_answer": "D",
+      "answer_text": "Ph. Ăngghen",
+      "explanation": "Tài liệu gắn nhận định về dân chủ quân sự với Ăngghen.",
+      "source": {
+        "section": "4.1.1. Dân chủ và sự ra đời, phát triển của dân chủ",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bdox8ylxx88j",
+        "paragraphs": [
+          {
+            "index": 92,
+            "quote": "VỞ  │  Theo Ăngghen: “Dân chủ quân sự tồn tại ở hình thái nguyên thủy”"
+          }
+        ]
+      }
+    },
+    {
+      "id": 56,
+      "correct_answer": "D",
+      "answer_text": "Nguyên tắc – quyền lực thuộc về nhân dân – hình thức nhà nước",
+      "explanation": "Quản lý cần nguyên tắc, quyền lực xác định chủ thể, chế độ chính trị xác định hình thức nhà nước.",
+      "source": {
+        "section": "4.1.1. Dân chủ và sự ra đời, phát triển của dân chủ",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bdox8ylxx88j",
+        "paragraphs": [
+          {
+            "index": 93,
+            "quote": "VỞ  │  Trên phương diện tổ chức và quản lý xã hội, dân chủ là 1 nguyên tắc, nguyên tắc dân chủ."
+          },
+          {
+            "index": 94,
+            "quote": "VỞ  │  Trên phương diện quyền lực, dân chủ là quyền lực thuộc về nhân dân; nhân dân là chủ nhân của nhà nước."
+          },
+          {
+            "index": 95,
+            "quote": "VỞ  │  Trên phương diện chế độ xã hội và trong lĩnh vực chính trị, dân chủ là 1 hình thức nhà nước."
+          }
+        ]
+      }
+    },
+    {
+      "id": 57,
+      "correct_answer": "C",
+      "answer_text": "Giai cấp thống trị",
+      "explanation": "Khái niệm chung xác định giai cấp theo địa vị cầm quyền.",
+      "source": {
+        "section": "4.1.1. Dân chủ và sự ra đời, phát triển của dân chủ",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bdox8ylxx88j",
+        "paragraphs": [
+          {
+            "index": 96,
+            "quote": "SLIDE  │  Theo chủ nghĩa Mác – Lênin, dân chủ là hình thức tổ chức nhà nước của giai cấp thống trị."
+          }
+        ]
+      }
+    },
+    {
+      "id": 58,
+      "correct_answer": "A",
+      "answer_text": "V.I. Lênin",
+      "explanation": "Dấu hiệu nhận diện quan điểm của Lênin là cụm “sự thống trị của đa số”.",
+      "source": {
+        "section": "4.1.1. Dân chủ và sự ra đời, phát triển của dân chủ",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bdox8ylxx88j",
+        "paragraphs": [
+          {
+            "index": 97,
+            "quote": "SLIDE  │  Theo Lênin, “Dân chủ là sự thống trị của đa số”."
+          },
+          {
+            "index": 98,
+            "quote": "SLIDE  │  Theo Hồ Chí Minh, dân chủ nghĩa là dân là chủ, dân làm chủ."
+          }
+        ]
+      }
+    },
+    {
+      "id": 59,
+      "correct_answer": "D",
+      "answer_text": "Dân là chủ, dân làm chủ",
+      "explanation": "Cả vị thế là chủ và hành động làm chủ đều thuộc về dân.",
+      "source": {
+        "section": "4.1.1. Dân chủ và sự ra đời, phát triển của dân chủ",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bdox8ylxx88j",
+        "paragraphs": [
+          {
+            "index": 98,
+            "quote": "SLIDE  │  Theo Hồ Chí Minh, dân chủ nghĩa là dân là chủ, dân làm chủ."
+          }
+        ]
+      }
+    },
+    {
+      "id": 60,
+      "correct_answer": "C",
+      "answer_text": "Giá trị xã hội",
+      "explanation": "Quyền cơ bản của con người là dấu hiệu của giá trị xã hội.",
+      "source": {
+        "section": "4.1.1. Dân chủ và sự ra đời, phát triển của dân chủ",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bdox8ylxx88j",
+        "paragraphs": [
+          {
+            "index": 99,
+            "quote": "SLIDE  │  Bốn phương diện của dân chủ"
+          },
+          {
+            "index": 100,
+            "quote": "1. Giá trị xã hội — Phản ánh quyền cơ bản của con người."
+          },
+          {
+            "index": 101,
+            "quote": "2. Phạm trù chính trị — Gắn với hình thức tổ chức nhà nước của giai cấp cầm quyền."
+          },
+          {
+            "index": 102,
+            "quote": "3. Nguyên tắc hoạt động của các tổ chức chính trị – xã hội."
+          },
+          {
+            "index": 103,
+            "quote": "4. Phạm trù lịch sử — Gắn với sự phát triển của xã hội loài người."
+          }
+        ]
+      }
+    },
+    {
+      "id": 61,
+      "correct_answer": "D",
+      "answer_text": "Nguyên tắc hoạt động",
+      "explanation": "Dấu hiệu là cách thức tổ chức vận hành, khác với việc xác định hình thức nhà nước của giai cấp cầm quyền.",
+      "source": {
+        "section": "4.1.1. Dân chủ và sự ra đời, phát triển của dân chủ",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bdox8ylxx88j",
+        "paragraphs": [
+          {
+            "index": 100,
+            "quote": "1. Giá trị xã hội — Phản ánh quyền cơ bản của con người."
+          },
+          {
+            "index": 101,
+            "quote": "2. Phạm trù chính trị — Gắn với hình thức tổ chức nhà nước của giai cấp cầm quyền."
+          },
+          {
+            "index": 102,
+            "quote": "3. Nguyên tắc hoạt động của các tổ chức chính trị – xã hội."
+          },
+          {
+            "index": 103,
+            "quote": "4. Phạm trù lịch sử — Gắn với sự phát triển của xã hội loài người."
+          }
+        ]
+      }
+    },
+    {
+      "id": 62,
+      "correct_answer": "D",
+      "answer_text": "Phạm trù lịch sử",
+      "explanation": "Phạm trù lịch sử gắn với quá trình phát triển. Phạm trù chính trị gắn với tổ chức nhà nước của giai cấp cầm quyền.",
+      "source": {
+        "section": "4.1.1. Dân chủ và sự ra đời, phát triển của dân chủ",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bdox8ylxx88j",
+        "paragraphs": [
+          {
+            "index": 101,
+            "quote": "2. Phạm trù chính trị — Gắn với hình thức tổ chức nhà nước của giai cấp cầm quyền."
+          },
+          {
+            "index": 102,
+            "quote": "3. Nguyên tắc hoạt động của các tổ chức chính trị – xã hội."
+          },
+          {
+            "index": 103,
+            "quote": "4. Phạm trù lịch sử — Gắn với sự phát triển của xã hội loài người."
+          }
+        ]
+      }
+    },
+    {
+      "id": 63,
+      "correct_answer": "A",
+      "answer_text": "Dân chủ chủ nô → quân chủ phong kiến → dân chủ tư sản → dân chủ XHCN",
+      "explanation": "Quân chủ phong kiến nằm giữa dân chủ chủ nô và dân chủ tư sản.",
+      "source": {
+        "section": "4.1.1. Dân chủ và sự ra đời, phát triển của dân chủ",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bdox8ylxx88j",
+        "paragraphs": [
+          {
+            "index": 104,
+            "quote": "SLIDE  │  Các hình thức trong lịch sử — Chưa có nền dân chủ → dân chủ chủ nô → quân chủ phong kiến → dân chủ tư sản → dân chủ XHCN → không còn dân chủ với tư cách hình thức nhà nước."
+          }
+        ]
+      }
+    },
+    {
+      "id": 64,
+      "correct_answer": "B",
+      "answer_text": "Dân chủ tư sản → dân chủ vô sản",
+      "explanation": "Sau chuyên chế là dân chủ tư sản rồi dân chủ vô sản. Điểm cuối nói về dân chủ với tư cách hình thức nhà nước.",
+      "source": {
+        "section": "4.1.1. Dân chủ và sự ra đời, phát triển của dân chủ",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.bdox8ylxx88j",
+        "paragraphs": [
+          {
+            "index": 104,
+            "quote": "SLIDE  │  Các hình thức trong lịch sử — Chưa có nền dân chủ → dân chủ chủ nô → quân chủ phong kiến → dân chủ tư sản → dân chủ XHCN → không còn dân chủ với tư cách hình thức nhà nước."
+          },
+          {
+            "index": 106,
+            "quote": "SLIDE  │  Theo Lênin, quá trình phát triển dân chủ đi từ chuyên chế → dân chủ tư sản → dân chủ vô sản → không còn dân chủ nữa."
+          }
+        ]
+      }
+    },
+    {
+      "id": 65,
+      "correct_answer": "D",
+      "answer_text": "Làm cách mạng giành dân chủ → dùng dân chủ tổ chức nhà nước của công nhân và nhân dân lao động",
+      "explanation": "Giành dân chủ là bước đầu. Bước sau dùng dân chủ để tổ chức nhà nước mới.",
+      "source": {
+        "section": "4.1.2. Dân chủ xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.ky6b4pz4v9ci",
+        "paragraphs": [
+          {
+            "index": 108,
+            "quote": "SLIDE  │  Sự ra đời của dân chủ XHCN"
+          },
+          {
+            "index": 109,
+            "quote": "SLIDE  │  Giai đoạn 1 — Giai cấp công nhân làm cách mạng giành dân chủ."
+          },
+          {
+            "index": 110,
+            "quote": "SLIDE  │  Giai đoạn 2 — Dùng dân chủ để tổ chức nhà nước của giai cấp công nhân và nhân dân lao động."
+          }
+        ]
+      }
+    },
+    {
+      "id": 66,
+      "correct_answer": "D",
+      "answer_text": "Giai cấp công nhân – Đảng Cộng sản – nhân dân",
+      "explanation": "Phân biệt bản chất công nhân, vai trò lãnh đạo của Đảng và quyền lực thuộc về nhân dân.",
+      "source": {
+        "section": "4.1.2. Dân chủ xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.ky6b4pz4v9ci",
+        "paragraphs": [
+          {
+            "index": 112,
+            "quote": "SLIDE  │  Bản chất chính trị của dân chủ XHCN — Mang bản chất giai cấp công nhân, do Đảng Cộng sản lãnh đạo (nhất nguyên chính trị). Nhân dân là chủ thể quyền lực nhà nước."
+          },
+          {
+            "index": 128,
+            "quote": "Chính trị — Mang bản chất giai cấp công nhân, do Đảng Cộng sản lãnh đạo. Nhà nước của dân, do dân, vì dân."
+          }
+        ]
+      }
+    },
+    {
+      "id": 67,
+      "correct_answer": "B",
+      "answer_text": "Sự lãnh đạo của Đảng Cộng sản",
+      "explanation": "Nhất nguyên chính trị ở đây gắn trực tiếp với lực lượng lãnh đạo.",
+      "source": {
+        "section": "4.1.2. Dân chủ xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.ky6b4pz4v9ci",
+        "paragraphs": [
+          {
+            "index": 112,
+            "quote": "SLIDE  │  Bản chất chính trị của dân chủ XHCN — Mang bản chất giai cấp công nhân, do Đảng Cộng sản lãnh đạo (nhất nguyên chính trị). Nhân dân là chủ thể quyền lực nhà nước."
+          }
+        ]
+      }
+    },
+    {
+      "id": 68,
+      "correct_answer": "A",
+      "answer_text": "Sở hữu xã hội về tư liệu sản xuất chủ yếu, nhân dân thụ hưởng",
+      "explanation": "Nhân dân vừa phát triển lực lượng sản xuất vừa thụ hưởng lợi ích từ nền kinh tế.",
+      "source": {
+        "section": "4.1.2. Dân chủ xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.ky6b4pz4v9ci",
+        "paragraphs": [
+          {
+            "index": 113,
+            "quote": "SLIDE  │  Kinh tế — Sở hữu xã hội về tư liệu sản xuất chủ yếu. Nhân dân phát triển lực lượng sản xuất và thụ hưởng lợi ích."
+          },
+          {
+            "index": 129,
+            "quote": "SLIDE  │  Kinh tế — Sở hữu xã hội về tư liệu sản xuất chủ yếu, nâng cao đời sống vật chất của nhân dân."
+          }
+        ]
+      }
+    },
+    {
+      "id": 69,
+      "correct_answer": "D",
+      "answer_text": "Kế thừa giá trị văn hóa, giải phóng và phát triển toàn diện con người",
+      "explanation": "Chủ nghĩa Mác – Lênin giữ vai trò chủ đạo trong lĩnh vực này, với mục tiêu phát triển con người.",
+      "source": {
+        "section": "4.1.2. Dân chủ xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.ky6b4pz4v9ci",
+        "paragraphs": [
+          {
+            "index": 114,
+            "quote": "SLIDE  │  Tư tưởng, văn hóa – xã hội — Chủ nghĩa Mác – Lênin giữ vai trò chủ đạo. Kế thừa giá trị văn hóa, giải phóng và phát triển toàn diện con người."
+          },
+          {
+            "index": 130,
+            "quote": "SLIDE  │  Tư tưởng, văn hóa – xã hội — Chủ nghĩa Mác – Lênin giữ vai trò chỉ đạo. Kế thừa giá trị của các nhà nước trước, xóa bỏ phân hóa giai cấp, tầng lớp và bảo đảm quyền con người."
+          }
+        ]
+      }
+    },
+    {
+      "id": 70,
+      "correct_answer": "A",
+      "answer_text": "Chủ nghĩa Mác – Lênin giữ vai trò chủ đạo",
+      "explanation": "Mục dân chủ dùng từ chủ đạo và mục nhà nước dùng từ chỉ đạo cho cùng hệ tư tưởng.",
+      "source": {
+        "section": "4.1.2. Dân chủ xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.ky6b4pz4v9ci",
+        "paragraphs": [
+          {
+            "index": 114,
+            "quote": "SLIDE  │  Tư tưởng, văn hóa – xã hội — Chủ nghĩa Mác – Lênin giữ vai trò chủ đạo. Kế thừa giá trị văn hóa, giải phóng và phát triển toàn diện con người."
+          },
+          {
+            "index": 130,
+            "quote": "SLIDE  │  Tư tưởng, văn hóa – xã hội — Chủ nghĩa Mác – Lênin giữ vai trò chỉ đạo. Kế thừa giá trị của các nhà nước trước, xóa bỏ phân hóa giai cấp, tầng lớp và bảo đảm quyền con người."
+          }
+        ]
+      }
+    },
+    {
+      "id": 71,
+      "correct_answer": "C",
+      "answer_text": "Cao hơn về chất",
+      "explanation": "Cụm từ được nhấn mạnh trong định nghĩa là “cao hơn về chất”.",
+      "source": {
+        "section": "4.1.2. Dân chủ xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.ky6b4pz4v9ci",
+        "paragraphs": [
+          {
+            "index": 115,
+            "quote": "SLIDE  │  Khái niệm dân chủ XHCN — Cao hơn về chất so với dân chủ tư sản. Quyền lực thuộc về nhân dân. Dân chủ thống nhất với pháp luật và được thực hiện thông qua nhà nước pháp quyền XHCN dưới sự lãnh đạo của Đảng Cộng sản."
+          }
+        ]
+      }
+    },
+    {
+      "id": 72,
+      "correct_answer": "B",
+      "answer_text": "Thống nhất với pháp luật, thông qua nhà nước pháp quyền XHCN",
+      "explanation": "Dân chủ và pháp luật thống nhất với nhau. Thiết chế thực hiện là nhà nước pháp quyền XHCN.",
+      "source": {
+        "section": "4.1.2. Dân chủ xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.ky6b4pz4v9ci",
+        "paragraphs": [
+          {
+            "index": 115,
+            "quote": "SLIDE  │  Khái niệm dân chủ XHCN — Cao hơn về chất so với dân chủ tư sản. Quyền lực thuộc về nhân dân. Dân chủ thống nhất với pháp luật và được thực hiện thông qua nhà nước pháp quyền XHCN dưới sự lãnh đạo của Đảng Cộng sản."
+          },
+          {
+            "index": 120,
+            "quote": "4. Gắn với pháp luật, kỷ luật, kỷ cương."
+          }
+        ]
+      }
+    },
+    {
+      "id": 73,
+      "correct_answer": "B",
+      "answer_text": "Mục tiêu của chế độ XHCN",
+      "explanation": "Cụm năm thành tố mô tả đích hướng tới của chế độ.",
+      "source": {
+        "section": "4.1.2. Dân chủ xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.ky6b4pz4v9ci",
+        "paragraphs": [
+          {
+            "index": 116,
+            "quote": "SLIDE  │  Bản chất của nền dân chủ xã hội chủ nghĩa ở Việt Nam"
+          },
+          {
+            "index": 117,
+            "quote": "1. Mục tiêu — Dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
+          },
+          {
+            "index": 118,
+            "quote": "2. Bản chất — Nhân dân làm chủ, quyền lực thuộc về nhân dân."
+          },
+          {
+            "index": 119,
+            "quote": "3. Động lực — Phát huy sức mạnh của nhân dân, của dân tộc."
+          }
+        ]
+      }
+    },
+    {
+      "id": 74,
+      "correct_answer": "B",
+      "answer_text": "Bản chất – động lực",
+      "explanation": "Ai làm chủ xác định bản chất. Phát huy sức mạnh để xây dựng CNXH thể hiện động lực.",
+      "source": {
+        "section": "4.1.2. Dân chủ xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.ky6b4pz4v9ci",
+        "paragraphs": [
+          {
+            "index": 118,
+            "quote": "2. Bản chất — Nhân dân làm chủ, quyền lực thuộc về nhân dân."
+          },
+          {
+            "index": 119,
+            "quote": "3. Động lực — Phát huy sức mạnh của nhân dân, của dân tộc."
+          }
+        ]
+      }
+    },
+    {
+      "id": 75,
+      "correct_answer": "C",
+      "answer_text": "Gắn với kỷ luật, kỷ cương ở mọi cấp và mọi lĩnh vực",
+      "explanation": "Yêu cầu bao gồm cả kỷ luật, kỷ cương và thực hành dân chủ trong toàn bộ đời sống.",
+      "source": {
+        "section": "4.1.2. Dân chủ xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.ky6b4pz4v9ci",
+        "paragraphs": [
+          {
+            "index": 120,
+            "quote": "4. Gắn với pháp luật, kỷ luật, kỷ cương."
+          },
+          {
+            "index": 121,
+            "quote": "5. Thực hiện trong đời sống thực tiễn ở mọi cấp, mọi lĩnh vực."
+          }
+        ]
+      }
+    },
+    {
+      "id": 76,
+      "correct_answer": "A",
+      "answer_text": "Nhà nước không còn nguyên nghĩa",
+      "explanation": "Cách gọi “không còn nguyên nghĩa” gắn với tính chất mới về chất của nhà nước XHCN.",
+      "source": {
+        "section": "4.2.1. Sự ra đời của nhà nước xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.a8qm3mq8ogjb",
+        "paragraphs": [
+          {
+            "index": 124,
+            "quote": "VỞ  │  Nhà nước xã hội chủ nghĩa có ba tên gọi: nhà nước kiểu mới, nhà nước nửa nhà nước, nhà nước không còn nguyên nghĩa."
+          },
+          {
+            "index": 127,
+            "quote": "SLIDE  │  Kiểu nhà nước mới, khác về chất với các nhà nước trước đó."
+          }
+        ]
+      }
+    },
+    {
+      "id": 77,
+      "correct_answer": "A",
+      "answer_text": "Cải tạo xã hội cũ và xây dựng thành công xã hội mới",
+      "explanation": "Hai vế bao quát toàn xã hội, từ cải tạo xã hội cũ đến xây dựng xã hội mới.",
+      "source": {
+        "section": "4.2.1. Sự ra đời của nhà nước xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.a8qm3mq8ogjb",
+        "paragraphs": [
+          {
+            "index": 125,
+            "quote": "VỞ  │  Nội dung chủ yếu và mục đích cuối cùng của nhà nước XHCN: cải tạo xã hội cũ - xây dựng thành công xã hội mới"
+          }
+        ]
+      }
+    },
+    {
+      "id": 78,
+      "correct_answer": "D",
+      "answer_text": "Kinh tế – tư tưởng, văn hóa và xã hội",
+      "explanation": "Đời sống vật chất thuộc kinh tế. Xóa bỏ phân hóa được xếp cùng bảo đảm quyền con người và kế thừa giá trị của các nhà nước trước.",
+      "source": {
+        "section": "Bản chất của nhà nước xã hội chủ nghĩa",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.69v05qbga6u0",
+        "paragraphs": [
+          {
+            "index": 129,
+            "quote": "SLIDE  │  Kinh tế — Sở hữu xã hội về tư liệu sản xuất chủ yếu, nâng cao đời sống vật chất của nhân dân."
+          },
+          {
+            "index": 130,
+            "quote": "SLIDE  │  Tư tưởng, văn hóa – xã hội — Chủ nghĩa Mác – Lênin giữ vai trò chỉ đạo. Kế thừa giá trị của các nhà nước trước, xóa bỏ phân hóa giai cấp, tầng lớp và bảo đảm quyền con người."
+          }
+        ]
+      }
+    },
+    {
+      "id": 79,
+      "correct_answer": "A",
+      "answer_text": "Công dân hiểu và tuân thủ luật, Nhà nước thực thi luật nghiêm minh",
+      "explanation": "Nhà nước tổ chức và hoạt động theo Hiến pháp và pháp luật để phục vụ nhân dân.",
+      "source": {
+        "section": "4.3. Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.n7l73xvaz9ee",
+        "paragraphs": [
+          {
+            "index": 132,
+            "quote": "SLIDE  │  Quan niệm chung — Công dân hiểu và tuân thủ pháp luật. Nhà nước thực thi pháp luật nghiêm minh, phục vụ nhân dân."
+          },
+          {
+            "index": 134,
+            "quote": "1. Của dân, do dân, vì dân. Tổ chức và hoạt động theo Hiến pháp và pháp luật."
+          }
+        ]
+      }
+    },
+    {
+      "id": 80,
+      "correct_answer": "A",
+      "answer_text": "Quyền lực thống nhất, có phân công, phối hợp và kiểm soát",
+      "explanation": "Cần nhớ nguyên tắc thống nhất cùng ba cơ chế phân công, phối hợp, kiểm soát.",
+      "source": {
+        "section": "4.3. Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.n7l73xvaz9ee",
+        "paragraphs": [
+          {
+            "index": 133,
+            "quote": "SLIDE  │  Đặc điểm:"
+          },
+          {
+            "index": 135,
+            "quote": "2. Quyền lực nhà nước thống nhất, có phân công, phối hợp và kiểm soát giữa lập pháp, hành pháp, tư pháp."
+          }
+        ]
+      }
+    },
+    {
+      "id": 81,
+      "correct_answer": "D",
+      "answer_text": "Các cơ cấu xã hội khác và toàn bộ cơ cấu xã hội",
+      "explanation": "Tác động lan từ các cơ cấu khác đến tổng thể cơ cấu xã hội.",
+      "source": {
+        "section": "Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.sst8kiib17wm",
+        "paragraphs": [
+          {
+            "index": 138,
+            "quote": "VỞ  │  - Sự biến đổi của cơ cấu xã hội - giai cấp ảnh hưởng đến sự biến đổi các cơ cấu xã hội khác và tác động đến sự biến đổi của toàn bộ cơ cấu xã hội."
+          }
+        ]
+      }
+    },
+    {
+      "id": 82,
+      "correct_answer": "B",
+      "answer_text": "Đội ngũ trí thức",
+      "explanation": "Cụm lao động sáng tạo đặc biệt quan trọng chỉ đội ngũ trí thức. Lực lượng sản xuất cơ bản chỉ công nhân.",
+      "source": {
+        "section": "Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.sst8kiib17wm",
+        "paragraphs": [
+          {
+            "index": 139,
+            "quote": "VỞ  │  - Đội ngũ trí thức Việt Nam là lực lượng lao động sáng tạo đặc biệt quan trọng trong tiến trình đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước."
+          }
+        ]
+      }
+    },
+    {
+      "id": 83,
+      "correct_answer": "D",
+      "answer_text": "Kinh tế",
+      "explanation": "Từ khóa “cơ bản, quyết định nhất” hướng tới lợi ích và nội dung kinh tế của liên minh.",
+      "source": {
+        "section": "Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.sst8kiib17wm",
+        "paragraphs": [
+          {
+            "index": 140,
+            "quote": "VỞ │ Câu 1 · 03:03  Trong ba nội dung của liên minh giai cấp, nội dung nào là cơ bản, quyết định nhất? → Kinh tế"
+          }
+        ],
+        "timestamp": "03:03"
+      }
+    },
+    {
+      "id": 84,
+      "correct_answer": "D",
+      "answer_text": "Cơ cấu kinh tế trong thời kỳ quá độ",
+      "explanation": "Cơ cấu kinh tế là yếu tố quy định. Các cơ cấu xã hội khác lại chịu tác động từ biến đổi giai cấp.",
+      "source": {
+        "section": "Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.sst8kiib17wm",
+        "paragraphs": [
+          {
+            "index": 141,
+            "quote": "VỞ │ Câu 2 · 04:09  Sự biến đổi của cơ cấu xã hội – giai cấp gắn liền và bị quy định bởi yếu tố nào? → Cơ cấu kinh tế (thời kỳ quá độ lên CNXH)"
+          },
+          {
+            "index": 138,
+            "quote": "VỞ  │  - Sự biến đổi của cơ cấu xã hội - giai cấp ảnh hưởng đến sự biến đổi các cơ cấu xã hội khác và tác động đến sự biến đổi của toàn bộ cơ cấu xã hội."
+          }
+        ],
+        "timestamp": "04:09"
+      }
+    },
+    {
+      "id": 85,
+      "correct_answer": "A",
+      "answer_text": "Thị tộc → Bộ lạc → Bộ tộc → Dân tộc",
+      "explanation": "Thị tộc xuất hiện đầu tiên. Bộ lạc đứng trước bộ tộc, cuối cùng là dân tộc.",
+      "source": {
+        "section": "6.1.1. Khái niệm, đặc trưng cơ bản của dân tộc",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.l1iygs7mnpt4",
+        "paragraphs": [
+          {
+            "index": 145,
+            "quote": "VỞ │ Sắp xếp · 08:11  Các bạn nhớ thứ tự phát triển của các cộng đồng người trong lịch sử. Khi thi, đề có thể đảo lộn thứ tự rồi yêu cầu chọn phương án đúng. → Thị tộc → Bộ lạc → Bộ tộc → Dân tộc"
+          }
+        ],
+        "timestamp": "08:11"
+      }
+    },
+    {
+      "id": 86,
+      "correct_answer": "C",
+      "answer_text": "Cộng đồng người ổn định hợp thành nhân dân một nước",
+      "explanation": "Nghĩa rộng có phạm vi quốc gia, bao quát nhân dân một nước.",
+      "source": {
+        "section": "6.1.1. Khái niệm, đặc trưng cơ bản của dân tộc",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.l1iygs7mnpt4",
+        "paragraphs": [
+          {
+            "index": 146,
+            "quote": "SLIDE  │  Khái niệm dân tộc theo nghĩa rộng — Cộng đồng người ổn định hợp thành nhân dân một nước. Ví dụ dân tộc Việt Nam."
+          }
+        ]
+      }
+    },
+    {
+      "id": 87,
+      "correct_answer": "A",
+      "answer_text": "Phương Tây cùng lúc, phương Đông trước đó",
+      "explanation": "Mốc so sánh là lúc CNTB hình thành tại từng khu vực.",
+      "source": {
+        "section": "6.1.1. Khái niệm, đặc trưng cơ bản của dân tộc",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.l1iygs7mnpt4",
+        "paragraphs": [
+          {
+            "index": 147,
+            "quote": "VỞ  │  Theo Lênin:"
+          },
+          {
+            "index": 148,
+            "quote": "VỞ  │  + Ở phương Tây, dân tộc xuất hiện khi chủ nghĩa tư bản hình thành."
+          },
+          {
+            "index": 149,
+            "quote": "VỞ  │  + Ở phương Đông, dân tộc xuất hiện trước khi chủ nghĩa tư bản được hình thành."
+          }
+        ]
+      }
+    },
+    {
+      "id": 88,
+      "correct_answer": "C",
+      "answer_text": "Chưa đủ căn cứ vì mỗi nơi có mốc hình thành CNTB riêng",
+      "explanation": "Biết thứ tự tương đối trong từng khu vực chưa cho biết thời điểm tuyệt đối giữa hai khu vực.",
+      "source": {
+        "section": "6.1.1. Khái niệm, đặc trưng cơ bản của dân tộc",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.l1iygs7mnpt4",
+        "paragraphs": [
+          {
+            "index": 150,
+            "quote": "VỞ │ Câu 3 · 13:17  Có thể dựa vào hai ý trên để kết luận dân tộc ở phương Đông xuất hiện trước dân tộc ở phương Tây không? → Chưa đủ căn cứ"
+          },
+          {
+            "index": 148,
+            "quote": "VỞ  │  + Ở phương Tây, dân tộc xuất hiện khi chủ nghĩa tư bản hình thành."
+          },
+          {
+            "index": 149,
+            "quote": "VỞ  │  + Ở phương Đông, dân tộc xuất hiện trước khi chủ nghĩa tư bản được hình thành."
+          }
+        ],
+        "timestamp": "13:17"
+      }
+    },
+    {
+      "id": 89,
+      "correct_answer": "C",
+      "answer_text": "Chung sinh hoạt kinh tế",
+      "explanation": "Hỏi về cơ sở gắn kết thì chọn sinh hoạt kinh tế. Ngôn ngữ ứng với câu hỏi phân biệt tộc người.",
+      "source": {
+        "section": "6.1.1. Khái niệm, đặc trưng cơ bản của dân tộc",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.l1iygs7mnpt4",
+        "paragraphs": [
+          {
+            "index": 151,
+            "quote": "VỞ │ Câu 4 · 14:53  Đặc trưng nào cơ bản nhất, quan trọng nhất, là cơ sở gắn kết các bộ phận và các thành viên trong dân tộc? → Chung sinh hoạt kinh tế"
+          },
+          {
+            "index": 154,
+            "quote": "1. Chung sinh hoạt kinh tế."
+          },
+          {
+            "index": 155,
+            "quote": "2. Chung ngôn ngữ."
+          },
+          {
+            "index": 156,
+            "quote": "3. Chung lãnh thổ."
+          },
+          {
+            "index": 157,
+            "quote": "4. Chung văn hóa, tâm lý và tính cách."
+          }
+        ],
+        "timestamp": "14:53"
+      }
+    },
+    {
+      "id": 90,
+      "correct_answer": "C",
+      "answer_text": "Ngôn ngữ",
+      "explanation": "Ghi chú ở mốc 16:20 dùng ngôn ngữ làm tiêu chí phân biệt tộc người.",
+      "source": {
+        "section": "6.1.1. Khái niệm, đặc trưng cơ bản của dân tộc",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.l1iygs7mnpt4",
+        "paragraphs": [
+          {
+            "index": 152,
+            "quote": "VỞ │ Câu 5 · 16:20  Đâu là tiêu chí cơ bản để phân biệt các tộc người khác nhau, được các dân tộc quan tâm gìn giữ? → Ngôn ngữ"
+          },
+          {
+            "index": 155,
+            "quote": "2. Chung ngôn ngữ."
+          }
+        ],
+        "timestamp": "16:20"
+      }
+    },
+    {
+      "id": 91,
+      "correct_answer": "D",
+      "answer_text": "Văn hóa, tâm lý và tính cách",
+      "explanation": "Văn hóa, tâm lý và tính cách được tính chung là một đặc trưng.",
+      "source": {
+        "section": "6.1.1. Khái niệm, đặc trưng cơ bản của dân tộc",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.l1iygs7mnpt4",
+        "paragraphs": [
+          {
+            "index": 153,
+            "quote": "SLIDE  │  Bốn đặc trưng cơ bản của một dân tộc"
+          },
+          {
+            "index": 154,
+            "quote": "1. Chung sinh hoạt kinh tế."
+          },
+          {
+            "index": 155,
+            "quote": "2. Chung ngôn ngữ."
+          },
+          {
+            "index": 156,
+            "quote": "3. Chung lãnh thổ."
+          },
+          {
+            "index": 157,
+            "quote": "4. Chung văn hóa, tâm lý và tính cách."
+          }
+        ]
+      }
+    },
+    {
+      "id": 92,
+      "correct_answer": "D",
+      "answer_text": "Xu hướng thứ nhất – tách ra",
+      "explanation": "Thoát khỏi lệ thuộc để giành độc lập là dấu hiệu của xu hướng thứ nhất.",
+      "source": {
+        "section": "6.1.1. Khái niệm, đặc trưng cơ bản của dân tộc",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.l1iygs7mnpt4",
+        "paragraphs": [
+          {
+            "index": 158,
+            "quote": "VỞ │ Câu 6 · 19:14  Phong trào đấu tranh giành độc lập của các dân tộc thuộc địa và phụ thuộc, muốn thoát khỏi sự áp bức, bóc lột của thực dân, đế quốc, thể hiện xu hướng nào? → Xu hướng 1 – Tách ra"
+          },
+          {
+            "index": 159,
+            "quote": "VỞ │ Câu 7 · 20:25  Sự phát triển của khoa học, công nghệ và giao lưu kinh tế, văn hóa làm xuất hiện nhu cầu xóa bỏ hàng rào ngăn cách giữa các dân tộc, thúc đẩy các dân tộc xích lại gần nhau. Đây là xu hướng nào? → Xu hướng 2 – Liên hiệp"
+          }
+        ],
+        "timestamp": "19:14"
+      }
+    },
+    {
+      "id": 93,
+      "correct_answer": "B",
+      "answer_text": "Xu hướng thứ hai – liên hiệp",
+      "explanation": "Giao lưu và xóa bỏ hàng rào ngăn cách thúc đẩy liên hiệp giữa các dân tộc.",
+      "source": {
+        "section": "6.1.1. Khái niệm, đặc trưng cơ bản của dân tộc",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.l1iygs7mnpt4",
+        "paragraphs": [
+          {
+            "index": 159,
+            "quote": "VỞ │ Câu 7 · 20:25  Sự phát triển của khoa học, công nghệ và giao lưu kinh tế, văn hóa làm xuất hiện nhu cầu xóa bỏ hàng rào ngăn cách giữa các dân tộc, thúc đẩy các dân tộc xích lại gần nhau. Đây là xu hướng nào? → Xu hướng 2 – Liên hiệp"
+          },
+          {
+            "index": 158,
+            "quote": "VỞ │ Câu 6 · 19:14  Phong trào đấu tranh giành độc lập của các dân tộc thuộc địa và phụ thuộc, muốn thoát khỏi sự áp bức, bóc lột của thực dân, đế quốc, thể hiện xu hướng nào? → Xu hướng 1 – Tách ra"
+          }
+        ],
+        "timestamp": "20:25"
+      }
+    },
+    {
+      "id": 94,
+      "correct_answer": "C",
+      "answer_text": "Quyền dân tộc tự quyết",
+      "explanation": "Tự quyết bao gồm quyết định vận mệnh và con đường phát triển.",
+      "source": {
+        "section": "6.1.2. Chủ nghĩa Mác - Lênin về vấn đề dân tộc",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.y59mxzx0rw0m",
+        "paragraphs": [
+          {
+            "index": 161,
+            "quote": "VỞ  │  - Các dân tộc có quyền tự quyết: Tự quyết định vận mệnh của dân tộc mình, lựa chọn chế độ chính trị và con đường phát triển của dân tộc mình."
+          },
+          {
+            "index": 162,
+            "quote": "VỞ  │  - Các dân tộc hoàn toàn bình đẳng: Đây là quyền thiêng liêng nhất của các dân tộc, không phân biệt giàu nghèo, trình độ phát triển."
+          },
+          {
+            "index": 163,
+            "quote": "VỞ  │  - Liên hiệp công nhân tất cả các dân tộc: Phản ánh sự thống nhất giữa giải phóng dân tộc và giải phóng giai cấp; sự gắn bó chặt chẽ giữa tinh thần của chủ nghĩa yêu nước và chủ nghĩa quốc tế chân chính."
+          }
+        ]
+      }
+    },
+    {
+      "id": 95,
+      "correct_answer": "A",
+      "answer_text": "Quyền hoàn toàn bình đẳng",
+      "explanation": "Điểm nhận diện là mọi dân tộc đều có quyền như nhau dù trình độ phát triển khác nhau.",
+      "source": {
+        "section": "6.1.2. Chủ nghĩa Mác - Lênin về vấn đề dân tộc",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.y59mxzx0rw0m",
+        "paragraphs": [
+          {
+            "index": 162,
+            "quote": "VỞ  │  - Các dân tộc hoàn toàn bình đẳng: Đây là quyền thiêng liêng nhất của các dân tộc, không phân biệt giàu nghèo, trình độ phát triển."
+          }
+        ]
+      }
+    },
+    {
+      "id": 96,
+      "correct_answer": "B",
+      "answer_text": "Giải phóng dân tộc và giải phóng giai cấp",
+      "explanation": "Hai quá trình giải phóng gắn bó với nhau, tương ứng với sự gắn bó giữa chủ nghĩa yêu nước và chủ nghĩa quốc tế chân chính.",
+      "source": {
+        "section": "6.1.2. Chủ nghĩa Mác - Lênin về vấn đề dân tộc",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.y59mxzx0rw0m",
+        "paragraphs": [
+          {
+            "index": 163,
+            "quote": "VỞ  │  - Liên hiệp công nhân tất cả các dân tộc: Phản ánh sự thống nhất giữa giải phóng dân tộc và giải phóng giai cấp; sự gắn bó chặt chẽ giữa tinh thần của chủ nghĩa yêu nước và chủ nghĩa quốc tế chân chính."
+          }
+        ]
+      }
+    },
+    {
+      "id": 97,
+      "correct_answer": "A",
+      "answer_text": "Chủ nghĩa quốc tế chân chính",
+      "explanation": "Liên hiệp công nhân gắn tinh thần yêu nước với tinh thần quốc tế. Lựa chọn chế độ và vận mệnh thuộc quyền tự quyết.",
+      "source": {
+        "section": "6.1.2. Chủ nghĩa Mác - Lênin về vấn đề dân tộc",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.y59mxzx0rw0m",
+        "paragraphs": [
+          {
+            "index": 163,
+            "quote": "VỞ  │  - Liên hiệp công nhân tất cả các dân tộc: Phản ánh sự thống nhất giữa giải phóng dân tộc và giải phóng giai cấp; sự gắn bó chặt chẽ giữa tinh thần của chủ nghĩa yêu nước và chủ nghĩa quốc tế chân chính."
+          }
+        ]
+      }
+    },
+    {
+      "id": 98,
+      "correct_answer": "C",
+      "answer_text": "Phản ánh hư ảo hiện thực khách quan",
+      "explanation": "“Hư ảo” mô tả cách phản ánh, còn “khách quan” mô tả hiện thực được phản ánh.",
+      "source": {
+        "section": "6.2. Tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.g20ir41wvsz8",
+        "paragraphs": [
+          {
+            "index": 165,
+            "quote": "VỞ │ Câu 8 · 28:09  Nội dung nổi bật trong quan điểm này về tôn giáo là gì? → Phản ánh hư ảo hiện thực khách quan"
+          },
+          {
+            "index": 166,
+            "quote": "SLIDE  │  Bản chất tôn giáo theo chủ nghĩa Mác – Lênin"
+          },
+          {
+            "index": 167,
+            "quote": "1. Hình thái ý thức xã hội."
+          }
+        ],
+        "timestamp": "28:09"
+      }
+    },
+    {
+      "id": 99,
+      "correct_answer": "A",
+      "answer_text": "Hình thái ý thức xã hội, hiện tượng xã hội – văn hóa, thế giới quan duy tâm",
+      "explanation": "Ba điểm nhận diện là ý thức xã hội, xã hội – văn hóa và duy tâm.",
+      "source": {
+        "section": "6.2. Tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.g20ir41wvsz8",
+        "paragraphs": [
+          {
+            "index": 166,
+            "quote": "SLIDE  │  Bản chất tôn giáo theo chủ nghĩa Mác – Lênin"
+          },
+          {
+            "index": 167,
+            "quote": "1. Hình thái ý thức xã hội."
+          },
+          {
+            "index": 168,
+            "quote": "2. Hiện tượng xã hội – văn hóa."
+          },
+          {
+            "index": 169,
+            "quote": "3. Thế giới quan duy tâm."
+          }
+        ]
+      }
+    },
+    {
+      "id": 100,
+      "correct_answer": "C",
+      "answer_text": "Xoa dịu nỗi đau, tạo chỗ dựa tinh thần",
+      "explanation": "Đây là cách hiểu được ghi dưới dạng gợi ý ở mốc 29:06. Trọng tâm là tác dụng an ủi về tinh thần.",
+      "source": {
+        "section": "6.2. Tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.g20ir41wvsz8",
+        "paragraphs": [
+          {
+            "index": 170,
+            "quote": "VỞ │ Câu 9 · 29:06  C. Mác có câu nói “Tôn giáo là thuốc phiện của nhân dân”. Các bạn hình dung câu này có nghĩa là gì? → Gợi ý – Xoa dịu nỗi đau, tạo chỗ dựa tinh thần"
+          }
+        ],
+        "timestamp": "29:06"
+      }
+    },
+    {
+      "id": 101,
+      "correct_answer": "A",
+      "answer_text": "Kinh tế – xã hội, nhận thức, tâm lý",
+      "explanation": "Lịch sử, chính trị và quần chúng là tính chất, dễ lẫn với ba nguồn gốc.",
+      "source": {
+        "section": "6.2. Tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.g20ir41wvsz8",
+        "paragraphs": [
+          {
+            "index": 171,
+            "quote": "VỞ │ Câu 10 · 43:05  Tôn giáo có những nguồn gốc nào? → Kinh tế – xã hội, nhận thức, tâm lý"
+          },
+          {
+            "index": 172,
+            "quote": "VỞ  │  + Nguồn gốc kinh tế - xã hội: Do xã hội có phân chia giai cấp, có áp bức, bóc lột."
+          },
+          {
+            "index": 173,
+            "quote": "VỞ  │  + Nguồn gốc nhận thức: Do sự hạn chế về vốn hiểu biết. Đối với thế giới tự nhiên, con người chưa giải thích được các hiện tượng tự nhiên."
+          },
+          {
+            "index": 174,
+            "quote": "VỞ  │  + Nguồn gốc tâm lý: Do tâm lý sợ hãi trước các hiện tượng tự nhiên, lúc ốm đau, bệnh tật, ma chay, cưới hỏi…"
+          }
+        ],
+        "timestamp": "43:05"
+      }
+    },
+    {
+      "id": 102,
+      "correct_answer": "B",
+      "answer_text": "Kinh tế – xã hội, nhận thức, tâm lý",
+      "explanation": "Áp bức thuộc điều kiện xã hội, thiếu hiểu biết thuộc nhận thức, sợ hãi thuộc tâm lý.",
+      "source": {
+        "section": "6.2. Tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.g20ir41wvsz8",
+        "paragraphs": [
+          {
+            "index": 172,
+            "quote": "VỞ  │  + Nguồn gốc kinh tế - xã hội: Do xã hội có phân chia giai cấp, có áp bức, bóc lột."
+          },
+          {
+            "index": 173,
+            "quote": "VỞ  │  + Nguồn gốc nhận thức: Do sự hạn chế về vốn hiểu biết. Đối với thế giới tự nhiên, con người chưa giải thích được các hiện tượng tự nhiên."
+          },
+          {
+            "index": 174,
+            "quote": "VỞ  │  + Nguồn gốc tâm lý: Do tâm lý sợ hãi trước các hiện tượng tự nhiên, lúc ốm đau, bệnh tật, ma chay, cưới hỏi…"
+          }
+        ]
+      }
+    },
+    {
+      "id": 103,
+      "correct_answer": "A",
+      "answer_text": "Lịch sử, quần chúng, chính trị",
+      "explanation": "Ba tính chất lần lượt nói đến giai đoạn tồn tại, mức độ phổ biến và việc lợi dụng tôn giáo vì lợi ích giai cấp.",
+      "source": {
+        "section": "6.2. Tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.g20ir41wvsz8",
+        "paragraphs": [
+          {
+            "index": 175,
+            "quote": "VỞ │ Câu 11 · 46:38  Tôn giáo có những tính chất nào? → Lịch sử, quần chúng, chính trị"
+          },
+          {
+            "index": 176,
+            "quote": "VỞ  │  + Tính lịch sử: Tôn giáo tồn tại, phát triển theo từng giai đoạn lịch sử nhất định."
+          },
+          {
+            "index": 177,
+            "quote": "VỞ  │  + Tính quần chúng: Tôn giáo là hiện tượng có mặt hầu hết ở tất cả các quốc gia."
+          },
+          {
+            "index": 178,
+            "quote": "VỞ  │  + Tính chính trị: Các giai cấp thống trị lợi dụng tôn giáo nhằm phục vụ cho giai cấp của mình."
+          }
+        ],
+        "timestamp": "46:38"
+      }
+    },
+    {
+      "id": 104,
+      "correct_answer": "B",
+      "answer_text": "Tính lịch sử, tính quần chúng, tính chính trị",
+      "explanation": "Giai đoạn gợi lịch sử, phạm vi phổ biến gợi quần chúng, lợi ích giai cấp gợi chính trị.",
+      "source": {
+        "section": "6.2. Tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.g20ir41wvsz8",
+        "paragraphs": [
+          {
+            "index": 176,
+            "quote": "VỞ  │  + Tính lịch sử: Tôn giáo tồn tại, phát triển theo từng giai đoạn lịch sử nhất định."
+          },
+          {
+            "index": 177,
+            "quote": "VỞ  │  + Tính quần chúng: Tôn giáo là hiện tượng có mặt hầu hết ở tất cả các quốc gia."
+          },
+          {
+            "index": 178,
+            "quote": "VỞ  │  + Tính chính trị: Các giai cấp thống trị lợi dụng tôn giáo nhằm phục vụ cho giai cấp của mình."
+          }
+        ]
+      }
+    },
+    {
+      "id": 105,
+      "correct_answer": "A",
+      "answer_text": "Giáo lý, giáo luật, chức sắc",
+      "explanation": "Ba từ khóa cô nhấn mạnh ở mốc 48:32 là giáo lý, giáo luật và chức sắc.",
+      "source": {
+        "section": "6.2. Tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.g20ir41wvsz8",
+        "paragraphs": [
+          {
+            "index": 179,
+            "quote": "VỞ │ Câu 12 · 48:32  Tôn giáo khác với tín ngưỡng và mê tín dị đoan ở chỗ nào? → Giáo lý, giáo luật, chức sắc"
+          }
+        ],
+        "timestamp": "48:32"
+      }
+    },
+    {
+      "id": 106,
+      "correct_answer": "A",
+      "answer_text": "Hôn nhân, huyết thống và nuôi dưỡng",
+      "explanation": "Nuôi dưỡng vừa là cơ sở vừa xuất hiện trong chức năng gia đình. Giáo dục và tiêu dùng là chức năng.",
+      "source": {
+        "section": "7.1.1. Khái niệm gia đình",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.s53falvy4riz",
+        "paragraphs": [
+          {
+            "index": 183,
+            "quote": "Khái niệm gia đình — Cộng đồng xã hội đặc biệt hình thành, duy trì và củng cố chủ yếu dựa trên hôn nhân, huyết thống và nuôi dưỡng."
+          }
+        ]
+      }
+    },
+    {
+      "id": 107,
+      "correct_answer": "D",
+      "answer_text": "Huyết tộc → Pu-na-lu-an → cặp đôi → cá thể",
+      "explanation": "Ba hình thức đầu thuộc gia đình tập thể. Gia đình cá thể một vợ một chồng đứng sau gia đình cặp đôi.",
+      "source": {
+        "section": "7.1.1. Khái niệm gia đình",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.s53falvy4riz",
+        "paragraphs": [
+          {
+            "index": 184,
+            "quote": "Bốn hình thức gia đình trong lịch sử"
+          },
+          {
+            "index": 185,
+            "quote": "Gia đình tập thể — Huyết tộc → Pu-na-lu-an → cặp đôi."
+          },
+          {
+            "index": 186,
+            "quote": "Gia đình cá thể — Một vợ, một chồng."
+          }
+        ]
+      }
+    },
+    {
+      "id": 108,
+      "correct_answer": "B",
+      "answer_text": "Gia đình một vợ, một chồng",
+      "explanation": "Gia đình cá thể là một vợ, một chồng. Cặp đôi vẫn được xếp vào nhóm tập thể trong sơ đồ.",
+      "source": {
+        "section": "7.1.1. Khái niệm gia đình",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.s53falvy4riz",
+        "paragraphs": [
+          {
+            "index": 185,
+            "quote": "Gia đình tập thể — Huyết tộc → Pu-na-lu-an → cặp đôi."
+          },
+          {
+            "index": 186,
+            "quote": "Gia đình cá thể — Một vợ, một chồng."
+          }
+        ]
+      }
+    },
+    {
+      "id": 109,
+      "correct_answer": "D",
+      "answer_text": "Gia đình đơn",
+      "explanation": "Ghi chú trong vở dùng tên “gia đình đơn” cho gia đình hạt nhân.",
+      "source": {
+        "section": "7.1.1. Khái niệm gia đình",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.s53falvy4riz",
+        "paragraphs": [
+          {
+            "index": 187,
+            "quote": "VỞ  │  - Khái niệm “gia đình hạt nhân” là gia đình đơn."
+          }
+        ]
+      }
+    },
+    {
+      "id": 110,
+      "correct_answer": "D",
+      "answer_text": "Tế bào xã hội, cầu nối cá nhân với xã hội, tổ ấm",
+      "explanation": "Tổ ấm đem lại hạnh phúc và hài hòa cho các thành viên. Giáo dục và tiêu dùng thuộc chức năng.",
+      "source": {
+        "section": "7.1.2. Vị trí của gia đình trong xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.jtvo6ef4g1gk",
+        "paragraphs": [
+          {
+            "index": 189,
+            "quote": "1. Gia đình là tế bào của xã hội."
+          },
+          {
+            "index": 190,
+            "quote": "2. Gia đình là cầu nối giữa cá nhân với xã hội."
+          },
+          {
+            "index": 191,
+            "quote": "3. Gia đình là tổ ấm, mang lại hạnh phúc và sự hài hòa trong đời sống cá nhân của mỗi thành viên."
+          }
+        ]
+      }
+    },
+    {
+      "id": 111,
+      "correct_answer": "B",
+      "answer_text": "Cầu nối giữa cá nhân và xã hội",
+      "explanation": "Cầu nối nhấn mạnh quan hệ giữa cá nhân với xã hội. Tổ ấm nhấn mạnh hạnh phúc bên trong gia đình.",
+      "source": {
+        "section": "7.1.2. Vị trí của gia đình trong xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.jtvo6ef4g1gk",
+        "paragraphs": [
+          {
+            "index": 189,
+            "quote": "1. Gia đình là tế bào của xã hội."
+          },
+          {
+            "index": 190,
+            "quote": "2. Gia đình là cầu nối giữa cá nhân với xã hội."
+          },
+          {
+            "index": 191,
+            "quote": "3. Gia đình là tổ ấm, mang lại hạnh phúc và sự hài hòa trong đời sống cá nhân của mỗi thành viên."
+          }
+        ]
+      }
+    },
+    {
+      "id": 112,
+      "correct_answer": "D",
+      "answer_text": "Thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm",
+      "explanation": "Tổ ấm mô tả vị trí. Đáp ứng nhu cầu tâm sinh lý là hoạt động gia đình thực hiện.",
+      "source": {
+        "section": "7.1.2. Vị trí của gia đình trong xã hội",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.jtvo6ef4g1gk",
+        "paragraphs": [
+          {
+            "index": 191,
+            "quote": "3. Gia đình là tổ ấm, mang lại hạnh phúc và sự hài hòa trong đời sống cá nhân của mỗi thành viên."
+          },
+          {
+            "index": 196,
+            "quote": "4. Thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình."
+          }
+        ]
+      }
+    },
+    {
+      "id": 113,
+      "correct_answer": "D",
+      "answer_text": "Sinh đẻ, tái sản xuất con người",
+      "explanation": "Cụm “riêng có” gắn với tái sản xuất con người.",
+      "source": {
+        "section": "7.1.3. Chức năng cơ bản của gia đình",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.nof5p2ntjw2e",
+        "paragraphs": [
+          {
+            "index": 193,
+            "quote": "1. Sinh đẻ (tái sản xuất con người) — Chức năng riêng có của gia đình."
+          },
+          {
+            "index": 194,
+            "quote": "2. Nuôi dưỡng, giáo dục."
+          },
+          {
+            "index": 195,
+            "quote": "3. Thực hiện chức năng kinh tế và tổ chức tiêu dùng."
+          },
+          {
+            "index": 196,
+            "quote": "4. Thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình."
+          }
+        ]
+      }
+    },
+    {
+      "id": 114,
+      "correct_answer": "C",
+      "answer_text": "Kinh tế và tổ chức tiêu dùng",
+      "explanation": "Phân bổ thu nhập và chi tiêu là biểu hiện của việc tổ chức tiêu dùng.",
+      "source": {
+        "section": "7.1.3. Chức năng cơ bản của gia đình",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.nof5p2ntjw2e",
+        "paragraphs": [
+          {
+            "index": 194,
+            "quote": "2. Nuôi dưỡng, giáo dục."
+          },
+          {
+            "index": 195,
+            "quote": "3. Thực hiện chức năng kinh tế và tổ chức tiêu dùng."
+          },
+          {
+            "index": 196,
+            "quote": "4. Thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình."
+          }
+        ]
+      }
+    },
+    {
+      "id": 115,
+      "correct_answer": "C",
+      "answer_text": "Nuôi dưỡng, giáo dục",
+      "explanation": "Chăm sóc và hướng dẫn học tập tương ứng với hai vế nuôi dưỡng và giáo dục.",
+      "source": {
+        "section": "7.1.3. Chức năng cơ bản của gia đình",
+        "url": "https://docs.google.com/document/d/1iKcT1_tLk5xTTdsBzRmLEv-KpymeBbIbQSkn5-98F-A/edit?tab=t.0#heading=h.nof5p2ntjw2e",
+        "paragraphs": [
+          {
+            "index": 194,
+            "quote": "2. Nuôi dưỡng, giáo dục."
+          },
+          {
+            "index": 193,
+            "quote": "1. Sinh đẻ (tái sản xuất con người) — Chức năng riêng có của gia đình."
+          },
+          {
+            "index": 195,
+            "quote": "3. Thực hiện chức năng kinh tế và tổ chức tiêu dùng."
+          },
+          {
+            "index": 196,
+            "quote": "4. Thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình."
+          }
+        ]
+      }
+    }
+  ]
+}

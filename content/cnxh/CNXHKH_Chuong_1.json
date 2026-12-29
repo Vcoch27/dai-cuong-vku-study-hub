@@ -1,0 +1,1455 @@
+{
+  "title": "Nhập môn chủ nghĩa xã hội khoa học",
+  "chapter": 1,
+  "total": 46,
+  "instructions": "Chọn một phương án đúng cho mỗi câu. Tra đáp án theo id ở cuối. Số slide in dưới khung, số trang PDF tính từ 1.",
+  "questions": [
+    {
+      "id": 1,
+      "chapter": 1,
+      "question": "Theo nghĩa rộng, chủ nghĩa xã hội khoa học được hiểu là gì?",
+      "options": {
+        "A": "Chủ nghĩa xã hội không tưởng phê phán",
+        "B": "Chủ nghĩa duy vật lịch sử",
+        "C": "Một bộ phận của chủ nghĩa Mác – Lênin",
+        "D": "Chủ nghĩa Mác – Lênin"
+      }
+    },
+    {
+      "id": 2,
+      "chapter": 1,
+      "question": "Theo nghĩa hẹp, CNXH khoa học có vị trí nào trong chủ nghĩa Mác – Lênin?",
+      "options": {
+        "A": "Một trong ba bộ phận hợp thành",
+        "B": "Một trong hai tiền đề lý luận",
+        "C": "Một trong ba tiền đề lý luận",
+        "D": "Một trong hai bộ phận hợp thành"
+      }
+    },
+    {
+      "id": 3,
+      "chapter": 1,
+      "question": "Đâu là điều kiện kinh tế dẫn đến sự ra đời của CNXH khoa học?",
+      "options": {
+        "A": "Sự lớn mạnh của phong trào vô sản",
+        "B": "Sự hình thành của triết học cổ điển",
+        "C": "Sự phát triển của kinh tế chính trị học",
+        "D": "Sự phát triển của nền đại công nghiệp"
+      }
+    },
+    {
+      "id": 4,
+      "chapter": 1,
+      "question": "Cuộc đấu tranh nào ngày càng mạnh mẽ trong hoàn cảnh ra đời của CNXH khoa học?",
+      "options": {
+        "A": "Tư sản chống sự thống trị của vô sản",
+        "B": "Tư sản chống sự thống trị của nông dân",
+        "C": "Vô sản chống sự thống trị của tư sản",
+        "D": "Nông dân chống sự thống trị của vô sản"
+      }
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "question": "Phong trào nào của người lao động Anh kéo dài hơn mười năm?",
+      "options": {
+        "A": "Phong trào công nhân dệt Xi-lê-di",
+        "B": "Phong trào công nhân dệt Li-ông",
+        "C": "Khởi nghĩa công nhân tơ Li-ông",
+        "D": "Phong trào Hiến chương"
+      }
+    },
+    {
+      "id": 6,
+      "chapter": 1,
+      "question": "Phong trào Hiến chương ở Anh diễn ra trong khoảng nào?",
+      "options": {
+        "A": "1834–1848",
+        "B": "1836–1848",
+        "C": "1836–1847",
+        "D": "1831–1844"
+      }
+    },
+    {
+      "id": 7,
+      "chapter": 1,
+      "question": "Phong trào công nhân dệt Xi-lê-di diễn ra ở đâu, vào năm nào?",
+      "options": {
+        "A": "Pháp, 1834",
+        "B": "Đức, 1834",
+        "C": "Đức, 1844",
+        "D": "Pháp, 1844"
+      }
+    },
+    {
+      "id": 8,
+      "chapter": 1,
+      "question": "Khẩu hiệu “Sống trong lao động hoặc chết trong chiến đấu” thuộc cuộc đấu tranh nào?",
+      "options": {
+        "A": "Công nhân dệt Li-ông năm 1831",
+        "B": "Công nhân nhà máy tơ Li-ông năm 1834",
+        "C": "Công nhân dệt Xi-lê-di năm 1844",
+        "D": "Người lao động Anh năm 1836"
+      }
+    },
+    {
+      "id": 9,
+      "chapter": 1,
+      "question": "Năm 1834, công nhân nhà máy tơ Li-ông khởi nghĩa với yêu cầu chính trị nào?",
+      "options": {
+        "A": "Thành lập chính đảng vô sản",
+        "B": "Thành lập nền cộng hòa",
+        "C": "Thành lập liên minh công – nông",
+        "D": "Thiết lập chuyên chính vô sản"
+      }
+    },
+    {
+      "id": 10,
+      "chapter": 1,
+      "question": "Bên cạnh thuyết tế bào và thuyết tiến hóa, phát minh nào hoàn thành bộ ba tiền đề khoa học tự nhiên?",
+      "options": {
+        "A": "Định luật bảo toàn và chuyển hóa động lượng",
+        "B": "Định luật bảo toàn và chuyển hóa khối lượng",
+        "C": "Định luật bảo toàn và chuyển hóa vật chất",
+        "D": "Định luật bảo toàn và chuyển hóa năng lượng"
+      }
+    },
+    {
+      "id": 11,
+      "chapter": 1,
+      "question": "Nhóm nào ghép đúng các tiền đề tư tưởng lý luận với quốc gia?",
+      "options": {
+        "A": "Triết học Đức, kinh tế chính trị học Anh, CNXH không tưởng phê phán Pháp và Anh",
+        "B": "Triết học Đức, kinh tế chính trị học Pháp, CNXH không tưởng phê phán Đức và Anh",
+        "C": "Triết học Pháp, kinh tế chính trị học Anh, CNXH không tưởng phê phán Đức và Pháp",
+        "D": "Triết học Anh, kinh tế chính trị học Đức, CNXH không tưởng phê phán Pháp và Anh"
+      }
+    },
+    {
+      "id": 12,
+      "chapter": 1,
+      "question": "Các phát minh khoa học tự nhiên tạo tiền đề cho hai cơ sở phương pháp luận nào?",
+      "options": {
+        "A": "Học thuyết giá trị thặng dư và học thuyết sứ mệnh lịch sử",
+        "B": "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử",
+        "C": "Chủ nghĩa duy vật biện chứng và kinh tế chính trị học cổ điển",
+        "D": "Chủ nghĩa duy vật lịch sử và học thuyết giá trị thặng dư"
+      }
+    },
+    {
+      "id": 13,
+      "chapter": 1,
+      "question": "Các thành tựu khoa học tạo nền tảng phát triển tư duy lý luận được slide đặt vào thời gian nào?",
+      "options": {
+        "A": "Giữa thế kỷ XVIII, cuối thế kỷ XVIII",
+        "B": "Cuối thế kỷ XVIII, đầu thế kỷ XIX",
+        "C": "Cuối thế kỷ XIX, đầu thế kỷ XX",
+        "D": "Cuối thế kỷ XVII, đầu thế kỷ XVIII"
+      }
+    },
+    {
+      "id": 14,
+      "chapter": 1,
+      "question": "Hai ngành khoa học tự nhiên nào có những phát minh vạch thời đại được nhấn mạnh?",
+      "options": {
+        "A": "Vật lý học và hóa học",
+        "B": "Sinh học và hóa học",
+        "C": "Vật lý học và sinh học",
+        "D": "Sinh học và toán học"
+      }
+    },
+    {
+      "id": 15,
+      "chapter": 1,
+      "question": "Cặp nào đại diện cho triết học cổ điển Đức?",
+      "options": {
+        "A": "Smith và Ricardo",
+        "B": "Hêghen và Phoiơbắc",
+        "C": "Hêghen và Ricardo",
+        "D": "Phoiơbắc và Phuriê"
+      }
+    },
+    {
+      "id": 16,
+      "chapter": 1,
+      "question": "Hai đại biểu kinh tế chính trị học cổ điển Anh được nêu là ai?",
+      "options": {
+        "A": "R. Oen và Xanh Ximông",
+        "B": "A. Smith và R. Oen",
+        "C": "A. Smith và D. Ricardo",
+        "D": "D. Ricardo và S. Phuriê"
+      }
+    },
+    {
+      "id": 17,
+      "chapter": 1,
+      "question": "Nhóm nào gồm đủ ba đại biểu CNXH không tưởng phê phán được nêu?",
+      "options": {
+        "A": "Xanh Ximông, Ricardo, Oen",
+        "B": "Xanh Ximông, Phuriê, Smith",
+        "C": "Xanh Ximông, Phuriê, Oen",
+        "D": "Phoiơbắc, Phuriê, Oen"
+      }
+    },
+    {
+      "id": 18,
+      "chapter": 1,
+      "question": "Hai đại biểu nào cùng sinh năm 1772 nhưng thuộc hai trường phái khác nhau?",
+      "options": {
+        "A": "Hêghen và Ricardo",
+        "B": "Phuriê và Phoiơbắc",
+        "C": "Smith và Oen",
+        "D": "Ricardo và Phuriê"
+      }
+    },
+    {
+      "id": 19,
+      "chapter": 1,
+      "question": "Theo slide, Mác và Ăngghen bắt đầu hoạt động chung trong khoảng nào?",
+      "options": {
+        "A": "1831–1834",
+        "B": "1847–1848",
+        "C": "1836–1837",
+        "D": "1843–1844"
+      }
+    },
+    {
+      "id": 20,
+      "chapter": 1,
+      "question": "Lập trường triết học và chính trị của Mác và Ăngghen lần lượt chuyển biến như thế nào?",
+      "options": {
+        "A": "Duy tâm sang duy vật, dân chủ cách mạng sang cộng sản",
+        "B": "Duy vật sang duy tâm, dân chủ cách mạng sang cộng sản",
+        "C": "Duy vật sang duy tâm, cộng sản sang dân chủ cách mạng",
+        "D": "Duy tâm sang duy vật, cộng sản sang dân chủ cách mạng"
+      }
+    },
+    {
+      "id": 21,
+      "chapter": 1,
+      "question": "Cốt lõi của chủ nghĩa duy vật lịch sử được xác định là học thuyết nào?",
+      "options": {
+        "A": "Sứ mệnh lịch sử của công nhân",
+        "B": "Giá trị thặng dư",
+        "C": "Cách mạng không ngừng",
+        "D": "Hình thái kinh tế – xã hội"
+      }
+    },
+    {
+      "id": 22,
+      "chapter": 1,
+      "question": "Hai phát kiến nào làm cơ sở cho phát kiến về sứ mệnh lịch sử thế giới của công nhân?",
+      "options": {
+        "A": "Duy vật lịch sử và giá trị thặng dư",
+        "B": "Duy vật biện chứng và giá trị thặng dư",
+        "C": "Duy vật biện chứng và duy vật lịch sử",
+        "D": "Duy vật lịch sử và kinh tế chính trị học cổ điển"
+      }
+    },
+    {
+      "id": 23,
+      "chapter": 1,
+      "question": "Phát kiến thứ ba khắc phục hạn chế của CNXH không tưởng phê phán bằng cách xác định điều gì?",
+      "options": {
+        "A": "Cơ sở phương pháp luận của khoa học tự nhiên hiện đại",
+        "B": "Giai cấp có sứ mệnh thủ tiêu CNTB và xây dựng CNXH, CNCS",
+        "C": "Cốt lõi của học thuyết về các hình thái kinh tế – xã hội",
+        "D": "Nguồn gốc của giá trị thặng dư trong nền sản xuất tư bản"
+      }
+    },
+    {
+      "id": 24,
+      "chapter": 1,
+      "question": "Phát kiến về sứ mệnh lịch sử của công nhân luận chứng sự diệt vong của CNTB và thắng lợi của CNXH trên phương diện nào?",
+      "options": {
+        "A": "Khoa học tự nhiên",
+        "B": "Kinh tế – kỹ thuật",
+        "C": "Chính trị – xã hội",
+        "D": "Văn hóa – giáo dục"
+      }
+    },
+    {
+      "id": 25,
+      "chapter": 1,
+      "question": "Ai soạn thảo Tuyên ngôn của Đảng Cộng sản và tác phẩm được công bố khi nào?",
+      "options": {
+        "A": "Mác và Ăngghen, tháng 2 năm 1844",
+        "B": "Mác và Ăngghen, tháng 10 năm 1848",
+        "C": "Mác và Ăngghen, tháng 2 năm 1848",
+        "D": "Mác và Ăngghen, tháng 10 năm 1844"
+      }
+    },
+    {
+      "id": 26,
+      "chapter": 1,
+      "question": "Tuyên ngôn của Đảng Cộng sản là cương lĩnh chính trị và kim chỉ nam hành động cho phong trào nào?",
+      "options": {
+        "A": "Phong trào cộng sản và công nhân quốc tế",
+        "B": "Phong trào Hiến chương của lao động Anh",
+        "C": "Phong trào xã hội chủ nghĩa không tưởng Anh và Pháp",
+        "D": "Phong trào công nhân dệt ở Pháp và Đức"
+      }
+    },
+    {
+      "id": 27,
+      "chapter": 1,
+      "question": "Hoàn thành câu trong Tuyên ngôn của Đảng Cộng sản. “Sự phát triển tự do của mỗi người là … cho sự phát triển tự do của tất cả mọi người.”",
+      "options": {
+        "A": "điều kiện",
+        "B": "thước đo",
+        "C": "kết quả",
+        "D": "biểu hiện"
+      }
+    },
+    {
+      "id": 28,
+      "chapter": 1,
+      "question": "Trong Tuyên ngôn của Đảng Cộng sản, cuộc đấu tranh giải phóng loài người khỏi áp bức, bóc lột giai cấp hướng tới đời sống như thế nào?",
+      "options": {
+        "A": "Hòa bình, dân chủ và công bằng",
+        "B": "Dân chủ, bình đẳng và hạnh phúc",
+        "C": "Bình đẳng, tự do và công bằng",
+        "D": "Hòa bình, tự do và hạnh phúc"
+      }
+    },
+    {
+      "id": 29,
+      "chapter": 1,
+      "question": "Sự kiện nào phân chia hai thời kỳ Mác và Ăngghen phát triển CNXH khoa học sau năm 1848?",
+      "options": {
+        "A": "Phong trào Xi-lê-di năm 1844",
+        "B": "Phong trào Hiến chương năm 1836",
+        "C": "Công xã Pari năm 1871",
+        "D": "Khởi nghĩa Li-ông năm 1834"
+      }
+    },
+    {
+      "id": 30,
+      "chapter": 1,
+      "question": "Nhóm vấn đề nào được liệt kê cùng tư tưởng cách mạng không ngừng trong giai đoạn 1848–1871?",
+      "options": {
+        "A": "Nhà nước kiểu mới, chuyên chính vô sản, vấn đề gia đình",
+        "B": "Chuyên chính vô sản, liên minh công – nông, chính đảng vô sản",
+        "C": "Nhà nước kiểu mới, thời kỳ quá độ, vấn đề gia đình",
+        "D": "Liên minh công – nông, thời kỳ quá độ, vấn đề gia đình"
+      }
+    },
+    {
+      "id": 31,
+      "chapter": 1,
+      "question": "Thời kỳ sau Công xã Pari đến năm 1895 gồm tư tưởng nhà nước kiểu mới, xây dựng chính đảng công nhân, thời kỳ quá độ lên CNCS và nội dung nào?",
+      "options": {
+        "A": "Vấn đề gia đình",
+        "B": "Thành phần kinh tế sau cách mạng Nga",
+        "C": "Cách mạng dân chủ tư sản kiểu mới",
+        "D": "Cách mạng không ngừng"
+      }
+    },
+    {
+      "id": 32,
+      "chapter": 1,
+      "question": "Trong sơ đồ Mác – Ăngghen, giai đoạn thấp của hình thái kinh tế – xã hội cộng sản chủ nghĩa được ghi thế nào?",
+      "options": {
+        "A": "Thời kỳ quá độ lên CNTB",
+        "B": "Giai đoạn cao của CNCS",
+        "C": "Thời kỳ quá độ lên CNCS",
+        "D": "Giai đoạn cao của CNTB"
+      }
+    },
+    {
+      "id": 33,
+      "chapter": 1,
+      "question": "Công lao lớn nhất của Lênin đối với CNXH khoa học theo bài giảng là gì?",
+      "options": {
+        "A": "Đưa lý luận CNXH khoa học thành hiện thực",
+        "B": "Soạn thảo cương lĩnh đầu tiên đánh dấu sự ra đời của CNXH khoa học",
+        "C": "Phát hiện sứ mệnh lịch sử thế giới của công nhân",
+        "D": "Đặt nền móng cho học thuyết giá trị thặng dư"
+      }
+    },
+    {
+      "id": 34,
+      "chapter": 1,
+      "question": "Nội dung nào thuộc thời kỳ Lênin hoạt động trước Cách mạng Tháng Mười Nga?",
+      "options": {
+        "A": "Đề ra các biện pháp xây dựng xã hội XHCN",
+        "B": "Lý luận về cách mạng dân chủ tư sản kiểu mới",
+        "C": "Xác định thành phần kinh tế khi xây dựng CNXH",
+        "D": "Phát triển văn hóa và giáo dục khi xây dựng CNXH"
+      }
+    },
+    {
+      "id": 35,
+      "chapter": 1,
+      "question": "Chủ đề nào được Lênin phát triển trước Cách mạng Tháng Mười Nga cùng với việc đấu tranh chống các trào lưu phi mác-xít?",
+      "options": {
+        "A": "Thành phần kinh tế và các biện pháp xây dựng CNXH",
+        "B": "Thành phần kinh tế và phát triển văn hóa, giáo dục",
+        "C": "Dân chủ, chuyên chính vô sản và chính sách giáo dục",
+        "D": "Đảng kiểu mới của công nhân và diễn biến cách mạng XHCN"
+      }
+    },
+    {
+      "id": 36,
+      "chapter": 1,
+      "question": "Sau Cách mạng Tháng Mười Nga, cặp vấn đề nào được xếp vào lĩnh vực chính trị?",
+      "options": {
+        "A": "Dân chủ và chuyên chính vô sản",
+        "B": "Dân chủ và thành phần kinh tế",
+        "C": "Thành phần kinh tế và giáo dục",
+        "D": "Văn hóa và giáo dục"
+      }
+    },
+    {
+      "id": 37,
+      "chapter": 1,
+      "question": "Theo slide về giai đoạn sau Lênin, Liên Xô, Việt Nam và Lào lần lượt gắn với tư tưởng của ai bên cạnh chủ nghĩa Mác – Lênin?",
+      "options": {
+        "A": "Stalin, Hồ Chí Minh, Hôxê Mácti",
+        "B": "Stalin, Cayxon Phômvihan, Hồ Chí Minh",
+        "C": "Stalin, Hồ Chí Minh, Cayxon Phômvihan",
+        "D": "Mao Trạch Đông, Hồ Chí Minh, Kim Nhật Thành"
+      }
+    },
+    {
+      "id": 38,
+      "chapter": 1,
+      "question": "Theo slide, “Ba đại diện”, “CNXH hài hòa” và “Bốn toàn diện” lần lượt gắn với ai?",
+      "options": {
+        "A": "Giang Trạch Dân, Tập Cận Bình, Hồ Cẩm Đào",
+        "B": "Đặng Tiểu Bình, Hồ Cẩm Đào, Giang Trạch Dân",
+        "C": "Hồ Cẩm Đào, Giang Trạch Dân, Tập Cận Bình",
+        "D": "Giang Trạch Dân, Hồ Cẩm Đào, Tập Cận Bình"
+      }
+    },
+    {
+      "id": 39,
+      "chapter": 1,
+      "question": "Theo slide, tư tưởng của ai được kết tinh trong tư tưởng và hành động của Phiđen ở Cuba?",
+      "options": {
+        "A": "Hôxê Mácti",
+        "B": "Kim Nhật Thành",
+        "C": "Cayxon Phômvihan",
+        "D": "Đặng Tiểu Bình"
+      }
+    },
+    {
+      "id": 40,
+      "chapter": 1,
+      "question": "Ngoài chủ nghĩa Mác – Lênin, dòng “CNXH thế kỷ XXI” trên slide còn nêu những yếu tố nào?",
+      "options": {
+        "A": "Tư tưởng Hôxê Mácti và Kinh thánh",
+        "B": "Tư tưởng Bôlivia và Kinh thánh",
+        "C": "Tư tưởng Bôlivia và Ba đại diện",
+        "D": "Tư tưởng Hồ Chí Minh và Bốn toàn diện"
+      }
+    },
+    {
+      "id": 41,
+      "chapter": 1,
+      "question": "CNXH khoa học nghiên cứu loại quy luật nào trong quá trình phát sinh, hình thành và phát triển hình thái kinh tế – xã hội cộng sản chủ nghĩa?",
+      "options": {
+        "A": "Quy luật vật lý – sinh học",
+        "B": "Quy luật chính trị – xã hội",
+        "C": "Quy luật kỹ thuật – công nghệ",
+        "D": "Quy luật ngôn ngữ – văn hóa"
+      }
+    },
+    {
+      "id": 42,
+      "chapter": 1,
+      "question": "Việc nghiên cứu nguyên tắc, điều kiện và phương pháp đấu tranh của công nhân và nhân dân lao động hướng đến sự chuyển biến nào?",
+      "options": {
+        "A": "Từ CNCS sang CNXH và CNTB",
+        "B": "Từ CNXH sang CNTB và CNCS",
+        "C": "Từ CNTB lên CNCS rồi mới đến CNXH",
+        "D": "Từ CNTB lên CNXH và CNCS"
+      }
+    },
+    {
+      "id": 43,
+      "chapter": 1,
+      "question": "Cặp yếu tố nào được kết hợp thành một phương pháp nghiên cứu CNXH khoa học?",
+      "options": {
+        "A": "Lịch sử và lôgíc",
+        "B": "Lôgíc và khảo sát",
+        "C": "So sánh và khảo sát",
+        "D": "Lịch sử và so sánh"
+      }
+    },
+    {
+      "id": 44,
+      "chapter": 1,
+      "question": "Ngoài lịch sử – lôgíc, so sánh và các phương pháp liên ngành, nhóm phương pháp còn lại là gì?",
+      "options": {
+        "A": "Khảo sát và phân tích ngôn ngữ – văn học",
+        "B": "Khảo sát và phân tích kỹ thuật – công nghệ",
+        "C": "Khảo sát và phân tích chính trị – xã hội",
+        "D": "Khảo sát và phân tích vật lý – sinh học"
+      }
+    },
+    {
+      "id": 45,
+      "chapter": 1,
+      "question": "Một nhóm nghiên cứu đặt hai phong trào công nhân cạnh nhau để tìm điểm giống và khác. Phương pháp nào được sử dụng trực tiếp nhất?",
+      "options": {
+        "A": "Phương pháp kết hợp lịch sử – lôgíc",
+        "B": "Phương pháp so sánh",
+        "C": "Phương pháp liên ngành",
+        "D": "Phương pháp khảo sát chính trị – xã hội"
+      }
+    },
+    {
+      "id": 46,
+      "chapter": 1,
+      "question": "Ý nghĩa của việc nghiên cứu CNXH khoa học được chia thành hai mặt nào?",
+      "options": {
+        "A": "Lịch sử và lôgíc",
+        "B": "Lý luận và thực tiễn",
+        "C": "Tự nhiên và xã hội",
+        "D": "Chính trị và kinh tế"
+      }
+    }
+  ],
+  "slide_index": [
+    {
+      "slide": 5,
+      "pdf_page": 2,
+      "position": "trên trái",
+      "section": "Sự ra đời của CNXH khoa học",
+      "question_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "slide": 6,
+      "pdf_page": 2,
+      "position": "trên phải",
+      "section": "1.1.1. Hoàn cảnh lịch sử",
+      "question_ids": [
+        3
+      ]
+    },
+    {
+      "slide": 7,
+      "pdf_page": 2,
+      "position": "dưới trái",
+      "section": "1.1.1. Hoàn cảnh lịch sử",
+      "question_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "slide": 8,
+      "pdf_page": 2,
+      "position": "dưới phải",
+      "section": "1.1.1. Hoàn cảnh lịch sử",
+      "question_ids": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "slide": 9,
+      "pdf_page": 3,
+      "position": "trên trái",
+      "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận",
+      "question_ids": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "slide": 10,
+      "pdf_page": 3,
+      "position": "trên phải",
+      "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận",
+      "question_ids": [
+        10,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "slide": 11,
+      "pdf_page": 3,
+      "position": "dưới trái",
+      "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận",
+      "question_ids": [
+        11,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "slide": 12,
+      "pdf_page": 3,
+      "position": "dưới phải",
+      "section": "1.1.2. Vai trò của Mác và Ăngghen",
+      "question_ids": [
+        19
+      ]
+    },
+    {
+      "slide": 13,
+      "pdf_page": 4,
+      "position": "trên trái",
+      "section": "1.1.2. Vai trò của Mác và Ăngghen",
+      "question_ids": [
+        19,
+        20
+      ]
+    },
+    {
+      "slide": 14,
+      "pdf_page": 4,
+      "position": "trên phải",
+      "section": "1.1.2. Vai trò của Mác và Ăngghen",
+      "question_ids": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "slide": 15,
+      "pdf_page": 4,
+      "position": "dưới trái",
+      "section": "1.1.2. Vai trò của Mác và Ăngghen",
+      "question_ids": [
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "slide": 16,
+      "pdf_page": 4,
+      "position": "dưới phải",
+      "section": "1.2.1. Mác và Ăngghen phát triển CNXH khoa học",
+      "question_ids": [
+        29
+      ]
+    },
+    {
+      "slide": 17,
+      "pdf_page": 5,
+      "position": "trên trái",
+      "section": "1.2.1. Mác và Ăngghen phát triển CNXH khoa học",
+      "question_ids": [
+        29,
+        30
+      ]
+    },
+    {
+      "slide": 18,
+      "pdf_page": 5,
+      "position": "trên phải",
+      "section": "1.2.1. Mác và Ăngghen phát triển CNXH khoa học",
+      "question_ids": [
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "slide": 19,
+      "pdf_page": 5,
+      "position": "dưới trái",
+      "section": "1.2.1. Mác và Ăngghen phát triển CNXH khoa học",
+      "question_ids": [
+        32
+      ]
+    },
+    {
+      "slide": 20,
+      "pdf_page": 5,
+      "position": "dưới phải",
+      "section": "1.2.2. Lênin vận dụng và phát triển CNXH khoa học",
+      "question_ids": [
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "slide": 21,
+      "pdf_page": 6,
+      "position": "trên trái",
+      "section": "1.2.2. Lênin vận dụng và phát triển CNXH khoa học",
+      "question_ids": [
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "slide": 22,
+      "pdf_page": 6,
+      "position": "trên phải",
+      "section": "CNXH sau khi Lênin qua đời",
+      "question_ids": [
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "slide": 23,
+      "pdf_page": 6,
+      "position": "dưới trái",
+      "section": "1.3.1. Đối tượng nghiên cứu",
+      "question_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "slide": 24,
+      "pdf_page": 6,
+      "position": "dưới phải",
+      "section": "1.3.2. Phương pháp nghiên cứu",
+      "question_ids": [
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "slide": 25,
+      "pdf_page": 7,
+      "position": "trên trái",
+      "section": "1.3.3. Ý nghĩa nghiên cứu",
+      "question_ids": [
+        46
+      ]
+    }
+  ],
+  "answer_key": [
+    {
+      "id": 1,
+      "correct_answer": "D",
+      "answer_text": "Chủ nghĩa Mác – Lênin",
+      "explanation": "Nghĩa rộng bao quát toàn bộ chủ nghĩa Mác – Lênin.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 5,
+        "pdf_page": 2,
+        "position": "trên trái",
+        "section": "Sự ra đời của CNXH khoa học",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 2,
+      "correct_answer": "A",
+      "answer_text": "Một trong ba bộ phận hợp thành",
+      "explanation": "“Bộ phận hợp thành” chỉ cấu trúc học thuyết, còn tiền đề là nguồn gốc hình thành.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 5,
+        "pdf_page": 2,
+        "position": "trên trái",
+        "section": "Sự ra đời của CNXH khoa học",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 3,
+      "correct_answer": "D",
+      "answer_text": "Sự phát triển của nền đại công nghiệp",
+      "explanation": "Đại công nghiệp thuộc lĩnh vực sản xuất. Kinh tế chính trị học thuộc tiền đề lý luận.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 6,
+        "pdf_page": 2,
+        "position": "trên phải",
+        "section": "1.1.1. Hoàn cảnh lịch sử",
+        "related_slides": [
+          {
+            "slide": 7,
+            "pdf_page": 2,
+            "position": "dưới trái",
+            "section": "1.1.1. Hoàn cảnh lịch sử"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "correct_answer": "C",
+      "answer_text": "Vô sản chống sự thống trị của tư sản",
+      "explanation": "Slide xác định giai cấp vô sản là chủ thể đấu tranh và tư sản là giai cấp thống trị.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 7,
+        "pdf_page": 2,
+        "position": "dưới trái",
+        "section": "1.1.1. Hoàn cảnh lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 5,
+      "correct_answer": "D",
+      "answer_text": "Phong trào Hiến chương",
+      "explanation": "Li-ông thuộc Pháp và Xi-lê-di gắn với Đức. Phong trào ở Anh là Hiến chương.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 8,
+        "pdf_page": 2,
+        "position": "dưới phải",
+        "section": "1.1.1. Hoàn cảnh lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 6,
+      "correct_answer": "B",
+      "answer_text": "1836–1848",
+      "explanation": "Hai đầu mốc là năm 1836 và năm 1848.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 8,
+        "pdf_page": 2,
+        "position": "dưới phải",
+        "section": "1.1.1. Hoàn cảnh lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 7,
+      "correct_answer": "C",
+      "answer_text": "Đức, 1844",
+      "explanation": "Năm 1844 gắn với Xi-lê-di ở Đức. Năm 1834 gắn với Li-ông ở Pháp.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 8,
+        "pdf_page": 2,
+        "position": "dưới phải",
+        "section": "1.1.1. Hoàn cảnh lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 8,
+      "correct_answer": "A",
+      "answer_text": "Công nhân dệt Li-ông năm 1831",
+      "explanation": "Cùng là Li-ông nhưng khẩu hiệu về lao động và chiến đấu thuộc năm 1831.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 8,
+        "pdf_page": 2,
+        "position": "dưới phải",
+        "section": "1.1.1. Hoàn cảnh lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 9,
+      "correct_answer": "B",
+      "answer_text": "Thành lập nền cộng hòa",
+      "explanation": "Yêu cầu lập nền cộng hòa phân biệt cuộc khởi nghĩa năm 1834 với cuộc đấu tranh năm 1831.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 8,
+        "pdf_page": 2,
+        "position": "dưới phải",
+        "section": "1.1.1. Hoàn cảnh lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 10,
+      "correct_answer": "D",
+      "answer_text": "Định luật bảo toàn và chuyển hóa năng lượng",
+      "explanation": "Định luật trên slide nói về năng lượng, bao gồm cả bảo toàn và chuyển hóa.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 9,
+        "pdf_page": 3,
+        "position": "trên trái",
+        "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận",
+        "related_slides": [
+          {
+            "slide": 10,
+            "pdf_page": 3,
+            "position": "trên phải",
+            "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "correct_answer": "A",
+      "answer_text": "Triết học Đức, kinh tế chính trị học Anh, CNXH không tưởng phê phán Pháp và Anh",
+      "explanation": "Hai trường phái cổ điển gắn lần lượt với Đức và Anh. Dòng không tưởng phê phán gắn với Pháp và Anh.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 9,
+        "pdf_page": 3,
+        "position": "trên trái",
+        "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận",
+        "related_slides": [
+          {
+            "slide": 11,
+            "pdf_page": 3,
+            "position": "dưới trái",
+            "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận"
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "correct_answer": "B",
+      "answer_text": "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử",
+      "explanation": "Hai nền tảng duy vật giúp nghiên cứu những vấn đề chính trị – xã hội đương thời.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 9,
+        "pdf_page": 3,
+        "position": "trên trái",
+        "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận",
+        "related_slides": [
+          {
+            "slide": 10,
+            "pdf_page": 3,
+            "position": "trên phải",
+            "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận"
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "correct_answer": "B",
+      "answer_text": "Cuối thế kỷ XVIII, đầu thế kỷ XIX",
+      "explanation": "Khoảng thời gian trải qua bước chuyển từ thế kỷ XVIII sang XIX.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 10,
+        "pdf_page": 3,
+        "position": "trên phải",
+        "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 14,
+      "correct_answer": "C",
+      "answer_text": "Vật lý học và sinh học",
+      "explanation": "Định luật năng lượng thuộc vật lý, còn tế bào và tiến hóa thuộc sinh học.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 10,
+        "pdf_page": 3,
+        "position": "trên phải",
+        "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 15,
+      "correct_answer": "B",
+      "answer_text": "Hêghen và Phoiơbắc",
+      "explanation": "Slide ghép Hêghen (1770–1831) với Phoiơbắc (1804–1872).",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 11,
+        "pdf_page": 3,
+        "position": "dưới trái",
+        "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 16,
+      "correct_answer": "C",
+      "answer_text": "A. Smith và D. Ricardo",
+      "explanation": "A. Smith (1723–1790) và D. Ricardo (1772–1823) cùng thuộc trường phái kinh tế chính trị học cổ điển Anh.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 11,
+        "pdf_page": 3,
+        "position": "dưới trái",
+        "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 17,
+      "correct_answer": "C",
+      "answer_text": "Xanh Ximông, Phuriê, Oen",
+      "explanation": "Nhóm gồm Xanh Ximông (1760–1825), Phuriê (1772–1837) và Oen (1771–1858).",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 11,
+        "pdf_page": 3,
+        "position": "dưới trái",
+        "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 18,
+      "correct_answer": "D",
+      "answer_text": "Ricardo và Phuriê",
+      "explanation": "Ricardo thuộc kinh tế chính trị học Anh, Phuriê thuộc CNXH không tưởng phê phán.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 11,
+        "pdf_page": 3,
+        "position": "dưới trái",
+        "section": "1.1.1. Tiền đề khoa học và tư tưởng lý luận",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 19,
+      "correct_answer": "D",
+      "answer_text": "1843–1844",
+      "explanation": "Mốc hoạt động chung được ghi ở phần chuyển biến lập trường của hai ông.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 12,
+        "pdf_page": 3,
+        "position": "dưới phải",
+        "section": "1.1.2. Vai trò của Mác và Ăngghen",
+        "related_slides": [
+          {
+            "slide": 13,
+            "pdf_page": 4,
+            "position": "trên trái",
+            "section": "1.1.2. Vai trò của Mác và Ăngghen"
+          }
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "correct_answer": "A",
+      "answer_text": "Duy tâm sang duy vật, dân chủ cách mạng sang cộng sản",
+      "explanation": "Đích đến về triết học là duy vật, về chính trị là lập trường cộng sản chủ nghĩa.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 13,
+        "pdf_page": 4,
+        "position": "trên trái",
+        "section": "1.1.2. Vai trò của Mác và Ăngghen",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 21,
+      "correct_answer": "D",
+      "answer_text": "Hình thái kinh tế – xã hội",
+      "explanation": "Học thuyết hình thái kinh tế – xã hội nằm trong phát hiện thứ nhất.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 14,
+        "pdf_page": 4,
+        "position": "trên phải",
+        "section": "1.1.2. Vai trò của Mác và Ăngghen",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 22,
+      "correct_answer": "A",
+      "answer_text": "Duy vật lịch sử và giá trị thặng dư",
+      "explanation": "Phải ghép phát hiện về quy luật lịch sử với học thuyết giá trị thặng dư.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 14,
+        "pdf_page": 4,
+        "position": "trên phải",
+        "section": "1.1.2. Vai trò của Mác và Ăngghen",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 23,
+      "correct_answer": "B",
+      "answer_text": "Giai cấp có sứ mệnh thủ tiêu CNTB và xây dựng CNXH, CNCS",
+      "explanation": "Phát kiến thứ ba xác định lực lượng thực hiện chuyển biến xã hội là giai cấp công nhân.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 14,
+        "pdf_page": 4,
+        "position": "trên phải",
+        "section": "1.1.2. Vai trò của Mác và Ăngghen",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 24,
+      "correct_answer": "C",
+      "answer_text": "Chính trị – xã hội",
+      "explanation": "Slide nhấn mạnh phương diện chính trị – xã hội của kết luận này.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 14,
+        "pdf_page": 4,
+        "position": "trên phải",
+        "section": "1.1.2. Vai trò của Mác và Ăngghen",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 25,
+      "correct_answer": "C",
+      "answer_text": "Mác và Ăngghen, tháng 2 năm 1848",
+      "explanation": "Tháng 2 năm 1848 đánh dấu sự ra đời của CNXH khoa học.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 15,
+        "pdf_page": 4,
+        "position": "dưới trái",
+        "section": "1.1.2. Vai trò của Mác và Ăngghen",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 26,
+      "correct_answer": "A",
+      "answer_text": "Phong trào cộng sản và công nhân quốc tế",
+      "explanation": "Phạm vi là toàn bộ phong trào cộng sản và công nhân quốc tế.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 15,
+        "pdf_page": 4,
+        "position": "dưới trái",
+        "section": "1.1.2. Vai trò của Mác và Ăngghen",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 27,
+      "correct_answer": "A",
+      "answer_text": "điều kiện",
+      "explanation": "Tác phẩm đặt sự phát triển tự do của mỗi người ở vị trí điều kiện.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 15,
+        "pdf_page": 4,
+        "position": "dưới trái",
+        "section": "1.1.2. Vai trò của Mác và Ăngghen",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 28,
+      "correct_answer": "D",
+      "answer_text": "Hòa bình, tự do và hạnh phúc",
+      "explanation": "Ba giá trị đi cùng nhau trong đoạn nói về giải phóng loài người là hòa bình, tự do và hạnh phúc.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 15,
+        "pdf_page": 4,
+        "position": "dưới trái",
+        "section": "1.1.2. Vai trò của Mác và Ăngghen",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 29,
+      "correct_answer": "C",
+      "answer_text": "Công xã Pari năm 1871",
+      "explanation": "Công xã Pari kết thúc giai đoạn 1848–1871 và mở đầu giai đoạn sau đó đến 1895.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 16,
+        "pdf_page": 4,
+        "position": "dưới phải",
+        "section": "1.2.1. Mác và Ăngghen phát triển CNXH khoa học",
+        "related_slides": [
+          {
+            "slide": 17,
+            "pdf_page": 5,
+            "position": "trên trái",
+            "section": "1.2.1. Mác và Ăngghen phát triển CNXH khoa học"
+          },
+          {
+            "slide": 18,
+            "pdf_page": 5,
+            "position": "trên phải",
+            "section": "1.2.1. Mác và Ăngghen phát triển CNXH khoa học"
+          }
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "correct_answer": "B",
+      "answer_text": "Chuyên chính vô sản, liên minh công – nông, chính đảng vô sản",
+      "explanation": "Vấn đề gia đình và thời kỳ quá độ lên CNCS nằm trong danh sách sau Công xã Pari.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 17,
+        "pdf_page": 5,
+        "position": "trên trái",
+        "section": "1.2.1. Mác và Ăngghen phát triển CNXH khoa học",
+        "related_slides": [
+          {
+            "slide": 18,
+            "pdf_page": 5,
+            "position": "trên phải",
+            "section": "1.2.1. Mác và Ăngghen phát triển CNXH khoa học"
+          }
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "correct_answer": "A",
+      "answer_text": "Vấn đề gia đình",
+      "explanation": "Gia đình là nội dung thứ tư của giai đoạn này.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 18,
+        "pdf_page": 5,
+        "position": "trên phải",
+        "section": "1.2.1. Mác và Ăngghen phát triển CNXH khoa học",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 32,
+      "correct_answer": "C",
+      "answer_text": "Thời kỳ quá độ lên CNCS",
+      "explanation": "Sơ đồ tách giai đoạn thấp là thời kỳ quá độ lên CNCS và giai đoạn cao là CNCS.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 19,
+        "pdf_page": 5,
+        "position": "dưới trái",
+        "section": "1.2.1. Mác và Ăngghen phát triển CNXH khoa học",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 33,
+      "correct_answer": "A",
+      "answer_text": "Đưa lý luận CNXH khoa học thành hiện thực",
+      "explanation": "Vai trò nổi bật của Lênin là hiện thực hóa lý luận đã được xây dựng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 20,
+        "pdf_page": 5,
+        "position": "dưới phải",
+        "section": "1.2.2. Lênin vận dụng và phát triển CNXH khoa học",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 34,
+      "correct_answer": "B",
+      "answer_text": "Lý luận về cách mạng dân chủ tư sản kiểu mới",
+      "explanation": "Giai đoạn trước cách mạng còn có đấu tranh chống trào lưu phi mác-xít, Đảng kiểu mới và diễn biến cách mạng XHCN.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 20,
+        "pdf_page": 5,
+        "position": "dưới phải",
+        "section": "1.2.2. Lênin vận dụng và phát triển CNXH khoa học",
+        "related_slides": [
+          {
+            "slide": 21,
+            "pdf_page": 6,
+            "position": "trên trái",
+            "section": "1.2.2. Lênin vận dụng và phát triển CNXH khoa học"
+          }
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "correct_answer": "D",
+      "answer_text": "Đảng kiểu mới của công nhân và diễn biến cách mạng XHCN",
+      "explanation": "Trước cách mạng, lý luận về tổ chức lãnh đạo đi cùng nghiên cứu diễn biến cách mạng. Các nhóm còn lại nằm trong phần sau cách mạng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 20,
+        "pdf_page": 5,
+        "position": "dưới phải",
+        "section": "1.2.2. Lênin vận dụng và phát triển CNXH khoa học",
+        "related_slides": [
+          {
+            "slide": 21,
+            "pdf_page": 6,
+            "position": "trên trái",
+            "section": "1.2.2. Lênin vận dụng và phát triển CNXH khoa học"
+          }
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "correct_answer": "A",
+      "answer_text": "Dân chủ và chuyên chính vô sản",
+      "explanation": "Thành phần kinh tế được xếp riêng với dân chủ và chuyên chính vô sản.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 21,
+        "pdf_page": 6,
+        "position": "trên trái",
+        "section": "1.2.2. Lênin vận dụng và phát triển CNXH khoa học",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 37,
+      "correct_answer": "C",
+      "answer_text": "Stalin, Hồ Chí Minh, Cayxon Phômvihan",
+      "explanation": "Cayxon Phômvihan gắn với Lào, Hôxê Mácti gắn với Cuba.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 22,
+        "pdf_page": 6,
+        "position": "trên phải",
+        "section": "CNXH sau khi Lênin qua đời",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 38,
+      "correct_answer": "D",
+      "answer_text": "Giang Trạch Dân, Hồ Cẩm Đào, Tập Cận Bình",
+      "explanation": "Ba nội dung này được liệt kê sau tư tưởng Mao Trạch Đông và lý luận Đặng Tiểu Bình.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 22,
+        "pdf_page": 6,
+        "position": "trên phải",
+        "section": "CNXH sau khi Lênin qua đời",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 39,
+      "correct_answer": "A",
+      "answer_text": "Hôxê Mácti",
+      "explanation": "Hôxê Mácti gắn với Cuba. Chủ thuyết Kim Nhật Thành được ghi ở dòng Triều Tiên.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 22,
+        "pdf_page": 6,
+        "position": "trên phải",
+        "section": "CNXH sau khi Lênin qua đời",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 40,
+      "correct_answer": "B",
+      "answer_text": "Tư tưởng Bôlivia và Kinh thánh",
+      "explanation": "Đây là cách ghi cụ thể ở dòng cuối slide 22.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 22,
+        "pdf_page": 6,
+        "position": "trên phải",
+        "section": "CNXH sau khi Lênin qua đời",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 41,
+      "correct_answer": "B",
+      "answer_text": "Quy luật chính trị – xã hội",
+      "explanation": "Đối tượng tập trung vào tính quy luật chính trị – xã hội của hình thái có giai đoạn thấp là CNXH.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 23,
+        "pdf_page": 6,
+        "position": "dưới trái",
+        "section": "1.3.1. Đối tượng nghiên cứu",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 42,
+      "correct_answer": "D",
+      "answer_text": "Từ CNTB lên CNXH và CNCS",
+      "explanation": "CNXH là giai đoạn thấp trong quá trình đi lên CNCS.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 23,
+        "pdf_page": 6,
+        "position": "dưới trái",
+        "section": "1.3.1. Đối tượng nghiên cứu",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 43,
+      "correct_answer": "A",
+      "answer_text": "Lịch sử và lôgíc",
+      "explanation": "Lịch sử – lôgíc là một phương pháp. So sánh được liệt kê riêng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 24,
+        "pdf_page": 6,
+        "position": "dưới phải",
+        "section": "1.3.2. Phương pháp nghiên cứu",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 44,
+      "correct_answer": "C",
+      "answer_text": "Khảo sát và phân tích chính trị – xã hội",
+      "explanation": "Bốn nhóm phương pháp có một nhóm khảo sát và phân tích theo đúng đối tượng chính trị – xã hội.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 24,
+        "pdf_page": 6,
+        "position": "dưới phải",
+        "section": "1.3.2. Phương pháp nghiên cứu",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 45,
+      "correct_answer": "B",
+      "answer_text": "Phương pháp so sánh",
+      "explanation": "Thao tác đối chiếu hai đối tượng theo cùng tiêu chí để tìm điểm giống và khác là so sánh.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 24,
+        "pdf_page": 6,
+        "position": "dưới phải",
+        "section": "1.3.2. Phương pháp nghiên cứu",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 46,
+      "correct_answer": "B",
+      "answer_text": "Lý luận và thực tiễn",
+      "explanation": "Slide 25 chia ý nghĩa nghiên cứu theo lý luận và thực tiễn.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 25,
+        "pdf_page": 7,
+        "position": "trên trái",
+        "section": "1.3.3. Ý nghĩa nghiên cứu",
+        "related_slides": []
+      }
+    }
+  ]
+}

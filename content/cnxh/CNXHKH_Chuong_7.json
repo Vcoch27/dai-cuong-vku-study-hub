@@ -1,0 +1,1102 @@
+{
+  "title": "Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "chapter": 7,
+  "total": 37,
+  "instructions": "Chọn một phương án đúng cho mỗi câu. Tra đáp án theo id ở cuối. Số slide in dưới khung, số trang PDF tính từ 1.",
+  "questions": [
+    {
+      "id": 1,
+      "chapter": 7,
+      "question": "Theo định nghĩa trong bài giảng, gia đình là một hình thức cộng đồng xã hội đặc biệt được hình thành, duy trì và củng cố chủ yếu dựa trên những quan hệ nào?",
+      "options": {
+        "A": "Hôn nhân, nuôi dưỡng và sở hữu chung",
+        "B": "Hôn nhân, huyết thống và cùng cư trú",
+        "C": "Huyết thống, nuôi dưỡng và cùng cư trú",
+        "D": "Hôn nhân, huyết thống và nuôi dưỡng"
+      }
+    },
+    {
+      "id": 2,
+      "chapter": 7,
+      "question": "Khi xét riêng cơ sở hình thành gia đình, hai mối quan hệ nào được bài giảng xác định là cơ bản?",
+      "options": {
+        "A": "Hôn nhân và sở hữu",
+        "B": "Huyết thống và nuôi dưỡng",
+        "C": "Hôn nhân và huyết thống",
+        "D": "Hôn nhân và nuôi dưỡng"
+      }
+    },
+    {
+      "id": 3,
+      "chapter": 7,
+      "question": "Ngoài các quan hệ hôn nhân, huyết thống và nuôi dưỡng, định nghĩa gia đình còn đề cập đến những quy định nào?",
+      "options": {
+        "A": "Quyền và nghĩa vụ của các thành viên",
+        "B": "Thứ tự thừa kế của các thế hệ",
+        "C": "Quyền quyết định của người đứng đầu",
+        "D": "Quyền và nghĩa vụ riêng của vợ chồng"
+      }
+    },
+    {
+      "id": 4,
+      "chapter": 7,
+      "question": "Theo bảng phân loại, Polygyny và Polyandry lần lượt chỉ hai hình thức nào?",
+      "options": {
+        "A": "Đa thê và hôn nhân nhóm",
+        "B": "Đa thê và đa phu",
+        "C": "Hôn nhân nhóm và đa phu",
+        "D": "Đa phu và đa thê"
+      }
+    },
+    {
+      "id": 5,
+      "chapter": 7,
+      "question": "Một cặp đôi sống chung hợp pháp theo chế độ một vợ một chồng. Tên tiếng Anh tương ứng trong bảng là gì?",
+      "options": {
+        "A": "Polygyny",
+        "B": "Monogamy",
+        "C": "Group marriage",
+        "D": "Polyandry"
+      }
+    },
+    {
+      "id": 6,
+      "chapter": 7,
+      "question": "Theo bảng lịch sử, mục đích xã hội nào gắn với hôn nhân một vợ một chồng?",
+      "options": {
+        "A": "Khẳng định địa vị nam giới và tối đa hóa sinh sản",
+        "B": "Thể hiện mô hình sở hữu chung trong cộng đồng nguyên thủy",
+        "C": "Duy trì ổn định, kiểm soát quan hệ tình dục và con cái",
+        "D": "Giảm phân tán tài sản và thích nghi với môi trường khắc nghiệt"
+      }
+    },
+    {
+      "id": 7,
+      "chapter": 7,
+      "question": "Hình thức hôn nhân nào được bảng liên hệ với châu Phi, Trung Đông và Đông Nam Á cổ truyền?",
+      "options": {
+        "A": "Hôn nhân đa thê",
+        "B": "Hôn nhân nhóm",
+        "C": "Hôn nhân đa phu",
+        "D": "Hôn nhân một vợ một chồng"
+      }
+    },
+    {
+      "id": 8,
+      "chapter": 7,
+      "question": "Vì sao hình thức một phụ nữ có nhiều chồng được nhắc đến ở Tây Tạng, Nepal và một số dân tộc tại Trung Quốc theo bảng lịch sử?",
+      "options": {
+        "A": "Thể hiện sở hữu chung, duy trì mô hình cộng đồng nguyên thủy",
+        "B": "Hạn chế phân tán tài sản, thích nghi với điều kiện khắc nghiệt",
+        "C": "Duy trì tính ổn định, kiểm soát quan hệ tình dục và con cái",
+        "D": "Khẳng định địa vị nam giới, tăng tối đa khả năng sinh sản"
+      }
+    },
+    {
+      "id": 9,
+      "chapter": 7,
+      "question": "Đặc điểm nào phân biệt hôn nhân nhóm với cả đa thê và đa phu?",
+      "options": {
+        "A": "Nhiều nam và nhiều nữ cùng sống như một gia đình",
+        "B": "Nhiều thế hệ của một dòng họ cùng sống trong một nhà",
+        "C": "Một người nữ có quan hệ hôn nhân với nhiều người nam",
+        "D": "Một người nam có quan hệ hôn nhân với nhiều người nữ"
+      }
+    },
+    {
+      "id": 10,
+      "chapter": 7,
+      "question": "Theo bảng lịch sử, hình thức hôn nhân nào cực kỳ hiếm và gắn với mô hình “sở hữu chung” thời kỳ đầu của xã hội loài người?",
+      "options": {
+        "A": "Hôn nhân một vợ một chồng",
+        "B": "Hôn nhân đa phu",
+        "C": "Hôn nhân đa thê",
+        "D": "Hôn nhân nhóm"
+      }
+    },
+    {
+      "id": 11,
+      "chapter": 7,
+      "question": "Một gia đình gồm vợ chồng và con cái, quy mô nhỏ và có tính độc lập cao. Xét theo kết cấu, đây là hình thức nào?",
+      "options": {
+        "A": "Gia đình phụ hệ",
+        "B": "Gia đình mở rộng",
+        "C": "Gia đình mẫu hệ",
+        "D": "Gia đình hạt nhân"
+      }
+    },
+    {
+      "id": 12,
+      "chapter": 7,
+      "question": "Cặp đặc điểm nào phù hợp với gia đình mở rộng trong xã hội nông nghiệp phương Đông xưa?",
+      "options": {
+        "A": "Vợ chồng và con cái sống riêng, tính độc lập cao",
+        "B": "Nhiều thế hệ sống chung, tính phụ thuộc cao",
+        "C": "Vợ chồng và con cái sống riêng, tính phụ thuộc cao",
+        "D": "Nhiều thế hệ sống chung, tính độc lập cao"
+      }
+    },
+    {
+      "id": 13,
+      "chapter": 7,
+      "question": "Dấu hiệu nào được dùng để nhận diện gia đình mẫu hệ qua ví dụ người Minangkabau và người Chăm xưa?",
+      "options": {
+        "A": "Cha giữ vai trò quyết định, con cái mang họ cha",
+        "B": "Mẹ giữ vai trò trung tâm, tài sản truyền theo dòng mẹ",
+        "C": "Cha giữ vai trò quyết định, tài sản truyền theo dòng mẹ",
+        "D": "Mẹ giữ vai trò trung tâm, tài sản truyền theo dòng cha"
+      }
+    },
+    {
+      "id": 14,
+      "chapter": 7,
+      "question": "Gia đình có người cha giữ vai trò quyết định và con mang họ cha. Có thể kết luận điều gì từ hai dữ kiện này?",
+      "options": {
+        "A": "Đây là gia đình phụ hệ",
+        "B": "Đây là gia đình hạt nhân",
+        "C": "Đây là gia đình mẫu hệ",
+        "D": "Đây là gia đình mở rộng"
+      }
+    },
+    {
+      "id": 15,
+      "chapter": 7,
+      "question": "Nhận định “Gia đình là tế bào của xã hội” nói trực tiếp đến vai trò nào?",
+      "options": {
+        "A": "Nơi tổ chức tiêu dùng của các thành viên",
+        "B": "Đơn vị cơ bản cấu thành xã hội",
+        "C": "Cầu nối giữa cá nhân với xã hội",
+        "D": "Môi trường tồn tại của gia đình"
+      }
+    },
+    {
+      "id": 16,
+      "chapter": 7,
+      "question": "Mối quan hệ giữa cá nhân, gia đình và xã hội được diễn đạt đúng như thế nào?",
+      "options": {
+        "A": "Gia đình là cầu nối giữa cá nhân và xã hội",
+        "B": "Cá nhân là cầu nối giữa gia đình và xã hội",
+        "C": "Gia đình là cầu nối giữa các thế hệ trong dòng họ",
+        "D": "Xã hội là cầu nối giữa cá nhân và gia đình"
+      }
+    },
+    {
+      "id": 17,
+      "chapter": 7,
+      "question": "Xét chiều tác động từ xã hội đến gia đình, xã hội giữ vai trò gì?",
+      "options": {
+        "A": "Đơn vị cơ bản cấu thành từng gia đình",
+        "B": "Chủ thể thay thế gia đình trong tái sản xuất con người",
+        "C": "Cơ sở huyết thống liên kết các thành viên gia đình",
+        "D": "Môi trường tồn tại và phát triển của gia đình"
+      }
+    },
+    {
+      "id": 18,
+      "chapter": 7,
+      "question": "Sơ đồ chia các chức năng cơ bản của gia đình thành bao nhiêu nhóm?",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "5",
+        "D": "3"
+      }
+    },
+    {
+      "id": 19,
+      "chapter": 7,
+      "question": "Cha mẹ hướng dẫn con cách ứng xử và rèn thói quen tự học. Chức năng nào được thể hiện trực tiếp nhất?",
+      "options": {
+        "A": "Tái sản xuất con người",
+        "B": "Thỏa mãn nhu cầu tâm sinh lý",
+        "C": "Nuôi dưỡng, giáo dục",
+        "D": "Kinh tế, tổ chức tiêu dùng"
+      }
+    },
+    {
+      "id": 20,
+      "chapter": 7,
+      "question": "Các thành viên cùng lập ngân sách, cân đối thu nhập và phân bổ chi tiêu. Hoạt động này thuộc chức năng nào?",
+      "options": {
+        "A": "Nuôi dưỡng, giáo dục",
+        "B": "Kinh tế, tổ chức tiêu dùng",
+        "C": "Tái sản xuất con người",
+        "D": "Duy trì tình cảm gia đình"
+      }
+    },
+    {
+      "id": 21,
+      "chapter": 7,
+      "question": "Khi một thành viên gặp chuyện buồn, người thân lắng nghe và động viên để người ấy cảm thấy được chia sẻ. Chức năng nào nổi bật nhất?",
+      "options": {
+        "A": "Nuôi dưỡng, giáo dục các thành viên",
+        "B": "Sinh đẻ, tái sản xuất ra con người",
+        "C": "Đáp ứng nhu cầu tâm sinh lý, duy trì tình cảm",
+        "D": "Phát triển kinh tế, tổ chức tiêu dùng"
+      }
+    },
+    {
+      "id": 22,
+      "chapter": 7,
+      "question": "Chức năng đặc thù nào của gia đình được bài giảng xác định là không một cộng đồng nào có thể thay thế?",
+      "options": {
+        "A": "Kinh tế và tổ chức tiêu dùng",
+        "B": "Nuôi dưỡng và giáo dục",
+        "C": "Duy trì tình cảm gia đình",
+        "D": "Tái sản xuất ra con người"
+      }
+    },
+    {
+      "id": 23,
+      "chapter": 7,
+      "question": "Ngoài kinh tế – xã hội, chính trị – xã hội và văn hóa, sơ đồ còn nêu cơ sở nào để xây dựng gia đình trong thời kỳ quá độ?",
+      "options": {
+        "A": "Chính quyền của nhân dân lao động",
+        "B": "Hệ thống giáo dục và đào tạo",
+        "C": "Chế độ hôn nhân tiến bộ",
+        "D": "Chế độ sở hữu tư liệu sản xuất"
+      }
+    },
+    {
+      "id": 24,
+      "chapter": 7,
+      "question": "Nội dung nào trực tiếp tạo nên cơ sở chính trị – xã hội để xây dựng gia đình trong thời kỳ quá độ?",
+      "options": {
+        "A": "Phát triển hệ thống giáo dục, đào tạo, khoa học và công nghệ",
+        "B": "Bảo đảm về pháp lý cho quan hệ hôn nhân tự nguyện",
+        "C": "Hình thành chế độ sở hữu xã hội chủ nghĩa về tư liệu sản xuất",
+        "D": "Thiết lập nhà nước của giai cấp công nhân và nhân dân lao động"
+      }
+    },
+    {
+      "id": 25,
+      "chapter": 7,
+      "question": "Trong cơ sở kinh tế – xã hội của việc xây dựng gia đình, quan hệ sản xuất mới phải tương ứng với yếu tố nào?",
+      "options": {
+        "A": "Trình độ phát triển của hệ thống giáo dục",
+        "B": "Mức độ hoàn thiện của chế độ hôn nhân",
+        "C": "Mức độ phổ biến của gia đình hạt nhân",
+        "D": "Trình độ phát triển của lực lượng sản xuất"
+      }
+    },
+    {
+      "id": 26,
+      "chapter": 7,
+      "question": "Chế độ sở hữu XHCN từng bước hình thành và củng cố đối với đối tượng nào theo phần cơ sở xây dựng gia đình?",
+      "options": {
+        "A": "Tư liệu sản xuất",
+        "B": "Tài sản thừa kế của dòng họ",
+        "C": "Thu nhập riêng của vợ chồng",
+        "D": "Tư liệu tiêu dùng"
+      }
+    },
+    {
+      "id": 27,
+      "chapter": 7,
+      "question": "Phát triển hệ thống giáo dục, đào tạo, khoa học và công nghệ thuộc nội dung nào khi xét các cơ sở xây dựng gia đình?",
+      "options": {
+        "A": "Cơ sở chính trị – xã hội",
+        "B": "Cơ sở văn hóa",
+        "C": "Chế độ hôn nhân tiến bộ",
+        "D": "Cơ sở kinh tế – xã hội"
+      }
+    },
+    {
+      "id": 28,
+      "chapter": 7,
+      "question": "Phương án nào nêu đầy đủ các yêu cầu của chế độ hôn nhân tiến bộ theo bài giảng?",
+      "options": {
+        "A": "Tự nguyện, một vợ một chồng, vợ chồng bình đẳng, được bảo đảm về pháp lý",
+        "B": "Tự nguyện, một vợ một chồng, chồng quyết định, được bảo đảm về pháp lý",
+        "C": "Tự nguyện, một vợ một chồng, vợ chồng bình đẳng, được dòng họ công nhận",
+        "D": "Gia đình lựa chọn, một vợ một chồng, vợ chồng bình đẳng, được bảo đảm về pháp lý"
+      }
+    },
+    {
+      "id": 29,
+      "chapter": 7,
+      "question": "Theo bài giảng, hôn nhân xuất phát từ tình yêu tất yếu dẫn đến nguyên tắc nào?",
+      "options": {
+        "A": "Hôn nhân một vợ một chồng",
+        "B": "Hôn nhân được bảo đảm về pháp lý",
+        "C": "Hôn nhân tự nguyện",
+        "D": "Bình đẳng về quyền quyết định của vợ chồng"
+      }
+    },
+    {
+      "id": 30,
+      "chapter": 7,
+      "question": "Ngoài quyền tự nguyện kết hôn, nội dung hôn nhân tự nguyện còn bao hàm quyền nào khi tình yêu không còn?",
+      "options": {
+        "A": "Quyền tự do ly hôn",
+        "B": "Quyền ly hôn riêng của người chồng",
+        "C": "Quyền ly hôn riêng của người vợ",
+        "D": "Quyền ly hôn khi hai dòng họ đồng ý"
+      }
+    },
+    {
+      "id": 31,
+      "chapter": 7,
+      "question": "Ba phương diện biến đổi của gia đình Việt Nam trong thời kỳ quá độ là gì?",
+      "options": {
+        "A": "Quy mô và kết cấu, quan hệ cơ bản, hệ thống giáo dục",
+        "B": "Quy mô và kết cấu, chức năng, chế độ sở hữu",
+        "C": "Quy mô và kết cấu, chức năng, quan hệ cơ bản",
+        "D": "Chức năng, quan hệ cơ bản, phương thức sản xuất"
+      }
+    },
+    {
+      "id": 32,
+      "chapter": 7,
+      "question": "Vì sao gia đình Việt Nam ngày nay có thể được gọi là “gia đình quá độ” theo bài giảng?",
+      "options": {
+        "A": "Gắn với bước chuyển từ chế độ mẫu hệ sang chế độ phụ hệ trong từng dòng họ",
+        "B": "Gắn với bước chuyển từ hôn nhân nhóm sang hôn nhân một vợ một chồng",
+        "C": "Gắn với bước chuyển từ xã hội nông nghiệp cổ truyền sang xã hội công nghiệp hiện đại",
+        "D": "Gắn với bước chuyển từ xã hội công nghiệp hiện đại sang xã hội nông nghiệp cổ truyền"
+      }
+    },
+    {
+      "id": 33,
+      "chapter": 7,
+      "question": "Xu hướng thay đổi kết cấu gia đình Việt Nam được mô tả như thế nào?",
+      "options": {
+        "A": "Gia đình hạt nhân dần thay gia đình truyền thống riêng ở khu vực đô thị",
+        "B": "Gia đình hạt nhân dần thay gia đình truyền thống ở cả đô thị và nông thôn",
+        "C": "Gia đình truyền thống dần thay gia đình hạt nhân riêng ở khu vực nông thôn",
+        "D": "Gia đình truyền thống dần thay gia đình hạt nhân ở cả đô thị và nông thôn"
+      }
+    },
+    {
+      "id": 34,
+      "chapter": 7,
+      "question": "Phần cuối chương nêu bao nhiêu phương hướng cơ bản xây dựng và phát triển gia đình Việt Nam?",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "5",
+        "D": "2"
+      }
+    },
+    {
+      "id": 35,
+      "chapter": 7,
+      "question": "Tăng cường sự lãnh đạo của Đảng được đặt cùng nhiệm vụ nào trong phương hướng thứ nhất?",
+      "options": {
+        "A": "Tiếp thu những tiến bộ của nhân loại về xây dựng gia đình",
+        "B": "Nâng cao chất lượng phong trào xây dựng gia đình văn hóa",
+        "C": "Xã hội hóa việc xây dựng và phát triển gia đình Việt Nam",
+        "D": "Nâng cao nhận thức của xã hội về xây dựng và phát triển gia đình"
+      }
+    },
+    {
+      "id": 36,
+      "chapter": 7,
+      "question": "Khi xây dựng gia đình Việt Nam hiện nay, cần kết hợp kế thừa và tiếp thu theo hướng nào?",
+      "options": {
+        "A": "Kế thừa mọi quan hệ gia đình cũ, tiếp thu một mô hình gia đình thống nhất",
+        "B": "Giữ nguyên kết cấu gia đình truyền thống, tiếp thu quy mô gia đình hiện đại",
+        "C": "Giữ nguyên hình thức gia đình cũ, tiếp thu riêng cách tổ chức tiêu dùng mới",
+        "D": "Kế thừa giá trị gia đình truyền thống, tiếp thu tiến bộ của nhân loại về gia đình"
+      }
+    },
+    {
+      "id": 37,
+      "chapter": 7,
+      "question": "Hai phương hướng cuối cùng về xây dựng và phát triển gia đình Việt Nam được nêu theo thứ tự nào?",
+      "options": {
+        "A": "Nâng cao nhận thức xã hội rồi nâng cao chất lượng phong trào gia đình văn hóa",
+        "B": "Xã hội hóa việc xây dựng gia đình rồi nâng cao chất lượng phong trào gia đình văn hóa",
+        "C": "Nâng cao chất lượng phong trào gia đình văn hóa rồi xã hội hóa việc xây dựng gia đình",
+        "D": "Kế thừa giá trị gia đình truyền thống rồi nâng cao nhận thức của xã hội"
+      }
+    }
+  ],
+  "slide_index": [
+    {
+      "slide": 258,
+      "pdf_page": 65,
+      "position": "trên phải",
+      "section": "7.1.1. Khái niệm gia đình",
+      "question_ids": [
+        1,
+        2,
+        3,
+        11
+      ]
+    },
+    {
+      "slide": 259,
+      "pdf_page": 65,
+      "position": "dưới trái",
+      "section": "7.1. Các hình thức hôn nhân và gia đình trong lịch sử",
+      "question_ids": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33
+      ]
+    },
+    {
+      "slide": 260,
+      "pdf_page": 65,
+      "position": "dưới phải",
+      "section": "7.1.2. Vị trí của gia đình trong xã hội",
+      "question_ids": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "slide": 261,
+      "pdf_page": 66,
+      "position": "trên trái",
+      "section": "7.1.3. Chức năng cơ bản của gia đình",
+      "question_ids": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        27
+      ]
+    },
+    {
+      "slide": 262,
+      "pdf_page": 66,
+      "position": "trên phải",
+      "section": "7.1.3. Chức năng cơ bản của gia đình",
+      "question_ids": [
+        22
+      ]
+    },
+    {
+      "slide": 263,
+      "pdf_page": 66,
+      "position": "dưới trái",
+      "section": "7.2. Cơ sở xây dựng gia đình",
+      "question_ids": [
+        23
+      ]
+    },
+    {
+      "slide": 264,
+      "pdf_page": 66,
+      "position": "dưới phải",
+      "section": "7.2. Cơ sở chính trị – xã hội",
+      "question_ids": [
+        24
+      ]
+    },
+    {
+      "slide": 265,
+      "pdf_page": 67,
+      "position": "trên trái",
+      "section": "7.2. Cơ sở kinh tế – xã hội",
+      "question_ids": [
+        25,
+        26
+      ]
+    },
+    {
+      "slide": 266,
+      "pdf_page": 67,
+      "position": "trên phải",
+      "section": "7.2. Cơ sở văn hóa",
+      "question_ids": [
+        27
+      ]
+    },
+    {
+      "slide": 267,
+      "pdf_page": 67,
+      "position": "dưới trái",
+      "section": "7.2. Chế độ hôn nhân tiến bộ",
+      "question_ids": [
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "slide": 268,
+      "pdf_page": 67,
+      "position": "dưới phải",
+      "section": "7.3. Sự biến đổi của gia đình Việt Nam",
+      "question_ids": [
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "slide": 269,
+      "pdf_page": 68,
+      "position": "trên trái",
+      "section": "7.3.2. Phương hướng xây dựng và phát triển gia đình Việt Nam",
+      "question_ids": [
+        34,
+        35,
+        36,
+        37
+      ]
+    }
+  ],
+  "answer_key": [
+    {
+      "id": 1,
+      "correct_answer": "D",
+      "answer_text": "Hôn nhân, huyết thống và nuôi dưỡng",
+      "explanation": "Định nghĩa đầy đủ nêu ba quan hệ cùng những quy định về quyền và nghĩa vụ của các thành viên.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 258,
+        "pdf_page": 65,
+        "position": "trên phải",
+        "section": "7.1.1. Khái niệm gia đình",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 2,
+      "correct_answer": "C",
+      "answer_text": "Hôn nhân và huyết thống",
+      "explanation": "Slide tách quan hệ vợ chồng và quan hệ huyết thống giữa cha mẹ với con cái khỏi phần định nghĩa rộng hơn.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 258,
+        "pdf_page": 65,
+        "position": "trên phải",
+        "section": "7.1.1. Khái niệm gia đình",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 3,
+      "correct_answer": "A",
+      "answer_text": "Quyền và nghĩa vụ của các thành viên",
+      "explanation": "Phạm vi của quy định bao gồm các thành viên trong gia đình.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 258,
+        "pdf_page": 65,
+        "position": "trên phải",
+        "section": "7.1.1. Khái niệm gia đình",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 4,
+      "correct_answer": "B",
+      "answer_text": "Đa thê và đa phu",
+      "explanation": "Polygyny là một người đàn ông có nhiều vợ. Polyandry là một người phụ nữ có nhiều chồng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 259,
+        "pdf_page": 65,
+        "position": "dưới trái",
+        "section": "7.1. Các hình thức hôn nhân và gia đình trong lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 5,
+      "correct_answer": "B",
+      "answer_text": "Monogamy",
+      "explanation": "Monogamy chỉ hôn nhân một vợ một chồng, phổ biến trong xã hội hiện đại.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 259,
+        "pdf_page": 65,
+        "position": "dưới trái",
+        "section": "7.1. Các hình thức hôn nhân và gia đình trong lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 6,
+      "correct_answer": "C",
+      "answer_text": "Duy trì ổn định, kiểm soát quan hệ tình dục và con cái",
+      "explanation": "Bảng nhấn mạnh tính ổn định và việc kiểm soát quan hệ tình dục, con cái ở hình thức một vợ một chồng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 259,
+        "pdf_page": 65,
+        "position": "dưới trái",
+        "section": "7.1. Các hình thức hôn nhân và gia đình trong lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 7,
+      "correct_answer": "A",
+      "answer_text": "Hôn nhân đa thê",
+      "explanation": "Dòng đa thê ghi ba khu vực này và gắn hình thức đó với địa vị nam giới, tối đa hóa sinh sản.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 259,
+        "pdf_page": 65,
+        "position": "dưới trái",
+        "section": "7.1. Các hình thức hôn nhân và gia đình trong lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 8,
+      "correct_answer": "B",
+      "answer_text": "Hạn chế phân tán tài sản, thích nghi với điều kiện khắc nghiệt",
+      "explanation": "Bảng gắn hôn nhân đa phu với việc giữ tài sản khỏi phân tán trong điều kiện sống khó khăn.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 259,
+        "pdf_page": 65,
+        "position": "dưới trái",
+        "section": "7.1. Các hình thức hôn nhân và gia đình trong lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 9,
+      "correct_answer": "A",
+      "answer_text": "Nhiều nam và nhiều nữ cùng sống như một gia đình",
+      "explanation": "Hôn nhân nhóm có nhiều người ở cả hai phía. Nhiều thế hệ cùng sống mô tả kết cấu gia đình mở rộng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 259,
+        "pdf_page": 65,
+        "position": "dưới trái",
+        "section": "7.1. Các hình thức hôn nhân và gia đình trong lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 10,
+      "correct_answer": "D",
+      "answer_text": "Hôn nhân nhóm",
+      "explanation": "Bảng liên hệ hôn nhân nhóm với xã hội nguyên thủy hoặc các cộng đồng lý tưởng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 259,
+        "pdf_page": 65,
+        "position": "dưới trái",
+        "section": "7.1. Các hình thức hôn nhân và gia đình trong lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 11,
+      "correct_answer": "D",
+      "answer_text": "Gia đình hạt nhân",
+      "explanation": "Gia đình hạt nhân còn gọi là gia đình đơn. Mẫu hệ và phụ hệ được nhận diện qua vai trò trung tâm và dòng truyền thừa.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 259,
+        "pdf_page": 65,
+        "position": "dưới trái",
+        "section": "7.1. Các hình thức hôn nhân và gia đình trong lịch sử",
+        "related_slides": [
+          {
+            "slide": 258,
+            "pdf_page": 65,
+            "position": "trên phải",
+            "section": "7.1.1. Khái niệm gia đình"
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "correct_answer": "B",
+      "answer_text": "Nhiều thế hệ sống chung, tính phụ thuộc cao",
+      "explanation": "Gia đình mở rộng còn gọi là gia đình truyền thống, thường có ông bà, cha mẹ và con cháu sống chung.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 259,
+        "pdf_page": 65,
+        "position": "dưới trái",
+        "section": "7.1. Các hình thức hôn nhân và gia đình trong lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 13,
+      "correct_answer": "B",
+      "answer_text": "Mẹ giữ vai trò trung tâm, tài sản truyền theo dòng mẹ",
+      "explanation": "Bảng gắn vai trò trung tâm của mẹ với việc truyền tài sản theo dòng mẹ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 259,
+        "pdf_page": 65,
+        "position": "dưới trái",
+        "section": "7.1. Các hình thức hôn nhân và gia đình trong lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 14,
+      "correct_answer": "A",
+      "answer_text": "Đây là gia đình phụ hệ",
+      "explanation": "Dữ kiện cho biết vị trí của cha và dòng họ của con, chưa cho biết số thế hệ cùng sống.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 259,
+        "pdf_page": 65,
+        "position": "dưới trái",
+        "section": "7.1. Các hình thức hôn nhân và gia đình trong lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 15,
+      "correct_answer": "B",
+      "answer_text": "Đơn vị cơ bản cấu thành xã hội",
+      "explanation": "Hình ảnh tế bào diễn tả vị trí của gia đình trong cấu thành xã hội.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 260,
+        "pdf_page": 65,
+        "position": "dưới phải",
+        "section": "7.1.2. Vị trí của gia đình trong xã hội",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 16,
+      "correct_answer": "A",
+      "answer_text": "Gia đình là cầu nối giữa cá nhân và xã hội",
+      "explanation": "Gia đình giữ vị trí trung gian nối mỗi cá nhân với xã hội.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 260,
+        "pdf_page": 65,
+        "position": "dưới phải",
+        "section": "7.1.2. Vị trí của gia đình trong xã hội",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 17,
+      "correct_answer": "D",
+      "answer_text": "Môi trường tồn tại và phát triển của gia đình",
+      "explanation": "Gia đình cấu thành xã hội, còn xã hội tạo môi trường cho gia đình tồn tại và phát triển.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 260,
+        "pdf_page": 65,
+        "position": "dưới phải",
+        "section": "7.1.2. Vị trí của gia đình trong xã hội",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 18,
+      "correct_answer": "A",
+      "answer_text": "4",
+      "explanation": "Bốn nhóm gồm sinh đẻ, nuôi dưỡng và giáo dục, kinh tế và tổ chức tiêu dùng, đáp ứng nhu cầu tâm sinh lý và duy trì tình cảm.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 261,
+        "pdf_page": 66,
+        "position": "trên trái",
+        "section": "7.1.3. Chức năng cơ bản của gia đình",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 19,
+      "correct_answer": "C",
+      "answer_text": "Nuôi dưỡng, giáo dục",
+      "explanation": "Hướng dẫn cách ứng xử và rèn thói quen học tập là hoạt động giáo dục.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 261,
+        "pdf_page": 66,
+        "position": "trên trái",
+        "section": "7.1.3. Chức năng cơ bản của gia đình",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 20,
+      "correct_answer": "B",
+      "answer_text": "Kinh tế, tổ chức tiêu dùng",
+      "explanation": "Cân đối nguồn thu và khoản chi là biểu hiện của việc tổ chức tiêu dùng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 261,
+        "pdf_page": 66,
+        "position": "trên trái",
+        "section": "7.1.3. Chức năng cơ bản của gia đình",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 21,
+      "correct_answer": "C",
+      "answer_text": "Đáp ứng nhu cầu tâm sinh lý, duy trì tình cảm",
+      "explanation": "Lắng nghe và động viên trực tiếp đáp ứng nhu cầu tình cảm của thành viên.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 261,
+        "pdf_page": 66,
+        "position": "trên trái",
+        "section": "7.1.3. Chức năng cơ bản của gia đình",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 22,
+      "correct_answer": "D",
+      "answer_text": "Tái sản xuất ra con người",
+      "explanation": "Slide 262 nhấn mạnh tính đặc thù của chức năng sinh đẻ, tức tái sản xuất con người.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 262,
+        "pdf_page": 66,
+        "position": "trên phải",
+        "section": "7.1.3. Chức năng cơ bản của gia đình",
+        "related_slides": [
+          {
+            "slide": 261,
+            "pdf_page": 66,
+            "position": "trên trái",
+            "section": "7.1.3. Chức năng cơ bản của gia đình"
+          }
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "correct_answer": "C",
+      "answer_text": "Chế độ hôn nhân tiến bộ",
+      "explanation": "Chế độ hôn nhân tiến bộ là nhánh thứ tư. Ba phương án còn lại là nội dung cụ thể của các nhánh đã nêu.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 263,
+        "pdf_page": 66,
+        "position": "dưới trái",
+        "section": "7.2. Cơ sở xây dựng gia đình",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 24,
+      "correct_answer": "D",
+      "answer_text": "Thiết lập nhà nước của giai cấp công nhân và nhân dân lao động",
+      "explanation": "Cơ sở chính trị – xã hội gắn với việc thiết lập nhà nước XHCN.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 264,
+        "pdf_page": 66,
+        "position": "dưới phải",
+        "section": "7.2. Cơ sở chính trị – xã hội",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 25,
+      "correct_answer": "D",
+      "answer_text": "Trình độ phát triển của lực lượng sản xuất",
+      "explanation": "Quan hệ sản xuất mới XHCN phải tương ứng với trình độ của lực lượng sản xuất.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 265,
+        "pdf_page": 67,
+        "position": "trên trái",
+        "section": "7.2. Cơ sở kinh tế – xã hội",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 26,
+      "correct_answer": "A",
+      "answer_text": "Tư liệu sản xuất",
+      "explanation": "Đối tượng được nêu trong cơ sở kinh tế – xã hội là tư liệu sản xuất.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 265,
+        "pdf_page": 67,
+        "position": "trên trái",
+        "section": "7.2. Cơ sở kinh tế – xã hội",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 27,
+      "correct_answer": "B",
+      "answer_text": "Cơ sở văn hóa",
+      "explanation": "Phát triển hệ thống giáo dục thuộc cơ sở văn hóa. Việc cha mẹ dạy con lại thuộc chức năng giáo dục của gia đình.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 266,
+        "pdf_page": 67,
+        "position": "trên phải",
+        "section": "7.2. Cơ sở văn hóa",
+        "related_slides": [
+          {
+            "slide": 261,
+            "pdf_page": 66,
+            "position": "trên trái",
+            "section": "7.1.3. Chức năng cơ bản của gia đình"
+          }
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "correct_answer": "A",
+      "answer_text": "Tự nguyện, một vợ một chồng, vợ chồng bình đẳng, được bảo đảm về pháp lý",
+      "explanation": "Ba ý của slide gồm tự nguyện, một vợ một chồng gắn với bình đẳng và bảo đảm pháp lý.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 267,
+        "pdf_page": 67,
+        "position": "dưới trái",
+        "section": "7.2. Chế độ hôn nhân tiến bộ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 29,
+      "correct_answer": "C",
+      "answer_text": "Hôn nhân tự nguyện",
+      "explanation": "Tình yêu được nêu là cơ sở trực tiếp của sự tự nguyện trong hôn nhân.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 267,
+        "pdf_page": 67,
+        "position": "dưới trái",
+        "section": "7.2. Chế độ hôn nhân tiến bộ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 30,
+      "correct_answer": "A",
+      "answer_text": "Quyền tự do ly hôn",
+      "explanation": "Theo cách trình bày của slide, tính tự nguyện bao hàm cả quyền tự do ly hôn.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 267,
+        "pdf_page": 67,
+        "position": "dưới trái",
+        "section": "7.2. Chế độ hôn nhân tiến bộ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 31,
+      "correct_answer": "C",
+      "answer_text": "Quy mô và kết cấu, chức năng, quan hệ cơ bản",
+      "explanation": "Quy mô và kết cấu được tính chung một nhóm, bên cạnh chức năng và các quan hệ cơ bản.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 268,
+        "pdf_page": 67,
+        "position": "dưới phải",
+        "section": "7.3. Sự biến đổi của gia đình Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 32,
+      "correct_answer": "C",
+      "answer_text": "Gắn với bước chuyển từ xã hội nông nghiệp cổ truyền sang xã hội công nghiệp hiện đại",
+      "explanation": "Thuật ngữ này mô tả gia đình trong quá trình chuyển đổi xã hội từ nông nghiệp sang công nghiệp.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 268,
+        "pdf_page": 67,
+        "position": "dưới phải",
+        "section": "7.3. Sự biến đổi của gia đình Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 33,
+      "correct_answer": "B",
+      "answer_text": "Gia đình hạt nhân dần thay gia đình truyền thống ở cả đô thị và nông thôn",
+      "explanation": "Gia đình đơn ngày càng phổ biến ở cả hai khu vực, thay thế dần kiểu gia đình từng giữ vai trò chủ đạo.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 268,
+        "pdf_page": 67,
+        "position": "dưới phải",
+        "section": "7.3. Sự biến đổi của gia đình Việt Nam",
+        "related_slides": [
+          {
+            "slide": 259,
+            "pdf_page": 65,
+            "position": "dưới trái",
+            "section": "7.1. Các hình thức hôn nhân và gia đình trong lịch sử"
+          }
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "correct_answer": "A",
+      "answer_text": "4",
+      "explanation": "Bốn hướng liên quan đến lãnh đạo và nhận thức, kế thừa và tiếp thu, phong trào gia đình văn hóa và xã hội hóa.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 269,
+        "pdf_page": 68,
+        "position": "trên trái",
+        "section": "7.3.2. Phương hướng xây dựng và phát triển gia đình Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 35,
+      "correct_answer": "D",
+      "answer_text": "Nâng cao nhận thức của xã hội về xây dựng và phát triển gia đình",
+      "explanation": "Phương hướng đầu tiên kết hợp vai trò lãnh đạo của Đảng với nhận thức của xã hội.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 269,
+        "pdf_page": 68,
+        "position": "trên trái",
+        "section": "7.3.2. Phương hướng xây dựng và phát triển gia đình Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 36,
+      "correct_answer": "D",
+      "answer_text": "Kế thừa giá trị gia đình truyền thống, tiếp thu tiến bộ của nhân loại về gia đình",
+      "explanation": "Đối tượng kế thừa là giá trị truyền thống, còn đối tượng tiếp thu là những tiến bộ của nhân loại.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 269,
+        "pdf_page": 68,
+        "position": "trên trái",
+        "section": "7.3.2. Phương hướng xây dựng và phát triển gia đình Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 37,
+      "correct_answer": "C",
+      "answer_text": "Nâng cao chất lượng phong trào gia đình văn hóa rồi xã hội hóa việc xây dựng gia đình",
+      "explanation": "Phương hướng thứ ba là phát triển phong trào xây dựng gia đình văn hóa, thứ tư là xã hội hóa việc xây dựng và phát triển gia đình.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 269,
+        "pdf_page": 68,
+        "position": "trên trái",
+        "section": "7.3.2. Phương hướng xây dựng và phát triển gia đình Việt Nam",
+        "related_slides": []
+      }
+    }
+  ]
+}

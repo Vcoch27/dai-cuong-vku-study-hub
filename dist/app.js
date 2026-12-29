@@ -4,10 +4,18 @@ const $ = (s, root = document) => root.querySelector(s);
 const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const isHcm = (window.location?.search || '').replace(/^\?/, '').split('&').includes('course=hcm');
 const isBank = isHcm && (window.location?.search || '').replace(/^\?/, '').split('&').includes('track=bank');
+const archive = !isHcm && window.location.search.slice(1).split('&').includes('track=archive');
+const fullCourse = !isHcm && !archive;
+const cnxhTracks = {
+ doc:['Google Docs','Vở và slide · 7 chương'],
+ slide:['Slide bài giảng','269 slide · 7 chương'],
+ pdf:['Đề tổng hợp','Chương 2, 3, 4 và 6'],
+};
 const letters = ['A','B','C','D','E'];
-const raw = await fetch(isBank ? '/hcm-bank-data.json' : isHcm ? '/hcm-data.json' : '/data.json').then(r => { if(!r.ok) throw Error('Không tải được học liệu'); return r.json(); });
+const raw = await fetch(isBank ? '/hcm-bank-data.json' : isHcm ? '/hcm-data.json' : fullCourse ? '/cnxh-data.json' : '/data.json').then(r => { if(!r.ok) throw Error('Không tải được học liệu'); return r.json(); });
 const courseName = isHcm ? raw.course.name : 'Chủ nghĩa xã hội khoa học';
-const chapterNames = isHcm ? Object.fromEntries(raw.chapters.map(item=>[item.id,item.title])) : {1:'Nhập môn chủ nghĩa xã hội khoa học',2:'Sứ mệnh lịch sử của giai cấp công nhân',3:'Chủ nghĩa xã hội và thời kỳ quá độ',4:'Dân chủ và nhà nước xã hội chủ nghĩa'};
+const cnxhChapters = {1:'Nhập môn CNXHKH',2:'Sứ mệnh lịch sử của giai cấp công nhân',3:'Chủ nghĩa xã hội và thời kỳ quá độ',4:'Dân chủ và nhà nước XHCN',5:'Cơ cấu xã hội và liên minh giai cấp',6:'Dân tộc và tôn giáo',7:'Gia đình trong thời kỳ quá độ'};
+const chapterNames = fullCourse ? cnxhChapters : isHcm ? Object.fromEntries(raw.chapters.map(item=>[item.id,item.title])) : {1:'Nhập môn chủ nghĩa xã hội khoa học',2:'Sứ mệnh lịch sử của giai cấp công nhân',3:'Chủ nghĩa xã hội và thời kỳ quá độ',4:'Dân chủ và nhà nước xã hội chủ nghĩa'};
 document.title = `Đại cương | ${courseName}`;
 const all = raw.questions;
 const theoryFocus = [
@@ -33,7 +41,7 @@ if(linkedSet && stored.bankScope!==linkedSet.id){
  if(stored.mode==='recap')stored.recapHome=null;
  Object.assign(stored,{bankScope:linkedSet.id,bankKind:'all',index:0,review:'all',reviewIds:null,search:''});
 }
-try { if(!isHcm)previous = JSON.parse(localStorage.getItem('dai-cuong-cnxh-v1')) || {}; } catch {}
+try { if(archive)previous = JSON.parse(localStorage.getItem('dai-cuong-cnxh-v1')) || {}; } catch {}
 const previousExamScores = Object.fromEntries(examForms.map(form=>{
  const attempt=previous.examAttempts?.[form.id],scores=(previous.examHistory?.[form.id]||[]).map(item=>item.score);
  if(attempt?.submittedAt)scores.push(form.questionIds.reduce((n,id)=>n+(attempt.answers?.[id]===byId[id].answer),0));
@@ -114,7 +122,7 @@ function roundInfo(qs){
  return {total,done,wrong,missing,correct:done-wrong.length,complete:total>0&&total===done};
 }
 function labelScope(){
- return isBank?bankScopeName():[isHcm?'Theo slide':state.source==='doc'?'Ghi chú':'Slide',state.chapter?'Chương '+state.chapter:'Tất cả chương'].join(' · ');
+ return isBank?bankScopeName():[isHcm?'Theo slide':fullCourse?cnxhTracks[state.source][0]:state.source==='doc'?'Ghi chú':'Slide',state.chapter?'Chương '+state.chapter:'Tất cả chương'].join(' · ');
 }
 function rememberScore(qs){
  if(browsing())return;
@@ -234,7 +242,14 @@ try{hidePosition=localStorage.getItem(hidePositionKey)==='1';}catch{}
 function positionToggle(){
  return `<button class="outline-button position-toggle" data-position-toggle aria-pressed="${hidePosition}" title="Ẩn hoặc hiện số thứ tự câu và số câu đã làm trong lượt">${hidePosition?'Hiện số câu':'Ẩn số câu'}</button>`;
 }
+function activeChapters(){
+ if(!fullCourse||state.source!=='pdf')return chapterNames;
+ const available=new Set(sourceQuestions().map(q=>q.chapter));
+ return Object.fromEntries(Object.entries(chapterNames).filter(([k])=>available.has(Number(k))));
+}
+function nextChapter(){return Object.keys(activeChapters()).map(Number).find(n=>n>state.chapter);}
 function renderStudyTools(qs){
+ const chapters=activeChapters();
  const s=slot(),r=roundInfo(qs),quick=quickPool(false);
  const due=quick.filter(q=>study.cards[canonicalId(q)]?.due<=Date.now()).length;
  const label=browsing()?'Tra cứu':s.round?'Sửa sai · Vòng '+s.round:s.mixed?'Luyện trộn':'Luyện tập';
@@ -253,7 +268,7 @@ function renderStudyTools(qs){
     <option value="unsure">Chưa chắc</option><option value="missed">Từng sai</option>
    </select></label>
    <label>Số câu <select name="size"><option value="0">Tất cả</option>${[10,20,30].filter(n=>n<pool.length).map(n=>`<option>${n}</option>`).join('')}</select></label>
-   ${!isBank&&!state.chapter&&!browsing()?`<details class="choose-chapters"><summary>Chọn nhiều chương</summary>${Object.keys(chapterNames).map(k=>`<label><input type="checkbox" name="include" value="${k}" checked>Chương ${k}</label>`).join('')}</details>`:''}
+   ${!isBank&&!state.chapter&&!browsing()?`<details class="choose-chapters"><summary>Chọn nhiều chương</summary>${Object.keys(chapters).map(k=>`<label><input type="checkbox" name="include" value="${k}" checked>Chương ${k}</label>`).join('')}</details>`:''}
    <label><input type="checkbox" name="mix"> Trộn thứ tự câu hỏi</label>
    <label><input type="checkbox" name="options"> Đảo vị trí đáp án</label>
    <p>Lưu lượt đang làm dở và giữ lịch sử trên thiết bị này.</p>
@@ -283,7 +298,7 @@ function roundFooter(qs,q){
    <span>${s.round?`Lần đầu ${s.initial===undefined?'chưa có điểm':s.initial+'/'+s.original.length} · ${r.correct}/${r.total} đã sửa đúng${s.initial!==undefined&&!wrong?' · Đã sửa hết '+(s.original.length-s.initial)+' câu':''}`:`${r.correct} đúng · ${wrong} sai`}</span>
    ${wrong?'<button class="outline-button" data-study="history">Xem kết quả</button>':'<button class="outline-button" data-study="mixed">Luyện trộn</button>'}
    <button class="outline-button" data-study="rest">Nghỉ tại đây</button></section>`;
-  next=wrong?`<button class="nav-button primary" data-study="repair">Ôn lại ${wrong} câu sai →</button>`:s.paused.length?'<button class="nav-button primary" data-study="resume">Về lượt dở →</button>':!isBank&&state.chapter&&chapterNames[state.chapter+1]?'<button class="nav-button primary" data-study="chapter">Chương tiếp →</button>':'<button class="nav-button primary" data-study="open">Luyện lại từ đầu →</button>';
+  next=wrong?`<button class="nav-button primary" data-study="repair">Ôn lại ${wrong} câu sai →</button>`:s.paused.length?'<button class="nav-button primary" data-study="resume">Về lượt dở →</button>':!isBank&&state.chapter&&nextChapter()?'<button class="nav-button primary" data-study="chapter">Chương tiếp →</button>':'<button class="nav-button primary" data-study="open">Luyện lại từ đầu →</button>';
  }else if(last&&r.missing.length&&state.practiceAnswers[q.id]!==undefined){
   next=`<button class="nav-button primary" data-study="missing">Làm tiếp ${r.missing.length} câu →</button>`;
  }else if(last&&r.complete&&!browsing())next='<button class="nav-button primary" data-study="result">Xem tổng kết</button>';
@@ -314,7 +329,7 @@ function studyAction(action,el){
  }
  if(action==='undo'){state.bookmarks.push(study.undo);delete study.undo;render();return;}
  if(action==='resume')return resumeRound();
- if(action==='chapter')return switchScope(()=>state.chapter++);
+ if(action==='chapter')return switchScope(()=>state.chapter=nextChapter());
  if(action==='result')return navigatePractice(Math.max(0,qs.findIndex(x=>s.finishedAt?x.id===s.finishedAt:graded(x))));
  if(action==='missing')return navigatePractice(qs.indexOf(roundInfo(qs).missing[0]));
  if(action==='unsure'){
@@ -411,6 +426,7 @@ function bindStudy(){
   const reader=study.readers[scopeKey()]??={};
   const rows=[...document.querySelectorAll('.reader-item')];
   rows.forEach((row,i)=>{
+   if(row.tagName==='ARTICLE')return;
    if(reader.open?.includes(i))row.open=true;
    row.ontoggle=()=>{
     if(!row.isConnected)return;
@@ -438,6 +454,7 @@ function practiceChoice(q,i){
  return 'Các phương án '+labels+(/và nâng cao/.test(choice)?' và nâng cao trình độ học vấn':'');
 }
 function shufflePractice(q){
+ if(q.source.kind==='pdf')return;
  if(!q.finalExam&&q.choices.some(c=>/\b[A-D]\s*(?:,|và|hoặc)\s*[A-D]\b|phương án trên/i.test(c))){delete state.practiceOrders[q.id];return;}
  if(!q||!Number.isInteger(q.answer)||q.choices.length<2)return;
  const previous=practiceOrder(q),oldPosition=previous.indexOf(q.answer),order=previous.slice();
@@ -649,6 +666,15 @@ function retryPractice(kind){
 function navigatePractice(index){if(state.mode!=='recap')offerResume=false;state.index=index;render({position:'question',resetEvidence:true,practiceOnly:true});}
 function navigateExam(index){const attempt=activeAttempt();if(!attempt)return;attempt.current=index;render({position:'question',resetEvidence:true});}
 function answerExam(choice){const q=examCurrent(),attempt=activeAttempt();if(!q||!attempt||attempt.submittedAt)return;if(timeLeft(activeForm(),attempt)===0){submitExam('time');return;}attempt.answers[q.id]=choice;render();}
+function renderCnxhTracks(){
+ return Object.entries(cnxhTracks).map(([kind,[title,hint]],i)=>{
+  const stats=totals(kind);
+  return `<button class="source-card ${kind===state.source?'active':''}" data-source="${kind}" aria-pressed="${kind===state.source}">
+   <span><strong>0${i+1} · ${title}</strong><small>${hint}</small></span>
+   <span class="count">${stats.answered}/${stats.all}</span>
+  </button>`;
+ }).join('');
+}
 function render({position='preserve',resetEvidence=false,keepSearch=false,practiceOnly=false}={}){
  const view=captureScroll();
  const input=keepSearch?$('.search'):null;
@@ -657,7 +683,8 @@ function render({position='preserve',resetEvidence=false,keepSearch=false,practi
  const qs=visibleQuestions();
  state.index=Math.max(0,Math.min(state.index,qs.length-1));
  const q=qs[state.index],dt=totals('doc'),st=totals('slide'),done=overall();
- const sourceName=isBank?'Ngân hàng câu hỏi':isHcm?state.chapter?`Chương ${state.chapter}`:`Ôn tập chương ${raw.chapters.map(c=>c.id).join(', ')}`:state.source==='doc'?'Ghi chú':'Slide';
+ const chapters=activeChapters();
+ const sourceName=fullCourse?cnxhTracks[state.source][0]:isBank?'Ngân hàng câu hỏi':isHcm?state.chapter?`Chương ${state.chapter}`:`Ôn tập chương ${raw.chapters.map(c=>c.id).join(', ')}`:state.source==='doc'?'Ghi chú':'Slide';
  const form=activeForm(),attempt=activeAttempt(),eq=state.mode==='exam'?examCurrent():null;
  for(const item of examForms){
   const timed=state.examAttempts[item.id];
@@ -670,19 +697,19 @@ function render({position='preserve',resetEvidence=false,keepSearch=false,practi
  const html=`<div class="app ${state.mode==='recap'?'mode-quiz mode-recap':'mode-'+state.mode}${hidePosition&&state.mode!=='reader'?' hide-position':''}"><div id="save-error" role="alert" hidden>Không lưu được tiến độ. Hãy kiểm tra dung lượng trình duyệt.</div>
   <header class="topbar"><div class="brand-group"><span class="brand"><img class="brand-mark" src="/frog-180.png" alt="" width="46" height="46"><span>Đại cương</span></span><span class="course-name">/ ${escapeHtml(courseName)}</span></div><nav class="course-nav" aria-label="Chọn môn học"><a href="/" ${!isHcm?'aria-current="page"':''}>CNXH khoa học</a><a href="/?course=hcm" ${isHcm?'aria-current="page"':''}>Tư tưởng Hồ Chí Minh</a></nav>${onQuestionPage()?layoutControls():''}<div class="header-right"><span>${practiceTotal?`${done}/${practiceTotal} ${isBank?'trắc nghiệm đã làm':'đã làm'}`:'Chờ nội dung'}</span>${practiceTotal?`<span class="top-progress"><span style="width:${done/practiceTotal*100}%"></span></span>`:''}</div></header>
   ${onQuestionPage()?panelHandle('sidebar','mục lục','study-menu')+panelHandle('evidence','giải thích','evidence'):''}
-  <aside class="sidebar" id="study-menu"><div class="side-head">Lộ trình học</div><div class="source-row">
-   ${isBank?`<a class="source-card active" href="/?course=hcm&track=bank"><span><strong>Ngân hàng câu hỏi</strong><small>Sáu tập và đề năm trước</small></span><span class="count">${raw.statistics.uniqueItems}</span></a>`:isHcm?`<button class="source-card ${state.mode!=='exam'?'active':''}" data-source="text"><span><strong>Nội dung bài học</strong><small>${raw.chapters.map(c=>'Chương '+c.id).join(' · ')}</small></span><span class="count">${all.length?`${done}/${all.length}`:'Đang chờ'}</span></button>`:`<button class="source-card ${state.mode!=='exam'&&state.source==='doc'?'active':''}" data-source="doc"><span><strong>01 · Ghi chú</strong><small>Học trước, theo từng ý</small></span><span class="count">${dt.answered}/${dt.all}</span></button>
+  <aside class="sidebar" id="study-menu"><div class="side-head">Lộ trình học</div><div class="source-row${fullCourse?" cnxh-tracks":""}">
+   ${isBank?`<a class="source-card active" href="/?course=hcm&track=bank"><span><strong>Ngân hàng câu hỏi</strong><small>Sáu tập và đề năm trước</small></span><span class="count">${raw.statistics.uniqueItems}</span></a>`:isHcm?`<button class="source-card ${state.mode!=='exam'?'active':''}" data-source="text"><span><strong>Nội dung bài học</strong><small>${raw.chapters.map(c=>'Chương '+c.id).join(' · ')}</small></span><span class="count">${all.length?`${done}/${all.length}`:'Đang chờ'}</span></button>`:fullCourse?renderCnxhTracks():`<button class="source-card ${state.mode!=='exam'&&state.source==='doc'?'active':''}" data-source="doc"><span><strong>01 · Ghi chú</strong><small>Học trước, theo từng ý</small></span><span class="count">${dt.answered}/${dt.all}</span></button>
    <button class="source-card ${state.mode!=='exam'&&state.source==='slide'?'active':''}" data-source="slide"><span><strong>02 · Slide bài giảng</strong><small>Ôn toàn bộ ý chính</small></span><span class="count">${st.answered}/${st.all}</span></button>`}</div>
    ${isBank?renderBankSets():`<div class="side-divider"></div><div class="side-head">Chương</div><div class="chapter-list">
    <button class="chapter-btn ${state.chapter===0?'active':''}" data-chapter="0"><span>Tất cả chương</span><span>${sourceQuestions().length}</span></button>
-   ${Object.entries(chapterNames).map(([k,v])=>`<button class="chapter-btn ${state.chapter===Number(k)?'active':''}" data-chapter="${k}"><span>${k}. ${escapeHtml(v)}</span><span>${sourceQuestions().filter(x=>x.chapter===Number(k)).length}</span></button>`).join('')}</div>`}
-   ${state.mode==='exam'?'':`${!isBank&&all.length?`<select class="mobile-chapter" aria-label="Chọn chương"><option value="0">Tất cả chương</option>${Object.keys(chapterNames).map(k=>`<option value="${k}" ${state.chapter===Number(k)?'selected':''}>Chương ${k}</option>`).join('')}</select>`:''}
+   ${Object.entries(chapters).map(([k,v])=>`<button class="chapter-btn ${state.chapter===Number(k)?'active':''}" data-chapter="${k}"><span>${k}. ${escapeHtml(v)}</span><span>${sourceQuestions().filter(x=>x.chapter===Number(k)).length}</span></button>`).join('')}</div>`}
+   ${state.mode==='exam'?'':`${!isBank&&all.length?`<select class="mobile-chapter" aria-label="Chọn chương"><option value="0">Tất cả chương</option>${Object.keys(chapters).map(k=>`<option value="${k}" ${state.chapter===Number(k)?'selected':''}>Chương ${k}</option>`).join('')}</select>`:''}
    <input class="search" type="search" placeholder="Tìm ${state.mode==='reader'?'học liệu':'câu hỏi'}…" value="${escapeHtml(state.mode==='reader'?readerSearch:state.search)}" aria-label="Tìm kiếm" ${isHcm&&!all.length?'disabled':''}>`}
-   <p class="side-note">${isBank?'Câu xuất hiện ở nhiều tập dùng chung một tiến trình. Câu cần đối chiếu và tự luận không tính vào số trắc nghiệm đã làm.':raw.theoryNotes?escapeHtml(state.mode==='exam'?'Mỗi đề có 30 câu trong 15 phút. Nộp bài để xem giải thích và đối chiếu.':theoryFocus[state.chapter]):isHcm?'Nội dung được bổ sung theo từng chương. Tiến trình, câu đã lưu và kết quả làm bài được giữ riêng cho môn này.':'Làm hết phần ghi chú trước khi chuyển sang slide. Tám đề giữa kỳ có đồng hồ 15 phút và chấm sau khi nộp.'}</p>
+   <p class="side-note">${isBank?'Câu xuất hiện ở nhiều tập dùng chung một tiến trình. Câu cần đối chiếu và tự luận không tính vào số trắc nghiệm đã làm.':raw.theoryNotes?escapeHtml(state.mode==='exam'?'Mỗi đề có 30 câu trong 15 phút. Nộp bài để xem giải thích và đối chiếu.':theoryFocus[state.chapter]):isHcm?'Nội dung được bổ sung theo từng chương. Tiến trình, câu đã lưu và kết quả làm bài được giữ riêng cho môn này.':fullCourse?(state.source==='pdf'?'Đáp án tham khảo theo bản quét. Trang 18 trống, thiếu câu 12–14 phần 4.1.':'Chọn Đọc học liệu để xem nội dung từng chương. Sau khi trả lời, bạn có thể mở nguồn ngay bên cạnh.'):'Làm hết phần ghi chú trước khi chuyển sang slide. Tám đề giữa kỳ có đồng hồ 15 phút và chấm sau khi nộp.'}</p>
   </aside>
-  <main class="main"><div class="eyebrow">${isBank?'Tư tưởng Hồ Chí Minh · Ngân hàng riêng':isHcm?'Tư tưởng Hồ Chí Minh · Học theo bài giảng':'Ôn thi giữa kỳ · Trắc nghiệm'}</div><h1 class="page-title">${state.mode==='exam'?(raw.theoryNotes?'Đề ôn tập':'Đề giữa kỳ'):sourceName}</h1><p class="intro">${isBank?'Luyện toàn bộ không lặp câu hoặc chọn đúng tập, nhóm trong tài liệu của bạn.':isHcm?'Học theo từng ý, luyện câu hỏi và đối chiếu nội dung gốc ngay bên cạnh.':state.mode==='exam'?'Tám đề 30 câu, 15 phút mỗi đề. Đáp án và nguồn chỉ hiện sau khi nộp bài.':state.source==='doc'?'Ưu tiên toàn bộ nội dung tài liệu ghi chú. Mỗi đáp án đều có đoạn nguồn đối chiếu.':'Các ý chính từ bốn bộ slide, gồm cả những nội dung đã gặp trong ghi chú để luyện thêm một lượt.'}</p>
-   ${isHcm?`<nav class="study-track-nav" aria-label="Chọn nguồn ôn tập"><a href="/?course=hcm" ${!isBank?'aria-current="page"':''}>Ôn theo slide</a><a href="/?course=hcm&track=bank" ${isBank?'aria-current="page"':''}>Ngân hàng câu hỏi</a></nav>`:''}
-   <div class="toolbar"><button class="tab ${state.mode==='quiz'?'active':''}" data-mode="quiz">Luyện tập</button><button class="tab ${state.mode==='recap'?'active':''}" data-mode="recap">Xem lại</button><button class="tab ${state.mode==='reader'?'active':''}" data-mode="reader">${isBank?'Đọc câu gốc':'Đọc học liệu'}</button>${isBank?'':`<button class="tab ${state.mode==='exam'?'active':''}" data-mode="exam">Thi thử</button>`}${onQuestionPage()&&all.length?`<details class="filters"><summary>${state.review==="saved"?"Đã lưu":state.review==="wrong"?"Câu sai":"Bộ lọc"}</summary><div><button class="outline-button" data-review="all">Tất cả</button><button class="outline-button" data-review="wrong">Xem câu sai</button>${state.mode==='quiz'&&scopeQuestions().some(isWrong)?'<button class="outline-button" data-study="direct-wrong">Ôn lại câu sai</button>':''}<button class="outline-button" data-review="saved">Đã lưu</button></div></details>${browsing()?'<button class="outline-button" data-review="all">Bỏ lọc ×</button>':''}`:''}</div>
+  <main class="main"><div class="eyebrow">${isBank?'Tư tưởng Hồ Chí Minh · Ngân hàng riêng':isHcm?'Tư tưởng Hồ Chí Minh · Học theo bài giảng':fullCourse?'Ôn tập · 7 chương':'Ôn thi giữa kỳ · Trắc nghiệm'}</div><h1 class="page-title">${state.mode==='exam'?(raw.theoryNotes?'Đề ôn tập':'Đề giữa kỳ'):sourceName}</h1><p class="intro">${isBank?'Luyện toàn bộ không lặp câu hoặc chọn đúng tập, nhóm trong tài liệu của bạn.':isHcm?'Học theo từng ý, luyện câu hỏi và đối chiếu nội dung gốc ngay bên cạnh.':fullCourse?cnxhTracks[state.source][1]:state.mode==='exam'?'Tám đề 30 câu, 15 phút mỗi đề. Đáp án và nguồn chỉ hiện sau khi nộp bài.':state.source==='doc'?'Ưu tiên toàn bộ nội dung tài liệu ghi chú. Mỗi đáp án đều có đoạn nguồn đối chiếu.':'Các ý chính từ bốn bộ slide, gồm cả những nội dung đã gặp trong ghi chú để luyện thêm một lượt.'}</p>
+   ${isHcm?`<nav class="study-track-nav" aria-label="Chọn nguồn ôn tập"><a href="/?course=hcm" ${!isBank?'aria-current="page"':''}>Ôn theo slide</a><a href="/?course=hcm&track=bank" ${isBank?'aria-current="page"':''}>Ngân hàng câu hỏi</a></nav>`:`<nav class="study-track-nav" aria-label="Học liệu CNXH"><a href="/" ${fullCourse?'aria-current="page"':''}>Ôn tập 7 chương</a><a href="/?track=archive" ${archive?'aria-current="page"':''}>Kho giữa kỳ cũ</a></nav>`}
+   <div class="toolbar"><button class="tab ${state.mode==='quiz'?'active':''}" data-mode="quiz">Luyện tập</button><button class="tab ${state.mode==='recap'?'active':''}" data-mode="recap">Xem lại</button><button class="tab ${state.mode==='reader'?'active':''}" data-mode="reader">${isBank?'Đọc câu gốc':'Đọc học liệu'}</button>${isBank||fullCourse?'':`<button class="tab ${state.mode==='exam'?'active':''}" data-mode="exam">Thi thử</button>`}${onQuestionPage()&&all.length?`<details class="filters"><summary>${state.review==="saved"?"Đã lưu":state.review==="wrong"?"Câu sai":"Bộ lọc"}</summary><div><button class="outline-button" data-review="all">Tất cả</button><button class="outline-button" data-review="wrong">Xem câu sai</button>${state.mode==='quiz'&&scopeQuestions().some(isWrong)?'<button class="outline-button" data-study="direct-wrong">Ôn lại câu sai</button>':''}<button class="outline-button" data-review="saved">Đã lưu</button></div></details>${browsing()?'<button class="outline-button" data-review="all">Bỏ lọc ×</button>':''}`:''}</div>
    ${isBank?renderBankSummary():''}
    ${state.reviewNotice?'<div class="review-notice" role="status"><div><strong>Bộ câu hỏi đã được biên tập lại</strong><p>Bạn bắt đầu lượt luyện mới với các phương án đã sửa. Câu đã lưu và điểm đề trước biên tập vẫn được giữ riêng trên thiết bị này.</p></div><button class="outline-button" data-review-notice-close>Đã hiểu</button></div>':''}
    ${state.mode==='recap'?`<div class="practice-body">${renderRecap(q,qs)}</div>`:state.mode==='quiz'?`<div class="practice-body">${state.review==='saved'&&study.undo?'<button class="outline-button" data-study="undo">Đã bỏ lưu · Hoàn tác</button>':''}${renderQuiz(q,qs)}</div>`:state.mode==='reader'?renderReader():renderExam()}
@@ -782,7 +809,7 @@ function renderCoursePreparation(mode){
  const description=mode==='reader'?'Nội dung bạn gửi sẽ được chia thành từng mục để đọc và đối chiếu khi làm bài.':mode==='exam'?'Mỗi đề gồm 30 câu trong 15 phút. Kết quả, giải thích và nguồn đối chiếu sẽ hiện sau khi nộp.':'Đang chờ nội dung bạn trích xuất. Bộ câu hỏi sẽ được biên soạn lần lượt cho chương 1 và chương 2.';
  return `<section class="course-preparation"><div class="preparation-heading"><span class="preparation-status"><span></span>Chờ nội dung</span><h2>${heading}</h2><p>${description}</p></div><div class="preparation-chapters" aria-label="Các chương dự kiến">${raw.chapters.map(chapter=>`<button class="preparation-chapter ${state.chapter===chapter.id?'active':''}" data-chapter="${chapter.id}" aria-pressed="${state.chapter===chapter.id}"><span class="chapter-kicker">Chương ${String(chapter.id).padStart(2,'0')}</span><strong>${escapeHtml(chapter.title)}</strong><span class="chapter-topic-count">${chapter.topics.length} nhóm nội dung · Chưa có câu hỏi</span><span class="chapter-open">${state.chapter===chapter.id?'Đang xem':'Xem phạm vi chương →'}</span></button>`).join('')}</div><div class="preparation-outline"><h3>${selected?`Phạm vi chương ${selected.id}`:'Nội dung sẽ ôn tập'}</h3>${(selected?[selected]:raw.chapters).map(chapter=>`<div class="outline-chapter"><h4>Chương ${chapter.id}</h4><ul>${chapter.topics.map(topic=>`<li>${escapeHtml(topic)}</li>`).join('')}</ul></div>`).join('')}</div><p class="preparation-footnote">Sau khi có câu hỏi: xem đáp án và giải thích, lưu câu, luyện lại câu sai và theo dõi tiến trình như môn CNXH khoa học.</p></section>`;
 }
-function sourceLabel(q){if(q.finalExam)return q.source.label;return q.source.kind==='bank'?q.generatedDistractors?'Nhiễu bổ sung':'Câu gốc':q.source.kind==='text'?'Bài học':q.source.kind==='doc'?'Ghi chú':'Slide';}
+function sourceLabel(q){if(fullCourse)return q.source.kind==='pdf'?q.source.label:cnxhTracks[q.source.kind][0];if(q.finalExam)return q.source.label;return q.source.kind==='bank'?q.generatedDistractors?'Nhiễu bổ sung':'Câu gốc':q.source.kind==='text'?'Bài học':q.source.kind==='doc'?'Ghi chú':'Slide';}
 // Expand combined keys using the source order, even after a shuffled practice round.
 function recapAnswerIds(q){
  if(!graded(q))return [];
@@ -852,6 +879,15 @@ function renderEvidence(q,examReview=false){
  }
  if(isHcm&&q.source.slideMatch){const shown=examReview||state.practiceAnswers[q.id]!==undefined;return shown?renderHcmSlideEvidence(q)+`<details class="source-transcript" ${q.chapter>=4?'open':''}><summary>${q.chapter>=4?'Bản chữ đã hiệu đính':'Xem đoạn văn bản đối chiếu'}</summary><div class="evidence-card focused" id="evidence-content">${escapeHtml(evidenceText(q))}</div></details>`:'<div class="evidence-placeholder">Chọn đáp án để mở slide gốc và đoạn kiến thức tương ứng.</div>';}
  const answered=examReview||state.practiceAnswers[q.id]!==undefined;
+ if(fullCourse && q.source.kind!=='doc'){
+  if(!answered)return '<div class="evidence-placeholder">Chọn đáp án để xem giải thích và ảnh gốc.</div>';
+  const src=q.source;
+  return `<span class="evidence-label">${escapeHtml(src.label)}</span>`+[src.page,...src.related].map(n=>{
+   const page=slidesByKey[slideKey(src.file,n)];
+   const caption=src.kind==='pdf'?'Trang '+n+' · Bản tổng hợp':'Slide '+n+' · Trang PDF '+Math.ceil(n/4);
+   return `<p class="source-caption">${caption}</p>${renderSlidePreview(page)}`;
+  }).join('');
+ }
  const page=q.source.kind==='slide'?slidesByKey[slideKey(q.source.file,q.source.page)]:null;
  return `<span class="evidence-label">${escapeHtml(q.source.label)}</span>${answered?page?`${renderSlidePreview(page)}<details class="source-transcript"><summary>Xem văn bản trích xuất</summary><div class="evidence-card" id="evidence-content">${escapeHtml(evidenceText(q))}</div></details>`:`<div class="evidence-card focused" tabindex="-1" id="evidence-content">${escapeHtml(evidenceText(q))}</div>`:'<div class="evidence-placeholder">Chọn đáp án để mở đoạn kiến thức tương ứng. Đáp án và nguồn sẽ hiện cùng lúc.</div>'}
  ${q.source.kind==='doc'? `<a class="source-link" href="${escapeHtml(q.source.url)}" target="_blank" rel="noopener noreferrer">Mở Google Docs ↗</a>` : q.source.kind==='text'?'<div class="source-caption">Nguồn: nội dung bài học do bạn cung cấp.</div>':`<div class="source-caption">Tệp gốc: ${escapeHtml(q.source.file)}, trang ${q.source.page}.${answered&&page?' Bấm vào ảnh để phóng to slide.':''}</div>`}
@@ -868,15 +904,37 @@ function renderHcmSlideEvidence(q){
  return `<section class="hcm-slide-evidence"><strong class="slide-match-status">${match.status==='direct'?'Căn cứ trong slide gốc':(q.rechecked||q.source.theoryPage)&&match.status==='context'?'Slide liên quan':match.status==='context'?'Slide liên quan · Không đủ chi tiết để chấm':'Không có căn cứ trực tiếp trong sáu PDF'}</strong>${q.source.theoryPage?'':`<p class="source-caption">${escapeHtml(q.rechecked?'Xem lời giải và căn cứ chọn đáp án sau khi hiệu đính.':q.finalExam?(match.status==='direct'?'Nội dung đối chiếu nằm ở trang dưới đây.':match.status==='context'?'Xem giới hạn của dẫn chứng trong lời giải.':'Chưa tìm thấy trang phù hợp trong sáu chương.'):match.reason)}</p>`}${refs.map((ref,index)=>{const page=slidesByKey[slideKey(ref.file,ref.page)];if(!page)return '';return `<div class="hcm-slide-reference">${onQuestionPage()&&graded(q)?`<button class="source-slide-link" data-slide-open="${escapeHtml(slideKey(ref.file,ref.page))}">Chương ${ref.chapter} · Trang ${ref.page} ↗</button>`:`<span class="evidence-label">Slide chương ${ref.chapter} · Trang ${ref.page}</span>`}${index===0||onQuestionPage()?renderSlidePreview(page):`<details class="source-transcript"><summary>Xem thêm slide chương ${ref.chapter} · Trang ${ref.page}</summary>${renderSlidePreview(page)}</details>`}</div>`;}).join('')}</section>`;
 }
 function renderHcmReaderSlide(section){const page=raw.slidePages.find(p=>p.chapter===section.chapter&&p.slide===section.page);return page?renderSlidePreview(page):'';}
-function renderSlidePreview(page){return `<button class="slide-preview" data-slide-open="${escapeHtml(slideKey(page.file,page.slide))}" aria-label="Phóng to slide chương ${page.chapter}, trang ${page.slide}"><img data-slide-image src="${escapeHtml(page.image)}" width="${page.imageWidth}" height="${page.imageHeight}" loading="lazy" decoding="async" alt="Slide gốc chương ${page.chapter}, trang ${page.slide}"><span>Phóng to slide ↗</span></button>`;}
+function renderSlidePreview(page){
+ if(page.file==='Tổng hợp')return `<button class="slide-preview" data-slide-open="${slideKey(page.file,page.slide)}"><img loading="lazy" src="${page.image}" width="${page.imageWidth}" height="${page.imageHeight}" alt="Trang ${page.slide} trong bản tổng hợp"><span>Phóng to trang ${page.slide} ↗</span></button>`;
+ return `<button class="slide-preview" data-slide-open="${escapeHtml(slideKey(page.file,page.slide))}" aria-label="Phóng to slide chương ${page.chapter}, trang ${page.slide}"><img data-slide-image src="${escapeHtml(page.image)}" width="${page.imageWidth}" height="${page.imageHeight}" loading="lazy" decoding="async" alt="${page.chapter?'Slide gốc chương '+page.chapter:'Bản tổng hợp'}, trang ${page.slide}"><span>Phóng to slide ↗</span></button>`;}
 function renderSlideViewer(){
  const page=slidesByKey[slideViewer];if(!page)return '';
  const pages=raw.slidePages.filter(item=>item.file===page.file),index=pages.indexOf(page);
- return `<dialog id="slide-viewer" class="slide-dialog" aria-labelledby="slide-viewer-title"><div class="slide-dialog-inner"><header class="slide-dialog-header"><strong id="slide-viewer-title">Slide chương ${page.chapter} · Trang ${page.slide}/${pages.length}</strong><button class="outline-button" data-slide-close autofocus>Đóng ×</button></header><div class="slide-viewport">${page.corrected?'<div class="evidence-card"><strong>Bản chữ đã hiệu đính</strong><br>'+escapeHtml(page.text)+'</div>':''}<img class="slide-full-image" src="${escapeHtml(page.image)}" width="${page.imageWidth}" height="${page.imageHeight}" style="${slideZoom===1?'width:auto;max-width:100%;max-height:100%':`width:${slideZoom*100}%;max-height:none`}" alt="Slide gốc chương ${page.chapter}, trang ${page.slide}"></div><footer class="slide-dialog-footer"><div><button class="outline-button" data-slide-step="-1" ${index===0?'disabled':''}>← Trang trước</button><button class="outline-button" data-slide-step="1" ${index===pages.length-1?'disabled':''}>Trang sau →</button></div><div><button class="outline-button" data-slide-zoom>${slideZoom===1?'Phóng to +':'Vừa màn hình'}</button><a class="source-link" href="${escapeHtml(page.image)}" target="_blank" rel="noopener noreferrer">Mở ảnh gốc ↗</a></div></footer></div></dialog>`;
+ return `<dialog id="slide-viewer" class="slide-dialog" aria-labelledby="slide-viewer-title"><div class="slide-dialog-inner"><header class="slide-dialog-header"><strong id="slide-viewer-title">${page.file==='Tổng hợp'?'Bản tổng hợp · Trang '+page.slide+'/32':'Slide chương '+page.chapter+' · Trang '+page.slide+'/'+pages.length}</strong><button class="outline-button" data-slide-close autofocus>Đóng ×</button></header><div class="slide-viewport">${page.corrected?'<div class="evidence-card"><strong>Bản chữ đã hiệu đính</strong><br>'+escapeHtml(page.text)+'</div>':''}<img class="slide-full-image" src="${escapeHtml(page.image)}" width="${page.imageWidth}" height="${page.imageHeight}" style="${slideZoom===1?'width:auto;max-width:100%;max-height:100%':`width:${slideZoom*100}%;max-height:none`}" alt="${page.chapter?'Slide gốc chương '+page.chapter:'Bản tổng hợp'}, trang ${page.slide}"></div><footer class="slide-dialog-footer"><div><button class="outline-button" data-slide-step="-1" ${index===0?'disabled':''}>← Trang trước</button><button class="outline-button" data-slide-step="1" ${index===pages.length-1?'disabled':''}>Trang sau →</button></div><div><button class="outline-button" data-slide-zoom>${slideZoom===1?'Phóng to +':'Vừa màn hình'}</button><a class="source-link" href="${escapeHtml(page.image)}" target="_blank" rel="noopener noreferrer">Mở ảnh gốc ↗</a></div></footer></div></dialog>`;
 }
 function closeSlideViewer(){const opener=slideViewer;slideViewer=null;render();[...document.querySelectorAll('[data-slide-open]')].find(button=>button.dataset.slideOpen===opener)?.focus?.({preventScroll:true});}
 function changeSlide(step){const page=slidesByKey[slideViewer];if(!page)return;const pages=raw.slidePages.filter(item=>item.file===page.file),next=pages[pages.indexOf(page)+step];if(next){slideViewer=slideKey(next.file,next.slide);slideZoom=1;render();}}
+function renderCnxhReader(){
+ const inChapter=item=>!state.chapter||item.chapter===state.chapter;
+ const item=(label,text,body)=>`<details class="reader-item"><summary><small>${escapeHtml(label)}</small>${escapeHtml(text.slice(0,110))}</summary>${body}</details>`;
+ let list;
+ if(state.source==='doc'){
+  list=raw.notes.filter(inChapter).map(({chapter,text})=>{
+   const [origin,body]=text.includes('│')?text.split(/│(.*)/s):['',text];
+   const label=['Chương '+chapter,origin.trim()].filter(Boolean).join(' · ');
+   return body.length>110?item(label,body,`<p>${escapeHtml(body)}</p>`):
+    `<article class="reader-item cnxh-note"><small>${escapeHtml(label)}</small>${escapeHtml(body)}</article>`;
+  });
+  list.unshift(`<a class="source-link" href="${escapeHtml(sourceQuestions().find(inChapter).source.url)}" target="_blank" rel="noopener noreferrer">Mở Google Docs ↗</a>`);
+ }else if(state.source==='slide'){
+  list=raw.slidePages.filter(p=>p.chapter&&inChapter(p)).map(p=>item('Chương '+p.chapter+' · Slide '+p.slide,p.text||'Xem slide',renderSlidePreview(p)+`<p>${escapeHtml(p.text)}</p>`));
+ }else{
+  list=sourceQuestions().filter(inChapter).map(q=>item(q.source.label,q.question,`<p>${escapeHtml(q.question)}</p>${renderEvidence(q,true)}`));
+ }
+ return `<div class="reader-list">${list.join('')}</div>`;
+}
 function renderReader(){
+ if(fullCourse)return renderCnxhReader();
  if(isBank)return `<div class="reader-list">${bankScopedItems().filter(q=>state.bankKind==='all'||q.kind===state.bankKind||(state.bankKind==='checked'&&q.rechecked)).map(q=>`<details class="reader-item"><summary><small>${q.occurrences.length} vị trí nguồn · ${q.kind==='essay'?'Tự luận':q.kind==='pending'?'Cần đối chiếu':'Trắc nghiệm'}</small>${escapeHtml(q.question)}</summary>${q.occurrences.map(record=>`<h3 class="bank-source-title">${escapeHtml(bankOccurrenceLabel(record))}</h3><p>${escapeHtml(bankOriginalText(record))}</p>`).join('')}</details>`).join('')}</div>`;
  if(isHcm){
   const items=(raw.studySections||[]).filter(section=>!state.chapter||section.chapter===state.chapter);

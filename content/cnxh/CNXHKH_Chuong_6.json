@@ -1,0 +1,2478 @@
+{
+  "title": "Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "chapter": 6,
+  "total": 67,
+  "instructions": "Chọn một phương án đúng cho mỗi câu. Tra đáp án theo id ở cuối. Số slide in dưới khung, số trang PDF tính từ 1.",
+  "questions": [
+    {
+      "id": 1,
+      "chapter": 6,
+      "question": "Các hình thức cộng đồng người phát triển theo trình tự nào?",
+      "options": {
+        "A": "Bộ lạc → thị tộc → bộ tộc → dân tộc",
+        "B": "Thị tộc → bộ tộc → bộ lạc → dân tộc",
+        "C": "Thị tộc → bộ lạc → bộ tộc → dân tộc",
+        "D": "Bộ tộc → bộ lạc → thị tộc → dân tộc"
+      }
+    },
+    {
+      "id": 2,
+      "chapter": 6,
+      "question": "Yếu tố nào có vai trò quyết định sự biến đổi của cộng đồng dân tộc?",
+      "options": {
+        "A": "Sự biến đổi của phương thức sản xuất",
+        "B": "Sự biến đổi của phương thức giao tiếp",
+        "C": "Sự thay đổi của tâm lý cộng đồng",
+        "D": "Sự thay đổi địa bàn cư trú"
+      }
+    },
+    {
+      "id": 3,
+      "chapter": 6,
+      "question": "Ở phương Tây, dân tộc xuất hiện khi phương thức sản xuất nào thay thế phương thức sản xuất nào?",
+      "options": {
+        "A": "Chiếm hữu nô lệ thay thế cộng sản nguyên thủy",
+        "B": "Phong kiến thay thế chiếm hữu nô lệ",
+        "C": "Xã hội chủ nghĩa thay thế tư bản chủ nghĩa",
+        "D": "Tư bản chủ nghĩa thay thế phong kiến"
+      }
+    },
+    {
+      "id": 4,
+      "chapter": 6,
+      "question": "Điều kiện hình thành dân tộc ở phương Đông được mô tả như thế nào?",
+      "options": {
+        "A": "Văn hóa và tâm lý chưa định hình, kinh tế tư bản đã xác lập",
+        "B": "Văn hóa và tâm lý tương đối chín muồi, kinh tế tư bản phát triển cao",
+        "C": "Văn hóa và tâm lý còn phân tán, kinh tế đã thống nhất cao",
+        "D": "Văn hóa và tâm lý tương đối chín muồi, kinh tế còn phân tán"
+      }
+    },
+    {
+      "id": 5,
+      "chapter": 6,
+      "question": "Trong hai cách nói “dân tộc Việt Nam” và “Việt Nam có 54 dân tộc”, từ dân tộc lần lượt được hiểu theo nghĩa nào?",
+      "options": {
+        "A": "Tộc người rồi quốc gia",
+        "B": "Quốc gia rồi tộc người",
+        "C": "Tộc người trong cả hai trường hợp",
+        "D": "Quốc gia trong cả hai trường hợp"
+      }
+    },
+    {
+      "id": 6,
+      "chapter": 6,
+      "question": "Theo nghĩa rộng, điều gì gắn kết nhân dân một nước trong lịch sử dựng nước và giữ nước?",
+      "options": {
+        "A": "Truyền thống văn hóa, tín ngưỡng, huyết thống và tổ chức dòng họ chung",
+        "B": "Địa bàn cư trú, nghề nghiệp, tín ngưỡng và nguồn gốc dòng họ chung",
+        "C": "Quyền lợi chính trị, kinh tế, truyền thống văn hóa và đấu tranh chung",
+        "D": "Quyền lợi chính trị, kinh tế, nguồn gốc huyết thống và nghề nghiệp chung"
+      }
+    },
+    {
+      "id": 7,
+      "chapter": 6,
+      "question": "Theo nghĩa rộng, bài giảng liệt kê bao nhiêu đặc trưng của dân tộc khi tính cả nhà nước chung?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "3",
+        "D": "4"
+      }
+    },
+    {
+      "id": 8,
+      "chapter": 6,
+      "question": "Đặc trưng nào được liệt kê thành mục riêng sau đặc trưng chung về văn hóa và tâm lý của quốc gia – dân tộc?",
+      "options": {
+        "A": "Có chung một ngôn ngữ",
+        "B": "Có chung lãnh thổ ổn định",
+        "C": "Có chung một nhà nước",
+        "D": "Có chung sinh hoạt kinh tế"
+      }
+    },
+    {
+      "id": 9,
+      "chapter": 6,
+      "question": "Đặc trưng quan trọng nhất tạo sự thống nhất, ổn định và bền vững của dân tộc theo nghĩa rộng là gì?",
+      "options": {
+        "A": "Chung phương thức sinh hoạt kinh tế",
+        "B": "Chung ngôn ngữ giao tiếp",
+        "C": "Chung nền văn hóa và tâm lý",
+        "D": "Chung vùng lãnh thổ ổn định"
+      }
+    },
+    {
+      "id": 10,
+      "chapter": 6,
+      "question": "Theo ví dụ trong bài giảng, Việt Nam có bao nhiêu tộc người?",
+      "options": {
+        "A": "55",
+        "B": "56",
+        "C": "54",
+        "D": "53"
+      }
+    },
+    {
+      "id": 11,
+      "chapter": 6,
+      "question": "Ba đặc trưng của dân tộc theo nghĩa hẹp là gì?",
+      "options": {
+        "A": "Ngôn ngữ, kinh tế, ý thức tự giác tộc người",
+        "B": "Lãnh thổ, văn hóa, ý thức tự giác tộc người",
+        "C": "Ngôn ngữ, văn hóa, nhà nước chung",
+        "D": "Ngôn ngữ, văn hóa, ý thức tự giác tộc người"
+      }
+    },
+    {
+      "id": 12,
+      "chapter": 6,
+      "question": "Đâu là tiêu chí cơ bản để phân biệt các tộc người theo cách dùng từ của bài giảng?",
+      "options": {
+        "A": "Cộng đồng về văn hóa",
+        "B": "Cộng đồng về ngôn ngữ",
+        "C": "Cộng đồng về lãnh thổ",
+        "D": "Cộng đồng về kinh tế"
+      }
+    },
+    {
+      "id": 13,
+      "chapter": 6,
+      "question": "Một tộc người có ngôn ngữ nói riêng nhưng chưa có chữ viết. Theo tiêu chí ngôn ngữ trong bài, nhận định nào đúng?",
+      "options": {
+        "A": "Có thể đáp ứng vì có thể chỉ có ngôn ngữ nói",
+        "B": "Chưa đáp ứng vì phải có cả tiếng nói và chữ viết",
+        "C": "Chỉ đáp ứng khi tiếng nói của họ là quốc ngữ",
+        "D": "Chưa đáp ứng vì chữ viết là điều kiện quyết định"
+      }
+    },
+    {
+      "id": 14,
+      "chapter": 6,
+      "question": "Tiêu chí quan trọng nhất để phân định một tộc người và quyết định sự tồn tại, phát triển của tộc người đó là gì?",
+      "options": {
+        "A": "Phương thức sinh hoạt kinh tế",
+        "B": "Ý thức tự giác tộc người",
+        "C": "Cộng đồng ngôn ngữ",
+        "D": "Cộng đồng văn hóa"
+      }
+    },
+    {
+      "id": 15,
+      "chapter": 6,
+      "question": "Truyền thống, lối sống, phong tục, tín ngưỡng của tộc người được phản ánh qua những dạng văn hóa nào?",
+      "options": {
+        "A": "Văn hóa vật thể và ngôn ngữ viết",
+        "B": "Văn hóa vật thể và phi vật thể",
+        "C": "Ngôn ngữ nói và ngôn ngữ viết",
+        "D": "Văn hóa phi vật thể và ngôn ngữ nói"
+      }
+    },
+    {
+      "id": 16,
+      "chapter": 6,
+      "question": "Hai xu hướng khách quan của sự phát triển quan hệ dân tộc theo trình tự trong bài là gì?",
+      "options": {
+        "A": "Tách ra thành dân tộc độc lập và đồng hóa văn hóa",
+        "B": "Liên hiệp lại và tách ra thành dân tộc độc lập",
+        "C": "Liên hiệp lại và thống nhất mọi bản sắc tộc người",
+        "D": "Tách ra thành dân tộc độc lập và liên hiệp lại"
+      }
+    },
+    {
+      "id": 17,
+      "chapter": 6,
+      "question": "ASEAN, APEC và WTO minh họa cho biểu hiện nào trong sơ đồ quan hệ dân tộc?",
+      "options": {
+        "A": "Tách khỏi cộng đồng để lập quốc gia độc lập",
+        "B": "Liên hiệp giới hạn trong một quốc gia",
+        "C": "Tách thành nhiều cộng đồng cư trú riêng",
+        "D": "Liên hiệp giữa các dân tộc ở nhiều quốc gia"
+      }
+    },
+    {
+      "id": 18,
+      "chapter": 6,
+      "question": "Phương án nào nêu đủ ba nội dung của Cương lĩnh dân tộc của chủ nghĩa Mác – Lênin?",
+      "options": {
+        "A": "Bình đẳng về kinh tế, quyền tự quyết, liên hiệp công nhân mọi dân tộc",
+        "B": "Bình đẳng hoàn toàn, quyền tự quyết, liên hiệp công nhân mọi dân tộc",
+        "C": "Bình đẳng hoàn toàn, quyền tự quyết, liên hiệp chính phủ mọi quốc gia",
+        "D": "Bình đẳng hoàn toàn, quyền tự quản, liên hiệp công nhân mọi dân tộc"
+      }
+    },
+    {
+      "id": 19,
+      "chapter": 6,
+      "question": "“Các dân tộc hoàn toàn bình đẳng” được hiểu chính xác thế nào?",
+      "options": {
+        "A": "Nghĩa vụ ngang nhau, quyền lợi tùy trình độ phát triển",
+        "B": "Quyền và nghĩa vụ ngang nhau trong riêng lĩnh vực chính trị",
+        "C": "Quyền lợi ngang nhau, nghĩa vụ tùy theo dân số",
+        "D": "Nghĩa vụ và quyền lợi ngang nhau trên mọi lĩnh vực"
+      }
+    },
+    {
+      "id": 20,
+      "chapter": 6,
+      "question": "Một dân tộc tự lựa chọn chế độ chính trị và con đường phát triển của mình đang thực hiện quyền nào?",
+      "options": {
+        "A": "Quyền dân tộc tự quyết",
+        "B": "Quyền bình đẳng về kinh tế",
+        "C": "Quyền liên hiệp của công nhân",
+        "D": "Quyền bình đẳng về văn hóa"
+      }
+    },
+    {
+      "id": 21,
+      "chapter": 6,
+      "question": "Liên hiệp công nhân tất cả các dân tộc phản ánh sự thống nhất giữa hai sự nghiệp nào?",
+      "options": {
+        "A": "Giải phóng dân tộc và phân chia lãnh thổ",
+        "B": "Giải phóng dân tộc và giải phóng giai cấp",
+        "C": "Giải phóng giai cấp và thống nhất ngôn ngữ",
+        "D": "Giải phóng dân tộc và đồng nhất văn hóa"
+      }
+    },
+    {
+      "id": 22,
+      "chapter": 6,
+      "question": "Về tinh thần, liên hiệp công nhân các dân tộc thể hiện quan hệ gắn bó nào?",
+      "options": {
+        "A": "Chủ nghĩa quốc tế và xu hướng đồng nhất văn hóa",
+        "B": "Chủ nghĩa yêu nước và xu hướng tách biệt dân tộc",
+        "C": "Chủ nghĩa yêu nước và tư tưởng đặc quyền dân tộc",
+        "D": "Chủ nghĩa yêu nước và chủ nghĩa quốc tế chân chính"
+      }
+    },
+    {
+      "id": 23,
+      "chapter": 6,
+      "question": "Trong phần đặc điểm dân tộc Việt Nam, bài giảng nêu bao nhiêu đặc điểm?",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "6",
+        "D": "7"
+      }
+    },
+    {
+      "id": 24,
+      "chapter": 6,
+      "question": "Cặp nhận định nào đúng về dân số và hình thức cư trú của các tộc người ở Việt Nam?",
+      "options": {
+        "A": "Dân số tương đương, cư trú tách biệt",
+        "B": "Dân số chênh lệch, cư trú tách biệt",
+        "C": "Dân số tương đương, cư trú xen kẽ",
+        "D": "Dân số chênh lệch, cư trú xen kẽ"
+      }
+    },
+    {
+      "id": 25,
+      "chapter": 6,
+      "question": "Các dân tộc thiểu số ở Việt Nam phân bố chủ yếu trên những địa bàn nào theo bài giảng?",
+      "options": {
+        "A": "Địa bàn tập trung các trung tâm công nghiệp",
+        "B": "Địa bàn có trình độ phát triển đồng đều",
+        "C": "Địa bàn có vị trí chiến lược quan trọng",
+        "D": "Địa bàn có mật độ dân cư cao nhất"
+      }
+    },
+    {
+      "id": 26,
+      "chapter": 6,
+      "question": "Nhận định nào phân biệt đúng thực trạng phát triển với nguyên tắc quan hệ giữa các dân tộc Việt Nam?",
+      "options": {
+        "A": "Trình độ phát triển đồng đều, các dân tộc mới bình đẳng",
+        "B": "Trình độ phát triển không đều, các dân tộc vẫn bình đẳng",
+        "C": "Trình độ phát triển không đều, quyền lợi phân theo trình độ",
+        "D": "Trình độ phát triển đồng đều, quyền lợi phân theo dân số"
+      }
+    },
+    {
+      "id": 27,
+      "chapter": 6,
+      "question": "Hai nhu cầu lịch sử nào góp phần tạo nên truyền thống đoàn kết lâu đời của các dân tộc Việt Nam?",
+      "options": {
+        "A": "Cải biến tự nhiên và hợp sức chống ngoại xâm",
+        "B": "Thống nhất tiếng nói và phân chia địa bàn cư trú",
+        "C": "Hợp sức chống ngoại xâm và đồng nhất phong tục",
+        "D": "Cải biến tự nhiên và thống nhất chữ viết"
+      }
+    },
+    {
+      "id": 28,
+      "chapter": 6,
+      "question": "Bản sắc riêng của mỗi dân tộc có ý nghĩa gì đối với nền văn hóa Việt Nam?",
+      "options": {
+        "A": "Tạo sự phân lập giữa các cộng đồng văn hóa",
+        "B": "Tạo sự phong phú, đa dạng trong thống nhất",
+        "C": "Làm cho văn hóa thống nhất bằng đồng nhất bản sắc",
+        "D": "Thay thế bản sắc chung bằng bản sắc từng vùng"
+      }
+    },
+    {
+      "id": 29,
+      "chapter": 6,
+      "question": "Vấn đề dân tộc và đoàn kết dân tộc có vị trí nào trong cách mạng Việt Nam?",
+      "options": {
+        "A": "Nhiệm vụ cấp bách giới hạn trong một giai đoạn",
+        "B": "Chiến lược cơ bản, lâu dài nhưng chưa cấp bách",
+        "C": "Chiến lược cơ bản, lâu dài và đồng thời cấp bách",
+        "D": "Nhiệm vụ trước mắt sau khi hoàn thành phát triển kinh tế"
+      }
+    },
+    {
+      "id": 30,
+      "chapter": 6,
+      "question": "Đầu tư phát triển vùng dân tộc và miền núi trước hết tập trung vào nội dung nào?",
+      "options": {
+        "A": "Giao thông, cơ sở hạ tầng và xóa đói giảm nghèo",
+        "B": "Giao lưu văn hóa, quốc phòng và phân bố dân cư",
+        "C": "Cơ sở hạ tầng, nghi lễ và bảo tồn tiếng nói",
+        "D": "Giao thông, giao lưu văn hóa và hội nhập quốc tế"
+      }
+    },
+    {
+      "id": 31,
+      "chapter": 6,
+      "question": "Khai thác thế mạnh từng vùng dân tộc và miền núi phải đi đôi với nhiệm vụ nào?",
+      "options": {
+        "A": "Tập trung dân cư theo từng tộc người",
+        "B": "Bảo vệ bền vững môi trường sinh thái",
+        "C": "Thống nhất cơ cấu sản xuất giữa các vùng",
+        "D": "Đồng đều hóa tỷ trọng các ngành kinh tế"
+      }
+    },
+    {
+      "id": 32,
+      "chapter": 6,
+      "question": "Trong chính sách dân tộc, yêu cầu bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển thuộc lĩnh vực nào?",
+      "options": {
+        "A": "An ninh – quốc phòng",
+        "B": "Văn hóa",
+        "C": "Kinh tế",
+        "D": "Chính trị"
+      }
+    },
+    {
+      "id": 33,
+      "chapter": 6,
+      "question": "Nội dung nào thuộc chính sách dân tộc về an ninh – quốc phòng?",
+      "options": {
+        "A": "Phát triển kinh tế – xã hội vùng đồng bào thiểu số",
+        "B": "Xây dựng nền văn hóa đậm đà bản sắc dân tộc",
+        "C": "Giữ ổn định chính trị và trật tự an toàn xã hội",
+        "D": "Tôn trọng và giúp nhau cùng phát triển giữa các dân tộc"
+      }
+    },
+    {
+      "id": 34,
+      "chapter": 6,
+      "question": "Theo ví dụ thần thoại Hindu ở đầu phần tôn giáo, thần Brahma (Phạm Thiên) có vai trò nào?",
+      "options": {
+        "A": "Sáng tạo và lèo lái vũ trụ",
+        "B": "Hủy diệt và tái tạo thế giới",
+        "C": "Bảo tồn và duy trì trật tự vũ trụ",
+        "D": "Che chở và dẫn dắt linh hồn người chết"
+      }
+    },
+    {
+      "id": 35,
+      "chapter": 6,
+      "question": "Nội dung nổi bật trong quan điểm của chủ nghĩa Mác – Lênin về tôn giáo là gì?",
+      "options": {
+        "A": "Sự phản ánh hư ảo hiện thực khách quan trong ý thức con người",
+        "B": "Sự phản ánh nguyên vẹn hiện thực khách quan trong giáo lý",
+        "C": "Sự phản ánh hư ảo các lực lượng vốn có nguồn gốc siêu nhiên",
+        "D": "Sự phản ánh trực tiếp hiện thực khách quan trong ý thức con người"
+      }
+    },
+    {
+      "id": 36,
+      "chapter": 6,
+      "question": "Ai định nghĩa tôn giáo qua hình ảnh những lực lượng ở trần thế mang hình thức của lực lượng siêu trần thế?",
+      "options": {
+        "A": "Hồ Chí Minh",
+        "B": "Ph. Ăngghen",
+        "C": "V.I. Lênin",
+        "D": "C. Mác"
+      }
+    },
+    {
+      "id": 37,
+      "chapter": 6,
+      "question": "Khi tiếp cận tôn giáo như một thực thể xã hội, có bao nhiêu nhóm tiêu chí cơ bản?",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "3",
+        "D": "5"
+      }
+    },
+    {
+      "id": 38,
+      "chapter": 6,
+      "question": "Ba thành phần được liệt kê trong hệ thống giáo thuyết là gì?",
+      "options": {
+        "A": "Giáo luật, lễ nghi, chức sắc",
+        "B": "Giáo lý, giáo luật, tín đồ",
+        "C": "Giáo lý, giáo luật, lễ nghi",
+        "D": "Giáo lý, lễ nghi, cơ sở thờ tự"
+      }
+    },
+    {
+      "id": 39,
+      "chapter": 6,
+      "question": "Một người được xác định là tín đồ theo tiêu chí nào trong bài?",
+      "options": {
+        "A": "Tự nguyện tin theo và trực tiếp quản lý việc đạo",
+        "B": "Tự nguyện tin theo và được tôn giáo đó thừa nhận",
+        "C": "Được tổ chức chỉ định và hoạt động chuyên nghiệp",
+        "D": "Có tham gia lễ nghi và làm việc tại cơ sở thờ tự"
+      }
+    },
+    {
+      "id": 40,
+      "chapter": 6,
+      "question": "Theo tiêu chí tổ chức nhân sự, người quản lý, điều hành việc đạo có thể thuộc nhóm nào?",
+      "options": {
+        "A": "Người hoạt động chuyên nghiệp hoặc không chuyên nghiệp",
+        "B": "Riêng người hoạt động tôn giáo không chuyên nghiệp",
+        "C": "Riêng người hoạt động tôn giáo chuyên nghiệp",
+        "D": "Mọi tín đồ dù không tham gia điều hành"
+      }
+    },
+    {
+      "id": 41,
+      "chapter": 6,
+      "question": "Quan hệ giữa tôn giáo và tín ngưỡng được mô tả thế nào?",
+      "options": {
+        "A": "Có giao thoa nhất định nhưng không đồng nhất",
+        "B": "Tách biệt hoàn toàn về niềm tin và thực hành",
+        "C": "Đồng nhất về giáo luật nhưng khác về giáo lý",
+        "D": "Đồng nhất về nội dung và hình thức tổ chức"
+      }
+    },
+    {
+      "id": 42,
+      "chapter": 6,
+      "question": "Thờ cúng tổ tiên, thờ anh hùng dân tộc và thờ Mẫu được xếp vào nhóm nào trong bài?",
+      "options": {
+        "A": "Các hệ thống giáo luật",
+        "B": "Các hình thức mê tín dị đoan",
+        "C": "Các loại hình tín ngưỡng",
+        "D": "Các tổ chức tôn giáo"
+      }
+    },
+    {
+      "id": 43,
+      "chapter": 6,
+      "question": "Dấu hiệu nào phân biệt mê tín dị đoan với việc thể hiện niềm tin thông thường?",
+      "options": {
+        "A": "Tự nguyện tin theo và được giáo hội thừa nhận",
+        "B": "Ngưỡng mộ điều linh thiêng và cầu mong che chở",
+        "C": "Cuồng tín dẫn đến hành vi cực đoan gây tổn hại",
+        "D": "Thực hiện nghi lễ theo truyền thống gia đình"
+      }
+    },
+    {
+      "id": 44,
+      "chapter": 6,
+      "question": "Xét từ góc độ xã hội – văn hóa, tôn giáo được hình thành như thế nào?",
+      "options": {
+        "A": "Là hiện tượng do lực lượng siêu nhiên tạo ra",
+        "B": "Là hiện tượng do con người sáng tạo ra",
+        "C": "Là hiện tượng do riêng nhà nước thiết lập",
+        "D": "Là hiện tượng tự nhiên tồn tại độc lập với con người"
+      }
+    },
+    {
+      "id": 45,
+      "chapter": 6,
+      "question": "Theo bài giảng, về cơ bản các tôn giáo mang thế giới quan nào?",
+      "options": {
+        "A": "Duy vật siêu hình",
+        "B": "Duy vật chất phác",
+        "C": "Duy vật biện chứng",
+        "D": "Duy tâm"
+      }
+    },
+    {
+      "id": 46,
+      "chapter": 6,
+      "question": "Trong công xã nguyên thủy, điều kiện vật chất nào khiến con người cảm thấy bất lực trước tự nhiên?",
+      "options": {
+        "A": "Xã hội đã phân chia giai cấp đối kháng",
+        "B": "Lực lượng sản xuất chưa phát triển",
+        "C": "Tổ chức giáo hội đã chi phối sản xuất",
+        "D": "Quan hệ bóc lột đã phát triển sâu sắc"
+      }
+    },
+    {
+      "id": 47,
+      "chapter": 6,
+      "question": "Khi xuất hiện giai cấp đối kháng, điều kiện xã hội nào khiến con người trông chờ sự giải phóng từ lực lượng siêu nhiên?",
+      "options": {
+        "A": "Sự bất lực trước thiên nhiên thời nguyên thủy",
+        "B": "Khoảng cách giữa biết và chưa biết",
+        "C": "Áp bức, bóc lột và bất công xã hội",
+        "D": "Nhu cầu bình yên khi khởi sự công việc"
+      }
+    },
+    {
+      "id": 48,
+      "chapter": 6,
+      "question": "Khoảng cách giữa “biết” và “chưa biết” được dùng để giải thích nguồn gốc nào của tôn giáo?",
+      "options": {
+        "A": "Kinh tế – xã hội",
+        "B": "Tự nhiên",
+        "C": "Tâm lý",
+        "D": "Nhận thức"
+      }
+    },
+    {
+      "id": 49,
+      "chapter": 6,
+      "question": "Theo bài giảng, thực chất nguồn gốc nhận thức của tôn giáo là gì?",
+      "options": {
+        "A": "Cường điệu mặt chủ thể, biến nội dung khách quan thành cái thần thánh",
+        "B": "Cường điệu mặt khách thể, biến cái thần thánh thành nội dung khách quan",
+        "C": "Giảm vai trò chủ thể, biến hiện tượng siêu nhiên thành quy luật tự nhiên",
+        "D": "Đồng nhất chủ thể với khách thể, biến niềm tin thành chứng minh khoa học"
+      }
+    },
+    {
+      "id": 50,
+      "chapter": 6,
+      "question": "Một người cầu mong bình yên khi làm nhà hoặc bắt đầu kinh doanh. Ví dụ này minh họa nguồn gốc nào của tôn giáo?",
+      "options": {
+        "A": "Tự nhiên",
+        "B": "Kinh tế – xã hội",
+        "C": "Tâm lý",
+        "D": "Nhận thức"
+      }
+    },
+    {
+      "id": 51,
+      "chapter": 6,
+      "question": "Sơ đồ tổng kết phân nguồn gốc tôn giáo thành những nhóm nào?",
+      "options": {
+        "A": "Nhận thức, quần chúng, chính trị",
+        "B": "Kinh tế – xã hội, lịch sử, tâm lý",
+        "C": "Lịch sử, quần chúng, chính trị",
+        "D": "Kinh tế – xã hội, nhận thức, tâm lý"
+      }
+    },
+    {
+      "id": 52,
+      "chapter": 6,
+      "question": "Tôn giáo có thể biến đổi để thích nghi với các chế độ chính trị – xã hội khác nhau. Đây là biểu hiện của tính chất nào?",
+      "options": {
+        "A": "Tính chính trị",
+        "B": "Tính lịch sử",
+        "C": "Tính quần chúng",
+        "D": "Tính dân tộc"
+      }
+    },
+    {
+      "id": 53,
+      "chapter": 6,
+      "question": "Tôn giáo phổ biến ở nhiều dân tộc, quốc gia và châu lục thể hiện tính chất nào?",
+      "options": {
+        "A": "Tính lịch sử",
+        "B": "Tính giai cấp",
+        "C": "Tính chính trị",
+        "D": "Tính quần chúng"
+      }
+    },
+    {
+      "id": 54,
+      "chapter": 6,
+      "question": "Theo bài giảng, khi nào tôn giáo mang tính chính trị tiêu cực, phản tiến bộ?",
+      "options": {
+        "A": "Khi các tổ chức tôn giáo duy trì quan hệ với tín đồ ở nước ngoài",
+        "B": "Khi bị dùng phục vụ lợi ích giai cấp thống trị chống lại người lao động",
+        "C": "Khi tôn giáo thay đổi để thích nghi với một chế độ xã hội mới",
+        "D": "Khi tín đồ ở nhiều quốc gia cùng thực hiện một hệ thống lễ nghi"
+      }
+    },
+    {
+      "id": 55,
+      "chapter": 6,
+      "question": "Nguyên tắc về tự do tín ngưỡng bảo đảm quyền nào của nhân dân?",
+      "options": {
+        "A": "Tự do không tín ngưỡng riêng cho người chưa theo đạo",
+        "B": "Tự do lựa chọn trong phạm vi tín ngưỡng gia đình",
+        "C": "Tự do tín ngưỡng và không tín ngưỡng",
+        "D": "Tự do tín ngưỡng riêng cho người đã theo đạo"
+      }
+    },
+    {
+      "id": 56,
+      "chapter": 6,
+      "question": "Nguyên tắc xử lý những ảnh hưởng tiêu cực của tôn giáo nhấn mạnh cách làm nào?",
+      "options": {
+        "A": "Khắc phục dần các ảnh hưởng tiêu cực",
+        "B": "Xóa bỏ ngay mọi hình thức tín ngưỡng",
+        "C": "Đình chỉ ngay các sinh hoạt tín ngưỡng",
+        "D": "Thay thế dần toàn bộ hoạt động tôn giáo"
+      }
+    },
+    {
+      "id": 57,
+      "chapter": 6,
+      "question": "Ngoài phân biệt tín ngưỡng tôn giáo với việc lợi dụng tín ngưỡng tôn giáo, cần phân biệt hai mặt nào?",
+      "options": {
+        "A": "Chính trị và kinh tế",
+        "B": "Chính trị và tư tưởng",
+        "C": "Tư tưởng và tâm lý",
+        "D": "Nhận thức và tâm lý"
+      }
+    },
+    {
+      "id": 58,
+      "chapter": 6,
+      "question": "Xem xét một vấn đề tín ngưỡng trong hoàn cảnh và thời điểm phát sinh cụ thể là vận dụng nguyên tắc nào?",
+      "options": {
+        "A": "Quan điểm lịch sử cụ thể",
+        "B": "Khắc phục dần ảnh hưởng tiêu cực",
+        "C": "Phân biệt chính trị và tư tưởng",
+        "D": "Bảo đảm quyền không tín ngưỡng"
+      }
+    },
+    {
+      "id": 59,
+      "chapter": 6,
+      "question": "Theo phần đặc điểm tôn giáo ở Việt Nam, quan hệ giữa các tôn giáo được mô tả thế nào?",
+      "options": {
+        "A": "Đa dạng, đan xen và chung sống hòa bình",
+        "B": "Đan xen về địa bàn và thống nhất về giáo luật",
+        "C": "Thống nhất giáo lý và chung hệ thống tín đồ",
+        "D": "Đa dạng, tách biệt theo địa bàn và giáo hội"
+      }
+    },
+    {
+      "id": 60,
+      "chapter": 6,
+      "question": "Phần lớn tín đồ các tôn giáo ở Việt Nam thuộc lực lượng nào theo bài giảng?",
+      "options": {
+        "A": "Đội ngũ doanh nhân",
+        "B": "Hàng ngũ chức sắc",
+        "C": "Nhân dân lao động",
+        "D": "Đội ngũ quản lý giáo hội"
+      }
+    },
+    {
+      "id": 61,
+      "chapter": 6,
+      "question": "Nhóm nào được nhấn mạnh có vị trí quan trọng trong giáo hội và uy tín, ảnh hưởng đối với tín đồ?",
+      "options": {
+        "A": "Toàn thể tín đồ",
+        "B": "Người thực hành tín ngưỡng gia đình",
+        "C": "Hàng ngũ chức sắc",
+        "D": "Các cá nhân tôn giáo ở nước ngoài"
+      }
+    },
+    {
+      "id": 62,
+      "chapter": 6,
+      "question": "Theo đặc điểm thứ năm, các tôn giáo ở Việt Nam có quan hệ với những chủ thể nào ở nước ngoài?",
+      "options": {
+        "A": "Riêng tổ chức quản lý giáo hội",
+        "B": "Tổ chức và cá nhân tôn giáo",
+        "C": "Riêng cộng đồng người Việt theo đạo",
+        "D": "Riêng cá nhân hoạt động chuyên nghiệp"
+      }
+    },
+    {
+      "id": 63,
+      "chapter": 6,
+      "question": "Cơ sở thiết lập và củng cố quan hệ dân tộc và tôn giáo ở Việt Nam là gì?",
+      "options": {
+        "A": "Cộng đồng quốc gia – dân tộc thống nhất",
+        "B": "Cộng đồng dòng họ cùng tín ngưỡng",
+        "C": "Cộng đồng tộc người cùng ngôn ngữ",
+        "D": "Cộng đồng tín đồ cùng một giáo hội"
+      }
+    },
+    {
+      "id": 64,
+      "chapter": 6,
+      "question": "Thờ cúng tổ tiên gắn kết các thành viên dòng họ dù sống ở nhiều nơi minh họa ảnh hưởng của yếu tố nào?",
+      "options": {
+        "A": "Các hiện tượng tôn giáo mới",
+        "B": "Tổ chức quản lý giáo hội",
+        "C": "Quan hệ tôn giáo quốc tế",
+        "D": "Tín ngưỡng truyền thống"
+      }
+    },
+    {
+      "id": 65,
+      "chapter": 6,
+      "question": "Theo bài giảng, các hiện tượng tôn giáo mới có xu hướng phát triển mạnh và tác động đến đâu?",
+      "options": {
+        "A": "Hệ thống giáo luật và cơ cấu nhân sự của từng giáo hội",
+        "B": "Ngôn ngữ giao tiếp và ý thức tự giác của mỗi tộc người",
+        "C": "Đời sống cộng đồng và khối đại đoàn kết toàn dân tộc",
+        "D": "Phương thức sản xuất và phân bố dân cư giữa các vùng"
+      }
+    },
+    {
+      "id": 66,
+      "chapter": 6,
+      "question": "Giải quyết quan hệ dân tộc và tôn giáo ở Việt Nam phải đặt trong khuôn khổ nào?",
+      "options": {
+        "A": "Từng tổ chức tôn giáo theo hệ thống giáo luật riêng",
+        "B": "Từng cộng đồng tộc người độc lập với định hướng quốc gia",
+        "C": "Từng vùng cư trú có cùng tín ngưỡng và bản sắc văn hóa",
+        "D": "Cộng đồng quốc gia – dân tộc thống nhất theo định hướng XHCN"
+      }
+    },
+    {
+      "id": 67,
+      "chapter": 6,
+      "question": "Khi đấu tranh chống lợi dụng vấn đề dân tộc, tôn giáo vào mục đích chính trị, cần đồng thời bảo đảm những quyền nào?",
+      "options": {
+        "A": "Tự do tín ngưỡng, tôn giáo của nhân dân và quyền của các dân tộc thiểu số",
+        "B": "Tự do tín ngưỡng của chức sắc và quyền của các dân tộc đông người",
+        "C": "Tự do tín ngưỡng của từng dòng họ và quyền riêng của người quản lý việc đạo",
+        "D": "Tự do tôn giáo của tín đồ và quyền riêng của tổ chức giáo hội"
+      }
+    }
+  ],
+  "slide_index": [
+    {
+      "slide": 202,
+      "pdf_page": 51,
+      "position": "trên phải",
+      "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+      "question_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "slide": 203,
+      "pdf_page": 51,
+      "position": "dưới trái",
+      "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+      "question_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "slide": 204,
+      "pdf_page": 51,
+      "position": "dưới phải",
+      "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+      "question_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "slide": 205,
+      "pdf_page": 52,
+      "position": "trên trái",
+      "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+      "question_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "slide": 206,
+      "pdf_page": 52,
+      "position": "trên phải",
+      "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+      "question_ids": [
+        7,
+        9
+      ]
+    },
+    {
+      "slide": 207,
+      "pdf_page": 52,
+      "position": "dưới trái",
+      "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+      "question_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "slide": 208,
+      "pdf_page": 52,
+      "position": "dưới phải",
+      "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+      "question_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "slide": 209,
+      "pdf_page": 53,
+      "position": "trên trái",
+      "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+      "question_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "slide": 210,
+      "pdf_page": 53,
+      "position": "trên phải",
+      "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+      "question_ids": [
+        5,
+        10,
+        11
+      ]
+    },
+    {
+      "slide": 211,
+      "pdf_page": 53,
+      "position": "dưới trái",
+      "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+      "question_ids": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "slide": 212,
+      "pdf_page": 53,
+      "position": "dưới phải",
+      "section": "Hai xu hướng phát triển quan hệ dân tộc",
+      "question_ids": [
+        16,
+        17
+      ]
+    },
+    {
+      "slide": 213,
+      "pdf_page": 54,
+      "position": "trên trái",
+      "section": "Hai xu hướng phát triển quan hệ dân tộc",
+      "question_ids": [
+        16
+      ]
+    },
+    {
+      "slide": 214,
+      "pdf_page": 54,
+      "position": "trên phải",
+      "section": "Hai xu hướng phát triển quan hệ dân tộc",
+      "question_ids": [
+        16,
+        17
+      ]
+    },
+    {
+      "slide": 215,
+      "pdf_page": 54,
+      "position": "dưới trái",
+      "section": "Cương lĩnh dân tộc",
+      "question_ids": [
+        18
+      ]
+    },
+    {
+      "slide": 216,
+      "pdf_page": 54,
+      "position": "dưới phải",
+      "section": "Cương lĩnh dân tộc",
+      "question_ids": [
+        19
+      ]
+    },
+    {
+      "slide": 217,
+      "pdf_page": 55,
+      "position": "trên trái",
+      "section": "Cương lĩnh dân tộc",
+      "question_ids": [
+        20
+      ]
+    },
+    {
+      "slide": 218,
+      "pdf_page": 55,
+      "position": "trên phải",
+      "section": "Cương lĩnh dân tộc",
+      "question_ids": [
+        21,
+        22
+      ]
+    },
+    {
+      "slide": 219,
+      "pdf_page": 55,
+      "position": "dưới trái",
+      "section": "Đặc điểm dân tộc Việt Nam",
+      "question_ids": [
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "slide": 220,
+      "pdf_page": 55,
+      "position": "dưới phải",
+      "section": "Đặc điểm dân tộc Việt Nam",
+      "question_ids": [
+        23,
+        27,
+        28
+      ]
+    },
+    {
+      "slide": 221,
+      "pdf_page": 56,
+      "position": "trên trái",
+      "section": "Quan điểm và chính sách dân tộc",
+      "question_ids": [
+        26,
+        29
+      ]
+    },
+    {
+      "slide": 222,
+      "pdf_page": 56,
+      "position": "trên phải",
+      "section": "Quan điểm và chính sách dân tộc",
+      "question_ids": [
+        30,
+        31
+      ]
+    },
+    {
+      "slide": 223,
+      "pdf_page": 56,
+      "position": "dưới trái",
+      "section": "Quan điểm và chính sách dân tộc",
+      "question_ids": [
+        32,
+        33
+      ]
+    },
+    {
+      "slide": 224,
+      "pdf_page": 56,
+      "position": "dưới phải",
+      "section": "6.2.1. Bản chất tôn giáo",
+      "question_ids": [
+        34
+      ]
+    },
+    {
+      "slide": 225,
+      "pdf_page": 57,
+      "position": "trên trái",
+      "section": "6.2.1. Bản chất tôn giáo",
+      "question_ids": [
+        35
+      ]
+    },
+    {
+      "slide": 226,
+      "pdf_page": 57,
+      "position": "trên phải",
+      "section": "6.2.1. Bản chất tôn giáo",
+      "question_ids": [
+        35,
+        36
+      ]
+    },
+    {
+      "slide": 227,
+      "pdf_page": 57,
+      "position": "dưới trái",
+      "section": "6.2.1. Bản chất tôn giáo",
+      "question_ids": [
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "slide": 228,
+      "pdf_page": 57,
+      "position": "dưới phải",
+      "section": "6.2.1. Bản chất tôn giáo",
+      "question_ids": [
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "slide": 229,
+      "pdf_page": 58,
+      "position": "trên trái",
+      "section": "6.2.1. Bản chất tôn giáo",
+      "question_ids": [
+        35
+      ]
+    },
+    {
+      "slide": 230,
+      "pdf_page": 58,
+      "position": "trên phải",
+      "section": "6.2.1. Bản chất tôn giáo",
+      "question_ids": [
+        44
+      ]
+    },
+    {
+      "slide": 231,
+      "pdf_page": 58,
+      "position": "dưới trái",
+      "section": "6.2.1. Bản chất tôn giáo",
+      "question_ids": [
+        45
+      ]
+    },
+    {
+      "slide": 232,
+      "pdf_page": 58,
+      "position": "dưới phải",
+      "section": "6.2.1. Bản chất tôn giáo",
+      "question_ids": [
+        35,
+        44,
+        45
+      ]
+    },
+    {
+      "slide": 233,
+      "pdf_page": 59,
+      "position": "trên trái",
+      "section": "Nguồn gốc tôn giáo",
+      "question_ids": [
+        46,
+        47,
+        51
+      ]
+    },
+    {
+      "slide": 234,
+      "pdf_page": 59,
+      "position": "trên phải",
+      "section": "Nguồn gốc tôn giáo",
+      "question_ids": [
+        46,
+        47
+      ]
+    },
+    {
+      "slide": 235,
+      "pdf_page": 59,
+      "position": "dưới trái",
+      "section": "Nguồn gốc tôn giáo",
+      "question_ids": [
+        48,
+        49,
+        51
+      ]
+    },
+    {
+      "slide": 236,
+      "pdf_page": 59,
+      "position": "dưới phải",
+      "section": "Nguồn gốc tôn giáo",
+      "question_ids": [
+        50,
+        51
+      ]
+    },
+    {
+      "slide": 237,
+      "pdf_page": 60,
+      "position": "trên trái",
+      "section": "Nguồn gốc tôn giáo",
+      "question_ids": [
+        51
+      ]
+    },
+    {
+      "slide": 238,
+      "pdf_page": 60,
+      "position": "trên phải",
+      "section": "Tính chất tôn giáo",
+      "question_ids": [
+        52
+      ]
+    },
+    {
+      "slide": 239,
+      "pdf_page": 60,
+      "position": "dưới trái",
+      "section": "Tính chất tôn giáo",
+      "question_ids": [
+        52
+      ]
+    },
+    {
+      "slide": 240,
+      "pdf_page": 60,
+      "position": "dưới phải",
+      "section": "Tính chất tôn giáo",
+      "question_ids": [
+        53
+      ]
+    },
+    {
+      "slide": 241,
+      "pdf_page": 61,
+      "position": "trên trái",
+      "section": "Tính chất tôn giáo",
+      "question_ids": [
+        54
+      ]
+    },
+    {
+      "slide": 242,
+      "pdf_page": 61,
+      "position": "trên phải",
+      "section": "Tính chất tôn giáo",
+      "question_ids": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "slide": 243,
+      "pdf_page": 61,
+      "position": "dưới trái",
+      "section": "6.2.1.2. Nguyên tắc giải quyết vấn đề tôn giáo",
+      "question_ids": [
+        55
+      ]
+    },
+    {
+      "slide": 244,
+      "pdf_page": 61,
+      "position": "dưới phải",
+      "section": "6.2.1.2. Nguyên tắc giải quyết vấn đề tôn giáo",
+      "question_ids": [
+        56
+      ]
+    },
+    {
+      "slide": 245,
+      "pdf_page": 62,
+      "position": "trên trái",
+      "section": "6.2.1.2. Nguyên tắc giải quyết vấn đề tôn giáo",
+      "question_ids": [
+        57
+      ]
+    },
+    {
+      "slide": 246,
+      "pdf_page": 62,
+      "position": "trên phải",
+      "section": "6.2.1.2. Nguyên tắc giải quyết vấn đề tôn giáo",
+      "question_ids": [
+        58
+      ]
+    },
+    {
+      "slide": 247,
+      "pdf_page": 62,
+      "position": "dưới trái",
+      "section": "6.2.1.2. Nguyên tắc giải quyết vấn đề tôn giáo",
+      "question_ids": [
+        55,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "slide": 248,
+      "pdf_page": 62,
+      "position": "dưới phải",
+      "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam",
+      "question_ids": [
+        59
+      ]
+    },
+    {
+      "slide": 249,
+      "pdf_page": 63,
+      "position": "trên trái",
+      "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam",
+      "question_ids": [
+        59
+      ]
+    },
+    {
+      "slide": 250,
+      "pdf_page": 63,
+      "position": "trên phải",
+      "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam",
+      "question_ids": [
+        60
+      ]
+    },
+    {
+      "slide": 251,
+      "pdf_page": 63,
+      "position": "dưới trái",
+      "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam",
+      "question_ids": [
+        61
+      ]
+    },
+    {
+      "slide": 252,
+      "pdf_page": 63,
+      "position": "dưới phải",
+      "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam",
+      "question_ids": [
+        62
+      ]
+    },
+    {
+      "slide": 253,
+      "pdf_page": 64,
+      "position": "trên trái",
+      "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam",
+      "question_ids": [
+        59,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "slide": 254,
+      "pdf_page": 64,
+      "position": "trên phải",
+      "section": "6.3.1. Quan hệ dân tộc và tôn giáo",
+      "question_ids": [
+        63
+      ]
+    },
+    {
+      "slide": 255,
+      "pdf_page": 64,
+      "position": "dưới trái",
+      "section": "6.3.1. Quan hệ dân tộc và tôn giáo",
+      "question_ids": [
+        64,
+        65
+      ]
+    },
+    {
+      "slide": 256,
+      "pdf_page": 64,
+      "position": "dưới phải",
+      "section": "6.3.2. Định hướng giải quyết",
+      "question_ids": [
+        66,
+        67
+      ]
+    }
+  ],
+  "answer_key": [
+    {
+      "id": 1,
+      "correct_answer": "C",
+      "answer_text": "Thị tộc → bộ lạc → bộ tộc → dân tộc",
+      "explanation": "Bộ lạc đứng sau thị tộc và trước bộ tộc.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 202,
+        "pdf_page": 51,
+        "position": "trên phải",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 2,
+      "correct_answer": "A",
+      "answer_text": "Sự biến đổi của phương thức sản xuất",
+      "explanation": "Sự chuyển biến trong phương thức sản xuất được xác định là nguyên nhân quyết định.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 202,
+        "pdf_page": 51,
+        "position": "trên phải",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 3,
+      "correct_answer": "D",
+      "answer_text": "Tư bản chủ nghĩa thay thế phong kiến",
+      "explanation": "Mốc phân biệt ở phương Tây là sự xác lập phương thức sản xuất tư bản chủ nghĩa.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 203,
+        "pdf_page": 51,
+        "position": "dưới trái",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 4,
+      "correct_answer": "D",
+      "answer_text": "Văn hóa và tâm lý tương đối chín muồi, kinh tế còn phân tán",
+      "explanation": "Nền văn hóa và tâm lý dân tộc phát triển tương đối sớm so với mức độ gắn kết kinh tế.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 203,
+        "pdf_page": 51,
+        "position": "dưới trái",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 5,
+      "correct_answer": "B",
+      "answer_text": "Quốc gia rồi tộc người",
+      "explanation": "Nation chỉ nhân dân một nước, ethnie chỉ từng cộng đồng tộc người.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 204,
+        "pdf_page": 51,
+        "position": "dưới phải",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": [
+          {
+            "slide": 210,
+            "pdf_page": 53,
+            "position": "trên phải",
+            "section": "6.1.1. Khái niệm và đặc trưng dân tộc"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "correct_answer": "C",
+      "answer_text": "Quyền lợi chính trị, kinh tế, truyền thống văn hóa và đấu tranh chung",
+      "explanation": "Khái niệm nhấn mạnh quyền lợi và truyền thống chung hình thành qua lịch sử lâu dài.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 204,
+        "pdf_page": 51,
+        "position": "dưới phải",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 7,
+      "correct_answer": "A",
+      "answer_text": "5",
+      "explanation": "Năm mục gồm lãnh thổ, kinh tế, ngôn ngữ, văn hóa và tâm lý, nhà nước.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 205,
+        "pdf_page": 52,
+        "position": "trên trái",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": [
+          {
+            "slide": 206,
+            "pdf_page": 52,
+            "position": "trên phải",
+            "section": "6.1.1. Khái niệm và đặc trưng dân tộc"
+          },
+          {
+            "slide": 207,
+            "pdf_page": 52,
+            "position": "dưới trái",
+            "section": "6.1.1. Khái niệm và đặc trưng dân tộc"
+          },
+          {
+            "slide": 208,
+            "pdf_page": 52,
+            "position": "dưới phải",
+            "section": "6.1.1. Khái niệm và đặc trưng dân tộc"
+          },
+          {
+            "slide": 209,
+            "pdf_page": 53,
+            "position": "trên trái",
+            "section": "6.1.1. Khái niệm và đặc trưng dân tộc"
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "correct_answer": "C",
+      "answer_text": "Có chung một nhà nước",
+      "explanation": "Nhà nước dân tộc là đặc trưng thứ năm, sau văn hóa và tâm lý.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 205,
+        "pdf_page": 52,
+        "position": "trên trái",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": [
+          {
+            "slide": 207,
+            "pdf_page": 52,
+            "position": "dưới trái",
+            "section": "6.1.1. Khái niệm và đặc trưng dân tộc"
+          },
+          {
+            "slide": 208,
+            "pdf_page": 52,
+            "position": "dưới phải",
+            "section": "6.1.1. Khái niệm và đặc trưng dân tộc"
+          },
+          {
+            "slide": 209,
+            "pdf_page": 53,
+            "position": "trên trái",
+            "section": "6.1.1. Khái niệm và đặc trưng dân tộc"
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "correct_answer": "A",
+      "answer_text": "Chung phương thức sinh hoạt kinh tế",
+      "explanation": "Sinh hoạt kinh tế chung là cơ sở gắn kết các bộ phận và thành viên của dân tộc.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 206,
+        "pdf_page": 52,
+        "position": "trên phải",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 10,
+      "correct_answer": "C",
+      "answer_text": "54",
+      "explanation": "Con số 54 chỉ tổng số tộc người trong cộng đồng quốc gia Việt Nam.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 210,
+        "pdf_page": 53,
+        "position": "trên phải",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 11,
+      "correct_answer": "D",
+      "answer_text": "Ngôn ngữ, văn hóa, ý thức tự giác tộc người",
+      "explanation": "Nghĩa hẹp tập trung vào những dấu hiệu nhận diện cộng đồng tộc người.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 210,
+        "pdf_page": 53,
+        "position": "trên phải",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": [
+          {
+            "slide": 211,
+            "pdf_page": 53,
+            "position": "dưới trái",
+            "section": "6.1.1. Khái niệm và đặc trưng dân tộc"
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "correct_answer": "B",
+      "answer_text": "Cộng đồng về ngôn ngữ",
+      "explanation": "Bài giảng gọi ngôn ngữ là tiêu chí cơ bản để phân biệt các tộc người.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 211,
+        "pdf_page": 53,
+        "position": "dưới trái",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 13,
+      "correct_answer": "A",
+      "answer_text": "Có thể đáp ứng vì có thể chỉ có ngôn ngữ nói",
+      "explanation": "Cộng đồng ngôn ngữ có thể gồm cả tiếng nói và chữ viết hoặc riêng tiếng nói.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 211,
+        "pdf_page": 53,
+        "position": "dưới trái",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 14,
+      "correct_answer": "B",
+      "answer_text": "Ý thức tự giác tộc người",
+      "explanation": "Cần phân biệt ý thức tự giác có vị trí quyết định với ngôn ngữ là tiêu chí cơ bản.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 211,
+        "pdf_page": 53,
+        "position": "dưới trái",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 15,
+      "correct_answer": "B",
+      "answer_text": "Văn hóa vật thể và phi vật thể",
+      "explanation": "Cộng đồng văn hóa bao gồm cả hai dạng vật thể và phi vật thể.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 211,
+        "pdf_page": 53,
+        "position": "dưới trái",
+        "section": "6.1.1. Khái niệm và đặc trưng dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 16,
+      "correct_answer": "D",
+      "answer_text": "Tách ra thành dân tộc độc lập và liên hiệp lại",
+      "explanation": "Xu hướng thứ nhất hướng đến độc lập, xu hướng thứ hai hướng đến liên hiệp.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 212,
+        "pdf_page": 53,
+        "position": "dưới phải",
+        "section": "Hai xu hướng phát triển quan hệ dân tộc",
+        "related_slides": [
+          {
+            "slide": 213,
+            "pdf_page": 54,
+            "position": "trên trái",
+            "section": "Hai xu hướng phát triển quan hệ dân tộc"
+          },
+          {
+            "slide": 214,
+            "pdf_page": 54,
+            "position": "trên phải",
+            "section": "Hai xu hướng phát triển quan hệ dân tộc"
+          }
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "correct_answer": "D",
+      "answer_text": "Liên hiệp giữa các dân tộc ở nhiều quốc gia",
+      "explanation": "Các ví dụ minh họa phạm vi liên hiệp vượt ra ngoài một quốc gia.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 214,
+        "pdf_page": 54,
+        "position": "trên phải",
+        "section": "Hai xu hướng phát triển quan hệ dân tộc",
+        "related_slides": [
+          {
+            "slide": 212,
+            "pdf_page": 53,
+            "position": "dưới phải",
+            "section": "Hai xu hướng phát triển quan hệ dân tộc"
+          }
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "correct_answer": "B",
+      "answer_text": "Bình đẳng hoàn toàn, quyền tự quyết, liên hiệp công nhân mọi dân tộc",
+      "explanation": "Ba điểm dễ nhầm là phạm vi bình đẳng, quyền tự quyết và chủ thể công nhân.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 215,
+        "pdf_page": 54,
+        "position": "dưới trái",
+        "section": "Cương lĩnh dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 19,
+      "correct_answer": "D",
+      "answer_text": "Nghĩa vụ và quyền lợi ngang nhau trên mọi lĩnh vực",
+      "explanation": "Quy mô dân số và trình độ phát triển không tạo đặc quyền về kinh tế, chính trị hay văn hóa.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 216,
+        "pdf_page": 54,
+        "position": "dưới phải",
+        "section": "Cương lĩnh dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 20,
+      "correct_answer": "A",
+      "answer_text": "Quyền dân tộc tự quyết",
+      "explanation": "Tự quyết là tự định đoạt vận mệnh, bao gồm cả chế độ chính trị và hướng phát triển.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 217,
+        "pdf_page": 55,
+        "position": "trên trái",
+        "section": "Cương lĩnh dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 21,
+      "correct_answer": "B",
+      "answer_text": "Giải phóng dân tộc và giải phóng giai cấp",
+      "explanation": "Nội dung thứ ba gắn mục tiêu giải phóng dân tộc với giải phóng giai cấp.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 218,
+        "pdf_page": 55,
+        "position": "trên phải",
+        "section": "Cương lĩnh dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 22,
+      "correct_answer": "D",
+      "answer_text": "Chủ nghĩa yêu nước và chủ nghĩa quốc tế chân chính",
+      "explanation": "Bài giảng nhấn mạnh sự gắn bó giữa tình yêu nước và tinh thần quốc tế chân chính.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 218,
+        "pdf_page": 55,
+        "position": "trên phải",
+        "section": "Cương lĩnh dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 23,
+      "correct_answer": "C",
+      "answer_text": "6",
+      "explanation": "Bốn đặc điểm đầu ở slide 219, hai đặc điểm còn lại ở slide 220.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 219,
+        "pdf_page": 55,
+        "position": "dưới trái",
+        "section": "Đặc điểm dân tộc Việt Nam",
+        "related_slides": [
+          {
+            "slide": 220,
+            "pdf_page": 55,
+            "position": "dưới phải",
+            "section": "Đặc điểm dân tộc Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "correct_answer": "D",
+      "answer_text": "Dân số chênh lệch, cư trú xen kẽ",
+      "explanation": "Chênh lệch số dân cùng tồn tại với hình thức cư trú xen kẽ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 219,
+        "pdf_page": 55,
+        "position": "dưới trái",
+        "section": "Đặc điểm dân tộc Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 25,
+      "correct_answer": "C",
+      "answer_text": "Địa bàn có vị trí chiến lược quan trọng",
+      "explanation": "Đặc điểm thứ ba nhấn mạnh vị trí chiến lược của địa bàn cư trú.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 219,
+        "pdf_page": 55,
+        "position": "dưới trái",
+        "section": "Đặc điểm dân tộc Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 26,
+      "correct_answer": "B",
+      "answer_text": "Trình độ phát triển không đều, các dân tộc vẫn bình đẳng",
+      "explanation": "Không đồng đều về trình độ là thực trạng, bình đẳng là nguyên tắc.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 219,
+        "pdf_page": 55,
+        "position": "dưới trái",
+        "section": "Đặc điểm dân tộc Việt Nam",
+        "related_slides": [
+          {
+            "slide": 221,
+            "pdf_page": 56,
+            "position": "trên trái",
+            "section": "Quan điểm và chính sách dân tộc"
+          }
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "correct_answer": "A",
+      "answer_text": "Cải biến tự nhiên và hợp sức chống ngoại xâm",
+      "explanation": "Cùng cải biến tự nhiên và bảo vệ đất nước tạo sự gắn kết sớm.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 220,
+        "pdf_page": 55,
+        "position": "dưới phải",
+        "section": "Đặc điểm dân tộc Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 28,
+      "correct_answer": "B",
+      "answer_text": "Tạo sự phong phú, đa dạng trong thống nhất",
+      "explanation": "Sự thống nhất của văn hóa Việt Nam bao hàm tính đa dạng của các tộc người.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 220,
+        "pdf_page": 55,
+        "position": "dưới phải",
+        "section": "Đặc điểm dân tộc Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 29,
+      "correct_answer": "C",
+      "answer_text": "Chiến lược cơ bản, lâu dài và đồng thời cấp bách",
+      "explanation": "Tính lâu dài và tính cấp bách được khẳng định đồng thời.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 221,
+        "pdf_page": 56,
+        "position": "trên trái",
+        "section": "Quan điểm và chính sách dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 30,
+      "correct_answer": "A",
+      "answer_text": "Giao thông, cơ sở hạ tầng và xóa đói giảm nghèo",
+      "explanation": "Cụm “trước hết” gắn với hạ tầng, giao thông và giảm nghèo.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 222,
+        "pdf_page": 56,
+        "position": "trên phải",
+        "section": "Quan điểm và chính sách dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 31,
+      "correct_answer": "B",
+      "answer_text": "Bảo vệ bền vững môi trường sinh thái",
+      "explanation": "Chính sách kết hợp khai thác tiềm năng từng vùng với bảo vệ môi trường.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 222,
+        "pdf_page": 56,
+        "position": "trên phải",
+        "section": "Quan điểm và chính sách dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 32,
+      "correct_answer": "D",
+      "answer_text": "Chính trị",
+      "explanation": "Slide xếp nguyên tắc quan hệ giữa các dân tộc vào nội dung chính trị.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 223,
+        "pdf_page": 56,
+        "position": "dưới trái",
+        "section": "Quan điểm và chính sách dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 33,
+      "correct_answer": "C",
+      "answer_text": "Giữ ổn định chính trị và trật tự an toàn xã hội",
+      "explanation": "Ổn định chính trị và trật tự xã hội là cơ sở tăng cường sức mạnh bảo vệ Tổ quốc.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 223,
+        "pdf_page": 56,
+        "position": "dưới trái",
+        "section": "Quan điểm và chính sách dân tộc",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 34,
+      "correct_answer": "A",
+      "answer_text": "Sáng tạo và lèo lái vũ trụ",
+      "explanation": "Phạm Thiên được giới thiệu với vai trò sáng tạo và lèo lái vũ trụ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 224,
+        "pdf_page": 56,
+        "position": "dưới phải",
+        "section": "6.2.1. Bản chất tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 35,
+      "correct_answer": "A",
+      "answer_text": "Sự phản ánh hư ảo hiện thực khách quan trong ý thức con người",
+      "explanation": "Các lực lượng trần thế chi phối đời sống được hình dung dưới hình thức siêu trần thế.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 225,
+        "pdf_page": 57,
+        "position": "trên trái",
+        "section": "6.2.1. Bản chất tôn giáo",
+        "related_slides": [
+          {
+            "slide": 226,
+            "pdf_page": 57,
+            "position": "trên phải",
+            "section": "6.2.1. Bản chất tôn giáo"
+          },
+          {
+            "slide": 229,
+            "pdf_page": 58,
+            "position": "trên trái",
+            "section": "6.2.1. Bản chất tôn giáo"
+          },
+          {
+            "slide": 232,
+            "pdf_page": 58,
+            "position": "dưới phải",
+            "section": "6.2.1. Bản chất tôn giáo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "correct_answer": "B",
+      "answer_text": "Ph. Ăngghen",
+      "explanation": "Slide 226 ghi tên Ph. Ăngghen ngay trước định nghĩa.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 226,
+        "pdf_page": 57,
+        "position": "trên phải",
+        "section": "6.2.1. Bản chất tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 37,
+      "correct_answer": "D",
+      "answer_text": "5",
+      "explanation": "Năm nhóm là niềm tin, giáo thuyết, cơ sở thờ tự, tổ chức nhân sự và tín đồ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 227,
+        "pdf_page": 57,
+        "position": "dưới trái",
+        "section": "6.2.1. Bản chất tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 38,
+      "correct_answer": "C",
+      "answer_text": "Giáo lý, giáo luật, lễ nghi",
+      "explanation": "Tín đồ, nhân sự và cơ sở thờ tự thuộc các nhóm tiêu chí riêng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 227,
+        "pdf_page": 57,
+        "position": "dưới trái",
+        "section": "6.2.1. Bản chất tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 39,
+      "correct_answer": "B",
+      "answer_text": "Tự nguyện tin theo và được tôn giáo đó thừa nhận",
+      "explanation": "Tín đồ được nhận diện qua tính tự nguyện và sự thừa nhận của tôn giáo.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 227,
+        "pdf_page": 57,
+        "position": "dưới trái",
+        "section": "6.2.1. Bản chất tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 40,
+      "correct_answer": "A",
+      "answer_text": "Người hoạt động chuyên nghiệp hoặc không chuyên nghiệp",
+      "explanation": "Tiêu chí nhân sự chấp nhận cả hai hình thức hoạt động.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 227,
+        "pdf_page": 57,
+        "position": "dưới trái",
+        "section": "6.2.1. Bản chất tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 41,
+      "correct_answer": "A",
+      "answer_text": "Có giao thoa nhất định nhưng không đồng nhất",
+      "explanation": "Giữa hai hiện tượng có phần giao nhau nhưng vẫn có những đặc điểm riêng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 228,
+        "pdf_page": 57,
+        "position": "dưới phải",
+        "section": "6.2.1. Bản chất tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 42,
+      "correct_answer": "C",
+      "answer_text": "Các loại hình tín ngưỡng",
+      "explanation": "Đây là những ví dụ về thể hiện niềm tin, sự ngưỡng mộ đối với điều linh thiêng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 228,
+        "pdf_page": 57,
+        "position": "dưới phải",
+        "section": "6.2.1. Bản chất tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 43,
+      "correct_answer": "C",
+      "answer_text": "Cuồng tín dẫn đến hành vi cực đoan gây tổn hại",
+      "explanation": "Điểm phân biệt là sự mê muội dẫn đến hành vi sai lệch gây hại.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 228,
+        "pdf_page": 57,
+        "position": "dưới phải",
+        "section": "6.2.1. Bản chất tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 44,
+      "correct_answer": "B",
+      "answer_text": "Là hiện tượng do con người sáng tạo ra",
+      "explanation": "Bài giảng xác định con người là chủ thể sáng tạo hiện tượng xã hội – văn hóa này.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 230,
+        "pdf_page": 58,
+        "position": "trên phải",
+        "section": "6.2.1. Bản chất tôn giáo",
+        "related_slides": [
+          {
+            "slide": 232,
+            "pdf_page": 58,
+            "position": "dưới phải",
+            "section": "6.2.1. Bản chất tôn giáo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 45,
+      "correct_answer": "D",
+      "answer_text": "Duy tâm",
+      "explanation": "Phương diện thế giới quan được tóm tắt bằng từ khóa duy tâm.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 231,
+        "pdf_page": 58,
+        "position": "dưới trái",
+        "section": "6.2.1. Bản chất tôn giáo",
+        "related_slides": [
+          {
+            "slide": 232,
+            "pdf_page": 58,
+            "position": "dưới phải",
+            "section": "6.2.1. Bản chất tôn giáo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 46,
+      "correct_answer": "B",
+      "answer_text": "Lực lượng sản xuất chưa phát triển",
+      "explanation": "Năng lực sản xuất thấp khiến con người lệ thuộc vào tự nhiên và gán cho nó sức mạnh thần bí.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 233,
+        "pdf_page": 59,
+        "position": "trên trái",
+        "section": "Nguồn gốc tôn giáo",
+        "related_slides": [
+          {
+            "slide": 234,
+            "pdf_page": 59,
+            "position": "trên phải",
+            "section": "Nguồn gốc tôn giáo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "correct_answer": "C",
+      "answer_text": "Áp bức, bóc lột và bất công xã hội",
+      "explanation": "Câu hỏi nhấn mạnh nguồn gốc xã hội trong điều kiện có đối kháng giai cấp.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 234,
+        "pdf_page": 59,
+        "position": "trên phải",
+        "section": "Nguồn gốc tôn giáo",
+        "related_slides": [
+          {
+            "slide": 233,
+            "pdf_page": 59,
+            "position": "trên trái",
+            "section": "Nguồn gốc tôn giáo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 48,
+      "correct_answer": "D",
+      "answer_text": "Nhận thức",
+      "explanation": "Nhận thức có giới hạn về tự nhiên, xã hội và bản thân tạo khoảng trống cho cách giải thích tôn giáo.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 235,
+        "pdf_page": 59,
+        "position": "dưới trái",
+        "section": "Nguồn gốc tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 49,
+      "correct_answer": "A",
+      "answer_text": "Cường điệu mặt chủ thể, biến nội dung khách quan thành cái thần thánh",
+      "explanation": "Từ khóa là tuyệt đối hóa mặt chủ thể của nhận thức.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 235,
+        "pdf_page": 59,
+        "position": "dưới trái",
+        "section": "Nguồn gốc tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 50,
+      "correct_answer": "C",
+      "answer_text": "Tâm lý",
+      "explanation": "Dấu hiệu quyết định là tâm trạng mong được bình yên khi làm việc lớn.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 236,
+        "pdf_page": 59,
+        "position": "dưới phải",
+        "section": "Nguồn gốc tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 51,
+      "correct_answer": "D",
+      "answer_text": "Kinh tế – xã hội, nhận thức, tâm lý",
+      "explanation": "Sơ đồ nguồn gốc có ba nhánh. Lịch sử, quần chúng và chính trị là các tính chất.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 237,
+        "pdf_page": 60,
+        "position": "trên trái",
+        "section": "Nguồn gốc tôn giáo",
+        "related_slides": [
+          {
+            "slide": 233,
+            "pdf_page": 59,
+            "position": "trên trái",
+            "section": "Nguồn gốc tôn giáo"
+          },
+          {
+            "slide": 235,
+            "pdf_page": 59,
+            "position": "dưới trái",
+            "section": "Nguồn gốc tôn giáo"
+          },
+          {
+            "slide": 236,
+            "pdf_page": 59,
+            "position": "dưới phải",
+            "section": "Nguồn gốc tôn giáo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 52,
+      "correct_answer": "B",
+      "answer_text": "Tính lịch sử",
+      "explanation": "Khả năng biến đổi theo giai đoạn lịch sử là dấu hiệu của tính lịch sử.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 239,
+        "pdf_page": 60,
+        "position": "dưới trái",
+        "section": "Tính chất tôn giáo",
+        "related_slides": [
+          {
+            "slide": 238,
+            "pdf_page": 60,
+            "position": "trên phải",
+            "section": "Tính chất tôn giáo"
+          },
+          {
+            "slide": 242,
+            "pdf_page": 61,
+            "position": "trên phải",
+            "section": "Tính chất tôn giáo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 53,
+      "correct_answer": "D",
+      "answer_text": "Tính quần chúng",
+      "explanation": "Phạm vi hiện diện rộng trong cộng đồng là dấu hiệu của tính quần chúng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 240,
+        "pdf_page": 60,
+        "position": "dưới phải",
+        "section": "Tính chất tôn giáo",
+        "related_slides": [
+          {
+            "slide": 242,
+            "pdf_page": 61,
+            "position": "trên phải",
+            "section": "Tính chất tôn giáo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 54,
+      "correct_answer": "B",
+      "answer_text": "Khi bị dùng phục vụ lợi ích giai cấp thống trị chống lại người lao động",
+      "explanation": "Điểm quyết định là việc lợi dụng tôn giáo để chống lại người lao động và tiến bộ xã hội.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 241,
+        "pdf_page": 61,
+        "position": "trên trái",
+        "section": "Tính chất tôn giáo",
+        "related_slides": [
+          {
+            "slide": 242,
+            "pdf_page": 61,
+            "position": "trên phải",
+            "section": "Tính chất tôn giáo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 55,
+      "correct_answer": "C",
+      "answer_text": "Tự do tín ngưỡng và không tín ngưỡng",
+      "explanation": "Quyền được bảo đảm bao gồm cả lựa chọn có và không có tín ngưỡng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 243,
+        "pdf_page": 61,
+        "position": "dưới trái",
+        "section": "6.2.1.2. Nguyên tắc giải quyết vấn đề tôn giáo",
+        "related_slides": [
+          {
+            "slide": 247,
+            "pdf_page": 62,
+            "position": "dưới trái",
+            "section": "6.2.1.2. Nguyên tắc giải quyết vấn đề tôn giáo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 56,
+      "correct_answer": "A",
+      "answer_text": "Khắc phục dần các ảnh hưởng tiêu cực",
+      "explanation": "Cần chú ý cả mức độ “dần” và đối tượng là những ảnh hưởng tiêu cực.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 244,
+        "pdf_page": 61,
+        "position": "dưới phải",
+        "section": "6.2.1.2. Nguyên tắc giải quyết vấn đề tôn giáo",
+        "related_slides": [
+          {
+            "slide": 247,
+            "pdf_page": 62,
+            "position": "dưới trái",
+            "section": "6.2.1.2. Nguyên tắc giải quyết vấn đề tôn giáo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 57,
+      "correct_answer": "B",
+      "answer_text": "Chính trị và tư tưởng",
+      "explanation": "Hai mặt chính trị và tư tưởng cần được xem xét riêng khi xử lý vấn đề tôn giáo.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 245,
+        "pdf_page": 62,
+        "position": "trên trái",
+        "section": "6.2.1.2. Nguyên tắc giải quyết vấn đề tôn giáo",
+        "related_slides": [
+          {
+            "slide": 247,
+            "pdf_page": 62,
+            "position": "dưới trái",
+            "section": "6.2.1.2. Nguyên tắc giải quyết vấn đề tôn giáo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 58,
+      "correct_answer": "A",
+      "answer_text": "Quan điểm lịch sử cụ thể",
+      "explanation": "Dấu hiệu là đặt vấn đề vào điều kiện lịch sử riêng của nó.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 246,
+        "pdf_page": 62,
+        "position": "trên phải",
+        "section": "6.2.1.2. Nguyên tắc giải quyết vấn đề tôn giáo",
+        "related_slides": [
+          {
+            "slide": 247,
+            "pdf_page": 62,
+            "position": "dưới trái",
+            "section": "6.2.1.2. Nguyên tắc giải quyết vấn đề tôn giáo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 59,
+      "correct_answer": "A",
+      "answer_text": "Đa dạng, đan xen và chung sống hòa bình",
+      "explanation": "Việt Nam có nhiều tôn giáo cùng tồn tại, đan xen và chung sống hòa bình.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 248,
+        "pdf_page": 62,
+        "position": "dưới phải",
+        "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam",
+        "related_slides": [
+          {
+            "slide": 249,
+            "pdf_page": 63,
+            "position": "trên trái",
+            "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam"
+          },
+          {
+            "slide": 253,
+            "pdf_page": 64,
+            "position": "trên trái",
+            "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 60,
+      "correct_answer": "C",
+      "answer_text": "Nhân dân lao động",
+      "explanation": "Phần lớn tín đồ là nhân dân lao động có lòng yêu nước và tinh thần dân tộc.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 250,
+        "pdf_page": 63,
+        "position": "trên phải",
+        "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam",
+        "related_slides": [
+          {
+            "slide": 253,
+            "pdf_page": 64,
+            "position": "trên trái",
+            "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 61,
+      "correct_answer": "C",
+      "answer_text": "Hàng ngũ chức sắc",
+      "explanation": "Vị trí trong giáo hội và ảnh hưởng với tín đồ là dấu hiệu nhận diện chức sắc.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 251,
+        "pdf_page": 63,
+        "position": "dưới trái",
+        "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam",
+        "related_slides": [
+          {
+            "slide": 253,
+            "pdf_page": 64,
+            "position": "trên trái",
+            "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 62,
+      "correct_answer": "B",
+      "answer_text": "Tổ chức và cá nhân tôn giáo",
+      "explanation": "Quan hệ đối ngoại được nêu bao gồm cả tổ chức và cá nhân tôn giáo.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 252,
+        "pdf_page": 63,
+        "position": "dưới phải",
+        "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam",
+        "related_slides": [
+          {
+            "slide": 253,
+            "pdf_page": 64,
+            "position": "trên trái",
+            "section": "6.2.2.1. Đặc điểm tôn giáo ở Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 63,
+      "correct_answer": "A",
+      "answer_text": "Cộng đồng quốc gia – dân tộc thống nhất",
+      "explanation": "Quan hệ giữa nhiều dân tộc, nhiều tôn giáo nằm trong cộng đồng quốc gia thống nhất.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 254,
+        "pdf_page": 64,
+        "position": "trên phải",
+        "section": "6.3.1. Quan hệ dân tộc và tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 64,
+      "correct_answer": "D",
+      "answer_text": "Tín ngưỡng truyền thống",
+      "explanation": "Thờ cúng tổ tiên là tín ngưỡng truyền thống có sức gắn kết gia đình, dòng tộc.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 255,
+        "pdf_page": 64,
+        "position": "dưới trái",
+        "section": "6.3.1. Quan hệ dân tộc và tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 65,
+      "correct_answer": "C",
+      "answer_text": "Đời sống cộng đồng và khối đại đoàn kết toàn dân tộc",
+      "explanation": "Hai phạm vi được nhấn mạnh là cộng đồng và đoàn kết toàn dân tộc.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 255,
+        "pdf_page": 64,
+        "position": "dưới trái",
+        "section": "6.3.1. Quan hệ dân tộc và tôn giáo",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 66,
+      "correct_answer": "D",
+      "answer_text": "Cộng đồng quốc gia – dân tộc thống nhất theo định hướng XHCN",
+      "explanation": "Định hướng chung kết hợp sự thống nhất quốc gia với định hướng XHCN.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 256,
+        "pdf_page": 64,
+        "position": "dưới phải",
+        "section": "6.3.2. Định hướng giải quyết",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 67,
+      "correct_answer": "A",
+      "answer_text": "Tự do tín ngưỡng, tôn giáo của nhân dân và quyền của các dân tộc thiểu số",
+      "explanation": "Một nhóm quyền áp dụng cho nhân dân, nhóm còn lại được nhấn mạnh đối với các dân tộc thiểu số.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 256,
+        "pdf_page": 64,
+        "position": "dưới phải",
+        "section": "6.3.2. Định hướng giải quyết",
+        "related_slides": []
+      }
+    }
+  ]
+}

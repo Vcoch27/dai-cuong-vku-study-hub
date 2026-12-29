@@ -1,0 +1,2291 @@
+{
+  "title": "Dân chủ xã hội chủ nghĩa và nhà nước xã hội chủ nghĩa",
+  "chapter": 4,
+  "total": 63,
+  "instructions": "Chọn một phương án đúng cho mỗi câu. Tra đáp án theo id ở cuối. Số slide in dưới khung, số trang PDF tính từ 1.",
+  "questions": [
+    {
+      "id": 1,
+      "chapter": 4,
+      "question": "Trong từ gốc Hy Lạp chỉ dân chủ, “demos” và “kratos” lần lượt có nghĩa gì?",
+      "options": {
+        "A": "Quyền lực và nhân dân",
+        "B": "Nhân dân và quyền lực",
+        "C": "Nhà nước và quyền lực",
+        "D": "Nhân dân và nhà nước"
+      }
+    },
+    {
+      "id": 2,
+      "chapter": 4,
+      "question": "Thuật ngữ dân chủ xuất hiện ở Hy Lạp cổ đại vào khoảng thời gian nào?",
+      "options": {
+        "A": "Thế kỷ VII–VI trước Công nguyên",
+        "B": "Thế kỷ IX–VIII trước Công nguyên",
+        "C": "Thế kỷ V–IV trước Công nguyên",
+        "D": "Thế kỷ III–II trước Công nguyên"
+      }
+    },
+    {
+      "id": 3,
+      "chapter": 4,
+      "question": "Theo chủ nghĩa Mác – Lênin, xét về phương diện quyền lực, dân chủ có nghĩa gì?",
+      "options": {
+        "A": "Nhân dân là chủ nhân của nhà nước",
+        "B": "Nhà nước là chủ nhân của nhân dân",
+        "C": "Cơ quan hành pháp là chủ thể tối cao",
+        "D": "Cơ quan đại diện là chủ thể tối cao"
+      }
+    },
+    {
+      "id": 4,
+      "chapter": 4,
+      "question": "Tiêu chí phân biệt dân chủ trực tiếp và dân chủ đại diện là gì?",
+      "options": {
+        "A": "Thời điểm công nhận quyền công dân",
+        "B": "Lĩnh vực người dân thực hiện quyền làm chủ",
+        "C": "Phạm vi lãnh thổ áp dụng quyền dân chủ",
+        "D": "Cách người dân thực hiện quyền làm chủ"
+      }
+    },
+    {
+      "id": 5,
+      "chapter": 4,
+      "question": "Trường hợp nào thể hiện dân chủ trực tiếp?",
+      "options": {
+        "A": "Hội đồng nhân dân quyết định theo ủy quyền",
+        "B": "Người được bầu phát biểu thay mặt cộng đồng",
+        "C": "Công dân bỏ phiếu trong cuộc trưng cầu ý dân",
+        "D": "Đại biểu Quốc hội biểu quyết thay mặt cử tri"
+      }
+    },
+    {
+      "id": 6,
+      "chapter": 4,
+      "question": "Nhóm hoạt động nào đều được liệt kê trong phần dân chủ trực tiếp?",
+      "options": {
+        "A": "Sáng kiến công dân, sáng kiến nghị sự, ủy quyền đại biểu",
+        "B": "Sáng kiến công dân, ủy quyền đại biểu, bãi miễn",
+        "C": "Ủy quyền đại biểu, sáng kiến nghị sự, bãi miễn",
+        "D": "Sáng kiến công dân, sáng kiến nghị sự, bãi miễn"
+      }
+    },
+    {
+      "id": 7,
+      "chapter": 4,
+      "question": "Theo định nghĩa chung về dân chủ đại diện trong tổ chức, người đại diện có thể được lựa chọn thế nào?",
+      "options": {
+        "A": "Bầu chọn hoặc chỉ định trong số thành viên",
+        "B": "Chỉ chỉ định từ ngoài tổ chức",
+        "C": "Bầu chọn hoặc chỉ định từ ngoài tổ chức",
+        "D": "Chỉ bầu chọn trong số thành viên"
+      }
+    },
+    {
+      "id": 8,
+      "chapter": 4,
+      "question": "Dân chủ được coi là một nguyên tắc khi xét trên phương diện nào?",
+      "options": {
+        "A": "Lịch sử các kiểu nhà nước",
+        "B": "Hình thái chế độ chính trị",
+        "C": "Nguồn gốc quyền lực nhà nước",
+        "D": "Tổ chức và quản lý xã hội"
+      }
+    },
+    {
+      "id": 9,
+      "chapter": 4,
+      "question": "Hai lĩnh vực dân chủ nào quy định và quyết định dân chủ trong các lĩnh vực còn lại?",
+      "options": {
+        "A": "Kinh tế và chính trị",
+        "B": "Chính trị và tư tưởng",
+        "C": "Văn hóa và xã hội",
+        "D": "Kinh tế và văn hóa"
+      }
+    },
+    {
+      "id": 10,
+      "chapter": 4,
+      "question": "Dân chủ trong kinh tế và chính trị trực tiếp thể hiện hai nhóm quyền nào?",
+      "options": {
+        "A": "Quyền lập pháp và hành pháp",
+        "B": "Quyền đại diện và ủy quyền",
+        "C": "Nhân quyền và dân quyền",
+        "D": "Quyền tư pháp và lập pháp"
+      }
+    },
+    {
+      "id": 11,
+      "chapter": 4,
+      "question": "Theo Hồ Chí Minh, dân chủ trước hết là gì?",
+      "options": {
+        "A": "Một giá trị nhân loại",
+        "B": "Một phương thức đại diện",
+        "C": "Một nguyên tắc quản lý",
+        "D": "Một hình thức nhà nước"
+      }
+    },
+    {
+      "id": 12,
+      "chapter": 4,
+      "question": "Cặp diễn đạt nào thể hiện đầy đủ quan niệm của Hồ Chí Minh về dân chủ?",
+      "options": {
+        "A": "Dân là chủ, dân làm chủ",
+        "B": "Dân là chủ, đại biểu làm chủ",
+        "C": "Dân ủy quyền, nhà nước làm chủ",
+        "D": "Dân giám sát, đại biểu làm chủ"
+      }
+    },
+    {
+      "id": 13,
+      "chapter": 4,
+      "question": "Với tư cách một giá trị xã hội, dân chủ phản ánh điều gì?",
+      "options": {
+        "A": "Trình tự hình thành các chính thể",
+        "B": "Cơ cấu tổ chức của bộ máy nhà nước",
+        "C": "Những quyền cơ bản của con người",
+        "D": "Cách phân công giữa các cơ quan"
+      }
+    },
+    {
+      "id": 14,
+      "chapter": 4,
+      "question": "Xét về chế độ xã hội và lĩnh vực chính trị, dân chủ được hiểu là gì?",
+      "options": {
+        "A": "Một giá trị văn hóa",
+        "B": "Một hình thái nhà nước",
+        "C": "Một phương thức ủy quyền",
+        "D": "Một nguyên tắc quản lý"
+      }
+    },
+    {
+      "id": 15,
+      "chapter": 4,
+      "question": "Ba nền dân chủ với tư cách chế độ chính trị xuất hiện theo trình tự nào?",
+      "options": {
+        "A": "Nguyên thủy → tư sản → XHCN",
+        "B": "Chủ nô → tư sản → XHCN",
+        "C": "Chủ nô → phong kiến → XHCN",
+        "D": "Nguyên thủy → chủ nô → tư sản"
+      }
+    },
+    {
+      "id": 16,
+      "chapter": 4,
+      "question": "Biểu hiện nào cho thấy mầm mống dân chủ khi xã hội chưa có nhà nước?",
+      "options": {
+        "A": "Cử tri giao quyền lập pháp cho đại biểu",
+        "B": "Công dân bầu ra nhà nước dân chủ chủ nô",
+        "C": "Thành viên cộng đồng bầu hoặc bãi miễn người đứng đầu",
+        "D": "Nhà nước tổ chức trưng cầu ý dân"
+      }
+    },
+    {
+      "id": 17,
+      "chapter": 4,
+      "question": "Ph. Ăngghen còn gọi “dân chủ nguyên thủy” bằng tên nào?",
+      "options": {
+        "A": "Dân chủ vô sản",
+        "B": "Dân chủ chủ nô",
+        "C": "Dân chủ quân sự",
+        "D": "Dân chủ đại diện"
+      }
+    },
+    {
+      "id": 18,
+      "chapter": 4,
+      "question": "Hai giai cấp cơ bản khi chế độ chiếm hữu nô lệ ra đời là gì?",
+      "options": {
+        "A": "Chủ nô và nông nô",
+        "B": "Chủ nô và nô lệ",
+        "C": "Địa chủ và nông nô",
+        "D": "Tư sản và vô sản"
+      }
+    },
+    {
+      "id": 19,
+      "chapter": 4,
+      "question": "Nhà nước dân chủ ở Aten cổ đại thuộc kiểu dân chủ nào?",
+      "options": {
+        "A": "Dân chủ chủ nô",
+        "B": "Dân chủ nguyên thủy",
+        "C": "Dân chủ vô sản",
+        "D": "Dân chủ tư sản"
+      }
+    },
+    {
+      "id": 20,
+      "chapter": 4,
+      "question": "Trình tự nào dẫn đến sự tan rã của dân chủ nguyên thủy theo bài giảng?",
+      "options": {
+        "A": "Tư hữu → lực lượng sản xuất phát triển → giai cấp",
+        "B": "Lực lượng sản xuất phát triển → tư hữu → giai cấp",
+        "C": "Lực lượng sản xuất phát triển → giai cấp → tư hữu",
+        "D": "Giai cấp → tư hữu → lực lượng sản xuất phát triển"
+      }
+    },
+    {
+      "id": 21,
+      "chapter": 4,
+      "question": "Giữa dân chủ chủ nô và dân chủ tư sản, sơ đồ lịch sử đặt hình thức chính trị nào?",
+      "options": {
+        "A": "Quân chủ phong kiến chuyên chế",
+        "B": "Dân chủ vô sản",
+        "C": "Quân chủ thời chủ nô",
+        "D": "Dân chủ quân sự nguyên thủy"
+      }
+    },
+    {
+      "id": 22,
+      "chapter": 4,
+      "question": "Vì sao sơ đồ ghi “không còn nền dân chủ” ở xã hội cộng sản chủ nghĩa?",
+      "options": {
+        "A": "Quyền đại diện thay thế quyền trực tiếp",
+        "B": "Giai cấp còn nhưng nhà nước không còn",
+        "C": "Giai cấp và nhà nước không còn",
+        "D": "Nhà nước còn nhưng giai cấp không còn"
+      }
+    },
+    {
+      "id": 23,
+      "chapter": 4,
+      "question": "Theo Lênin, bước chuyển tiếp ngay sau dân chủ tư sản trong quá trình phát triển dân chủ là gì?",
+      "options": {
+        "A": "Sang dân chủ chủ nô",
+        "B": "Sang dân chủ vô sản",
+        "C": "Sang trạng thái không còn dân chủ",
+        "D": "Sang chế độ chuyên chế"
+      }
+    },
+    {
+      "id": 24,
+      "chapter": 4,
+      "question": "Sự ra đời của nền dân chủ XHCN gắn với thắng lợi nào?",
+      "options": {
+        "A": "Cách mạng Nga năm 1905",
+        "B": "Cách mạng tháng Hai Nga năm 1917",
+        "C": "Cách mạng tháng Tám năm 1945",
+        "D": "Cách mạng tháng Mười Nga năm 1917"
+      }
+    },
+    {
+      "id": 25,
+      "chapter": 4,
+      "question": "Hai giai đoạn ra đời của dân chủ XHCN diễn ra theo thứ tự nào?",
+      "options": {
+        "A": "Tổ chức nhà nước XHCN → làm cách mạng giành dân chủ",
+        "B": "Tổ chức nhà nước tư sản → làm cách mạng giành dân chủ",
+        "C": "Giành dân chủ → dùng dân chủ tổ chức nhà nước tư sản",
+        "D": "Giành dân chủ → dùng dân chủ tổ chức nhà nước XHCN"
+      }
+    },
+    {
+      "id": 26,
+      "chapter": 4,
+      "question": "Theo định nghĩa trong bài giảng, dân chủ XHCN cao hơn dân chủ tư sản về mặt nào?",
+      "options": {
+        "A": "Về chất của nền dân chủ",
+        "B": "Về số lượng cơ quan đại diện",
+        "C": "Về số cấp tổ chức nhà nước",
+        "D": "Về thời gian tồn tại của chính thể"
+      }
+    },
+    {
+      "id": 27,
+      "chapter": 4,
+      "question": "Dân chủ và pháp luật trong nền dân chủ XHCN có quan hệ thế nào?",
+      "options": {
+        "A": "Thay thế nhau theo từng giai đoạn",
+        "B": "Thống nhất biện chứng với nhau",
+        "C": "Đối lập nhau trong thực thi quyền lực",
+        "D": "Độc lập tương đối và tách biệt khi thực hiện"
+      }
+    },
+    {
+      "id": 28,
+      "chapter": 4,
+      "question": "Tổ hợp nào mô tả đúng bản chất chính trị của dân chủ XHCN?",
+      "options": {
+        "A": "Bản chất nông dân, tính nhân dân rộng rãi, tính dân tộc sâu sắc",
+        "B": "Bản chất tư sản, tính dân tộc sâu sắc, tính nhân dân rộng rãi",
+        "C": "Bản chất công nhân, tính nhân dân rộng rãi, tính dân tộc sâu sắc",
+        "D": "Bản chất công nhân, tính dân tộc rộng rãi, tính nhân dân hạn chế"
+      }
+    },
+    {
+      "id": 29,
+      "chapter": 4,
+      "question": "Trong nền dân chủ XHCN, ai lãnh đạo và ai làm chủ các quan hệ chính trị?",
+      "options": {
+        "A": "Nhân dân lao động lãnh đạo, Đảng của giai cấp công nhân làm chủ",
+        "B": "Cơ quan hành pháp lãnh đạo, đại biểu dân cử làm chủ",
+        "C": "Đại biểu dân cử lãnh đạo, cơ quan hành pháp làm chủ",
+        "D": "Đảng của giai cấp công nhân lãnh đạo, nhân dân lao động làm chủ"
+      }
+    },
+    {
+      "id": 30,
+      "chapter": 4,
+      "question": "Tại Việt Nam, khi nhân dân ủy quyền cho tổ chức do mình trực tiếp bầu ra, quyền làm chủ được thực hiện theo hình thức nào?",
+      "options": {
+        "A": "Dân chủ trực tiếp",
+        "B": "Dân chủ gián tiếp",
+        "C": "Trưng cầu ý dân",
+        "D": "Sáng kiến công dân"
+      }
+    },
+    {
+      "id": 31,
+      "chapter": 4,
+      "question": "Cặp sở hữu và phân phối nào thể hiện bản chất kinh tế của dân chủ XHCN?",
+      "options": {
+        "A": "Công hữu tư liệu sản xuất chủ yếu, phân phối chủ yếu theo vốn góp",
+        "B": "Tư hữu tư liệu sản xuất chủ yếu, phân phối chủ yếu theo kết quả lao động",
+        "C": "Tư hữu tư liệu sản xuất chủ yếu, phân phối chủ yếu theo nhu cầu",
+        "D": "Công hữu tư liệu sản xuất chủ yếu, phân phối chủ yếu theo kết quả lao động"
+      }
+    },
+    {
+      "id": 32,
+      "chapter": 4,
+      "question": "Hệ tư tưởng nào giữ vai trò chủ đạo đối với các hình thái ý thức xã hội trong nền dân chủ XHCN?",
+      "options": {
+        "A": "Chủ nghĩa xã hội không tưởng",
+        "B": "Chủ nghĩa Mác – Lênin",
+        "C": "Hệ tư tưởng phong kiến",
+        "D": "Hệ tư tưởng tư sản"
+      }
+    },
+    {
+      "id": 33,
+      "chapter": 4,
+      "question": "Cách tiếp cận nào phù hợp với bản chất văn hóa của dân chủ XHCN?",
+      "options": {
+        "A": "Thay thế truyền thống dân tộc bằng các giá trị văn minh mới",
+        "B": "Giữ nguyên mọi truyền thống dân tộc và hạn chế giao lưu văn hóa",
+        "C": "Tiếp thu mọi trào lưu quốc tế và thu hẹp vai trò bản sắc dân tộc",
+        "D": "Phát huy tinh hoa dân tộc và tiếp thu giá trị tiến bộ của nhân loại"
+      }
+    },
+    {
+      "id": 34,
+      "chapter": 4,
+      "question": "Khát vọng xã hội nào được nêu khi mở đầu phần sự ra đời của nhà nước XHCN?",
+      "options": {
+        "A": "Công bằng, tự chủ, đoàn kết và bác ái",
+        "B": "Bình đẳng, thống nhất, tự do và đoàn kết",
+        "C": "Công bằng, dân chủ, bình đẳng và bác ái",
+        "D": "Dân chủ, độc lập, tự chủ và hợp tác"
+      }
+    },
+    {
+      "id": 35,
+      "chapter": 4,
+      "question": "Trong bối cảnh ra đời nhà nước XHCN, tính xã hội hóa ngày càng cao của lực lượng sản xuất mâu thuẫn với điều gì?",
+      "options": {
+        "A": "Chế độ sở hữu xã hội về tư liệu sản xuất chủ yếu",
+        "B": "Quan hệ sản xuất dựa trên tư hữu tư bản về tư liệu sản xuất",
+        "C": "Quan hệ sản xuất dựa trên công hữu tư liệu sản xuất chủ yếu",
+        "D": "Chế độ phân phối theo kết quả lao động trong xã hội mới"
+      }
+    },
+    {
+      "id": 36,
+      "chapter": 4,
+      "question": "Nhà nước XHCN ra đời là kết quả trực tiếp của quá trình nào?",
+      "options": {
+        "A": "Cách mạng của giai cấp vô sản và nhân dân lao động do Đảng Cộng sản lãnh đạo",
+        "B": "Cách mạng của giai cấp tư sản và nông dân do giai cấp tư sản lãnh đạo",
+        "C": "Cải cách của giai cấp tư sản và nhân dân lao động do nhà nước tư sản lãnh đạo",
+        "D": "Cải cách của nhà nước cũ do đại diện các giai cấp cùng lãnh đạo"
+      }
+    },
+    {
+      "id": 37,
+      "chapter": 4,
+      "question": "Vì sao nhà nước mang bản chất giai cấp công nhân có thể đại biểu cho ý chí chung của nhân dân lao động?",
+      "options": {
+        "A": "Thành phần giai cấp công nhân trùng với toàn bộ nhân dân lao động",
+        "B": "Lợi ích riêng của từng tầng lớp đã hoàn toàn đồng nhất",
+        "C": "Mọi giai cấp đã mất đi ngay khi nhà nước mới ra đời",
+        "D": "Lợi ích của công nhân phù hợp với lợi ích chung của nhân dân lao động"
+      }
+    },
+    {
+      "id": 38,
+      "chapter": 4,
+      "question": "Theo bài giảng, sự thống trị chính trị của giai cấp vô sản khác về chất với các giai cấp bóc lột trước đây ở điểm nào?",
+      "options": {
+        "A": "Đa số đối với thiểu số nhằm giải phóng người lao động",
+        "B": "Đa số đối với thiểu số nhằm duy trì địa vị bóc lột",
+        "C": "Thiểu số đối với đa số nhằm duy trì địa vị bóc lột",
+        "D": "Thiểu số đối với đa số nhằm giải phóng người lao động"
+      }
+    },
+    {
+      "id": 39,
+      "chapter": 4,
+      "question": "Trên phương diện kinh tế, mục tiêu hàng đầu của nhà nước XHCN là gì?",
+      "options": {
+        "A": "Tăng tích lũy cho các đơn vị sản xuất nhà nước",
+        "B": "Chăm lo lợi ích của đại đa số nhân dân lao động",
+        "C": "Hoàn thiện hệ thống phân phối theo vốn góp",
+        "D": "Mở rộng quy mô sở hữu của khu vực tập thể"
+      }
+    },
+    {
+      "id": 40,
+      "chapter": 4,
+      "question": "Nền tảng tinh thần của nhà nước XHCN kết hợp lý luận Mác – Lênin với yếu tố nào?",
+      "options": {
+        "A": "Giá trị văn hóa tiến bộ của nhân loại và bản sắc dân tộc",
+        "B": "Giá trị văn hóa tiến bộ của nhân loại và sự đồng nhất dân tộc",
+        "C": "Toàn bộ tập quán truyền thống và sự đồng nhất văn hóa",
+        "D": "Toàn bộ hệ tư tưởng trước đây và bản sắc dân tộc"
+      }
+    },
+    {
+      "id": 41,
+      "chapter": 4,
+      "question": "Phân chia chức năng nhà nước thành đối nội và đối ngoại dựa trên tiêu chí nào?",
+      "options": {
+        "A": "Cấp thực hiện quyền lực",
+        "B": "Lĩnh vực tác động của quyền lực",
+        "C": "Tính chất của quyền lực",
+        "D": "Phạm vi tác động của quyền lực"
+      }
+    },
+    {
+      "id": 42,
+      "chapter": 4,
+      "question": "Nếu căn cứ vào lĩnh vực tác động của quyền lực, chức năng nhà nước được chia thành những nhóm nào?",
+      "options": {
+        "A": "Chính trị, đối nội, tổ chức xây dựng",
+        "B": "Trấn áp, đối ngoại, tổ chức xây dựng",
+        "C": "Kinh tế, chính trị, văn hóa – xã hội",
+        "D": "Kinh tế, đối ngoại, văn hóa – xã hội"
+      }
+    },
+    {
+      "id": 43,
+      "chapter": 4,
+      "question": "Theo tính chất quyền lực nhà nước, cặp chức năng nào được ghép đúng với nội dung của nó?",
+      "options": {
+        "A": "Giai cấp – đối nội, xã hội – đối ngoại",
+        "B": "Giai cấp – đối ngoại, xã hội – đối nội",
+        "C": "Giai cấp – trấn áp, xã hội – tổ chức và xây dựng",
+        "D": "Giai cấp – tổ chức và xây dựng, xã hội – trấn áp"
+      }
+    },
+    {
+      "id": 44,
+      "chapter": 4,
+      "question": "Nội dung chủ yếu và mục đích cuối cùng của nhà nước XHCN là gì?",
+      "options": {
+        "A": "Cải tạo xã hội cũ, xây dựng thành công xã hội mới",
+        "B": "Mở rộng quan hệ đối ngoại, thu hẹp chức năng đối nội",
+        "C": "Củng cố bộ máy trấn áp, duy trì sự phân chia giai cấp",
+        "D": "Phân công quyền lực, tăng số lượng cơ quan quản lý"
+      }
+    },
+    {
+      "id": 45,
+      "chapter": 4,
+      "question": "Quan hệ giữa dân chủ XHCN và nhà nước XHCN được diễn đạt đúng như thế nào?",
+      "options": {
+        "A": "Dân chủ là cơ quan quản lý, nhà nước là nguyên tắc tổ chức",
+        "B": "Nhà nước là nền tảng, dân chủ là công cụ thực thi quyền nhà nước",
+        "C": "Dân chủ là nền tảng, nhà nước là công cụ thực thi quyền làm chủ",
+        "D": "Nhà nước là chủ thể làm chủ, dân chủ là phương thức ủy quyền"
+      }
+    },
+    {
+      "id": 46,
+      "chapter": 4,
+      "question": "Theo phần về Việt Nam, mỗi thành viên xã hội tham gia nền dân chủ XHCN với hai tư cách nào?",
+      "options": {
+        "A": "Công dân và người làm chủ",
+        "B": "Người đại diện và người quản lý",
+        "C": "Người quản lý và người giám sát",
+        "D": "Công dân và người được ủy quyền"
+      }
+    },
+    {
+      "id": 47,
+      "chapter": 4,
+      "question": "Trong cụm “dân giàu, nước mạnh, dân chủ, công bằng, văn minh”, dân chủ được nhấn mạnh ở vai trò nào?",
+      "options": {
+        "A": "Phương thức giám sát",
+        "B": "Mục tiêu của chế độ",
+        "C": "Động lực xây dựng chế độ",
+        "D": "Nguyên tắc phân cấp"
+      }
+    },
+    {
+      "id": 48,
+      "chapter": 4,
+      "question": "“Do nhân dân làm chủ, quyền lực thuộc về nhân dân” làm rõ nội dung nào của chế độ XHCN ở Việt Nam?",
+      "options": {
+        "A": "Cơ chế phân công quyền lực",
+        "B": "Bản chất của chế độ",
+        "C": "Động lực xây dựng chế độ",
+        "D": "Mục tiêu phát triển kinh tế"
+      }
+    },
+    {
+      "id": 49,
+      "chapter": 4,
+      "question": "Khi nhấn mạnh việc phát huy sức mạnh của nhân dân và dân tộc để xây dựng CNXH, dân chủ được xem là gì?",
+      "options": {
+        "A": "Hình thức nhà nước",
+        "B": "Cơ chế phân cấp",
+        "C": "Động lực",
+        "D": "Mục tiêu"
+      }
+    },
+    {
+      "id": 50,
+      "chapter": 4,
+      "question": "Dân chủ gắn với pháp luật được cụ thể hóa bằng yêu cầu nào?",
+      "options": {
+        "A": "Gắn với bầu cử, ủy quyền",
+        "B": "Gắn với giám sát, phản biện",
+        "C": "Gắn với kỷ luật, kỷ cương",
+        "D": "Gắn với phân công, phân cấp"
+      }
+    },
+    {
+      "id": 51,
+      "chapter": 4,
+      "question": "Dân chủ phải được thực hiện trong đời sống thực tiễn ở phạm vi nào?",
+      "options": {
+        "A": "Cấp trung ương trong lĩnh vực quản lý",
+        "B": "Tất cả các cấp và mọi lĩnh vực",
+        "C": "Cấp cơ sở trong mọi lĩnh vực",
+        "D": "Mọi cấp trong riêng lĩnh vực chính trị"
+      }
+    },
+    {
+      "id": 52,
+      "chapter": 4,
+      "question": "Theo quan niệm chung về nhà nước pháp quyền, yêu cầu nào áp dụng cho mọi công dân?",
+      "options": {
+        "A": "Được ủy quyền, ban hành và thi hành pháp luật",
+        "B": "Được phân cấp, kiểm soát và xét xử vi phạm",
+        "C": "Được giáo dục, ban hành và giải thích pháp luật",
+        "D": "Được giáo dục, hiểu biết và tuân thủ pháp luật"
+      }
+    },
+    {
+      "id": 53,
+      "chapter": 4,
+      "question": "Cơ sở tổ chức và hoạt động của Nhà nước pháp quyền XHCN Việt Nam là gì?",
+      "options": {
+        "A": "Hiến pháp và pháp luật",
+        "B": "Nghị quyết và tập quán địa phương",
+        "C": "Phong tục và quy ước cộng đồng",
+        "D": "Quy ước và chuẩn mực đạo đức"
+      }
+    },
+    {
+      "id": 54,
+      "chapter": 4,
+      "question": "Quyền lực nhà nước ở Việt Nam được tổ chức theo nguyên tắc nào giữa lập pháp, hành pháp và tư pháp?",
+      "options": {
+        "A": "Thống nhất, có phân công nhưng không kiểm soát",
+        "B": "Tách biệt, có phối hợp nhưng không phân công",
+        "C": "Tách biệt, có phân công và không phối hợp",
+        "D": "Thống nhất, có phân công, phối hợp và kiểm soát"
+      }
+    },
+    {
+      "id": 55,
+      "chapter": 4,
+      "question": "Bài giảng dẫn điều nào của Hiến pháp năm 2013 khi nói về vai trò lãnh đạo của Đảng Cộng sản Việt Nam?",
+      "options": {
+        "A": "Điều 4",
+        "B": "Điều 2",
+        "C": "Điều 3",
+        "D": "Điều 5"
+      }
+    },
+    {
+      "id": 56,
+      "chapter": 4,
+      "question": "Phương châm nào được dẫn khi nói về sự giám sát của nhân dân đối với Nhà nước?",
+      "options": {
+        "A": "Dân bàn, dân biết, dân kiểm tra, dân làm",
+        "B": "Dân biết, dân bàn, dân làm, dân kiểm tra",
+        "C": "Dân biết, dân làm, dân bàn, dân kiểm tra",
+        "D": "Dân bàn, dân kiểm tra, dân biết, dân làm"
+      }
+    },
+    {
+      "id": 57,
+      "chapter": 4,
+      "question": "Trong đặc điểm về tôn trọng quyền con người, con người được đặt ở vị trí nào?",
+      "options": {
+        "A": "Chủ thể và phương tiện của quản lý",
+        "B": "Đối tượng và nguồn lực của quản lý",
+        "C": "Đối tượng và công cụ của sự phát triển",
+        "D": "Chủ thể và trung tâm của sự phát triển"
+      }
+    },
+    {
+      "id": 58,
+      "chapter": 4,
+      "question": "Nguyên tắc nào cho phép phân cấp nhưng vẫn bảo đảm sự chỉ đạo thống nhất của Trung ương?",
+      "options": {
+        "A": "Tự quản độc lập",
+        "B": "Tập trung dân chủ",
+        "C": "Tập trung không phân cấp",
+        "D": "Phân quyền tuyệt đối"
+      }
+    },
+    {
+      "id": 59,
+      "chapter": 4,
+      "question": "Theo phần tổng kết, Nhà nước pháp quyền XHCN Việt Nam là công cụ chủ yếu để Đảng thực hiện nhiệm vụ nào?",
+      "options": {
+        "A": "Thực hiện dân chủ trực tiếp",
+        "B": "Tổ chức phản biện xã hội",
+        "C": "Định hướng đi lên CNXH",
+        "D": "Phân cấp quản lý hành chính"
+      }
+    },
+    {
+      "id": 60,
+      "chapter": 4,
+      "question": "Điều kiện tiên quyết để xây dựng nền dân chủ XHCN Việt Nam là gì?",
+      "options": {
+        "A": "Xây dựng Nhà nước pháp quyền XHCN vững mạnh",
+        "B": "Nâng cao vai trò của các tổ chức chính trị – xã hội",
+        "C": "Hoàn thiện hệ thống giám sát và phản biện xã hội",
+        "D": "Xây dựng Đảng Cộng sản Việt Nam trong sạch, vững mạnh"
+      }
+    },
+    {
+      "id": 61,
+      "chapter": 4,
+      "question": "Cần từng bước hoàn thiện hệ thống nào để phát huy quyền làm chủ của nhân dân?",
+      "options": {
+        "A": "Đào tạo và tuyển dụng công chức",
+        "B": "Phân công và phân cấp hành chính",
+        "C": "Lập pháp và tổ chức xét xử",
+        "D": "Giám sát và phản biện xã hội"
+      }
+    },
+    {
+      "id": 62,
+      "chapter": 4,
+      "question": "Cải cách Nhà nước trong nhóm giải pháp cuối chương tập trung vào hai mặt nào?",
+      "options": {
+        "A": "Cơ cấu và tiêu chuẩn công chức",
+        "B": "Tổ chức và phương thức bầu cử",
+        "C": "Thể chế và phương thức hoạt động",
+        "D": "Phân cấp và cơ chế giám sát"
+      }
+    },
+    {
+      "id": 63,
+      "chapter": 4,
+      "question": "Cặp giải pháp nào được nêu cùng với cải cách thể chế và phương thức hoạt động của Nhà nước?",
+      "options": {
+        "A": "Hoàn thiện hệ thống phản biện xã hội và phòng chống tham nhũng",
+        "B": "Xây dựng đội ngũ cán bộ có năng lực và mở rộng dân chủ trực tiếp",
+        "C": "Xây dựng đội ngũ cán bộ trong sạch, có năng lực và phòng chống tham nhũng",
+        "D": "Nâng cao vai trò các tổ chức chính trị – xã hội và đào tạo công chức"
+      }
+    }
+  ],
+  "slide_index": [
+    {
+      "slide": 110,
+      "pdf_page": 28,
+      "position": "trên phải",
+      "section": "4.1.1. Quan niệm về dân chủ",
+      "question_ids": [
+        1
+      ]
+    },
+    {
+      "slide": 111,
+      "pdf_page": 28,
+      "position": "dưới trái",
+      "section": "4.1.1. Quan niệm về dân chủ",
+      "question_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "slide": 112,
+      "pdf_page": 28,
+      "position": "dưới phải",
+      "section": "4.1.1. Quan niệm về dân chủ",
+      "question_ids": [
+        3
+      ]
+    },
+    {
+      "slide": 113,
+      "pdf_page": 29,
+      "position": "trên trái",
+      "section": "4.1.1. Quan niệm về dân chủ",
+      "question_ids": [
+        4,
+        14
+      ]
+    },
+    {
+      "slide": 114,
+      "pdf_page": 29,
+      "position": "trên phải",
+      "section": "4.1.1. Quan niệm về dân chủ",
+      "question_ids": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "slide": 115,
+      "pdf_page": 29,
+      "position": "dưới trái",
+      "section": "4.1.1. Quan niệm về dân chủ",
+      "question_ids": [
+        4,
+        7
+      ]
+    },
+    {
+      "slide": 116,
+      "pdf_page": 29,
+      "position": "dưới phải",
+      "section": "4.1.1. Quan niệm về dân chủ",
+      "question_ids": [
+        8
+      ]
+    },
+    {
+      "slide": 117,
+      "pdf_page": 30,
+      "position": "trên trái",
+      "section": "4.1.1. Quan niệm về dân chủ",
+      "question_ids": [
+        9,
+        10
+      ]
+    },
+    {
+      "slide": 118,
+      "pdf_page": 30,
+      "position": "trên phải",
+      "section": "4.1.1. Quan niệm về dân chủ",
+      "question_ids": [
+        11
+      ]
+    },
+    {
+      "slide": 119,
+      "pdf_page": 30,
+      "position": "dưới trái",
+      "section": "4.1.1. Quan niệm về dân chủ",
+      "question_ids": [
+        11,
+        12
+      ]
+    },
+    {
+      "slide": 120,
+      "pdf_page": 30,
+      "position": "dưới phải",
+      "section": "4.1.1. Quan niệm về dân chủ",
+      "question_ids": [
+        13
+      ]
+    },
+    {
+      "slide": 121,
+      "pdf_page": 31,
+      "position": "trên trái",
+      "section": "4.1.1. Quan niệm về dân chủ",
+      "question_ids": [
+        3,
+        8,
+        14
+      ]
+    },
+    {
+      "slide": 122,
+      "pdf_page": 31,
+      "position": "trên phải",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        15
+      ]
+    },
+    {
+      "slide": 123,
+      "pdf_page": 31,
+      "position": "dưới trái",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        15
+      ]
+    },
+    {
+      "slide": 124,
+      "pdf_page": 31,
+      "position": "dưới phải",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        16
+      ]
+    },
+    {
+      "slide": 125,
+      "pdf_page": 32,
+      "position": "trên trái",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        16
+      ]
+    },
+    {
+      "slide": 126,
+      "pdf_page": 32,
+      "position": "trên phải",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        16
+      ]
+    },
+    {
+      "slide": 127,
+      "pdf_page": 32,
+      "position": "dưới trái",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        17
+      ]
+    },
+    {
+      "slide": 128,
+      "pdf_page": 32,
+      "position": "dưới phải",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        18
+      ]
+    },
+    {
+      "slide": 129,
+      "pdf_page": 33,
+      "position": "trên trái",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        18
+      ]
+    },
+    {
+      "slide": 130,
+      "pdf_page": 33,
+      "position": "trên phải",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        18
+      ]
+    },
+    {
+      "slide": 131,
+      "pdf_page": 33,
+      "position": "dưới trái",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        18
+      ]
+    },
+    {
+      "slide": 132,
+      "pdf_page": 33,
+      "position": "dưới phải",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        19
+      ]
+    },
+    {
+      "slide": 133,
+      "pdf_page": 34,
+      "position": "trên trái",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        20
+      ]
+    },
+    {
+      "slide": 134,
+      "pdf_page": 34,
+      "position": "trên phải",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        21
+      ]
+    },
+    {
+      "slide": 135,
+      "pdf_page": 34,
+      "position": "dưới trái",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        21
+      ]
+    },
+    {
+      "slide": 136,
+      "pdf_page": 34,
+      "position": "dưới phải",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        15
+      ]
+    },
+    {
+      "slide": 137,
+      "pdf_page": 35,
+      "position": "trên trái",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        15
+      ]
+    },
+    {
+      "slide": 138,
+      "pdf_page": 35,
+      "position": "trên phải",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        22
+      ]
+    },
+    {
+      "slide": 139,
+      "pdf_page": 35,
+      "position": "dưới trái",
+      "section": "4.1.1. Sự ra đời các nền dân chủ",
+      "question_ids": [
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "slide": 140,
+      "pdf_page": 35,
+      "position": "dưới phải",
+      "section": "4.1.2. Dân chủ XHCN",
+      "question_ids": [
+        24
+      ]
+    },
+    {
+      "slide": 141,
+      "pdf_page": 36,
+      "position": "trên trái",
+      "section": "4.1.2. Dân chủ XHCN",
+      "question_ids": [
+        24,
+        25
+      ]
+    },
+    {
+      "slide": 142,
+      "pdf_page": 36,
+      "position": "trên phải",
+      "section": "4.1.2. Dân chủ XHCN",
+      "question_ids": [
+        26,
+        27
+      ]
+    },
+    {
+      "slide": 143,
+      "pdf_page": 36,
+      "position": "dưới trái",
+      "section": "4.1.2. Dân chủ XHCN",
+      "question_ids": [
+        28,
+        29
+      ]
+    },
+    {
+      "slide": 144,
+      "pdf_page": 36,
+      "position": "dưới phải",
+      "section": "4.1.2. Dân chủ XHCN",
+      "question_ids": [
+        30
+      ]
+    },
+    {
+      "slide": 145,
+      "pdf_page": 37,
+      "position": "trên trái",
+      "section": "4.1.2. Dân chủ XHCN",
+      "question_ids": [
+        31
+      ]
+    },
+    {
+      "slide": 146,
+      "pdf_page": 37,
+      "position": "trên phải",
+      "section": "4.1.2. Dân chủ XHCN",
+      "question_ids": [
+        32,
+        33
+      ]
+    },
+    {
+      "slide": 147,
+      "pdf_page": 37,
+      "position": "dưới trái",
+      "section": "4.2. Nhà nước XHCN",
+      "question_ids": [
+        34
+      ]
+    },
+    {
+      "slide": 148,
+      "pdf_page": 37,
+      "position": "dưới phải",
+      "section": "4.2. Nhà nước XHCN",
+      "question_ids": [
+        35
+      ]
+    },
+    {
+      "slide": 149,
+      "pdf_page": 38,
+      "position": "trên trái",
+      "section": "4.2. Nhà nước XHCN",
+      "question_ids": [
+        36
+      ]
+    },
+    {
+      "slide": 150,
+      "pdf_page": 38,
+      "position": "trên phải",
+      "section": "4.2. Nhà nước XHCN",
+      "question_ids": [
+        37
+      ]
+    },
+    {
+      "slide": 151,
+      "pdf_page": 38,
+      "position": "dưới trái",
+      "section": "4.2. Nhà nước XHCN",
+      "question_ids": [
+        37,
+        38
+      ]
+    },
+    {
+      "slide": 152,
+      "pdf_page": 38,
+      "position": "dưới phải",
+      "section": "4.2. Nhà nước XHCN",
+      "question_ids": [
+        39
+      ]
+    },
+    {
+      "slide": 153,
+      "pdf_page": 39,
+      "position": "trên trái",
+      "section": "4.2. Nhà nước XHCN",
+      "question_ids": [
+        33,
+        40
+      ]
+    },
+    {
+      "slide": 154,
+      "pdf_page": 39,
+      "position": "trên phải",
+      "section": "4.2. Chức năng nhà nước",
+      "question_ids": [
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "slide": 155,
+      "pdf_page": 39,
+      "position": "dưới trái",
+      "section": "4.2. Chức năng nhà nước",
+      "question_ids": [
+        44
+      ]
+    },
+    {
+      "slide": 156,
+      "pdf_page": 39,
+      "position": "dưới phải",
+      "section": "4.2.2. Dân chủ và nhà nước XHCN",
+      "question_ids": [
+        45
+      ]
+    },
+    {
+      "slide": 157,
+      "pdf_page": 40,
+      "position": "trên trái",
+      "section": "4.2.2. Dân chủ và nhà nước XHCN",
+      "question_ids": [
+        45
+      ]
+    },
+    {
+      "slide": 158,
+      "pdf_page": 40,
+      "position": "trên phải",
+      "section": "4.3.1. Dân chủ XHCN ở Việt Nam",
+      "question_ids": [
+        46
+      ]
+    },
+    {
+      "slide": 159,
+      "pdf_page": 40,
+      "position": "dưới trái",
+      "section": "4.3.1. Dân chủ XHCN ở Việt Nam",
+      "question_ids": [
+        46
+      ]
+    },
+    {
+      "slide": 160,
+      "pdf_page": 40,
+      "position": "dưới phải",
+      "section": "4.3.1. Dân chủ XHCN ở Việt Nam",
+      "question_ids": [
+        47,
+        48,
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "slide": 161,
+      "pdf_page": 41,
+      "position": "trên trái",
+      "section": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam",
+      "question_ids": [
+        52,
+        54
+      ]
+    },
+    {
+      "slide": 162,
+      "pdf_page": 41,
+      "position": "trên phải",
+      "section": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam",
+      "question_ids": [
+        53,
+        54
+      ]
+    },
+    {
+      "slide": 163,
+      "pdf_page": 41,
+      "position": "dưới trái",
+      "section": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam",
+      "question_ids": [
+        55,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "slide": 164,
+      "pdf_page": 41,
+      "position": "dưới phải",
+      "section": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam",
+      "question_ids": [
+        59
+      ]
+    },
+    {
+      "slide": 165,
+      "pdf_page": 42,
+      "position": "trên trái",
+      "section": "4.3.3. Phát huy dân chủ và xây dựng Nhà nước pháp quyền",
+      "question_ids": [
+        60,
+        61
+      ]
+    },
+    {
+      "slide": 166,
+      "pdf_page": 42,
+      "position": "trên phải",
+      "section": "4.3.3. Phát huy dân chủ và xây dựng Nhà nước pháp quyền",
+      "question_ids": [
+        62,
+        63
+      ]
+    }
+  ],
+  "answer_key": [
+    {
+      "id": 1,
+      "correct_answer": "B",
+      "answer_text": "Nhân dân và quyền lực",
+      "explanation": "Demos là nhân dân, kratos chỉ sự cai trị hoặc quyền lực.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 110,
+        "pdf_page": 28,
+        "position": "trên phải",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": [
+          {
+            "slide": 111,
+            "pdf_page": 28,
+            "position": "dưới trái",
+            "section": "4.1.1. Quan niệm về dân chủ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "correct_answer": "A",
+      "answer_text": "Thế kỷ VII–VI trước Công nguyên",
+      "explanation": "Bài giảng đặt sự ra đời của thuật ngữ vào khoảng thế kỷ VII–VI trước Công nguyên.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 111,
+        "pdf_page": 28,
+        "position": "dưới trái",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 3,
+      "correct_answer": "A",
+      "answer_text": "Nhân dân là chủ nhân của nhà nước",
+      "explanation": "Quyền lực thuộc về nhân dân, kể cả khi được thực hiện qua đại diện.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 112,
+        "pdf_page": 28,
+        "position": "dưới phải",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": [
+          {
+            "slide": 121,
+            "pdf_page": 31,
+            "position": "trên trái",
+            "section": "4.1.1. Quan niệm về dân chủ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "correct_answer": "D",
+      "answer_text": "Cách người dân thực hiện quyền làm chủ",
+      "explanation": "Điểm phân biệt là tự thể hiện ý chí hay thông qua người đại diện.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 113,
+        "pdf_page": 29,
+        "position": "trên trái",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": [
+          {
+            "slide": 114,
+            "pdf_page": 29,
+            "position": "trên phải",
+            "section": "4.1.1. Quan niệm về dân chủ"
+          },
+          {
+            "slide": 115,
+            "pdf_page": 29,
+            "position": "dưới trái",
+            "section": "4.1.1. Quan niệm về dân chủ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "correct_answer": "C",
+      "answer_text": "Công dân bỏ phiếu trong cuộc trưng cầu ý dân",
+      "explanation": "Trưng cầu ý dân cho phép công dân trực tiếp thể hiện ý chí.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 114,
+        "pdf_page": 29,
+        "position": "trên phải",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 6,
+      "correct_answer": "D",
+      "answer_text": "Sáng kiến công dân, sáng kiến nghị sự, bãi miễn",
+      "explanation": "Ủy quyền cho đại biểu là dấu hiệu của dân chủ đại diện.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 114,
+        "pdf_page": 29,
+        "position": "trên phải",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 7,
+      "correct_answer": "A",
+      "answer_text": "Bầu chọn hoặc chỉ định trong số thành viên",
+      "explanation": "Định nghĩa chung cho phép bầu chọn hoặc chỉ định thành viên làm đại diện.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 115,
+        "pdf_page": 29,
+        "position": "dưới trái",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 8,
+      "correct_answer": "D",
+      "answer_text": "Tổ chức và quản lý xã hội",
+      "explanation": "Trong tổ chức và quản lý, dân chủ định hướng cách thức hoạt động.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 116,
+        "pdf_page": 29,
+        "position": "dưới phải",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": [
+          {
+            "slide": 121,
+            "pdf_page": 31,
+            "position": "trên trái",
+            "section": "4.1.1. Quan niệm về dân chủ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "correct_answer": "A",
+      "answer_text": "Kinh tế và chính trị",
+      "explanation": "Dân chủ kinh tế và chính trị giữ vị trí hàng đầu, chi phối đời sống xã hội và tinh thần.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 117,
+        "pdf_page": 30,
+        "position": "trên trái",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 10,
+      "correct_answer": "C",
+      "answer_text": "Nhân quyền và dân quyền",
+      "explanation": "Nhân quyền là quyền con người, dân quyền là quyền công dân.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 117,
+        "pdf_page": 30,
+        "position": "trên trái",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 11,
+      "correct_answer": "A",
+      "answer_text": "Một giá trị nhân loại",
+      "explanation": "Cụm “trước hết” gắn với cách nhìn dân chủ như một giá trị nhân loại.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 118,
+        "pdf_page": 30,
+        "position": "trên phải",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": [
+          {
+            "slide": 119,
+            "pdf_page": 30,
+            "position": "dưới trái",
+            "section": "4.1.1. Quan niệm về dân chủ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "correct_answer": "A",
+      "answer_text": "Dân là chủ, dân làm chủ",
+      "explanation": "Hai vế nêu địa vị của dân và việc thực hiện quyền làm chủ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 119,
+        "pdf_page": 30,
+        "position": "dưới trái",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 13,
+      "correct_answer": "C",
+      "answer_text": "Những quyền cơ bản của con người",
+      "explanation": "Giá trị xã hội của dân chủ được nhận diện qua quyền cơ bản của con người.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 120,
+        "pdf_page": 30,
+        "position": "dưới phải",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 14,
+      "correct_answer": "B",
+      "answer_text": "Một hình thái nhà nước",
+      "explanation": "Ở phương diện này, dân chủ là chính thể hay chế độ dân chủ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 121,
+        "pdf_page": 31,
+        "position": "trên trái",
+        "section": "4.1.1. Quan niệm về dân chủ",
+        "related_slides": [
+          {
+            "slide": 113,
+            "pdf_page": 29,
+            "position": "trên trái",
+            "section": "4.1.1. Quan niệm về dân chủ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "correct_answer": "B",
+      "answer_text": "Chủ nô → tư sản → XHCN",
+      "explanation": "Dân chủ nguyên thủy mới là mầm mống, còn phong kiến gắn với quân chủ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 123,
+        "pdf_page": 31,
+        "position": "dưới trái",
+        "section": "4.1.1. Sự ra đời các nền dân chủ",
+        "related_slides": [
+          {
+            "slide": 122,
+            "pdf_page": 31,
+            "position": "trên phải",
+            "section": "4.1.1. Sự ra đời các nền dân chủ"
+          },
+          {
+            "slide": 136,
+            "pdf_page": 34,
+            "position": "dưới phải",
+            "section": "4.1.1. Sự ra đời các nền dân chủ"
+          },
+          {
+            "slide": 137,
+            "pdf_page": 35,
+            "position": "trên trái",
+            "section": "4.1.1. Sự ra đời các nền dân chủ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "correct_answer": "C",
+      "answer_text": "Thành viên cộng đồng bầu hoặc bãi miễn người đứng đầu",
+      "explanation": "Cộng đồng tự tổ chức hoạt động chung và lựa chọn người đứng đầu.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 124,
+        "pdf_page": 31,
+        "position": "dưới phải",
+        "section": "4.1.1. Sự ra đời các nền dân chủ",
+        "related_slides": [
+          {
+            "slide": 125,
+            "pdf_page": 32,
+            "position": "trên trái",
+            "section": "4.1.1. Sự ra đời các nền dân chủ"
+          },
+          {
+            "slide": 126,
+            "pdf_page": 32,
+            "position": "trên phải",
+            "section": "4.1.1. Sự ra đời các nền dân chủ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "correct_answer": "C",
+      "answer_text": "Dân chủ quân sự",
+      "explanation": "Dân chủ quân sự là tên khác của hình thức manh nha thời nguyên thủy.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 127,
+        "pdf_page": 32,
+        "position": "dưới trái",
+        "section": "4.1.1. Sự ra đời các nền dân chủ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 18,
+      "correct_answer": "B",
+      "answer_text": "Chủ nô và nô lệ",
+      "explanation": "Sự phân chia thành chủ nô và nô lệ gắn với nền dân chủ chủ nô.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 130,
+        "pdf_page": 33,
+        "position": "trên phải",
+        "section": "4.1.1. Sự ra đời các nền dân chủ",
+        "related_slides": [
+          {
+            "slide": 131,
+            "pdf_page": 33,
+            "position": "dưới trái",
+            "section": "4.1.1. Sự ra đời các nền dân chủ"
+          },
+          {
+            "slide": 128,
+            "pdf_page": 32,
+            "position": "dưới phải",
+            "section": "4.1.1. Sự ra đời các nền dân chủ"
+          },
+          {
+            "slide": 129,
+            "pdf_page": 33,
+            "position": "trên trái",
+            "section": "4.1.1. Sự ra đời các nền dân chủ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "correct_answer": "A",
+      "answer_text": "Dân chủ chủ nô",
+      "explanation": "Giai cấp chủ nô lập ra nhà nước dân chủ ở Aten.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 132,
+        "pdf_page": 33,
+        "position": "dưới phải",
+        "section": "4.1.1. Sự ra đời các nền dân chủ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 20,
+      "correct_answer": "B",
+      "answer_text": "Lực lượng sản xuất phát triển → tư hữu → giai cấp",
+      "explanation": "Sự phát triển sản xuất dẫn tới tư hữu, sau đó xã hội phân chia giai cấp.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 133,
+        "pdf_page": 34,
+        "position": "trên trái",
+        "section": "4.1.1. Sự ra đời các nền dân chủ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 21,
+      "correct_answer": "A",
+      "answer_text": "Quân chủ phong kiến chuyên chế",
+      "explanation": "Chế độ phong kiến được gắn với nền quân chủ chuyên chế.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 134,
+        "pdf_page": 34,
+        "position": "trên phải",
+        "section": "4.1.1. Sự ra đời các nền dân chủ",
+        "related_slides": [
+          {
+            "slide": 135,
+            "pdf_page": 34,
+            "position": "dưới trái",
+            "section": "4.1.1. Sự ra đời các nền dân chủ"
+          },
+          {
+            "slide": 139,
+            "pdf_page": 35,
+            "position": "dưới trái",
+            "section": "4.1.1. Sự ra đời các nền dân chủ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "correct_answer": "C",
+      "answer_text": "Giai cấp và nhà nước không còn",
+      "explanation": "Dân chủ ở đây được xét với tư cách một hình thái nhà nước.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 138,
+        "pdf_page": 35,
+        "position": "trên phải",
+        "section": "4.1.1. Sự ra đời các nền dân chủ",
+        "related_slides": [
+          {
+            "slide": 139,
+            "pdf_page": 35,
+            "position": "dưới trái",
+            "section": "4.1.1. Sự ra đời các nền dân chủ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "correct_answer": "B",
+      "answer_text": "Sang dân chủ vô sản",
+      "explanation": "Trong trình tự của Lênin, dân chủ vô sản nằm giữa dân chủ tư sản và trạng thái không còn dân chủ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 139,
+        "pdf_page": 35,
+        "position": "dưới trái",
+        "section": "4.1.1. Sự ra đời các nền dân chủ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 24,
+      "correct_answer": "D",
+      "answer_text": "Cách mạng tháng Mười Nga năm 1917",
+      "explanation": "Mốc được nêu là sau thắng lợi của Cách mạng tháng Mười Nga.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 141,
+        "pdf_page": 36,
+        "position": "trên trái",
+        "section": "4.1.2. Dân chủ XHCN",
+        "related_slides": [
+          {
+            "slide": 140,
+            "pdf_page": 35,
+            "position": "dưới phải",
+            "section": "4.1.2. Dân chủ XHCN"
+          }
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "correct_answer": "D",
+      "answer_text": "Giành dân chủ → dùng dân chủ tổ chức nhà nước XHCN",
+      "explanation": "Công nhân giành dân chủ trước rồi dùng dân chủ tổ chức nhà nước của công nhân và nhân dân lao động.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 141,
+        "pdf_page": 36,
+        "position": "trên trái",
+        "section": "4.1.2. Dân chủ XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 26,
+      "correct_answer": "A",
+      "answer_text": "Về chất của nền dân chủ",
+      "explanation": "Định nghĩa nhấn mạnh sự khác biệt về chất gắn với quyền làm chủ của nhân dân.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 142,
+        "pdf_page": 36,
+        "position": "trên phải",
+        "section": "4.1.2. Dân chủ XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 27,
+      "correct_answer": "B",
+      "answer_text": "Thống nhất biện chứng với nhau",
+      "explanation": "Dân chủ được thực hiện bằng nhà nước pháp quyền XHCN trong sự thống nhất với pháp luật.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 142,
+        "pdf_page": 36,
+        "position": "trên phải",
+        "section": "4.1.2. Dân chủ XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 28,
+      "correct_answer": "C",
+      "answer_text": "Bản chất công nhân, tính nhân dân rộng rãi, tính dân tộc sâu sắc",
+      "explanation": "Bản chất giai cấp công nhân kết hợp với tính nhân dân và tính dân tộc.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 143,
+        "pdf_page": 36,
+        "position": "dưới trái",
+        "section": "4.1.2. Dân chủ XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 29,
+      "correct_answer": "D",
+      "answer_text": "Đảng của giai cấp công nhân lãnh đạo, nhân dân lao động làm chủ",
+      "explanation": "Đảng Mác – Lênin giữ vai trò lãnh đạo, quyền làm chủ thuộc nhân dân lao động.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 143,
+        "pdf_page": 36,
+        "position": "dưới trái",
+        "section": "4.1.2. Dân chủ XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 30,
+      "correct_answer": "B",
+      "answer_text": "Dân chủ gián tiếp",
+      "explanation": "Tổ chức được bầu thay mặt nhân dân thực hiện quyền lực nên đây là dân chủ đại diện.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 144,
+        "pdf_page": 36,
+        "position": "dưới phải",
+        "section": "4.1.2. Dân chủ XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 31,
+      "correct_answer": "D",
+      "answer_text": "Công hữu tư liệu sản xuất chủ yếu, phân phối chủ yếu theo kết quả lao động",
+      "explanation": "Hai từ khóa là công hữu và kết quả lao động.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 145,
+        "pdf_page": 37,
+        "position": "trên trái",
+        "section": "4.1.2. Dân chủ XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 32,
+      "correct_answer": "B",
+      "answer_text": "Chủ nghĩa Mác – Lênin",
+      "explanation": "Bài giảng xác định hệ tư tưởng của giai cấp công nhân là chủ nghĩa Mác – Lênin.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 146,
+        "pdf_page": 37,
+        "position": "trên phải",
+        "section": "4.1.2. Dân chủ XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 33,
+      "correct_answer": "D",
+      "answer_text": "Phát huy tinh hoa dân tộc và tiếp thu giá trị tiến bộ của nhân loại",
+      "explanation": "Kế thừa có chọn lọc đi cùng tiếp thu những giá trị tiến bộ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 146,
+        "pdf_page": 37,
+        "position": "trên phải",
+        "section": "4.1.2. Dân chủ XHCN",
+        "related_slides": [
+          {
+            "slide": 153,
+            "pdf_page": 39,
+            "position": "trên trái",
+            "section": "4.2. Nhà nước XHCN"
+          }
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "correct_answer": "C",
+      "answer_text": "Công bằng, dân chủ, bình đẳng và bác ái",
+      "explanation": "Bốn giá trị mở đầu là công bằng, dân chủ, bình đẳng và bác ái.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 147,
+        "pdf_page": 37,
+        "position": "dưới trái",
+        "section": "4.2. Nhà nước XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 35,
+      "correct_answer": "B",
+      "answer_text": "Quan hệ sản xuất dựa trên tư hữu tư bản về tư liệu sản xuất",
+      "explanation": "Slide đặt mâu thuẫn trong lòng xã hội tư bản giữa xã hội hóa và chiếm hữu tư nhân tư bản.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 148,
+        "pdf_page": 37,
+        "position": "dưới phải",
+        "section": "4.2. Nhà nước XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 36,
+      "correct_answer": "A",
+      "answer_text": "Cách mạng của giai cấp vô sản và nhân dân lao động do Đảng Cộng sản lãnh đạo",
+      "explanation": "Nguồn gốc trực tiếp là cuộc cách mạng do Đảng Cộng sản lãnh đạo.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 149,
+        "pdf_page": 38,
+        "position": "trên trái",
+        "section": "4.2. Nhà nước XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 37,
+      "correct_answer": "D",
+      "answer_text": "Lợi ích của công nhân phù hợp với lợi ích chung của nhân dân lao động",
+      "explanation": "Sự phù hợp về lợi ích giải thích tính đại biểu của nhà nước mới.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 150,
+        "pdf_page": 38,
+        "position": "trên phải",
+        "section": "4.2. Nhà nước XHCN",
+        "related_slides": [
+          {
+            "slide": 151,
+            "pdf_page": 38,
+            "position": "dưới trái",
+            "section": "4.2. Nhà nước XHCN"
+          }
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "correct_answer": "A",
+      "answer_text": "Đa số đối với thiểu số nhằm giải phóng người lao động",
+      "explanation": "Đặc điểm phân biệt nằm ở tương quan đa số với thiểu số và mục đích giải phóng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 151,
+        "pdf_page": 38,
+        "position": "dưới trái",
+        "section": "4.2. Nhà nước XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 39,
+      "correct_answer": "B",
+      "answer_text": "Chăm lo lợi ích của đại đa số nhân dân lao động",
+      "explanation": "Cơ sở sở hữu xã hội về tư liệu sản xuất chủ yếu gắn với lợi ích của đại đa số.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 152,
+        "pdf_page": 38,
+        "position": "dưới phải",
+        "section": "4.2. Nhà nước XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 40,
+      "correct_answer": "A",
+      "answer_text": "Giá trị văn hóa tiến bộ của nhân loại và bản sắc dân tộc",
+      "explanation": "Slide kết hợp tính tiến bộ của văn hóa nhân loại với nét riêng của dân tộc.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 153,
+        "pdf_page": 39,
+        "position": "trên trái",
+        "section": "4.2. Nhà nước XHCN",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 41,
+      "correct_answer": "D",
+      "answer_text": "Phạm vi tác động của quyền lực",
+      "explanation": "Đối nội và đối ngoại phân biệt theo phạm vi trong và ngoài nước.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 154,
+        "pdf_page": 39,
+        "position": "trên phải",
+        "section": "4.2. Chức năng nhà nước",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 42,
+      "correct_answer": "C",
+      "answer_text": "Kinh tế, chính trị, văn hóa – xã hội",
+      "explanation": "Kinh tế, chính trị và văn hóa – xã hội là các lĩnh vực tác động.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 154,
+        "pdf_page": 39,
+        "position": "trên phải",
+        "section": "4.2. Chức năng nhà nước",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 43,
+      "correct_answer": "C",
+      "answer_text": "Giai cấp – trấn áp, xã hội – tổ chức và xây dựng",
+      "explanation": "Chức năng giai cấp gắn với trấn áp, chức năng xã hội gắn với tổ chức và xây dựng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 154,
+        "pdf_page": 39,
+        "position": "trên phải",
+        "section": "4.2. Chức năng nhà nước",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 44,
+      "correct_answer": "A",
+      "answer_text": "Cải tạo xã hội cũ, xây dựng thành công xã hội mới",
+      "explanation": "Cải tạo và xây dựng xã hội là đích cuối cùng của hoạt động nhà nước.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 155,
+        "pdf_page": 39,
+        "position": "dưới trái",
+        "section": "4.2. Chức năng nhà nước",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 45,
+      "correct_answer": "C",
+      "answer_text": "Dân chủ là nền tảng, nhà nước là công cụ thực thi quyền làm chủ",
+      "explanation": "Dân chủ tạo cơ sở cho nhà nước hoạt động, nhà nước giúp người dân thực hiện quyền làm chủ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 156,
+        "pdf_page": 39,
+        "position": "dưới phải",
+        "section": "4.2.2. Dân chủ và nhà nước XHCN",
+        "related_slides": [
+          {
+            "slide": 157,
+            "pdf_page": 40,
+            "position": "trên trái",
+            "section": "4.2.2. Dân chủ và nhà nước XHCN"
+          }
+        ]
+      }
+    },
+    {
+      "id": 46,
+      "correct_answer": "A",
+      "answer_text": "Công dân và người làm chủ",
+      "explanation": "Tư cách công dân gắn với địa vị người làm chủ vì quyền lực thuộc về nhân dân.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 159,
+        "pdf_page": 40,
+        "position": "dưới trái",
+        "section": "4.3.1. Dân chủ XHCN ở Việt Nam",
+        "related_slides": [
+          {
+            "slide": 158,
+            "pdf_page": 40,
+            "position": "trên phải",
+            "section": "4.3.1. Dân chủ XHCN ở Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "correct_answer": "B",
+      "answer_text": "Mục tiêu của chế độ",
+      "explanation": "Cụm này mô tả xã hội hướng tới nên dân chủ được xét như mục tiêu.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 160,
+        "pdf_page": 40,
+        "position": "dưới phải",
+        "section": "4.3.1. Dân chủ XHCN ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 48,
+      "correct_answer": "B",
+      "answer_text": "Bản chất của chế độ",
+      "explanation": "Chủ thể nắm quyền lực cho biết bản chất của chế độ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 160,
+        "pdf_page": 40,
+        "position": "dưới phải",
+        "section": "4.3.1. Dân chủ XHCN ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 49,
+      "correct_answer": "C",
+      "answer_text": "Động lực",
+      "explanation": "Phát huy sức mạnh nói đến nguồn lực thúc đẩy công cuộc xây dựng CNXH.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 160,
+        "pdf_page": 40,
+        "position": "dưới phải",
+        "section": "4.3.1. Dân chủ XHCN ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 50,
+      "correct_answer": "C",
+      "answer_text": "Gắn với kỷ luật, kỷ cương",
+      "explanation": "Kỷ luật và kỷ cương là hai từ khóa của quan hệ giữa dân chủ và pháp luật.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 160,
+        "pdf_page": 40,
+        "position": "dưới phải",
+        "section": "4.3.1. Dân chủ XHCN ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 51,
+      "correct_answer": "B",
+      "answer_text": "Tất cả các cấp và mọi lĩnh vực",
+      "explanation": "Yêu cầu bao quát cả cấp thực hiện lẫn lĩnh vực thực hiện.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 160,
+        "pdf_page": 40,
+        "position": "dưới phải",
+        "section": "4.3.1. Dân chủ XHCN ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 52,
+      "correct_answer": "D",
+      "answer_text": "Được giáo dục, hiểu biết và tuân thủ pháp luật",
+      "explanation": "Giáo dục và hiểu biết pháp luật là cơ sở để công dân tuân thủ pháp luật.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 161,
+        "pdf_page": 41,
+        "position": "trên trái",
+        "section": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 53,
+      "correct_answer": "A",
+      "answer_text": "Hiến pháp và pháp luật",
+      "explanation": "Pháp luật giữ vị trí tối thượng trong điều chỉnh quan hệ xã hội.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 162,
+        "pdf_page": 41,
+        "position": "trên phải",
+        "section": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 54,
+      "correct_answer": "D",
+      "answer_text": "Thống nhất, có phân công, phối hợp và kiểm soát",
+      "explanation": "Phân công, phối hợp và kiểm soát cùng tồn tại trong quyền lực thống nhất.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 162,
+        "pdf_page": 41,
+        "position": "trên phải",
+        "section": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam",
+        "related_slides": [
+          {
+            "slide": 161,
+            "pdf_page": 41,
+            "position": "trên trái",
+            "section": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 55,
+      "correct_answer": "A",
+      "answer_text": "Điều 4",
+      "explanation": "Căn cứ được dẫn ngay sau nội dung Đảng lãnh đạo Nhà nước là Điều 4.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 163,
+        "pdf_page": 41,
+        "position": "dưới trái",
+        "section": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 56,
+      "correct_answer": "B",
+      "answer_text": "Dân biết, dân bàn, dân làm, dân kiểm tra",
+      "explanation": "Thứ tự trong slide đi từ biết đến bàn, làm rồi kiểm tra.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 163,
+        "pdf_page": 41,
+        "position": "dưới trái",
+        "section": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 57,
+      "correct_answer": "D",
+      "answer_text": "Chủ thể và trung tâm của sự phát triển",
+      "explanation": "Hai từ khóa là chủ thể và trung tâm của phát triển.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 163,
+        "pdf_page": 41,
+        "position": "dưới trái",
+        "section": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 58,
+      "correct_answer": "B",
+      "answer_text": "Tập trung dân chủ",
+      "explanation": "Tập trung dân chủ kết hợp phân công, phân cấp với chỉ đạo thống nhất.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 163,
+        "pdf_page": 41,
+        "position": "dưới trái",
+        "section": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 59,
+      "correct_answer": "C",
+      "answer_text": "Định hướng đi lên CNXH",
+      "explanation": "Nhà nước phục vụ lợi ích nhân dân và là công cụ định hướng đi lên CNXH.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 164,
+        "pdf_page": 41,
+        "position": "dưới phải",
+        "section": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 60,
+      "correct_answer": "D",
+      "answer_text": "Xây dựng Đảng Cộng sản Việt Nam trong sạch, vững mạnh",
+      "explanation": "Từ khóa “tiên quyết” gắn với xây dựng Đảng, còn xây dựng Nhà nước là điều kiện thực thi dân chủ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 165,
+        "pdf_page": 42,
+        "position": "trên trái",
+        "section": "4.3.3. Phát huy dân chủ và xây dựng Nhà nước pháp quyền",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 61,
+      "correct_answer": "D",
+      "answer_text": "Giám sát và phản biện xã hội",
+      "explanation": "Giám sát và phản biện tạo điều kiện để nhân dân tham gia đánh giá hoạt động xã hội.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 165,
+        "pdf_page": 42,
+        "position": "trên trái",
+        "section": "4.3.3. Phát huy dân chủ và xây dựng Nhà nước pháp quyền",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 62,
+      "correct_answer": "C",
+      "answer_text": "Thể chế và phương thức hoạt động",
+      "explanation": "Bài giảng nêu cải cách cả thể chế lẫn cách thức hoạt động của Nhà nước.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 166,
+        "pdf_page": 42,
+        "position": "trên phải",
+        "section": "4.3.3. Phát huy dân chủ và xây dựng Nhà nước pháp quyền",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 63,
+      "correct_answer": "C",
+      "answer_text": "Xây dựng đội ngũ cán bộ trong sạch, có năng lực và phòng chống tham nhũng",
+      "explanation": "Hai giải pháp cuối nhấn mạnh phẩm chất, năng lực của cán bộ, công chức và đấu tranh phòng chống tham nhũng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 166,
+        "pdf_page": 42,
+        "position": "trên phải",
+        "section": "4.3.3. Phát huy dân chủ và xây dựng Nhà nước pháp quyền",
+        "related_slides": []
+      }
+    }
+  ]
+}

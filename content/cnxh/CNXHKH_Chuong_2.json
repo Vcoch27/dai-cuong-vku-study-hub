@@ -1,0 +1,2388 @@
+{
+  "title": "Sứ mệnh lịch sử của giai cấp công nhân",
+  "chapter": 2,
+  "total": 66,
+  "instructions": "Chọn một phương án đúng cho mỗi câu. Tra đáp án theo id ở cuối. Số slide in dưới khung, số trang PDF tính từ 1.",
+  "questions": [
+    {
+      "id": 1,
+      "chapter": 2,
+      "question": "Phạm trù nào được coi là cơ bản nhất, là xuất phát điểm của CNXH khoa học và là trọng điểm đấu tranh tư tưởng lý luận?",
+      "options": {
+        "A": "Sứ mệnh lịch sử của giai cấp công nhân",
+        "B": "Địa vị kinh tế của giai cấp công nhân",
+        "C": "Liên minh giữa công nhân và nông dân",
+        "D": "Quá trình xã hội hóa lao động công nghiệp"
+      }
+    },
+    {
+      "id": 2,
+      "chapter": 2,
+      "question": "Giai cấp công nhân hình thành và phát triển cùng quá trình nào?",
+      "options": {
+        "A": "Sự phát triển của nền công nghiệp hiện đại",
+        "B": "Sự ra đời của chính đảng công nhân",
+        "C": "Quá trình hiện đại hóa nền sản xuất tiểu nông",
+        "D": "Sự hình thành chế độ công hữu tư liệu sản xuất"
+      }
+    },
+    {
+      "id": 3,
+      "chapter": 2,
+      "question": "Theo quan hệ sản xuất tư bản chủ nghĩa, nguyên nhân trực tiếp khiến công nhân phải bán sức lao động để sống là gì?",
+      "options": {
+        "A": "Không tham gia quá trình sản xuất",
+        "B": "Không có khả năng tạo ra giá trị",
+        "C": "Không có khả năng sử dụng máy móc",
+        "D": "Không có tư liệu sản xuất"
+      }
+    },
+    {
+      "id": 4,
+      "chapter": 2,
+      "question": "Giai cấp công nhân đại diện cho phương thức sản xuất mang tính chất gì ngày càng cao?",
+      "options": {
+        "A": "Tư nhân hóa",
+        "B": "Phân tán hóa",
+        "C": "Cá thể hóa",
+        "D": "Xã hội hóa"
+      }
+    },
+    {
+      "id": 5,
+      "chapter": 2,
+      "question": "Trong quan hệ làm thuê tư bản chủ nghĩa, nhà tư bản bóc lột bộ phận giá trị nào?",
+      "options": {
+        "A": "Giá trị tư liệu sản xuất",
+        "B": "Giá trị thặng dư",
+        "C": "Giá trị nguyên vật liệu",
+        "D": "Giá trị máy móc chuyển vào sản phẩm"
+      }
+    },
+    {
+      "id": 6,
+      "chapter": 2,
+      "question": "Đặc điểm nổi bật của giai cấp công nhân xét về cách thức lao động là gì?",
+      "options": {
+        "A": "Lao động theo phương thức thủ công",
+        "B": "Lao động theo phương thức công nghiệp",
+        "C": "Lao động theo phương thức cá thể",
+        "D": "Lao động theo phương thức tiểu nông"
+      }
+    },
+    {
+      "id": 7,
+      "chapter": 2,
+      "question": "Bộ ba nào mô tả đúng công cụ, năng suất và tính chất lao động công nghiệp?",
+      "options": {
+        "A": "Máy móc, năng suất cao, lao động cá thể hóa",
+        "B": "Máy móc, năng suất thấp, lao động xã hội hóa",
+        "C": "Công cụ thủ công, năng suất cao, lao động xã hội hóa",
+        "D": "Máy móc, năng suất cao, lao động xã hội hóa"
+      }
+    },
+    {
+      "id": 8,
+      "chapter": 2,
+      "question": "Vì sao giai cấp công nhân là đại biểu cho lực lượng sản xuất tiên tiến?",
+      "options": {
+        "A": "Là chủ thể phân phối giá trị thặng dư trong sản xuất tư bản",
+        "B": "Là chủ thể sản xuất vật chất hiện đại, sản phẩm của đại công nghiệp",
+        "C": "Là lực lượng quản lý phân phối của cải vật chất trong đại công nghiệp",
+        "D": "Là chủ sở hữu tư liệu sản xuất của nền đại công nghiệp tư bản"
+      }
+    },
+    {
+      "id": 9,
+      "chapter": 2,
+      "question": "Ý thức tổ chức và kỷ luật cao của công nhân có ý nghĩa gì trong đấu tranh cách mạng?",
+      "options": {
+        "A": "Làm cơ sở trực tiếp để phân chia các tầng lớp lao động",
+        "B": "Giúp công nhân chuyển từ làm thuê sang sở hữu cổ phần",
+        "C": "Giúp công nhân tự giải phóng mình và giải phóng xã hội",
+        "D": "Làm thay đổi nguồn gốc xuất thân của đội ngũ công nhân"
+      }
+    },
+    {
+      "id": 10,
+      "chapter": 2,
+      "question": "Trong nhận định của Mác và Ăngghen, giai cấp nào được ví là “người đào huyệt” do chính giai cấp tư sản sản sinh ra?",
+      "options": {
+        "A": "Giai cấp nông dân",
+        "B": "Giai cấp vô sản",
+        "C": "Giai cấp tiểu tư sản",
+        "D": "Giai cấp địa chủ"
+      }
+    },
+    {
+      "id": 11,
+      "chapter": 2,
+      "question": "Theo Mác và Ăngghen, hai kết quả nào được coi là tất yếu như nhau?",
+      "options": {
+        "A": "Sự sụp đổ của tư sản và thắng lợi của vô sản",
+        "B": "Sự sụp đổ của nông dân và thắng lợi của vô sản",
+        "C": "Sự sụp đổ của vô sản và thắng lợi của tư sản",
+        "D": "Sự sụp đổ của tư sản và thắng lợi của nông dân"
+      }
+    },
+    {
+      "id": 12,
+      "chapter": 2,
+      "question": "Nhận định “tạo ra của cải vật chất làm giàu cho xã hội” được rút ra khi xét công nhân ở góc độ nào?",
+      "options": {
+        "A": "Quan hệ sở hữu tư liệu sản xuất",
+        "B": "Phương thức lao động và sản xuất",
+        "C": "Quan hệ phân phối giá trị thặng dư",
+        "D": "Địa vị trong hệ thống chính trị"
+      }
+    },
+    {
+      "id": 13,
+      "chapter": 2,
+      "question": "Thông qua lực lượng nào giai cấp công nhân tổ chức và lãnh đạo nhân dân lao động thực hiện sứ mệnh lịch sử tổng quát?",
+      "options": {
+        "A": "Các tổ chức hợp tác trong sản xuất",
+        "B": "Khối liên minh công nhân và trí thức",
+        "C": "Tổ chức đại diện của người lao động",
+        "D": "Chính đảng tiền phong của mình"
+      }
+    },
+    {
+      "id": 14,
+      "chapter": 2,
+      "question": "Đích đến của sứ mệnh lịch sử tổng quát sau khi xóa bỏ CNTB và chế độ người bóc lột người là gì?",
+      "options": {
+        "A": "Xây dựng nền sản xuất tư bản hiện đại",
+        "B": "Xây dựng nền kinh tế công nghiệp tư hữu",
+        "C": "Xây dựng xã hội cộng sản chủ nghĩa văn minh",
+        "D": "Xây dựng xã hội duy trì quan hệ làm thuê"
+      }
+    },
+    {
+      "id": 15,
+      "chapter": 2,
+      "question": "Mục tiêu cao nhất khi thực hiện sứ mệnh lịch sử của công nhân là gì?",
+      "options": {
+        "A": "Giải phóng công nhân và nhân dân lao động khỏi áp bức, bóc lột",
+        "B": "Giành chính quyền và xây dựng nhà nước mới của nhân dân",
+        "C": "Tạo tiền đề vật chất – kỹ thuật cho sự ra đời của xã hội mới",
+        "D": "Xây dựng hệ giá trị mới về lao động, dân chủ và bình đẳng"
+      }
+    },
+    {
+      "id": 16,
+      "chapter": 2,
+      "question": "Sản xuất ngày càng nhiều của cải để đáp ứng nhu cầu xã hội còn trực tiếp tạo ra tiền đề gì cho xã hội mới?",
+      "options": {
+        "A": "Tiền đề vật chất – kỹ thuật",
+        "B": "Tiền đề tổ chức – chính trị",
+        "C": "Tiền đề văn hóa – đạo đức",
+        "D": "Tiền đề chính trị – tư tưởng"
+      }
+    },
+    {
+      "id": 17,
+      "chapter": 2,
+      "question": "Cơ sở kinh tế để chấm dứt vĩnh viễn chế độ người bóc lột người gồm hai yếu tố nào?",
+      "options": {
+        "A": "Lực lượng sản xuất hiện đại, xã hội hóa cao và công hữu về tư liệu tiêu dùng",
+        "B": "Lực lượng sản xuất hiện đại, cá thể hóa cao và công hữu về tư liệu sản xuất",
+        "C": "Lực lượng sản xuất hiện đại, xã hội hóa cao và công hữu về tư liệu sản xuất",
+        "D": "Lực lượng sản xuất hiện đại, xã hội hóa cao và tư hữu về tư liệu sản xuất"
+      }
+    },
+    {
+      "id": 18,
+      "chapter": 2,
+      "question": "Nội dung chính trị – xã hội của sứ mệnh lịch sử thể hiện trực tiếp ở nhiệm vụ nào?",
+      "options": {
+        "A": "Tạo cơ sở vật chất và kỹ thuật cho sự ra đời của xã hội mới",
+        "B": "Xây dựng hệ giá trị lao động, công bằng, dân chủ và tự do",
+        "C": "Phát triển sản xuất để đáp ứng nhu cầu vật chất ngày càng cao",
+        "D": "Giành chính quyền và xây dựng nhà nước mới của nhân dân"
+      }
+    },
+    {
+      "id": 19,
+      "chapter": 2,
+      "question": "Hệ giá trị mới cần xây dựng trong lĩnh vực văn hóa, tư tưởng gồm những gì?",
+      "options": {
+        "A": "Lao động, công bằng, dân chủ, bình đẳng, tự do",
+        "B": "Lao động, công bằng, dân chủ, kỷ luật, tự do",
+        "C": "Lao động, hợp tác, dân chủ, bình đẳng, tự do",
+        "D": "Lao động, công bằng, tổ chức, bình đẳng, tự do"
+      }
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "question": "Tiền đề tư tưởng để công nhân cải tạo triệt để xã hội cũ và xây dựng thành công xã hội mới là gì?",
+      "options": {
+        "A": "Có tâm lý lao động công nghiệp",
+        "B": "Nâng cao kỹ năng vận hành máy móc",
+        "C": "Có kiến thức về sở hữu cổ phần",
+        "D": "Giác ngộ chủ nghĩa Mác – Lênin"
+      }
+    },
+    {
+      "id": 21,
+      "chapter": 2,
+      "question": "Hai điều kiện khách quan quy định sứ mệnh lịch sử của công nhân là gì?",
+      "options": {
+        "A": "Địa vị kinh tế và sự lãnh đạo của Đảng",
+        "B": "Địa vị kinh tế và địa vị chính trị – xã hội",
+        "C": "Địa vị chính trị – xã hội và liên minh giai cấp",
+        "D": "Sự trưởng thành của công nhân và địa vị kinh tế"
+      }
+    },
+    {
+      "id": 22,
+      "chapter": 2,
+      "question": "Luận điểm nào trực tiếp giải thích địa vị kinh tế của công nhân trong xã hội hiện đại?",
+      "options": {
+        "A": "Có lợi ích cơ bản đối lập trực tiếp với lợi ích của giai cấp tư sản",
+        "B": "Có lợi ích thống nhất với đại đa số quần chúng nhân dân lao động",
+        "C": "Sản xuất phần chủ yếu của cải vật chất và quyết định sự phát triển xã hội",
+        "D": "Có ý thức tổ chức và kỷ luật cao trong cuộc đấu tranh tự giải phóng"
+      }
+    },
+    {
+      "id": 23,
+      "chapter": 2,
+      "question": "Lợi ích cơ bản của công nhân đối lập và thống nhất lần lượt với những lực lượng nào?",
+      "options": {
+        "A": "Nông dân – chủ sở hữu tư bản",
+        "B": "Tư sản – đại đa số nhân dân lao động",
+        "C": "Trí thức – chủ sở hữu tư bản",
+        "D": "Đại đa số nhân dân lao động – tư sản"
+      }
+    },
+    {
+      "id": 24,
+      "chapter": 2,
+      "question": "Những phẩm chất nào do đại công nghiệp rèn luyện giúp công nhân lãnh đạo cách mạng?",
+      "options": {
+        "A": "Tổ chức, kỷ luật, hợp tác và tâm lý lao động công nghiệp",
+        "B": "Tự chủ, kỷ luật, hợp tác và tâm lý sản xuất cá thể",
+        "C": "Tổ chức, kỷ luật, sở hữu và tâm lý lao động công nghiệp",
+        "D": "Tổ chức, cạnh tranh, hợp tác và tâm lý lao động tiểu nông"
+      }
+    },
+    {
+      "id": 25,
+      "chapter": 2,
+      "question": "Sự phát triển của bản thân giai cấp công nhân với tư cách điều kiện chủ quan được xét trên hai mặt nào?",
+      "options": {
+        "A": "Địa vị kinh tế và địa vị chính trị",
+        "B": "Chất lượng và địa vị kinh tế",
+        "C": "Số lượng và chất lượng",
+        "D": "Số lượng và quyền sở hữu"
+      }
+    },
+    {
+      "id": 26,
+      "chapter": 2,
+      "question": "Nội dung nào KHÔNG thuộc ba điều kiện chủ quan thực hiện sứ mệnh lịch sử của công nhân?",
+      "options": {
+        "A": "Địa vị đại diện cho lực lượng sản xuất tiên tiến",
+        "B": "Liên minh với nông dân và các tầng lớp lao động khác",
+        "C": "Vai trò lãnh đạo cách mạng của Đảng Cộng sản",
+        "D": "Sự phát triển của công nhân về số lượng, chất lượng"
+      }
+    },
+    {
+      "id": 27,
+      "chapter": 2,
+      "question": "Nhân tố chủ quan quan trọng nhất để công nhân thực hiện thắng lợi sứ mệnh lịch sử là gì?",
+      "options": {
+        "A": "Liên minh công – nông",
+        "B": "Sự gia tăng số lượng công nhân",
+        "C": "Sự nâng cao chất lượng công nhân",
+        "D": "Đảng Cộng sản"
+      }
+    },
+    {
+      "id": 28,
+      "chapter": 2,
+      "question": "Theo quy luật chung trong bài giảng, Đảng Cộng sản là sản phẩm của sự kết hợp nào?",
+      "options": {
+        "A": "CNXH không tưởng với phong trào công nhân",
+        "B": "CNXH khoa học với phong trào công nhân",
+        "C": "CNXH khoa học với phong trào yêu nước",
+        "D": "Phong trào công nhân với phong trào yêu nước"
+      }
+    },
+    {
+      "id": 29,
+      "chapter": 2,
+      "question": "Trong công thức ra đời Đảng Cộng sản Việt Nam, ngoài chủ nghĩa Mác – Lênin và phong trào công nhân còn có yếu tố nào?",
+      "options": {
+        "A": "Phong trào trí thức hóa công nhân",
+        "B": "Phong trào công nhân quốc tế",
+        "C": "Phong trào Hiến chương",
+        "D": "Phong trào yêu nước"
+      }
+    },
+    {
+      "id": 30,
+      "chapter": 2,
+      "question": "Slide ghi nhận ai có phát kiến về quy luật đặc thù dẫn đến sự ra đời của Đảng Cộng sản Việt Nam?",
+      "options": {
+        "A": "Ph. Ăngghen",
+        "B": "V.I. Lênin",
+        "C": "Hồ Chí Minh",
+        "D": "C. Mác"
+      }
+    },
+    {
+      "id": 31,
+      "chapter": 2,
+      "question": "Dấu hiệu nào chứng tỏ công nhân trưởng thành vượt bậc với tư cách giai cấp cách mạng?",
+      "options": {
+        "A": "Công nhân bắt đầu tham gia vào sở hữu trong các doanh nghiệp",
+        "B": "Số lượng công nhân tăng nhanh cùng nền sản xuất đại công nghiệp",
+        "C": "Đảng Cộng sản ra đời và đảm nhận vai trò lãnh đạo cách mạng",
+        "D": "Đội ngũ công nhân tri thức xuất hiện ở nhiều ngành sản xuất"
+      }
+    },
+    {
+      "id": 32,
+      "chapter": 2,
+      "question": "Khối liên minh nào thuộc ba điều kiện chủ quan thực hiện sứ mệnh lịch sử theo mục 2.1.3.2?",
+      "options": {
+        "A": "Công nhân với người sử dụng lao động và giới chủ",
+        "B": "Công nhân với nông dân và các tầng lớp lao động khác",
+        "C": "Công nhân với các nhà tư bản công nghiệp và thương mại",
+        "D": "Công nhân với tư sản và các tầng lớp sở hữu khác"
+      }
+    },
+    {
+      "id": 33,
+      "chapter": 2,
+      "question": "Điểm nào tương đối ổn định khi so sánh công nhân hiện đại với công nhân thế kỷ XIX?",
+      "options": {
+        "A": "Gia tăng xu hướng tham gia sở hữu",
+        "B": "Phát triển đội ngũ công nhân tri thức",
+        "C": "Giữ vai trò lực lượng sản xuất hàng đầu",
+        "D": "Xuất hiện biểu hiện mới của xã hội hóa lao động"
+      }
+    },
+    {
+      "id": 34,
+      "chapter": 2,
+      "question": "Một nhà máy tư bản sử dụng robot nhưng vẫn thuê công nhân. Theo các điểm tương đối ổn định trên slide, nhận định nào phù hợp?",
+      "options": {
+        "A": "Tự động hóa chuyển quyền sở hữu nhà máy sang người lao động",
+        "B": "Tự động hóa thay thế quan hệ làm thuê bằng quan hệ đồng sở hữu",
+        "C": "Tự động hóa làm lợi ích cơ bản của công nhân và tư sản đồng nhất",
+        "D": "Tự động hóa không tự xóa bỏ xung đột lợi ích giữa tư bản và lao động"
+      }
+    },
+    {
+      "id": 35,
+      "chapter": 2,
+      "question": "Slide tổng hợp nêu bao nhiêu biến đổi và khác biệt của giai cấp công nhân hiện đại?",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "6",
+        "D": "3"
+      }
+    },
+    {
+      "id": 36,
+      "chapter": 2,
+      "question": "Việc hình thành đội ngũ công nhân tri thức biểu hiện xu hướng nào?",
+      "options": {
+        "A": "Trung lưu hóa",
+        "B": "Cá thể hóa sở hữu",
+        "C": "Trí tuệ hóa",
+        "D": "Xã hội hóa lao động"
+      }
+    },
+    {
+      "id": 37,
+      "chapter": 2,
+      "question": "Một công nhân mua cổ phần và tham gia sở hữu doanh nghiệp. Theo cách phân loại trong bài, đây là biểu hiện gì?",
+      "options": {
+        "A": "Công nghiệp hóa",
+        "B": "Trung lưu hóa",
+        "C": "Xã hội hóa lao động",
+        "D": "Trí tuệ hóa"
+      }
+    },
+    {
+      "id": 38,
+      "chapter": 2,
+      "question": "Nhận định nào mô tả đúng phạm vi và cách thức công nhân trở thành giai cấp lãnh đạo hiện nay?",
+      "options": {
+        "A": "Ở một số nước XHCN, thông qua đội tiên phong là Đảng Cộng sản",
+        "B": "Ở mọi nước công nghiệp, thông qua đội tiên phong là Đảng Cộng sản",
+        "C": "Ở mọi nước tư bản, thông qua các tổ chức của công nhân tri thức",
+        "D": "Ở một số nước XHCN, thông qua các tổ chức của người sở hữu cổ phần"
+      }
+    },
+    {
+      "id": 39,
+      "chapter": 2,
+      "question": "Biểu hiện nào thuộc nhóm biến đổi hiện đại nhưng nằm ngoài hai xu hướng trí tuệ hóa và trung lưu hóa?",
+      "options": {
+        "A": "Công nhân tiếp tục là lực lượng sản xuất hàng đầu",
+        "B": "Công nhân tri thức ngày càng phát triển",
+        "C": "Hình thức xã hội hóa lao động có biểu hiện mới",
+        "D": "Công nhân tham gia vào sở hữu doanh nghiệp"
+      }
+    },
+    {
+      "id": 40,
+      "chapter": 2,
+      "question": "Ba mặt thực hiện sứ mệnh lịch sử của công nhân trên thế giới hiện nay được liệt kê ở slide tổng hợp là gì?",
+      "options": {
+        "A": "Kinh tế, chính trị, khoa học – kỹ thuật",
+        "B": "Sản xuất, phân phối, tổ chức tiêu dùng",
+        "C": "Kinh tế, chính trị, văn hóa – xã hội",
+        "D": "Kinh tế, giáo dục, văn hóa – xã hội"
+      }
+    },
+    {
+      "id": 41,
+      "chapter": 2,
+      "question": "Theo phần thực hiện sứ mệnh trên thế giới hiện nay, công nhân giữ vai trò nào quyết định sự tồn tại của xã hội?",
+      "options": {
+        "A": "Lực lượng chủ yếu sản xuất của cải vật chất",
+        "B": "Lực lượng chủ yếu tổ chức phân phối lợi nhuận",
+        "C": "Lực lượng chủ yếu quản lý vốn đầu tư",
+        "D": "Lực lượng chủ yếu sở hữu tư liệu sản xuất"
+      }
+    },
+    {
+      "id": 42,
+      "chapter": 2,
+      "question": "Ở các nước tư bản chủ nghĩa, mục tiêu đấu tranh trực tiếp của công nhân và người lao động hiện nay là gì?",
+      "options": {
+        "A": "Giải quyết các nhiệm vụ của thời kỳ quá độ lên CNXH",
+        "B": "Chống bất công và bất bình đẳng xã hội",
+        "C": "Củng cố vai trò cầm quyền của Đảng Cộng sản",
+        "D": "Lãnh đạo nhân dân xây dựng CNXH"
+      }
+    },
+    {
+      "id": 43,
+      "chapter": 2,
+      "question": "Ở các nước định hướng XHCN, nhiệm vụ chính trị của giai cấp công nhân được khái quát thế nào?",
+      "options": {
+        "A": "Đấu tranh chống bất bình đẳng ở các nước tư bản",
+        "B": "Tăng mức tham gia sở hữu cổ phần",
+        "C": "Tập trung tạo ra của cải vật chất",
+        "D": "Lãnh đạo nhân dân xây dựng CNXH"
+      }
+    },
+    {
+      "id": 44,
+      "chapter": 2,
+      "question": "Việc bảo vệ nền tảng tư tưởng của Đảng Cộng sản đi đôi với giáo dục nhận thức và củng cố niềm tin vào điều gì?",
+      "options": {
+        "A": "Khả năng thay thế lao động bằng máy móc",
+        "B": "Tốc độ phát triển của đại công nghiệp",
+        "C": "Khả năng mở rộng sở hữu cổ phần",
+        "D": "Lý tưởng và mục tiêu của CNXH"
+      }
+    },
+    {
+      "id": 45,
+      "chapter": 2,
+      "question": "Theo bài giảng, giai cấp công nhân Việt Nam ra đời khi nào và có quan hệ thời gian thế nào với giai cấp tư sản Việt Nam?",
+      "options": {
+        "A": "Cuối thế kỷ XIX, sau giai cấp tư sản",
+        "B": "Đầu thế kỷ XX, trước giai cấp tư sản",
+        "C": "Cuối thế kỷ XIX, trước giai cấp tư sản",
+        "D": "Đầu thế kỷ XX, sau giai cấp tư sản"
+      }
+    },
+    {
+      "id": 46,
+      "chapter": 2,
+      "question": "Khi mới ra đời, giai cấp công nhân Việt Nam trực tiếp đối kháng với lực lượng nào theo slide?",
+      "options": {
+        "A": "Tư bản công nghiệp Đức",
+        "B": "Tư bản công nghiệp Anh",
+        "C": "Tư bản thực dân Pháp",
+        "D": "Tư sản dân tộc Việt Nam"
+      }
+    },
+    {
+      "id": 47,
+      "chapter": 2,
+      "question": "Yếu tố nào tạo thuận lợi cho công nhân Việt Nam gắn bó với nhân dân và xây dựng liên minh giai cấp vững chắc?",
+      "options": {
+        "A": "Ra đời trước giai cấp tư sản trong nước",
+        "B": "Tham gia phát triển nền kinh tế thị trường hiện đại",
+        "C": "Trực tiếp đối kháng với tư bản thực dân Pháp",
+        "D": "Xuất thân từ nông dân và các tầng lớp lao động khác"
+      }
+    },
+    {
+      "id": 48,
+      "chapter": 2,
+      "question": "Hạn chế nào gắn với nguồn gốc xã hội mà công nhân Việt Nam cần khắc phục?",
+      "options": {
+        "A": "Tâm lý tiểu nông và tập quán sản xuất nông nghiệp lạc hậu",
+        "B": "Tính tổ chức và kỷ luật của nền đại công nghiệp",
+        "C": "Thói quen phối hợp trong sản xuất xã hội hóa",
+        "D": "Tâm lý lao động công nghiệp và tinh thần hợp tác"
+      }
+    },
+    {
+      "id": 49,
+      "chapter": 2,
+      "question": "Cặp nào mô tả đúng vai trò kinh tế của công nhân Việt Nam hiện nay?",
+      "options": {
+        "A": "Nguồn nhân lực chủ yếu của kinh tế tiểu nông, đi đầu công nghiệp hóa và hiện đại hóa",
+        "B": "Nguồn nhân lực chủ yếu của kinh tế thị trường hiện đại, đi đầu công nghiệp hóa và hiện đại hóa",
+        "C": "Nguồn nhân lực chủ yếu của kinh tế thị trường hiện đại, đi đầu duy trì sản xuất thủ công",
+        "D": "Nguồn nhân lực chủ yếu của kinh tế tiểu nông, đi đầu duy trì sản xuất thủ công"
+      }
+    },
+    {
+      "id": 50,
+      "chapter": 2,
+      "question": "Khối liên minh nào được nhắc đến khi tạo động lực phát triển bền vững nông nghiệp, nông thôn và nông dân?",
+      "options": {
+        "A": "Công nhân – nông dân – doanh nhân",
+        "B": "Công nhân – trí thức – doanh nhân",
+        "C": "Công nhân – nông dân – trí thức",
+        "D": "Nông dân – trí thức – doanh nhân"
+      }
+    },
+    {
+      "id": 51,
+      "chapter": 2,
+      "question": "Trong thời kỳ đổi mới, giai cấp công nhân Việt Nam lãnh đạo cách mạng thông qua lực lượng nào?",
+      "options": {
+        "A": "Đảng Cộng sản Việt Nam",
+        "B": "Các tổ chức nghề nghiệp của công nhân",
+        "C": "Đội ngũ trí thức Việt Nam",
+        "D": "Khối liên minh công – nông – trí thức"
+      }
+    },
+    {
+      "id": 52,
+      "chapter": 2,
+      "question": "Nội dung chính trị – xã hội nào được nhấn mạnh trong xây dựng và chỉnh đốn Đảng?",
+      "options": {
+        "A": "Nâng cao trình độ nghề nghiệp của công nhân và phát triển các công trình phúc lợi",
+        "B": "Củng cố liên minh công – nông – trí thức để phát triển bền vững nông thôn",
+        "C": "Phát triển văn hóa tiên tiến và xây dựng hệ giá trị con người Việt Nam",
+        "D": "Giữ vững bản chất công nhân của Đảng và vai trò tiên phong, gương mẫu của cán bộ, đảng viên"
+      }
+    },
+    {
+      "id": 53,
+      "chapter": 2,
+      "question": "Cùng với ngăn chặn suy thoái về tư tưởng chính trị, đạo đức, lối sống, Đảng cần đẩy lùi hai hiện tượng nào trong nội bộ?",
+      "options": {
+        "A": "“Tự diễn biến”, “tự chuyển hóa”",
+        "B": "“Tự diễn biến”, “tự cải tạo”",
+        "C": "“Tự điều chỉnh”, “tự cải tạo”",
+        "D": "“Tự chuyển hóa”, “tự giải phóng”"
+      }
+    },
+    {
+      "id": 54,
+      "chapter": 2,
+      "question": "Nội dung cốt lõi của xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc theo slide là gì?",
+      "options": {
+        "A": "Phát triển nguồn nhân lực thị trường",
+        "B": "Xây dựng con người mới XHCN",
+        "C": "Xây dựng các công trình phúc lợi",
+        "D": "Phát triển khối liên minh giai cấp"
+      }
+    },
+    {
+      "id": 55,
+      "chapter": 2,
+      "question": "Hoạt động nào trực tiếp thuộc nội dung văn hóa, tư tưởng của công nhân Việt Nam?",
+      "options": {
+        "A": "Hoàn thiện chính sách tiền lương và bảo hiểm thất nghiệp",
+        "B": "Ngăn chặn suy thoái trong công tác chỉnh đốn Đảng",
+        "C": "Tổ chức liên minh phát triển nông nghiệp và nông thôn",
+        "D": "Rèn luyện lối sống và tác phong công nghiệp, văn minh, hiện đại"
+      }
+    },
+    {
+      "id": 56,
+      "chapter": 2,
+      "question": "Đại hội nào được dẫn trong phần phương hướng giáo dục, đào tạo và phát triển công nhân cả về số lượng lẫn chất lượng?",
+      "options": {
+        "A": "Đại hội XII",
+        "B": "Đại hội XIII",
+        "C": "Đại hội X",
+        "D": "Đại hội XI"
+      }
+    },
+    {
+      "id": 57,
+      "chapter": 2,
+      "question": "Theo phương hướng của Đại hội XII, nâng cao bản lĩnh chính trị, học vấn, chuyên môn và kỹ năng nghề nghiệp đi cùng yêu cầu nào?",
+      "options": {
+        "A": "Duy trì tập quán tiểu nông và sản xuất gia đình",
+        "B": "Thay đào tạo nghề bằng phát triển phúc lợi",
+        "C": "Rèn tác phong công nghiệp và kỷ luật lao động",
+        "D": "Mở rộng quyền sở hữu và phân phối lợi nhuận"
+      }
+    },
+    {
+      "id": 58,
+      "chapter": 2,
+      "question": "Nhóm nhu cầu nào được Đại hội XII nêu trực tiếp khi nói về bảo đảm điều kiện sống của công nhân?",
+      "options": {
+        "A": "Việc làm, nhà ở, công trình phúc lợi",
+        "B": "Nhà ở, cổ phần, tư liệu sản xuất",
+        "C": "Việc làm, cổ phần, công trình phúc lợi",
+        "D": "Nhà ở, quyền sở hữu nhà máy, tiền lương"
+      }
+    },
+    {
+      "id": 59,
+      "chapter": 2,
+      "question": "Ngoài tiền lương, ba loại bảo hiểm nào được nêu trong đề nghị sửa đổi, bổ sung chính sách và pháp luật?",
+      "options": {
+        "A": "Xã hội, y tế, tài sản",
+        "B": "Y tế, nhân thọ, thất nghiệp",
+        "C": "Xã hội, y tế, thất nghiệp",
+        "D": "Xã hội, nhân thọ, thất nghiệp"
+      }
+    },
+    {
+      "id": 60,
+      "chapter": 2,
+      "question": "Theo phương hướng của Đại hội XII, sửa đổi chính sách tiền lương và bảo hiểm nhằm mục đích trực tiếp nào?",
+      "options": {
+        "A": "Thúc đẩy công nghiệp hóa, hiện đại hóa và hội nhập quốc tế",
+        "B": "Nâng cao trình độ chuyên môn và kỹ năng nghề nghiệp của công nhân",
+        "C": "Tăng bản lĩnh chính trị, tác phong công nghiệp và kỷ luật lao động",
+        "D": "Bảo vệ quyền lợi, nâng cao đời sống vật chất và tinh thần của công nhân"
+      }
+    },
+    {
+      "id": 61,
+      "chapter": 2,
+      "question": "Hai slide giải pháp xây dựng giai cấp công nhân Việt Nam hiện nay nêu tổng cộng bao nhiêu giải pháp?",
+      "options": {
+        "A": "5",
+        "B": "3",
+        "C": "6",
+        "D": "4"
+      }
+    },
+    {
+      "id": 62,
+      "chapter": 2,
+      "question": "Giải pháp đầu tiên về xây dựng giai cấp công nhân Việt Nam nhấn mạnh điều gì?",
+      "options": {
+        "A": "Đào tạo và không ngừng trí thức hóa đội ngũ công nhân",
+        "B": "Kiên định quan điểm công nhân lãnh đạo cách mạng thông qua Đảng",
+        "C": "Phát huy sức mạnh liên minh giữa các lực lượng xã hội",
+        "D": "Gắn chiến lược xây dựng công nhân với hội nhập quốc tế"
+      }
+    },
+    {
+      "id": 63,
+      "chapter": 2,
+      "question": "Ở giải pháp thứ hai, ngoài công nhân, nông dân và trí thức, lực lượng nào được nêu thêm trong liên minh dưới sự lãnh đạo của Đảng?",
+      "options": {
+        "A": "Công nhân tri thức",
+        "B": "Doanh nhân",
+        "C": "Cán bộ công đoàn",
+        "D": "Đảng viên công nhân"
+      }
+    },
+    {
+      "id": 64,
+      "chapter": 2,
+      "question": "Giải pháp thứ ba gắn chiến lược xây dựng công nhân với những quá trình nào?",
+      "options": {
+        "A": "Phát triển kinh tế – xã hội, trí thức hóa, trung lưu hóa và hội nhập quốc tế",
+        "B": "Phát triển văn hóa, trí thức hóa, trung lưu hóa và hội nhập quốc tế",
+        "C": "Phát triển kinh tế – xã hội, công nghiệp hóa, hiện đại hóa và hội nhập quốc tế",
+        "D": "Phát triển kinh tế – xã hội, công nghiệp hóa, hiện đại hóa và chỉnh đốn Đảng"
+      }
+    },
+    {
+      "id": 65,
+      "chapter": 2,
+      "question": "Giải pháp thứ tư nhằm không ngừng trí thức hóa giai cấp công nhân bằng cách nào?",
+      "options": {
+        "A": "Đào tạo, bồi dưỡng, nâng cao trình độ mọi mặt",
+        "B": "Mở rộng liên minh với các tầng lớp lao động",
+        "C": "Mở rộng sở hữu cổ phần trong các doanh nghiệp",
+        "D": "Tăng số lượng công nhân trong các ngành sản xuất"
+      }
+    },
+    {
+      "id": 66,
+      "chapter": 2,
+      "question": "Theo giải pháp thứ năm, ngoài hệ thống chính trị và toàn xã hội, hai chủ thể nào được nhấn mạnh về nỗ lực và đóng góp?",
+      "options": {
+        "A": "Bản thân từng công nhân và đội ngũ nông dân",
+        "B": "Đội ngũ nông dân và đội ngũ trí thức",
+        "C": "Đội ngũ trí thức và người sử dụng lao động",
+        "D": "Bản thân từng công nhân và người sử dụng lao động"
+      }
+    }
+  ],
+  "slide_index": [
+    {
+      "slide": 26,
+      "pdf_page": 7,
+      "position": "trên phải",
+      "section": "Sứ mệnh lịch sử của giai cấp công nhân",
+      "question_ids": [
+        1
+      ]
+    },
+    {
+      "slide": 28,
+      "pdf_page": 7,
+      "position": "dưới phải",
+      "section": "2.1.1. Khái niệm và đặc điểm",
+      "question_ids": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "slide": 29,
+      "pdf_page": 8,
+      "position": "trên trái",
+      "section": "2.1.1. Khái niệm và đặc điểm",
+      "question_ids": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "slide": 30,
+      "pdf_page": 8,
+      "position": "trên phải",
+      "section": "2.1.1. Khái niệm và đặc điểm",
+      "question_ids": [
+        10,
+        11
+      ]
+    },
+    {
+      "slide": 31,
+      "pdf_page": 8,
+      "position": "dưới trái",
+      "section": "2.1.1. Khái niệm và đặc điểm",
+      "question_ids": [
+        3,
+        5,
+        12
+      ]
+    },
+    {
+      "slide": 32,
+      "pdf_page": 8,
+      "position": "dưới phải",
+      "section": "2.1.2. Nội dung sứ mệnh lịch sử",
+      "question_ids": [
+        13,
+        14
+      ]
+    },
+    {
+      "slide": 33,
+      "pdf_page": 9,
+      "position": "trên trái",
+      "section": "2.1.2. Nội dung sứ mệnh lịch sử",
+      "question_ids": [
+        15
+      ]
+    },
+    {
+      "slide": 34,
+      "pdf_page": 9,
+      "position": "trên phải",
+      "section": "2.1.2. Nội dung sứ mệnh lịch sử",
+      "question_ids": [
+        15,
+        16,
+        17,
+        41
+      ]
+    },
+    {
+      "slide": 35,
+      "pdf_page": 9,
+      "position": "dưới trái",
+      "section": "2.1.2. Nội dung sứ mệnh lịch sử",
+      "question_ids": [
+        15,
+        18
+      ]
+    },
+    {
+      "slide": 36,
+      "pdf_page": 9,
+      "position": "dưới phải",
+      "section": "2.1.2. Nội dung sứ mệnh lịch sử",
+      "question_ids": [
+        15,
+        19,
+        20
+      ]
+    },
+    {
+      "slide": 37,
+      "pdf_page": 10,
+      "position": "trên trái",
+      "section": "2.1.3.1. Điều kiện khách quan",
+      "question_ids": [
+        8,
+        21,
+        22
+      ]
+    },
+    {
+      "slide": 38,
+      "pdf_page": 10,
+      "position": "trên phải",
+      "section": "2.1.3.1. Điều kiện khách quan",
+      "question_ids": [
+        21,
+        23
+      ]
+    },
+    {
+      "slide": 39,
+      "pdf_page": 10,
+      "position": "dưới trái",
+      "section": "2.1.3.1. Điều kiện khách quan",
+      "question_ids": [
+        23
+      ]
+    },
+    {
+      "slide": 40,
+      "pdf_page": 10,
+      "position": "dưới phải",
+      "section": "2.1.3.1. Điều kiện khách quan",
+      "question_ids": [
+        9,
+        24
+      ]
+    },
+    {
+      "slide": 41,
+      "pdf_page": 11,
+      "position": "trên trái",
+      "section": "2.1.3.1. Điều kiện khách quan",
+      "question_ids": [
+        9,
+        24
+      ]
+    },
+    {
+      "slide": 42,
+      "pdf_page": 11,
+      "position": "trên phải",
+      "section": "2.1.3.1. Điều kiện khách quan",
+      "question_ids": [
+        24
+      ]
+    },
+    {
+      "slide": 43,
+      "pdf_page": 11,
+      "position": "dưới trái",
+      "section": "2.1.3.2. Điều kiện chủ quan",
+      "question_ids": [
+        25,
+        26
+      ]
+    },
+    {
+      "slide": 44,
+      "pdf_page": 11,
+      "position": "dưới phải",
+      "section": "2.1.3.2. Điều kiện chủ quan",
+      "question_ids": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "slide": 45,
+      "pdf_page": 12,
+      "position": "trên trái",
+      "section": "2.1.3.2. Điều kiện chủ quan",
+      "question_ids": [
+        26,
+        32
+      ]
+    },
+    {
+      "slide": 46,
+      "pdf_page": 12,
+      "position": "trên phải",
+      "section": "2.1.3.2. Điều kiện chủ quan",
+      "question_ids": [
+        25,
+        26,
+        27,
+        32
+      ]
+    },
+    {
+      "slide": 47,
+      "pdf_page": 12,
+      "position": "dưới trái",
+      "section": "2.2.1. Những điểm tương đối ổn định",
+      "question_ids": [
+        33
+      ]
+    },
+    {
+      "slide": 48,
+      "pdf_page": 12,
+      "position": "dưới phải",
+      "section": "2.2.1. Những điểm tương đối ổn định",
+      "question_ids": [
+        33
+      ]
+    },
+    {
+      "slide": 49,
+      "pdf_page": 13,
+      "position": "trên trái",
+      "section": "2.2.1. Những điểm tương đối ổn định",
+      "question_ids": [
+        34
+      ]
+    },
+    {
+      "slide": 50,
+      "pdf_page": 13,
+      "position": "trên phải",
+      "section": "2.2.1. Những điểm tương đối ổn định",
+      "question_ids": [
+        34
+      ]
+    },
+    {
+      "slide": 51,
+      "pdf_page": 13,
+      "position": "dưới trái",
+      "section": "2.2.1. Những điểm tương đối ổn định",
+      "question_ids": [
+        34
+      ]
+    },
+    {
+      "slide": 52,
+      "pdf_page": 13,
+      "position": "dưới phải",
+      "section": "2.2.1. Những biến đổi và khác biệt",
+      "question_ids": [
+        33,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "slide": 53,
+      "pdf_page": 14,
+      "position": "trên trái",
+      "section": "2.2.1. Những biến đổi và khác biệt",
+      "question_ids": [
+        36,
+        39
+      ]
+    },
+    {
+      "slide": 54,
+      "pdf_page": 14,
+      "position": "trên phải",
+      "section": "2.2.1. Những biến đổi và khác biệt",
+      "question_ids": [
+        37,
+        39
+      ]
+    },
+    {
+      "slide": 55,
+      "pdf_page": 14,
+      "position": "dưới trái",
+      "section": "2.2.1. Những biến đổi và khác biệt",
+      "question_ids": [
+        38
+      ]
+    },
+    {
+      "slide": 56,
+      "pdf_page": 14,
+      "position": "dưới phải",
+      "section": "2.2.1. Những biến đổi và khác biệt",
+      "question_ids": [
+        38
+      ]
+    },
+    {
+      "slide": 57,
+      "pdf_page": 15,
+      "position": "trên trái",
+      "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay",
+      "question_ids": [
+        40
+      ]
+    },
+    {
+      "slide": 58,
+      "pdf_page": 15,
+      "position": "trên phải",
+      "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay",
+      "question_ids": [
+        40,
+        41
+      ]
+    },
+    {
+      "slide": 59,
+      "pdf_page": 15,
+      "position": "dưới trái",
+      "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay",
+      "question_ids": [
+        40,
+        42
+      ]
+    },
+    {
+      "slide": 60,
+      "pdf_page": 15,
+      "position": "dưới phải",
+      "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay",
+      "question_ids": [
+        42,
+        43
+      ]
+    },
+    {
+      "slide": 61,
+      "pdf_page": 16,
+      "position": "trên trái",
+      "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay",
+      "question_ids": [
+        40,
+        44
+      ]
+    },
+    {
+      "slide": 62,
+      "pdf_page": 16,
+      "position": "trên phải",
+      "section": "2.3.1. Đặc điểm của giai cấp công nhân Việt Nam",
+      "question_ids": [
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "slide": 63,
+      "pdf_page": 16,
+      "position": "dưới trái",
+      "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+      "question_ids": [
+        47,
+        48,
+        49
+      ]
+    },
+    {
+      "slide": 64,
+      "pdf_page": 16,
+      "position": "dưới phải",
+      "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+      "question_ids": [
+        49
+      ]
+    },
+    {
+      "slide": 65,
+      "pdf_page": 17,
+      "position": "trên trái",
+      "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+      "question_ids": [
+        50,
+        63
+      ]
+    },
+    {
+      "slide": 66,
+      "pdf_page": 17,
+      "position": "trên phải",
+      "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+      "question_ids": [
+        43,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "slide": 67,
+      "pdf_page": 17,
+      "position": "dưới trái",
+      "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+      "question_ids": [
+        54,
+        55
+      ]
+    },
+    {
+      "slide": 68,
+      "pdf_page": 17,
+      "position": "dưới phải",
+      "section": "2.3.3. Phương hướng xây dựng giai cấp công nhân Việt Nam",
+      "question_ids": [
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "slide": 69,
+      "pdf_page": 18,
+      "position": "trên trái",
+      "section": "2.3.3. Giải pháp xây dựng giai cấp công nhân Việt Nam",
+      "question_ids": [
+        61,
+        62,
+        63,
+        64
+      ]
+    },
+    {
+      "slide": 70,
+      "pdf_page": 18,
+      "position": "trên phải",
+      "section": "2.3.3. Giải pháp xây dựng giai cấp công nhân Việt Nam",
+      "question_ids": [
+        61,
+        65,
+        66
+      ]
+    }
+  ],
+  "answer_key": [
+    {
+      "id": 1,
+      "correct_answer": "A",
+      "answer_text": "Sứ mệnh lịch sử của giai cấp công nhân",
+      "explanation": "Ba cách mô tả trên cùng chỉ sứ mệnh lịch sử của giai cấp công nhân.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 26,
+        "pdf_page": 7,
+        "position": "trên phải",
+        "section": "Sứ mệnh lịch sử của giai cấp công nhân",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 2,
+      "correct_answer": "A",
+      "answer_text": "Sự phát triển của nền công nghiệp hiện đại",
+      "explanation": "Đại công nghiệp tạo ra giai cấp công nhân, còn sự ra đời của chính đảng đánh dấu sự trưởng thành của giai cấp này.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 28,
+        "pdf_page": 7,
+        "position": "dưới phải",
+        "section": "2.1.1. Khái niệm và đặc điểm",
+        "related_slides": [
+          {
+            "slide": 29,
+            "pdf_page": 8,
+            "position": "trên trái",
+            "section": "2.1.1. Khái niệm và đặc điểm"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "correct_answer": "D",
+      "answer_text": "Không có tư liệu sản xuất",
+      "explanation": "Người lao động phải làm thuê do không có tư liệu sản xuất.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 28,
+        "pdf_page": 7,
+        "position": "dưới phải",
+        "section": "2.1.1. Khái niệm và đặc điểm",
+        "related_slides": [
+          {
+            "slide": 31,
+            "pdf_page": 8,
+            "position": "dưới trái",
+            "section": "2.1.1. Khái niệm và đặc điểm"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "correct_answer": "D",
+      "answer_text": "Xã hội hóa",
+      "explanation": "Lao động công nghiệp hiện đại mang tính xã hội hóa ngày càng cao.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 28,
+        "pdf_page": 7,
+        "position": "dưới phải",
+        "section": "2.1.1. Khái niệm và đặc điểm",
+        "related_slides": [
+          {
+            "slide": 29,
+            "pdf_page": 8,
+            "position": "trên trái",
+            "section": "2.1.1. Khái niệm và đặc điểm"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "correct_answer": "B",
+      "answer_text": "Giá trị thặng dư",
+      "explanation": "Theo slide, đối tượng bị chiếm đoạt trong quan hệ này là giá trị thặng dư.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 28,
+        "pdf_page": 7,
+        "position": "dưới phải",
+        "section": "2.1.1. Khái niệm và đặc điểm",
+        "related_slides": [
+          {
+            "slide": 31,
+            "pdf_page": 8,
+            "position": "dưới trái",
+            "section": "2.1.1. Khái niệm và đặc điểm"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "correct_answer": "B",
+      "answer_text": "Lao động theo phương thức công nghiệp",
+      "explanation": "Phương thức công nghiệp gắn với máy móc và quá trình lao động được xã hội hóa.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 29,
+        "pdf_page": 8,
+        "position": "trên trái",
+        "section": "2.1.1. Khái niệm và đặc điểm",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 7,
+      "correct_answer": "D",
+      "answer_text": "Máy móc, năng suất cao, lao động xã hội hóa",
+      "explanation": "Máy móc là công cụ đặc trưng, gắn với năng suất cao và tính xã hội hóa.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 29,
+        "pdf_page": 8,
+        "position": "trên trái",
+        "section": "2.1.1. Khái niệm và đặc điểm",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 8,
+      "correct_answer": "B",
+      "answer_text": "Là chủ thể sản xuất vật chất hiện đại, sản phẩm của đại công nghiệp",
+      "explanation": "Căn cứ nằm ở vai trò trực tiếp sản xuất của cải bằng phương thức tiên tiến.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 29,
+        "pdf_page": 8,
+        "position": "trên trái",
+        "section": "2.1.1. Khái niệm và đặc điểm",
+        "related_slides": [
+          {
+            "slide": 37,
+            "pdf_page": 10,
+            "position": "trên trái",
+            "section": "2.1.3.1. Điều kiện khách quan"
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "correct_answer": "C",
+      "answer_text": "Giúp công nhân tự giải phóng mình và giải phóng xã hội",
+      "explanation": "Slide 40 gắn tổ chức và kỷ luật với khả năng đấu tranh vì sự giải phóng của giai cấp và xã hội.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 29,
+        "pdf_page": 8,
+        "position": "trên trái",
+        "section": "2.1.1. Khái niệm và đặc điểm",
+        "related_slides": [
+          {
+            "slide": 40,
+            "pdf_page": 10,
+            "position": "dưới phải",
+            "section": "2.1.3.1. Điều kiện khách quan"
+          },
+          {
+            "slide": 41,
+            "pdf_page": 11,
+            "position": "trên trái",
+            "section": "2.1.3.1. Điều kiện khách quan"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "correct_answer": "B",
+      "answer_text": "Giai cấp vô sản",
+      "explanation": "Đại công nghiệp sản sinh ra giai cấp vô sản, lực lượng được nhắc đến trong hình ảnh này.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 30,
+        "pdf_page": 8,
+        "position": "trên phải",
+        "section": "2.1.1. Khái niệm và đặc điểm",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 11,
+      "correct_answer": "A",
+      "answer_text": "Sự sụp đổ của tư sản và thắng lợi của vô sản",
+      "explanation": "Câu trích đối chiếu sự sụp đổ của giai cấp tư sản với thắng lợi của giai cấp vô sản.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 30,
+        "pdf_page": 8,
+        "position": "trên phải",
+        "section": "2.1.1. Khái niệm và đặc điểm",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 12,
+      "correct_answer": "B",
+      "answer_text": "Phương thức lao động và sản xuất",
+      "explanation": "Góc độ lao động nói đến sản phẩm tạo ra. Góc độ quan hệ sản xuất tư bản nói đến vị thế làm thuê.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 31,
+        "pdf_page": 8,
+        "position": "dưới trái",
+        "section": "2.1.1. Khái niệm và đặc điểm",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 13,
+      "correct_answer": "D",
+      "answer_text": "Chính đảng tiền phong của mình",
+      "explanation": "Chính đảng tiền phong là tổ chức qua đó công nhân lãnh đạo cuộc đấu tranh.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 32,
+        "pdf_page": 8,
+        "position": "dưới phải",
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 14,
+      "correct_answer": "C",
+      "answer_text": "Xây dựng xã hội cộng sản chủ nghĩa văn minh",
+      "explanation": "Đích đến được nêu là xã hội cộng sản văn minh, giải phóng con người khỏi áp bức, nghèo nàn và lạc hậu.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 32,
+        "pdf_page": 8,
+        "position": "dưới phải",
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 15,
+      "correct_answer": "A",
+      "answer_text": "Giải phóng công nhân và nhân dân lao động khỏi áp bức, bóc lột",
+      "explanation": "Giải phóng con người là mục tiêu cao nhất. Các phương án còn lại là nhiệm vụ theo từng lĩnh vực.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 33,
+        "pdf_page": 9,
+        "position": "trên trái",
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử",
+        "related_slides": [
+          {
+            "slide": 34,
+            "pdf_page": 9,
+            "position": "trên phải",
+            "section": "2.1.2. Nội dung sứ mệnh lịch sử"
+          },
+          {
+            "slide": 35,
+            "pdf_page": 9,
+            "position": "dưới trái",
+            "section": "2.1.2. Nội dung sứ mệnh lịch sử"
+          },
+          {
+            "slide": 36,
+            "pdf_page": 9,
+            "position": "dưới phải",
+            "section": "2.1.2. Nội dung sứ mệnh lịch sử"
+          }
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "correct_answer": "A",
+      "answer_text": "Tiền đề vật chất – kỹ thuật",
+      "explanation": "Việc tạo ra của cải thuộc nội dung kinh tế, tạo nền tảng vật chất và kỹ thuật.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 34,
+        "pdf_page": 9,
+        "position": "trên phải",
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 17,
+      "correct_answer": "C",
+      "answer_text": "Lực lượng sản xuất hiện đại, xã hội hóa cao và công hữu về tư liệu sản xuất",
+      "explanation": "Phải xét đồng thời trình độ lực lượng sản xuất và chế độ sở hữu tư liệu sản xuất.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 34,
+        "pdf_page": 9,
+        "position": "trên phải",
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 18,
+      "correct_answer": "D",
+      "answer_text": "Giành chính quyền và xây dựng nhà nước mới của nhân dân",
+      "explanation": "Giành và tổ chức quyền lực nhà nước là dấu hiệu của nội dung chính trị – xã hội.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 35,
+        "pdf_page": 9,
+        "position": "dưới trái",
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 19,
+      "correct_answer": "A",
+      "answer_text": "Lao động, công bằng, dân chủ, bình đẳng, tự do",
+      "explanation": "Kỷ luật, hợp tác và tính tổ chức thuộc nhóm phẩm chất lao động công nghiệp.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 36,
+        "pdf_page": 9,
+        "position": "dưới phải",
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 20,
+      "correct_answer": "D",
+      "answer_text": "Giác ngộ chủ nghĩa Mác – Lênin",
+      "explanation": "Câu hỏi nhấn mạnh sự giác ngộ lý luận cách mạng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 36,
+        "pdf_page": 9,
+        "position": "dưới phải",
+        "section": "2.1.2. Nội dung sứ mệnh lịch sử",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 21,
+      "correct_answer": "B",
+      "answer_text": "Địa vị kinh tế và địa vị chính trị – xã hội",
+      "explanation": "Hai địa vị là căn cứ khách quan. Đảng, liên minh và sự trưởng thành là điều kiện chủ quan.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 37,
+        "pdf_page": 10,
+        "position": "trên trái",
+        "section": "2.1.3.1. Điều kiện khách quan",
+        "related_slides": [
+          {
+            "slide": 38,
+            "pdf_page": 10,
+            "position": "trên phải",
+            "section": "2.1.3.1. Điều kiện khách quan"
+          }
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "correct_answer": "C",
+      "answer_text": "Sản xuất phần chủ yếu của cải vật chất và quyết định sự phát triển xã hội",
+      "explanation": "Vai trò sản xuất là căn cứ kinh tế để công nhân đại biểu cho xu thế phát triển của lịch sử.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 37,
+        "pdf_page": 10,
+        "position": "trên trái",
+        "section": "2.1.3.1. Điều kiện khách quan",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 23,
+      "correct_answer": "B",
+      "answer_text": "Tư sản – đại đa số nhân dân lao động",
+      "explanation": "Công nhân đối lập lợi ích với tư sản và thống nhất lợi ích với đại đa số người lao động.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 38,
+        "pdf_page": 10,
+        "position": "trên phải",
+        "section": "2.1.3.1. Điều kiện khách quan",
+        "related_slides": [
+          {
+            "slide": 39,
+            "pdf_page": 10,
+            "position": "dưới trái",
+            "section": "2.1.3.1. Điều kiện khách quan"
+          }
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "correct_answer": "A",
+      "answer_text": "Tổ chức, kỷ luật, hợp tác và tâm lý lao động công nghiệp",
+      "explanation": "Quá trình sản xuất hiện đại đòi hỏi phối hợp và tuân thủ kỷ luật, rèn luyện tinh thần cách mạng triệt để.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 40,
+        "pdf_page": 10,
+        "position": "dưới phải",
+        "section": "2.1.3.1. Điều kiện khách quan",
+        "related_slides": [
+          {
+            "slide": 41,
+            "pdf_page": 11,
+            "position": "trên trái",
+            "section": "2.1.3.1. Điều kiện khách quan"
+          },
+          {
+            "slide": 42,
+            "pdf_page": 11,
+            "position": "trên phải",
+            "section": "2.1.3.1. Điều kiện khách quan"
+          }
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "correct_answer": "C",
+      "answer_text": "Số lượng và chất lượng",
+      "explanation": "Sự trưởng thành của đội ngũ bao gồm cả quy mô và chất lượng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 43,
+        "pdf_page": 11,
+        "position": "dưới trái",
+        "section": "2.1.3.2. Điều kiện chủ quan",
+        "related_slides": [
+          {
+            "slide": 46,
+            "pdf_page": 12,
+            "position": "trên phải",
+            "section": "2.1.3.2. Điều kiện chủ quan"
+          }
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "correct_answer": "A",
+      "answer_text": "Địa vị đại diện cho lực lượng sản xuất tiên tiến",
+      "explanation": "Địa vị trong nền sản xuất là căn cứ khách quan.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 43,
+        "pdf_page": 11,
+        "position": "dưới trái",
+        "section": "2.1.3.2. Điều kiện chủ quan",
+        "related_slides": [
+          {
+            "slide": 44,
+            "pdf_page": 11,
+            "position": "dưới phải",
+            "section": "2.1.3.2. Điều kiện chủ quan"
+          },
+          {
+            "slide": 45,
+            "pdf_page": 12,
+            "position": "trên trái",
+            "section": "2.1.3.2. Điều kiện chủ quan"
+          },
+          {
+            "slide": 46,
+            "pdf_page": 12,
+            "position": "trên phải",
+            "section": "2.1.3.2. Điều kiện chủ quan"
+          }
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "correct_answer": "D",
+      "answer_text": "Đảng Cộng sản",
+      "explanation": "Cả ba nhóm điều kiện cùng cần thiết, nhưng vai trò lãnh đạo của Đảng được đặt ở vị trí quan trọng nhất.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 44,
+        "pdf_page": 11,
+        "position": "dưới phải",
+        "section": "2.1.3.2. Điều kiện chủ quan",
+        "related_slides": [
+          {
+            "slide": 46,
+            "pdf_page": 12,
+            "position": "trên phải",
+            "section": "2.1.3.2. Điều kiện chủ quan"
+          }
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "correct_answer": "B",
+      "answer_text": "CNXH khoa học với phong trào công nhân",
+      "explanation": "Quy luật chung kết hợp lý luận CNXH khoa học với phong trào công nhân.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 44,
+        "pdf_page": 11,
+        "position": "dưới phải",
+        "section": "2.1.3.2. Điều kiện chủ quan",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 29,
+      "correct_answer": "D",
+      "answer_text": "Phong trào yêu nước",
+      "explanation": "Phong trào yêu nước là yếu tố đặc thù gắn với hoàn cảnh lịch sử Việt Nam.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 44,
+        "pdf_page": 11,
+        "position": "dưới phải",
+        "section": "2.1.3.2. Điều kiện chủ quan",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 30,
+      "correct_answer": "C",
+      "answer_text": "Hồ Chí Minh",
+      "explanation": "Phát kiến của Hồ Chí Minh nêu vai trò của phong trào yêu nước Việt Nam.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 44,
+        "pdf_page": 11,
+        "position": "dưới phải",
+        "section": "2.1.3.2. Điều kiện chủ quan",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 31,
+      "correct_answer": "C",
+      "answer_text": "Đảng Cộng sản ra đời và đảm nhận vai trò lãnh đạo cách mạng",
+      "explanation": "Dấu hiệu được xét là sự trưởng thành về tổ chức lãnh đạo cách mạng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 44,
+        "pdf_page": 11,
+        "position": "dưới phải",
+        "section": "2.1.3.2. Điều kiện chủ quan",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 32,
+      "correct_answer": "B",
+      "answer_text": "Công nhân với nông dân và các tầng lớp lao động khác",
+      "explanation": "Trong công thức chung, công nhân liên minh với nông dân và những tầng lớp lao động khác.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 45,
+        "pdf_page": 12,
+        "position": "trên trái",
+        "section": "2.1.3.2. Điều kiện chủ quan",
+        "related_slides": [
+          {
+            "slide": 46,
+            "pdf_page": 12,
+            "position": "trên phải",
+            "section": "2.1.3.2. Điều kiện chủ quan"
+          }
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "correct_answer": "C",
+      "answer_text": "Giữ vai trò lực lượng sản xuất hàng đầu",
+      "explanation": "Vai trò sản xuất hàng đầu vẫn được duy trì. Ba lựa chọn khác mô tả biến đổi.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 47,
+        "pdf_page": 12,
+        "position": "dưới trái",
+        "section": "2.2.1. Những điểm tương đối ổn định",
+        "related_slides": [
+          {
+            "slide": 48,
+            "pdf_page": 12,
+            "position": "dưới phải",
+            "section": "2.2.1. Những điểm tương đối ổn định"
+          },
+          {
+            "slide": 52,
+            "pdf_page": 13,
+            "position": "dưới phải",
+            "section": "2.2.1. Những biến đổi và khác biệt"
+          }
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "correct_answer": "D",
+      "answer_text": "Tự động hóa không tự xóa bỏ xung đột lợi ích giữa tư bản và lao động",
+      "explanation": "Slide 50 nêu câu hỏi mở. Slide 49 và 51 cho biết sự bóc lột giá trị thặng dư và xung đột tư bản – lao động vẫn tồn tại.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 49,
+        "pdf_page": 13,
+        "position": "trên trái",
+        "section": "2.2.1. Những điểm tương đối ổn định",
+        "related_slides": [
+          {
+            "slide": 50,
+            "pdf_page": 13,
+            "position": "trên phải",
+            "section": "2.2.1. Những điểm tương đối ổn định"
+          },
+          {
+            "slide": 51,
+            "pdf_page": 13,
+            "position": "dưới trái",
+            "section": "2.2.1. Những điểm tương đối ổn định"
+          }
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "correct_answer": "B",
+      "answer_text": "4",
+      "explanation": "Có trí tuệ hóa, tham gia sở hữu, biểu hiện mới của xã hội hóa lao động và vai trò lãnh đạo ở một số nước XHCN.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 52,
+        "pdf_page": 13,
+        "position": "dưới phải",
+        "section": "2.2.1. Những biến đổi và khác biệt",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 36,
+      "correct_answer": "C",
+      "answer_text": "Trí tuệ hóa",
+      "explanation": "Công nhân tri thức gắn với tri thức và trình độ lao động.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 52,
+        "pdf_page": 13,
+        "position": "dưới phải",
+        "section": "2.2.1. Những biến đổi và khác biệt",
+        "related_slides": [
+          {
+            "slide": 53,
+            "pdf_page": 14,
+            "position": "trên trái",
+            "section": "2.2.1. Những biến đổi và khác biệt"
+          }
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "correct_answer": "B",
+      "answer_text": "Trung lưu hóa",
+      "explanation": "Điểm nhận diện trung lưu hóa là tham gia sở hữu. Slide 54 dùng hình ảnh chứng nhận cổ phần.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 52,
+        "pdf_page": 13,
+        "position": "dưới phải",
+        "section": "2.2.1. Những biến đổi và khác biệt",
+        "related_slides": [
+          {
+            "slide": 54,
+            "pdf_page": 14,
+            "position": "trên phải",
+            "section": "2.2.1. Những biến đổi và khác biệt"
+          }
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "correct_answer": "A",
+      "answer_text": "Ở một số nước XHCN, thông qua đội tiên phong là Đảng Cộng sản",
+      "explanation": "Hai giới hạn quan trọng là “một số nước XHCN” và “thông qua Đảng Cộng sản”.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 52,
+        "pdf_page": 13,
+        "position": "dưới phải",
+        "section": "2.2.1. Những biến đổi và khác biệt",
+        "related_slides": [
+          {
+            "slide": 55,
+            "pdf_page": 14,
+            "position": "dưới trái",
+            "section": "2.2.1. Những biến đổi và khác biệt"
+          },
+          {
+            "slide": 56,
+            "pdf_page": 14,
+            "position": "dưới phải",
+            "section": "2.2.1. Những biến đổi và khác biệt"
+          }
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "correct_answer": "C",
+      "answer_text": "Hình thức xã hội hóa lao động có biểu hiện mới",
+      "explanation": "Tri thức và sở hữu lần lượt thuộc hai xu hướng đã loại trừ. Vai trò sản xuất hàng đầu là điểm ổn định.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 52,
+        "pdf_page": 13,
+        "position": "dưới phải",
+        "section": "2.2.1. Những biến đổi và khác biệt",
+        "related_slides": [
+          {
+            "slide": 53,
+            "pdf_page": 14,
+            "position": "trên trái",
+            "section": "2.2.1. Những biến đổi và khác biệt"
+          },
+          {
+            "slide": 54,
+            "pdf_page": 14,
+            "position": "trên phải",
+            "section": "2.2.1. Những biến đổi và khác biệt"
+          }
+        ]
+      }
+    },
+    {
+      "id": 40,
+      "correct_answer": "C",
+      "answer_text": "Kinh tế, chính trị, văn hóa – xã hội",
+      "explanation": "Slide 57 chia nội dung theo kinh tế, chính trị và văn hóa – xã hội.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 57,
+        "pdf_page": 15,
+        "position": "trên trái",
+        "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay",
+        "related_slides": [
+          {
+            "slide": 58,
+            "pdf_page": 15,
+            "position": "trên phải",
+            "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay"
+          },
+          {
+            "slide": 59,
+            "pdf_page": 15,
+            "position": "dưới trái",
+            "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay"
+          },
+          {
+            "slide": 61,
+            "pdf_page": 16,
+            "position": "trên trái",
+            "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay"
+          }
+        ]
+      }
+    },
+    {
+      "id": 41,
+      "correct_answer": "A",
+      "answer_text": "Lực lượng chủ yếu sản xuất của cải vật chất",
+      "explanation": "Vai trò kinh tế gắn với sản xuất vật chất, khác quyền sở hữu nhà máy hoặc vốn.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 58,
+        "pdf_page": 15,
+        "position": "trên phải",
+        "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay",
+        "related_slides": [
+          {
+            "slide": 34,
+            "pdf_page": 9,
+            "position": "trên phải",
+            "section": "2.1.2. Nội dung sứ mệnh lịch sử"
+          }
+        ]
+      }
+    },
+    {
+      "id": 42,
+      "correct_answer": "B",
+      "answer_text": "Chống bất công và bất bình đẳng xã hội",
+      "explanation": "Từ khóa “trực tiếp” gắn với chống bất công, bất bình đẳng trong xã hội tư bản.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 59,
+        "pdf_page": 15,
+        "position": "dưới trái",
+        "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay",
+        "related_slides": [
+          {
+            "slide": 60,
+            "pdf_page": 15,
+            "position": "dưới phải",
+            "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay"
+          }
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "correct_answer": "D",
+      "answer_text": "Lãnh đạo nhân dân xây dựng CNXH",
+      "explanation": "Lãnh đạo xây dựng CNXH gắn với giải quyết các nhiệm vụ trong thời kỳ quá độ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 60,
+        "pdf_page": 15,
+        "position": "dưới phải",
+        "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay",
+        "related_slides": [
+          {
+            "slide": 66,
+            "pdf_page": 17,
+            "position": "trên phải",
+            "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 44,
+      "correct_answer": "D",
+      "answer_text": "Lý tưởng và mục tiêu của CNXH",
+      "explanation": "Nhiệm vụ tư tưởng hướng đến củng cố niềm tin khoa học đối với lý tưởng và mục tiêu XHCN.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 61,
+        "pdf_page": 16,
+        "position": "trên trái",
+        "section": "2.2.2. Thực hiện sứ mệnh lịch sử trên thế giới hiện nay",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 45,
+      "correct_answer": "B",
+      "answer_text": "Đầu thế kỷ XX, trước giai cấp tư sản",
+      "explanation": "Slide 62 ghi hai ý cần nhớ là đầu thế kỷ XX và trước giai cấp tư sản.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 62,
+        "pdf_page": 16,
+        "position": "trên phải",
+        "section": "2.3.1. Đặc điểm của giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 46,
+      "correct_answer": "C",
+      "answer_text": "Tư bản thực dân Pháp",
+      "explanation": "Đối tượng đối kháng trực tiếp gắn với hoàn cảnh thuộc địa là tư bản thực dân Pháp.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 62,
+        "pdf_page": 16,
+        "position": "trên phải",
+        "section": "2.3.1. Đặc điểm của giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 47,
+      "correct_answer": "D",
+      "answer_text": "Xuất thân từ nông dân và các tầng lớp lao động khác",
+      "explanation": "Nguồn gốc xã hội gần gũi tạo mối liên hệ mật thiết giữa công nhân và các tầng lớp lao động.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 62,
+        "pdf_page": 16,
+        "position": "trên phải",
+        "section": "2.3.1. Đặc điểm của giai cấp công nhân Việt Nam",
+        "related_slides": [
+          {
+            "slide": 63,
+            "pdf_page": 16,
+            "position": "dưới trái",
+            "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 48,
+      "correct_answer": "A",
+      "answer_text": "Tâm lý tiểu nông và tập quán sản xuất nông nghiệp lạc hậu",
+      "explanation": "Tài liệu lưu ý những ảnh hưởng của lối sống và tập quán nông nghiệp cổ truyền.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 63,
+        "pdf_page": 16,
+        "position": "dưới trái",
+        "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 49,
+      "correct_answer": "B",
+      "answer_text": "Nguồn nhân lực chủ yếu của kinh tế thị trường hiện đại, đi đầu công nghiệp hóa và hiện đại hóa",
+      "explanation": "Hai vế lần lượt nói về vai trò nguồn nhân lực và trách nhiệm đi đầu hiện đại hóa đất nước.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 63,
+        "pdf_page": 16,
+        "position": "dưới trái",
+        "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+        "related_slides": [
+          {
+            "slide": 64,
+            "pdf_page": 16,
+            "position": "dưới phải",
+            "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 50,
+      "correct_answer": "C",
+      "answer_text": "Công nhân – nông dân – trí thức",
+      "explanation": "Slide về phát triển nông nghiệp, nông thôn dùng bộ ba công – nông – trí thức.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 65,
+        "pdf_page": 17,
+        "position": "trên trái",
+        "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 51,
+      "correct_answer": "A",
+      "answer_text": "Đảng Cộng sản Việt Nam",
+      "explanation": "Đảng Cộng sản Việt Nam là đội tiên phong thực hiện vai trò lãnh đạo.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 66,
+        "pdf_page": 17,
+        "position": "trên phải",
+        "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 52,
+      "correct_answer": "D",
+      "answer_text": "Giữ vững bản chất công nhân của Đảng và vai trò tiên phong, gương mẫu của cán bộ, đảng viên",
+      "explanation": "Nội dung này trực tiếp liên quan đến bản chất của Đảng và trách nhiệm của cán bộ, đảng viên.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 66,
+        "pdf_page": 17,
+        "position": "trên phải",
+        "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 53,
+      "correct_answer": "A",
+      "answer_text": "“Tự diễn biến”, “tự chuyển hóa”",
+      "explanation": "Hai cụm được đặt cạnh nhau trong nhiệm vụ chỉnh đốn Đảng là tự diễn biến và tự chuyển hóa.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 66,
+        "pdf_page": 17,
+        "position": "trên phải",
+        "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 54,
+      "correct_answer": "B",
+      "answer_text": "Xây dựng con người mới XHCN",
+      "explanation": "Cốt lõi hướng vào con người, gắn với giáo dục đạo đức cách mạng và hoàn thiện nhân cách.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 67,
+        "pdf_page": 17,
+        "position": "dưới trái",
+        "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 55,
+      "correct_answer": "D",
+      "answer_text": "Rèn luyện lối sống và tác phong công nghiệp, văn minh, hiện đại",
+      "explanation": "Rèn luyện tác phong được đặt cùng xây dựng hệ giá trị văn hóa và con người Việt Nam.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 67,
+        "pdf_page": 17,
+        "position": "dưới trái",
+        "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 56,
+      "correct_answer": "A",
+      "answer_text": "Đại hội XII",
+      "explanation": "Trích dẫn trong mục 2.3.3.1 ghi Đại hội đại biểu toàn quốc lần thứ XII.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 68,
+        "pdf_page": 17,
+        "position": "dưới phải",
+        "section": "2.3.3. Phương hướng xây dựng giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 57,
+      "correct_answer": "C",
+      "answer_text": "Rèn tác phong công nghiệp và kỷ luật lao động",
+      "explanation": "Tác phong và kỷ luật bổ sung cho trình độ chuyên môn trong nhóm yêu cầu phát triển đội ngũ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 68,
+        "pdf_page": 17,
+        "position": "dưới phải",
+        "section": "2.3.3. Phương hướng xây dựng giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 58,
+      "correct_answer": "A",
+      "answer_text": "Việc làm, nhà ở, công trình phúc lợi",
+      "explanation": "Ba nội dung được nêu liền nhau là việc làm, nhà ở và các công trình phúc lợi.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 68,
+        "pdf_page": 17,
+        "position": "dưới phải",
+        "section": "2.3.3. Phương hướng xây dựng giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 59,
+      "correct_answer": "C",
+      "answer_text": "Xã hội, y tế, thất nghiệp",
+      "explanation": "Ba loại bảo hiểm phục vụ mục tiêu bảo vệ quyền lợi và nâng cao đời sống vật chất, tinh thần.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 68,
+        "pdf_page": 17,
+        "position": "dưới phải",
+        "section": "2.3.3. Phương hướng xây dựng giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 60,
+      "correct_answer": "D",
+      "answer_text": "Bảo vệ quyền lợi, nâng cao đời sống vật chất và tinh thần của công nhân",
+      "explanation": "Trong trích dẫn, nhóm chính sách tiền lương và bảo hiểm hướng trực tiếp đến quyền lợi và đời sống.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 68,
+        "pdf_page": 17,
+        "position": "dưới phải",
+        "section": "2.3.3. Phương hướng xây dựng giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 61,
+      "correct_answer": "A",
+      "answer_text": "5",
+      "explanation": "Slide 69 trình bày ba giải pháp đầu và slide 70 trình bày giải pháp thứ tư, thứ năm.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 69,
+        "pdf_page": 18,
+        "position": "trên trái",
+        "section": "2.3.3. Giải pháp xây dựng giai cấp công nhân Việt Nam",
+        "related_slides": [
+          {
+            "slide": 70,
+            "pdf_page": 18,
+            "position": "trên phải",
+            "section": "2.3.3. Giải pháp xây dựng giai cấp công nhân Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 62,
+      "correct_answer": "B",
+      "answer_text": "Kiên định quan điểm công nhân lãnh đạo cách mạng thông qua Đảng",
+      "explanation": "Giải pháp thứ nhất tập trung nâng cao nhận thức về vai trò lãnh đạo thông qua Đảng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 69,
+        "pdf_page": 18,
+        "position": "trên trái",
+        "section": "2.3.3. Giải pháp xây dựng giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 63,
+      "correct_answer": "B",
+      "answer_text": "Doanh nhân",
+      "explanation": "Slide 69 mở rộng thành phần với doanh nhân. Slide 65 nói riêng về liên minh công – nông – trí thức.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 69,
+        "pdf_page": 18,
+        "position": "trên trái",
+        "section": "2.3.3. Giải pháp xây dựng giai cấp công nhân Việt Nam",
+        "related_slides": [
+          {
+            "slide": 65,
+            "pdf_page": 17,
+            "position": "trên trái",
+            "section": "2.3.2. Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 64,
+      "correct_answer": "C",
+      "answer_text": "Phát triển kinh tế – xã hội, công nghiệp hóa, hiện đại hóa và hội nhập quốc tế",
+      "explanation": "Điểm phân biệt của giải pháp thứ ba là gắn chiến lược phát triển đất nước với hội nhập quốc tế.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 69,
+        "pdf_page": 18,
+        "position": "trên trái",
+        "section": "2.3.3. Giải pháp xây dựng giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 65,
+      "correct_answer": "A",
+      "answer_text": "Đào tạo, bồi dưỡng, nâng cao trình độ mọi mặt",
+      "explanation": "Trí thức hóa tập trung vào nâng cao trình độ của chính người công nhân.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 70,
+        "pdf_page": 18,
+        "position": "trên phải",
+        "section": "2.3.3. Giải pháp xây dựng giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 66,
+      "correct_answer": "D",
+      "answer_text": "Bản thân từng công nhân và người sử dụng lao động",
+      "explanation": "Công nhân cần tự vươn lên, đồng thời người sử dụng lao động phải tham gia đóng góp tích cực.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 70,
+        "pdf_page": 18,
+        "position": "trên phải",
+        "section": "2.3.3. Giải pháp xây dựng giai cấp công nhân Việt Nam",
+        "related_slides": []
+      }
+    }
+  ]
+}

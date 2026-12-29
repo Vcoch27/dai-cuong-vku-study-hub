@@ -9,11 +9,11 @@ const app=await fs.readFile(new URL('../dist/app.js',import.meta.url),'utf8');
 const oldKey='dai-cuong-cnxh-v1';
 const byId=Object.fromEntries(raw.questions.map(q=>[q.id,q]));
 
-async function boot(initial={}, {mobile=false,course='cnxh',data=raw,query='',shuffleOptions=false,speech=null}={}){
+async function boot(initial={}, {mobile=false,course='archive',data=raw,query='',shuffleOptions=false,speech=null}={}){
  const memory=new Map(Object.entries(initial));
  let html='',buttons=[],panels={};
  const events={};
- const window={location:{search:course==='bank'?'?course=hcm&track=bank':course==='hcm'?'?course=hcm':''},scrollX:0,scrollY:0,scrollTo({left=0,top=0}){this.scrollX=left;this.scrollY=Math.max(0,top);}};
+ const window={location:{search:course==='bank'?'?course=hcm&track=bank':course==='hcm'?'?course=hcm':course==='archive'?'?track=archive':''},scrollX:0,scrollY:0,scrollTo({left=0,top=0}){this.scrollX=left;this.scrollY=Math.max(0,top);}};
  window.location.search+=query;
  if(speech)Object.assign(window,{speechSynthesis:speech,SpeechSynthesisUtterance:class{constructor(text){this.text=text;}}});
  const inert={scrollIntoView(){},focus(){},showModal(){}};
@@ -51,7 +51,7 @@ async function boot(initial={}, {mobile=false,course='cnxh',data=raw,query='',sh
  };
  const context=vm.createContext({document,window,
   localStorage:{getItem:key=>memory.get(key)??null,setItem:(key,value)=>memory.set(key,value)},
-  fetch:async url=>{assert.equal(url,course==='bank'?'/hcm-bank-data.json':course==='hcm'?'/hcm-data.json':'/data.json');return {ok:true,json:async()=>structuredClone(data)};},setInterval(){},
+  fetch:async url=>{assert.equal(url,course==='bank'?'/hcm-bank-data.json':course==='hcm'?'/hcm-data.json':course==='archive'?'/data.json':'/cnxh-data.json');return {ok:true,json:async()=>structuredClone(data)};},setInterval(){},
  });
  const module=new vm.SourceTextModule(app+'\nexport {state,render,current,visibleQuestions,storageKey,previousExamScores,latestAnswer,overall};',{context});
  await module.link(async name=>{
@@ -833,3 +833,37 @@ assert(revised.html.includes('Lý thuyết · trang 3'));
 assert(!revised.html.includes('data-slide-image'));
 assert.equal(revised.api.overall(),1);
 console.log('PASS: revised syllabus preserves retained progress, isolates old tests and reveals note-only evidence in recap');
+// The current CNXH course and the archived midterm must never share answers.
+{
+ const data=JSON.parse(await fs.readFile(new URL('../dist/cnxh-data.json',import.meta.url),'utf8'));
+ const full=await boot({[oldKey]:{chapter:4,source:'slide'}},{course:'full',data});
+ assert.equal(full.api.state.source,'doc');
+ assert.equal(full.api.visibleQuestions().length,115);
+ assert(!full.html.includes('data-mode="exam"'));
+ assert.notEqual(full.api.storageKey,quiet.api.storageKey);
+ full.click('[data-answer]',String(full.api.current().answer));
+ assert(full.html.includes('Mở Google Docs'));
+ const images=new Map(data.slidePages.map(p=>[p.file+'::'+p.slide,p.image]));
+ assert.equal(images.size,300);
+ for(const q of data.questions){
+  assert(q.choices[q.answer]);
+  if(q.source.kind==='doc')continue;
+  for(const n of [q.source.page,...q.source.related]){
+   const img=images.get(q.source.file+'::'+n);
+   assert(img,q.id);
+   await fs.access(new URL('../dist'+img,import.meta.url));
+  }
+ }
+ for(const [kind,total,chapter,count] of [['slide',374,7,37],['pdf',157,4,37]]){
+  full.click('[data-source]',kind);
+  assert.equal(full.api.visibleQuestions().length,total);
+  full.click('[data-chapter]',String(chapter));
+  assert.equal(full.api.visibleQuestions().length,count);
+  const q=full.api.current();
+  assert(!full.html.includes('data-slide-open'));
+  full.click('[data-answer]',String(q.answer));
+  assert(full.html.includes(images.get(q.source.file+'::'+q.source.page)));
+ }
+ assert.equal(full.api.overall(),3);
+ console.log('PASS: CNXH course, archive isolation, source and chapter filters, all evidence images');
+}

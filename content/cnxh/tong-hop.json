@@ -1,0 +1,3334 @@
+[
+  {
+    "id": "th-1-1",
+    "chapter": 2,
+    "question": "Chọn đáp án sai. Giai cấp công nhân là ai?",
+    "choices": [
+      "Là một tập đoàn xã hội, hình thành và phát triển cùng nền công nghiệp hiện đại",
+      "Là những người gắn liền với quá trình sản xuất vật chất hiện đại",
+      "Là những người có đầy đủ tư liệu sản xuất",
+      "Bị giai cấp tư sản bóc lột giá trị thặng dư"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 1",
+      "file": "Tổng hợp",
+      "page": 1,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 1"
+    }
+  },
+  {
+    "id": "th-1-2",
+    "chapter": 2,
+    "question": "Giai cấp công nhân có bao nhiêu đặc điểm?",
+    "choices": [
+      "2",
+      "5",
+      "4",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 2",
+      "file": "Tổng hợp",
+      "page": 1,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 2"
+    }
+  },
+  {
+    "id": "th-1-3",
+    "chapter": 2,
+    "question": "Đâu là đặc điểm nổi bật nhất của giai cấp công nhân?",
+    "choices": [
+      "Lao động bằng phương thức công nghiệp",
+      "Là đại biểu cho lực lượng sản xuất tiên tiến",
+      "Tính tổ chức, kỷ luật lao động, tinh thần hợp tác và tâm lý lao động công nghiệp",
+      "Quyết định sự tồn tại và phát triển của xã hội hiện đại"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 3",
+      "file": "Tổng hợp",
+      "page": 1,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 3"
+    }
+  },
+  {
+    "id": "th-1-4",
+    "chapter": 2,
+    "question": "Đâu là sứ mệnh lịch sử của giai cấp công nhân",
+    "choices": [
+      "Xóa bỏ CĐPK - Xây dựng CNTB",
+      "Xóa bỏ CNTB - Xây dựng CNXH",
+      "Xóa bỏ CĐPK - Xây dựng CNXH",
+      "Xóa bỏ CNXH - Xây dựng CNTB"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 4",
+      "file": "Tổng hợp",
+      "page": 1,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 4"
+    }
+  },
+  {
+    "id": "th-1-5",
+    "chapter": 2,
+    "question": "Nội dung của SMLS GCCN có bao nhiêu nội dung",
+    "choices": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 5",
+      "file": "Tổng hợp",
+      "page": 1,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 5"
+    }
+  },
+  {
+    "id": "th-1-6",
+    "chapter": 2,
+    "question": "Đâu không phải là nội dung của SMLS GCCN?",
+    "choices": [
+      "Kinh tế",
+      "Chính trị - xã hội",
+      "Văn hóa, tư tưởng",
+      "Ngoại giao"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 6",
+      "file": "Tổng hợp",
+      "page": 1,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 6"
+    }
+  },
+  {
+    "id": "th-1-7",
+    "chapter": 2,
+    "question": "Đâu không phải là điều kiện để một GC đảm nhiệm sứ mệnh lịch sử",
+    "choices": [
+      "Đại diện cho PTSX tiên tiến của thời đại",
+      "Có hệ tư tưởng vượt bậc",
+      "Có lợi ích cơ bản phù hợp với lợi ích của đa số trong xã hội",
+      "Có tổ chức chính đảng dẫn đường"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 7",
+      "file": "Tổng hợp",
+      "page": 1,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 7"
+    }
+  },
+  {
+    "id": "th-1-8",
+    "chapter": 2,
+    "question": "Đâu không phải là mối quan hệ giữa Đảng Cộng sản và GCCN",
+    "choices": [
+      "sự kết hợp giữa phong trào công nhân với chủ nghĩa Mác-Lênin",
+      "GCCN là cơ sở xã hội quan trọng nhất của Đảng",
+      "Là những người thuộc GCCN",
+      "Đảng cao hơn giai cấp, lãnh đạo giai cấp"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 8",
+      "file": "Tổng hợp",
+      "page": 1,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 8"
+    }
+  },
+  {
+    "id": "th-1-9",
+    "chapter": 2,
+    "question": "Nội dung cụ thể của sứ mệnh lịch sử giai cấp công nhân (SMLS GCCN) bao gồm những lĩnh vực nào?",
+    "choices": [
+      "Kinh tế, chính trị - xã hội, văn hóa - tư tưởng",
+      "Kinh tế, giáo dục, y tế",
+      "Chính trị - xã hội. quân sự. khoa học kỹ thuật",
+      "Văn hóa - tư tưởng, giáo dục, quốc phòng"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 9",
+      "file": "Tổng hợp",
+      "page": 2,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 9"
+    }
+  },
+  {
+    "id": "th-1-10",
+    "chapter": 2,
+    "question": "Đặc điểm nào sau đây đúng về SMLS GCCN?",
+    "choices": [
+      "Thay thế một chế độ sở hữu tư nhân này bằng chế độ sở hữu tư nhân khác",
+      "Xóa bỏ triệt để chế độ tư hữu tư bản chủ nghĩa về tư liệu sản xuất",
+      "Tập trung vào lợi ích của tầng lớp tư sản",
+      "Giành quyền lực để duy trì xã hội cũ"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 10",
+      "file": "Tổng hợp",
+      "page": 2,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 10"
+    }
+  },
+  {
+    "id": "th-1-11",
+    "chapter": 2,
+    "question": "Xét trong quan hệ sản xuất tư bản chủ nghĩa, địa vị của giai cấp công nhân được xác định:",
+    "choices": [
+      "Đại diện cho phương thức sản xuất tiên tiến.",
+      "Không sở hữu tư liệu sản xuất chủ yếu của xã hội",
+      "Có số lượng đông nhất trong dân cư",
+      "Trực tiếp hay gián tiếp vận hành máy móc có tính chất công nghiệp ngày càng hiện đại"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 11",
+      "file": "Tổng hợp",
+      "page": 2,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 11"
+    }
+  },
+  {
+    "id": "th-1-12",
+    "chapter": 2,
+    "question": "Nhân tố chủ quan quan trọng nhất để giai cấp công nhân thực hiện thắng lợi sứ mệnh lịch sử của mình là:",
+    "choices": [
+      "Sự phát triển của bản thân giai cấp công nhân",
+      "Đảng Cộng sản",
+      "Sự liên minh giai cấp",
+      "Tất cả đều đúng"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 12",
+      "file": "Tổng hợp",
+      "page": 2,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 12"
+    }
+  },
+  {
+    "id": "th-1-13",
+    "chapter": 2,
+    "question": "Đặc trưng cơ bản phân biệt người công nhân hiện đại với người thợ thủ công?",
+    "choices": [
+      "Phương thức lao động của giai cấp công nhân",
+      "Địa vị của giai cấp công nhân",
+      "Vai trò của giai cấp công nhân",
+      "Trình độ của giai cấp công nhân"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 13",
+      "file": "Tổng hợp",
+      "page": 2,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 13"
+    }
+  },
+  {
+    "id": "th-1-14",
+    "chapter": 2,
+    "question": "Trong Tuyên ngôn của Đảng cộng sản, C.Mác và Ph.Ăngghen khẳng định, cơ sở chính trị - xã hội của Đảng cộng sản là:",
+    "choices": [
+      "Giai cấp nông dân",
+      "Giai cấp công nhân",
+      "Trí thức",
+      "Nhân dân lao động"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 14",
+      "file": "Tổng hợp",
+      "page": 2,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 14"
+    }
+  },
+  {
+    "id": "th-1-15",
+    "chapter": 2,
+    "question": "C.Mác và Ph.Ăngghen viết: “trong quá trình thống trị giai cấp chưa đầy một thế kỷ, đã tạo ra những lực lượng sản xuất nhiều hơn và đồ sộ hơn lực lượng sản xuất của tất cả các thế hệ trước gộp lại”. Đó là nhận xét về giai cấp nào?",
+    "choices": [
+      "Giai cấp phong kiến",
+      "Giai cấp công nhân",
+      "Giai cấp tư sản",
+      "Trí thức"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 15",
+      "file": "Tổng hợp",
+      "page": 2,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 15"
+    }
+  },
+  {
+    "id": "th-1-16",
+    "chapter": 2,
+    "question": "Điều gì khiến cho giai cấp công nhân trở thành giai cấp đối kháng với giai cấp tư sản?",
+    "choices": [
+      "Không sở hữu tư liệu sản xuất chủ yếu của xã hội",
+      "Lao động trong nền công nghiệp có kỹ thuật hiện đại",
+      "Là giai cấp chiếm số đông trong dân cư",
+      "Có tinh thần cách mạng, chống giai cấp tư sản"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 16",
+      "file": "Tổng hợp",
+      "page": 3,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 16"
+    }
+  },
+  {
+    "id": "th-1-17",
+    "chapter": 2,
+    "question": "Phát hiện nào sau đây là của C.Mác và Ph.Ăngghen?",
+    "choices": [
+      "Chủ nghĩa duy vật lịch sử",
+      "Học thuyết giá trị thặng dư",
+      "Sứ mệnh lịch sử của giai cấp công nhân",
+      "Tất cả đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 17",
+      "file": "Tổng hợp",
+      "page": 3,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 17"
+    }
+  },
+  {
+    "id": "th-1-18",
+    "chapter": 2,
+    "question": "Những đặc điểm chủ yếu của giai cấp công nhân Việt Nam:",
+    "choices": [
+      "Ra đời trước giai cấp tư sản vào đầu thế kỷ XX",
+      "Trực tiếp đối kháng với tư bản thực dân Pháp",
+      "Gắn bó mật thiết với các tầng lớp nhân dân trong xã hội",
+      "Tất cả đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 18",
+      "file": "Tổng hợp",
+      "page": 3,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 18"
+    }
+  },
+  {
+    "id": "th-1-19",
+    "chapter": 2,
+    "question": "Tìm câu sai. Những điều kiện để một GC đảm nhiệm sứ mệnh lịch sử",
+    "choices": [
+      "Đại diện cho phương thức sản xuất tiên tiến của thời đại",
+      "Có hệ tư tưởng riêng tiến bộ",
+      "Phản kháng lại với giai cấp tư sản",
+      "Có lợi ích về cơ bản phù hợp với lợi ích của đa số trong xã hội"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 19",
+      "file": "Tổng hợp",
+      "page": 3,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 19"
+    }
+  },
+  {
+    "id": "th-1-20",
+    "chapter": 2,
+    "question": "Nội dung văn hóa - tư tưởng của sứ mệnh lịch sử của giai cấp công nhân là gì?",
+    "choices": [
+      "Giai cấp công nhân là lực lượng đi đầu trong sự nghiệp đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước",
+      "Thực hiện công cuộc cách mạng về văn hóa - tư tưởng",
+      "Cả a và b đều sai",
+      "Cả a và b đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 1 · Câu 20",
+      "file": "Tổng hợp",
+      "page": 3,
+      "related": [],
+      "evidence": "Chương 2 · Phần 1 · Câu 20"
+    }
+  },
+  {
+    "id": "th-2-1",
+    "chapter": 2,
+    "question": "Giai cấp công nhân hiện nay vẫn giữ vai trò gì trong xã hội hiện đại?",
+    "choices": [
+      "Lực lượng sản xuất vật chất thứ yếu",
+      "Lực lượng sản xuất vật chất hàng đầu",
+      "Lực lượng tiêu thụ hàng hóa",
+      "Lực lượng quản lý xã hội"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 1",
+      "file": "Tổng hợp",
+      "page": 3,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 1"
+    }
+  },
+  {
+    "id": "th-2-2",
+    "chapter": 2,
+    "question": "Giai cấp công nhân hiện nay vẫn bị ai bóc lột giá trị thặng dư?",
+    "choices": [
+      "Giai cấp tư sản",
+      "Giai cấp nông dân",
+      "Giai cấp trí thức",
+      "Giai cấp công nhân khác"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 2",
+      "file": "Tổng hợp",
+      "page": 3,
+      "related": [
+        4
+      ],
+      "evidence": "Chương 2 · Phần 2 · Câu 2"
+    }
+  },
+  {
+    "id": "th-2-3",
+    "chapter": 2,
+    "question": "Xung đột lợi ích cơ bản giữa giai cấp nào vẫn tồn tại?",
+    "choices": [
+      "Giai cấp công nhân và giai cấp nông dân",
+      "Giai cấp tư sản và giai cấp trí thức",
+      "Giai cấp công nhân và giai cấp tư sản",
+      "Giai cấp nông dân và giai cấp trí thức"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 3",
+      "file": "Tổng hợp",
+      "page": 4,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 3"
+    }
+  },
+  {
+    "id": "th-2-4",
+    "chapter": 2,
+    "question": "Giai cấp công nhân hiện nay đi đầu trong việc đấu tranh chống lại cái gì?",
+    "choices": [
+      "Chủ nghĩa xã hội",
+      "Chủ nghĩa tư bản",
+      "Chủ nghĩa dân tộc",
+      "Chủ nghĩa phong kiến"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 4",
+      "file": "Tổng hợp",
+      "page": 4,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 4"
+    }
+  },
+  {
+    "id": "th-2-5",
+    "chapter": 2,
+    "question": "Xu hướng nào đang diễn ra trong giai cấp công nhân hiện đại?",
+    "choices": [
+      "Trí tuệ hóa",
+      "Cơ giới hóa",
+      "Tự động hóa",
+      "Thủ công hóa"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 5",
+      "file": "Tổng hợp",
+      "page": 4,
+      "related": [
+        5
+      ],
+      "evidence": "Chương 2 · Phần 2 · Câu 5"
+    }
+  },
+  {
+    "id": "th-2-6",
+    "chapter": 2,
+    "question": "Sự khác biệt nào sau đây là đúng về lực lượng lao động giữa thế kỷ XIX và hiện nay, liên quan đến trung lưu hóa?",
+    "choices": [
+      "Thế kỷ XIX: lực lượng lao động chủ yếu là nông dân, hiện nay: lực lượng lao động chủ yếu là tầng lớp trung lưu.",
+      "Thế kỷ XIX: tầng lớp trung lưu rất nhỏ, hiện nay: tầng lớp trung lưu ngày càng phát triển và chiếm tỷ lệ cao trong lực lượng lao động.",
+      "Thế kỷ XIX: tầng lớp trung lưu chủ yếu là chủ sở hữu tư liệu sản xuất, hiện nay: tầng lớp trung lưu chủ yếu là công nhân.",
+      "Thế kỷ XIX: tầng lớp trung lưu có trình độ học vấn cao, hiện nay: tầng lớp trung lưu có trình độ học vấn thấp."
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 6",
+      "file": "Tổng hợp",
+      "page": 5,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 6"
+    }
+  },
+  {
+    "id": "th-2-7",
+    "chapter": 2,
+    "question": "Biểu hiện mới về xã hội hóa lao động trong giai cấp công nhân hiện nay là gì?",
+    "choices": [
+      "Lao động cá nhân",
+      "Lao động tập thể",
+      "Lao động tự do",
+      "Lao động bắt buộc"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 7",
+      "file": "Tổng hợp",
+      "page": 5,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 7"
+    }
+  },
+  {
+    "id": "th-2-8",
+    "chapter": 2,
+    "question": "Điểm tương đồng giữa giai cấp công nhân thế kỷ XIX và giai cấp công nhân hiện nay.",
+    "choices": [
+      "Đều là giai cấp sản xuất chính của xã hội.",
+      "Công nhân hiện nay không cần đấu tranh cho quyền lợi của mình.",
+      "Công nhân đều được hưởng quyền lợi bảo hiểm xã hội.",
+      "Làm việc trong môi trường nguy hiểm, thiếu an toàn."
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 8",
+      "file": "Tổng hợp",
+      "page": 5,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 8"
+    }
+  },
+  {
+    "id": "th-2-9",
+    "chapter": 2,
+    "question": "Sứ mệnh lịch sử của giai cấp công nhân hiện nay về nội dung kinh tế là gì?",
+    "choices": [
+      "Sản xuất vật chất thứ yếu",
+      "Sản xuất vật chất hàng đầu",
+      "Tiêu thụ hàng hóa",
+      "Quản lý xã hội"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 9",
+      "file": "Tổng hợp",
+      "page": 6,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 9"
+    }
+  },
+  {
+    "id": "th-2-10",
+    "chapter": 2,
+    "question": "Sứ mệnh lịch sử của giai cấp công nhân hiện nay về nội dung chính trị ở các nước định hướng xã hội chủ nghĩa là gì?",
+    "choices": [
+      "Lãnh đạo nhân dân xây dựng chủ nghĩa tư bản",
+      "Lãnh đạo nhân dân xây dựng chủ nghĩa xã hội",
+      "Đi đầu trong các cuộc đấu tranh chống áp bức",
+      "Chống nghèo đói, ô nhiễm môi trường"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 10",
+      "file": "Tổng hợp",
+      "page": 6,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 10"
+    }
+  },
+  {
+    "id": "th-2-11",
+    "chapter": 2,
+    "question": "Sứ mệnh lịch sử của giai cấp công nhân hiện nay về nội dung chính trị ở các nước tư bản là gì?",
+    "choices": [
+      "Lãnh đạo nhân dân xây dựng chủ nghĩa xã hội",
+      "Đi đầu trong các cuộc đấu tranh chống áp bức",
+      "Xây dựng một nền văn hóa tiến bộ",
+      "Sản xuất vật chất hàng đầu"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 11",
+      "file": "Tổng hợp",
+      "page": 6,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 11"
+    }
+  },
+  {
+    "id": "th-2-12",
+    "chapter": 2,
+    "question": "Sứ mệnh lịch sử của giai cấp công nhân hiện nay về nội dung văn hóa - xã hội là gì?",
+    "choices": [
+      "Lãnh đạo hoặc đi đầu trong xây dựng một nền văn hóa tiến bộ",
+      "Lãnh đạo hoặc đi đầu trong xây dựng một nền văn hóa truyền thống",
+      "Lãnh đạo hoặc đi đầu trong xây dựng một nền văn hóa dân tộc",
+      "Lãnh đạo hoặc đi đầu trong xây dựng một nền văn hóa thế giới"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 12",
+      "file": "Tổng hợp",
+      "page": 6,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 12"
+    }
+  },
+  {
+    "id": "th-2-13",
+    "chapter": 2,
+    "question": "Giai cấp công nhân hiện nay vẫn giữ vai trò sản xuất vật chất chủ yếu cho xã hội vì sao?",
+    "choices": [
+      "Vì họ là lực lượng lao động chính",
+      "Vì họ là lực lượng quản lý xã hội",
+      "Vì họ là lực lượng tiêu thụ hàng hóa",
+      "Vì họ là lực lượng sản xuất vật chất thứ yếu"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 13",
+      "file": "Tổng hợp",
+      "page": 7,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 13"
+    }
+  },
+  {
+    "id": "th-2-14",
+    "chapter": 2,
+    "question": "Điều gì khiến cho giai cấp công nhân trở thành giai cấp đối kháng với giai cấp tư sản?",
+    "choices": [
+      "Không sở hữu tư liệu sản xuất chủ yếu của xã hội",
+      "Lao động trong nền công nghiệp có kỹ thuật hiện đại",
+      "Là giai cấp chiếm số đông trong dân cư",
+      "Có tinh thần cách mạng, chống giai cấp tư sản"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 14",
+      "file": "Tổng hợp",
+      "page": 7,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 14"
+    }
+  },
+  {
+    "id": "th-2-15",
+    "chapter": 2,
+    "question": "Sứ mệnh lịch sử của giai cấp công nhân do những điều kiện khách quan nào quy định?",
+    "choices": [
+      "Là sản phẩm của nền đại công nghiệp và có bản chất quốc tế",
+      "Có lợi ích thống nhất với đại đa số nhân dân lao động",
+      "Do sự phát triển của lực lượng sản xuất hiện đại",
+      "Địa vị kinh tế và địa vị chính trị - xã hội của GCCN quy định"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 15",
+      "file": "Tổng hợp",
+      "page": 7,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 15"
+    }
+  },
+  {
+    "id": "th-2-16",
+    "chapter": 2,
+    "question": "Phong trào đấu tranh của giai cấp công nhân thật sự mang tính chất chính trị khi và chỉ khi giai cấp công nhân:",
+    "choices": [
+      "Đạt đến trình độ khoa học về lý luận cách mạng",
+      "Đạt đến trình độ tự giác bằng cách tiếp thu lý luận khoa học và cách mạng",
+      "Trực tiếp tiếp thu lý luận khoa học và cách mạng.",
+      "Kế thừa lý luận khoa học và cách mạng của Chủ nghĩa Mác - Lênin"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 16",
+      "file": "Tổng hợp",
+      "page": 7,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 16"
+    }
+  },
+  {
+    "id": "th-2-17",
+    "chapter": 2,
+    "question": "Giai cấp công nhân là giai cấp tiên phong cách mạng vì họ đại biểu cho:",
+    "choices": [
+      "Phương thức sản xuất tiên tiến và có một lý luận khoa học, cách mạng",
+      "Tinh thần cách mạng tiên tiến và có lợi ích đối kháng với giai cấp tư sản",
+      "Khoa học kỹ thuật tiên tiến và có tinh thần tổ chức kỷ luật",
+      "Trình độ nhận thức tiên tiến và gắn bó với phong trào công nhân quốc tế"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 17",
+      "file": "Tổng hợp",
+      "page": 7,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 17"
+    }
+  },
+  {
+    "id": "th-2-18",
+    "chapter": 2,
+    "question": "Sứ mệnh lịch sử của giai cấp công nhân có gì khác so với sứ mệnh lịch sử của các giai cấp trước đó?",
+    "choices": [
+      "Xóa bỏ triệt để chế độ tư hữu về tư liệu sản xuất",
+      "Không có gì khác biệt",
+      "Thay thế chế độ sở hữu tư nhân này bằng một chế độ sở hữu tư nhân khác",
+      "Không có câu trả lời đúng"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 18",
+      "file": "Tổng hợp",
+      "page": 8,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 18"
+    }
+  },
+  {
+    "id": "th-2-19",
+    "chapter": 2,
+    "question": "Khái niệm giai cấp công nhân được xác định trên hai phương diện cơ bản là:",
+    "choices": [
+      "Kinh tế - xã hội và chính trị - xã hội",
+      "Phương thức sản xuất và địa vị của giai cấp công nhân",
+      "Kinh tế và chính trị",
+      "Phương thức sản xuất và sứ mệnh lịch sử"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 19",
+      "file": "Tổng hợp",
+      "page": 8,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 19"
+    }
+  },
+  {
+    "id": "th-2-20",
+    "chapter": 2,
+    "question": "Sứ mệnh lịch sử của giai cấp công nhân sở dĩ thực hiện được là bởi",
+    "choices": [
+      "Giai cấp công nhân là một giai cấp cách mạng: đại diện cho lực lượng sản xuất hiện đại, phương thức sản xuất tiên tiến",
+      "Giai cấp công nhân đại diện cho lực lượng sản xuất hiện đại, phương thức sản xuất tiên tiến",
+      "Giai cấp công nhân là giai cấp nghèo khổ, không có tài sản",
+      "Không có câu trả lời đúng"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 2 · Phần 2 · Câu 20",
+      "file": "Tổng hợp",
+      "page": 8,
+      "related": [],
+      "evidence": "Chương 2 · Phần 2 · Câu 20"
+    }
+  },
+  {
+    "id": "th-3-1",
+    "chapter": 3,
+    "question": "Cơ sở vật chất của chủ nghĩa xã hội phải được tạo ra bởi:",
+    "choices": [
+      "Một nền sản xuất thủ công truyền thống",
+      "Một nền sản xuất tiên tiến, hiện đại",
+      "Một nền sản xuất tự cung tự cấp",
+      "Một nền sản xuất phụ thuộc vào tư bản nước ngoài"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 1",
+      "file": "Tổng hợp",
+      "page": 8,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 1"
+    }
+  },
+  {
+    "id": "th-3-2",
+    "chapter": 3,
+    "question": "Khi thiết lập chế độ công hữu thì đồng thời Chủ nghĩa xã hội cũng từng bước xóa bỏ chế độ sở hữu nào?",
+    "choices": [
+      "Sở hữu phong kiến",
+      "Sở hữu cá nhân",
+      "Sở hữu tư bản chủ nghĩa",
+      "Sở hữu tập thể"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 2",
+      "file": "Tổng hợp",
+      "page": 8,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 2"
+    }
+  },
+  {
+    "id": "th-3-3",
+    "chapter": 3,
+    "question": "Chủ nghĩa xã hội thực hiện nguyên tắc phân phối theo tiêu chí nào?",
+    "choices": [
+      "Theo tài sản sở hữu",
+      "Theo lao động",
+      "Theo địa vị xã hội",
+      "Theo nhu cầu cá nhân"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 3",
+      "file": "Tổng hợp",
+      "page": 8,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 3"
+    }
+  },
+  {
+    "id": "th-3-4",
+    "chapter": 3,
+    "question": "Ngoài bản chất giai cấp công nhân, nhà nước dưới chủ nghĩa xã hội còn có tính chất gì?",
+    "choices": [
+      "Tính nhân dân rộng rãi và tính dân tộc sâu sắc",
+      "Tính tư bản và tính cá nhân",
+      "Tính chuyên chế và tập quyền tuyệt đối",
+      "Tính cục bộ và bảo thủ"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 4",
+      "file": "Tổng hợp",
+      "page": 9,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 4"
+    }
+  },
+  {
+    "id": "th-3-5",
+    "chapter": 3,
+    "question": "Mục tiêu cao nhất của chủ nghĩa xã hội là gì?",
+    "choices": [
+      "Giải phóng và phát triển con người toàn diện",
+      "Phát triển nền kinh tế tư bản chủ nghĩa",
+      "Mở rộng thị trường và thương mại quốc tế",
+      "Duy trì sự phân hóa giai cấp"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 5",
+      "file": "Tổng hợp",
+      "page": 9,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 5"
+    }
+  },
+  {
+    "id": "th-3-6",
+    "chapter": 3,
+    "question": "Đặc trưng cơ bản của chủ nghĩa xã hội bao gồm yếu tố nào sau đây?",
+    "choices": [
+      "Nền kinh tế sản xuất hiện đại, Công hữu về tư liệu sản xuất, tổ chức lao động và kỹ thuật lao động mới, phân phối theo lao động, bản chất giai cấp công nhân",
+      "Nền kinh tế sản xuất hiện đại, Công hữu về tư liệu sản xuất, tổ chức lao động truyền thống, phân phối theo nhu cầu, bản chất giai cấp công nhân",
+      "Nền kinh tế sản xuất tiên tiến, Sở hữu tư nhân, tổ chức lao động kém hiệu quả, phân phối không theo lao động, bản chất giai cấp vô sản",
+      "Nền kinh tế sản xuất lạc hậu, Công hữu về tư liệu sản xuất, tổ chức lao động kém phát triển, phân phối theo quyền lực chính trị, bản chất giai cấp công nhân"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 6",
+      "file": "Tổng hợp",
+      "page": 9,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 6"
+    }
+  },
+  {
+    "id": "th-3-7",
+    "chapter": 3,
+    "question": "Đặc trưng cơ bản nhất của chủ nghĩa xã hội là gì?",
+    "choices": [
+      "CNXH từng bước xóa bỏ chế độ sở hữu TBCN đồng thời tiến hành thiết lập chế độ công hữu về các tư liệu sản xuất chủ yếu",
+      "CNXH duy trì chế độ tư hữu để phát triển kinh tế",
+      "CNXH tập trung quyền lực vào một nhóm nhỏ trong xã hội",
+      "CNXH cho phép tư nhân kiểm soát toàn bộ nền sản xuất"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 7",
+      "file": "Tổng hợp",
+      "page": 9,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 7"
+    }
+  },
+  {
+    "id": "th-3-8",
+    "chapter": 3,
+    "question": "Nguyên tắc phân phối trong chủ nghĩa xã hội là gì?",
+    "choices": [
+      "Phân phối theo lao động",
+      "Phân phối theo vốn sở hữu",
+      "Phân phối theo địa vị xã hội",
+      "Phân phối theo nhu cầu cá nhân mà không cần đóng góp"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 8",
+      "file": "Tổng hợp",
+      "page": 9,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 8"
+    }
+  },
+  {
+    "id": "th-3-9",
+    "chapter": 3,
+    "question": "Điều kiện ra đời của chủ nghĩa xã hội?",
+    "choices": [
+      "Kinh tế và xã hội",
+      "Kinh tế và xã hội - chính trị",
+      "Kinh tế và lịch sử - chính trị",
+      "Kinh tế và cách mạng giai cấp"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 9",
+      "file": "Tổng hợp",
+      "page": 9,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 9"
+    }
+  },
+  {
+    "id": "th-3-10",
+    "chapter": 3,
+    "question": "Điều kiện lịch sử nào là yếu tố quan trọng nhất dẫn đến sự ra đời của chủ nghĩa xã hội?",
+    "choices": [
+      "Sự phân hóa giàu nghèo trong xã hội tư bản",
+      "Thực dân hóa và chiến tranh",
+      "Sự thịnh vượng của các đế chế",
+      "Sự hòa bình giữa các quốc gia"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 10",
+      "file": "Tổng hợp",
+      "page": 9,
+      "related": [
+        10
+      ],
+      "evidence": "Chương 3 · Phần 1 · Câu 10"
+    }
+  },
+  {
+    "id": "th-3-11",
+    "chapter": 3,
+    "question": "Chủ nghĩa xã hội được hình thành chủ yếu để giải quyết vấn đề gì trong xã hội tư bản?",
+    "choices": [
+      "Thiếu khoa học kỹ thuật",
+      "Bất công và mâu thuẫn giai cấp",
+      "Tình trạng nghèo đói của nông dân",
+      "Quyền lợi của các nhà tư bản"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 11",
+      "file": "Tổng hợp",
+      "page": 10,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 11"
+    }
+  },
+  {
+    "id": "th-3-12",
+    "chapter": 3,
+    "question": "Một trong những yếu tố kinh tế quan trọng dẫn đến sự hình thành chủ nghĩa xã hội là gì?",
+    "choices": [
+      "Sự phát triển của nông nghiệp công nghiệp",
+      "Sự phát triển của lực lượng sản xuất",
+      "Tăng trưởng dân số nhanh",
+      "Thế giới tự do thương mại"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 12",
+      "file": "Tổng hợp",
+      "page": 10,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 12"
+    }
+  },
+  {
+    "id": "th-3-13",
+    "chapter": 3,
+    "question": "Trong xã hội tư bản, mâu thuẫn chủ yếu giữa hai giai cấp nào dẫn đến sự ra đời của chủ nghĩa xã hội?",
+    "choices": [
+      "Giai cấp quý tộc và giai cấp công nhân",
+      "Giai cấp công nhân và giai cấp tư sản",
+      "Giai cấp trung lưu và giai cấp nông dân",
+      "Giai cấp tư sản và giai cấp nông dân"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 13",
+      "file": "Tổng hợp",
+      "page": 10,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 13"
+    }
+  },
+  {
+    "id": "th-3-14",
+    "chapter": 3,
+    "question": "Điểm khác biệt cơ bản giữa xã hội chủ nghĩa và cộng sản chủ nghĩa là gì?",
+    "choices": [
+      "Xã hội chủ nghĩa có nhà nước, còn cộng sản chủ nghĩa nhà nước bị triệt tiêu.",
+      "Xã hội chủ nghĩa không có giai cấp, còn cộng sản chủ nghĩa vẫn tồn tại giai cấp.",
+      "Xã hội chủ nghĩa dựa vào kinh tế thị trường, còn cộng sản chủ nghĩa không có nền kinh tế.",
+      "Xã hội chủ nghĩa nhà nước bị triệt tiêu, cộng sản chủ nghĩa có nhà nước"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 14",
+      "file": "Tổng hợp",
+      "page": 10,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 14"
+    }
+  },
+  {
+    "id": "th-3-15",
+    "chapter": 3,
+    "question": "Hình thái kinh tế xã hội - Cộng sản chủ nghĩa bắt đầu từ đâu đến đâu?",
+    "choices": [
+      "Bắt đầu từ khi xóa bỏ hoàn toàn tư bản chủ nghĩa và ngay lập tức đạt đến cộng sản chủ nghĩa",
+      "Xuất hiện ngay từ thời kỳ phong kiến và phát triển dần lên chủ nghĩa cộng sản.",
+      "Chỉ bắt đầu khi xã hội đạt đến trình độ khoa học — công nghệ tiên tiến nhất",
+      "Bắt đầu từ thời kỳ quá độ cho đến khi xây dựng xong giai đoạn cao của xã hội cộng sản"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 15",
+      "file": "Tổng hợp",
+      "page": 10,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 15"
+    }
+  },
+  {
+    "id": "th-3-16",
+    "chapter": 3,
+    "question": "Giai đoạn nào còn được gọi là “Thời kỳ quá độ lên chủ nghĩa cộng sản” trong hình thái kinh tế - xã hội cộng sản chủ nghĩa?",
+    "choices": [
+      "Giai đoạn cộng sản chủ nghĩa",
+      "Giai đoạn xã hội chủ nghĩa",
+      "Giai đoạn chủ nghĩa tư bản đang phát triển.",
+      "Giai đoạn tiền tư bản chủ nghĩa"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 16",
+      "file": "Tổng hợp",
+      "page": 10,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 16"
+    }
+  },
+  {
+    "id": "th-3-17",
+    "chapter": 3,
+    "question": "Hình thái kinh tế - xã hội TBCN có liên quan như thế nào đến sự phát triển của hình thái kinh tế - xã hội CSCN?",
+    "choices": [
+      "Hình thái kinh tế - xã hội TBCN là điều kiện tiên quyết, tạo tiền đề vật chất và xã hội cho sự phát triển của CNCS.",
+      "Hình thái tư bản chủ nghĩa không có bất kỳ mối liên hệ nào với chủ nghĩa cộng sản, vì chúng đối lập nhau hoàn toàn.",
+      "Chủ nghĩa cộng sản có thể phát triển mà không cần trải qua hình thái tư bản chủ nghĩa.",
+      "Hình thái tư bản chủ nghĩa là giai đoạn cuối cùng của sự phát triển xã hội, không thể bị thay thế bởi chủ nghĩa cộng sản"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 17",
+      "file": "Tổng hợp",
+      "page": 10,
+      "related": [
+        11
+      ],
+      "evidence": "Chương 3 · Phần 1 · Câu 17"
+    }
+  },
+  {
+    "id": "th-3-18",
+    "chapter": 3,
+    "question": "Sự khác biệt giữa giai đoạn thấp và giai đoạn cao của hình thái kinh tế — xã hội cộng sản chủ nghĩa là gì?",
+    "choices": [
+      "Giai đoạn thấp vẫn còn NN và sự phân hóa giai cấp, trong khi giai đoạn cao NN bị triệt tiêu và không còn giai cấp.",
+      "Giai đoạn thấp dựa trên kinh tế thị trường, còn giai đoạn cao không còn sản xuất và phân phối hàng hóa.",
+      "Giai đoạn thấp có sở hữu tư nhân hoàn toàn, còn giai đoạn cao chỉ tồn tại sở hữu tư nhân.",
+      "Giai đoạn thấp diễn ra trong chế độ phong kiến, còn giai đoạn cao diễn ra trong chế độ tư bản chủ nghĩa."
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 18",
+      "file": "Tổng hợp",
+      "page": 11,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 18"
+    }
+  },
+  {
+    "id": "th-3-19",
+    "chapter": 3,
+    "question": "Cuộc cách mạng nào được thực hiện bằng con đường bạo lực cách mạng?",
+    "choices": [
+      "CM tư sản",
+      "CM vô sản",
+      "CM Khoa học- kỹ thuật",
+      "CM công nghiệp"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 19",
+      "file": "Tổng hợp",
+      "page": 11,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 19"
+    }
+  },
+  {
+    "id": "th-3-20",
+    "chapter": 3,
+    "question": "Theo C. Mác và Ph. Ăngghen, hình thái kinh tế - xã hội cộng sản chủ nghĩa gồm những giai đoạn nào?",
+    "choices": [
+      "Chủ nghĩa xã hội và chủ nghĩa cộng sản",
+      "Thời kỳ quá độ, chủ nghĩa xã hội và chủ nghĩa cộng sản",
+      "Giai đoạn đầu và chủ nghĩa xã hội",
+      "Giai đoạn thấp và giai đoạn cao"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 1 · Câu 20",
+      "file": "Tổng hợp",
+      "page": 11,
+      "related": [],
+      "evidence": "Chương 3 · Phần 1 · Câu 20"
+    }
+  },
+  {
+    "id": "th-4-1",
+    "chapter": 3,
+    "question": "Quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản trải qua những hình thức nào?",
+    "choices": [
+      "Kinh tế và chính trị",
+      "Hòa bình và bạo lực",
+      "Chủ động và bị động.",
+      "Trực tiếp và gián tiếp"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 1",
+      "file": "Tổng hợp",
+      "page": 11,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 1"
+    }
+  },
+  {
+    "id": "th-4-2",
+    "chapter": 3,
+    "question": "Quá độ trực tiếp diễn ra ở những nước nào?",
+    "choices": [
+      "Các nước nông nghiệp lạc hậu",
+      "Các nước chưa trải qua chủ nghĩa tư bản (CNTB)",
+      "Các nước tư bản phát triển",
+      "Các nước thuộc địa cũ"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 2",
+      "file": "Tổng hợp",
+      "page": 11,
+      "related": [
+        12
+      ],
+      "evidence": "Chương 3 · Phần 2 · Câu 2"
+    }
+  },
+  {
+    "id": "th-4-3",
+    "chapter": 3,
+    "question": "Quá độ gián tiếp diễn ra ở những nước nào?",
+    "choices": [
+      "Các nước nông nghiệp lạc hậu",
+      "Các nước tiền tư bản hoặc chưa trải qua chủ nghĩa tư bản",
+      "Các nước tư bản phát triển",
+      "Các nước thuộc địa cũ"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 3",
+      "file": "Tổng hợp",
+      "page": 12,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 3"
+    }
+  },
+  {
+    "id": "th-4-4",
+    "chapter": 3,
+    "question": "Việt Nam đang trong thời kì gì?",
+    "choices": [
+      "Chủ nghĩa xã hội",
+      "Chủ nghĩa tư bản",
+      "Quá độ lên Chủ nghĩa xã hội",
+      "Tư bản chủ nghĩa"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 4",
+      "file": "Tổng hợp",
+      "page": 12,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 4"
+    }
+  },
+  {
+    "id": "th-4-5",
+    "chapter": 3,
+    "question": "Đặc điểm của thời kì quá độ thể hiện ở lĩnh vực nào?",
+    "choices": [
+      "Lĩnh vực kinh tế",
+      "Lĩnh vực chính trị",
+      "Lĩnh vực tư tưởng văn hóa - xã hội",
+      "Tất cả các lĩnh vực trên"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 5",
+      "file": "Tổng hợp",
+      "page": 12,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 5"
+    }
+  },
+  {
+    "id": "th-4-6",
+    "chapter": 3,
+    "question": "Đặc điểm của TKQĐ ở lĩnh vực kinh tế?",
+    "choices": [
+      "Kết cấu xã hội đa dạng, phức tạp",
+      "Tồn tại nhiều tư tưởng văn hóa khác nhau",
+      "Tồn tại nền kinh tế nhiều thành phần vận động theo định hướng XHCN",
+      "Tất cả đáp án trên"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 6",
+      "file": "Tổng hợp",
+      "page": 12,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 6"
+    }
+  },
+  {
+    "id": "th-4-7",
+    "chapter": 3,
+    "question": "Đặc điểm của TKQĐ ở lĩnh vực chính trị?",
+    "choices": [
+      "Kết cấu xã hội đa dạng, phức tạp",
+      "Tồn tại nền kinh tế nhiều thành phần vận động theo định hướng XHCN",
+      "Tồn tại nhiều tư tưởng văn hóa khác nhau",
+      "Cả A và B"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 7",
+      "file": "Tổng hợp",
+      "page": 12,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 7"
+    }
+  },
+  {
+    "id": "th-4-8",
+    "chapter": 3,
+    "question": "Đặc điểm của TKQĐ ở lĩnh vực tư tưởng văn hóa — xã hội?",
+    "choices": [
+      "Tồn tại nền kinh tế nhiều thành phần vận động theo định hướng XHCN",
+      "Tồn tại nhiều tư tưởng văn hóa khác nhau",
+      "Kết cấu xã hội đa dạng, phức tạp",
+      "Cả B và C"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 8",
+      "file": "Tổng hợp",
+      "page": 12,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 8"
+    }
+  },
+  {
+    "id": "th-4-9",
+    "chapter": 3,
+    "question": "Trong lĩnh vực chính trị giai cấp nào nắm và sử dụng quyền lực nhà nước?",
+    "choices": [
+      "Giai cấp nông dân",
+      "Giai cấp công nhân",
+      "Giai cấp nô lệ",
+      "Giai cấp tư bản"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 9",
+      "file": "Tổng hợp",
+      "page": 12,
+      "related": [
+        13
+      ],
+      "evidence": "Chương 3 · Phần 2 · Câu 9"
+    }
+  },
+  {
+    "id": "th-4-10",
+    "chapter": 3,
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam, các nhiệm vụ trọng tâm được xác định bao gồm những nội dung nào?",
+    "choices": [
+      "3 trụ cột phát triển và 4 khâu đột phá",
+      "4 trụ cột phát triển và 3 khâu đột phá",
+      "8 đặc trưng",
+      "8 phương hướng"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 10",
+      "file": "Tổng hợp",
+      "page": 13,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 10"
+    }
+  },
+  {
+    "id": "th-4-11",
+    "chapter": 3,
+    "question": "Giai đoạn thấp ở quá độ trực tiếp còn có tên gọi khác là gì?",
+    "choices": [
+      "TKQĐ lên CNCS",
+      "TKQĐ lên CNXH",
+      "CNCS",
+      "CNXH"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 11",
+      "file": "Tổng hợp",
+      "page": 13,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 11"
+    }
+  },
+  {
+    "id": "th-4-12",
+    "chapter": 3,
+    "question": "Theo C.Mác: thực chất của TKQĐ là gì?",
+    "choices": [
+      "Quá độ kinh tế",
+      "Quá độ chính trị",
+      "Quá độ xã hội",
+      "Tất cả đều đúng"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 12",
+      "file": "Tổng hợp",
+      "page": 13,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 12"
+    }
+  },
+  {
+    "id": "th-4-13",
+    "chapter": 3,
+    "question": "Hình thái KT-XH CSCN ở quá độ trực tiếp có mấy giai đoạn?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 13",
+      "file": "Tổng hợp",
+      "page": 13,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 13"
+    }
+  },
+  {
+    "id": "th-4-14",
+    "chapter": 3,
+    "question": "Thời kì quá độ lên CNXH thuộc giai đoạn nào của quá độ gián tiếp?",
+    "choices": [
+      "Giai đoạn cao",
+      "Giai đoạn thấp",
+      "Cả A và C",
+      "Không thuộc giai đoạn nào"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 14",
+      "file": "Tổng hợp",
+      "page": 13,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 14"
+    }
+  },
+  {
+    "id": "th-4-15",
+    "chapter": 3,
+    "question": "Hiện tại Việt Nam đang có mấy thành phần kinh tế?",
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 15",
+      "file": "Tổng hợp",
+      "page": 13,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 15"
+    }
+  },
+  {
+    "id": "th-4-16",
+    "chapter": 3,
+    "question": "Ai là người đưa ra tư tưởng về thời kỳ quá độ lên chủ nghĩa xã hội bỏ qua thời kỳ tư bản chủ nghĩa?",
+    "choices": [
+      "V.I. Lênin",
+      "Karl Marx",
+      "Friedrich Engels",
+      "Aristotle"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 16",
+      "file": "Tổng hợp",
+      "page": 14,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 16"
+    }
+  },
+  {
+    "id": "th-4-17",
+    "chapter": 3,
+    "question": "Thực chất của TKQĐ lên XHCN là thời kì gì?",
+    "choices": [
+      "Cải biến cách mạng từ tiền TBCN và TBCN sang XHCN",
+      "Cải biến cách mạng từ tiền TBCN và TBCN sang CSCN",
+      "Cải biến cách mạng từ CSCN sang XHCN",
+      "Cải biến cách mạng từ TBCN sang CSCN"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 17",
+      "file": "Tổng hợp",
+      "page": 14,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 17"
+    }
+  },
+  {
+    "id": "th-4-18",
+    "chapter": 3,
+    "question": "Đặc điểm cơ bản của TKQĐ là gì?",
+    "choices": [
+      "Cải tạo cách mạng nửa vời vẫn giữ chút ít của TBCN",
+      "Cải tạo cách mạng sâu sắc triệt để trên duy nhất lĩnh vực kinh tế",
+      "Cải tạo cách mạng sâu sắc nhưng không triệt để",
+      "Cải tạo cách mạng sâu sắc và triệt để trên tất cả lĩnh vực"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 18",
+      "file": "Tổng hợp",
+      "page": 14,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 18"
+    }
+  },
+  {
+    "id": "th-4-19",
+    "chapter": 3,
+    "question": "Trong quá trình quá độ gián tiếp theo V.I. Lênin, giai đoạn nào xuất hiện trước khi lên CNXH?",
+    "choices": [
+      "Kinh tế tư bản chủ nghĩa (TBCN)",
+      "Thời kỳ quá độ (TKQĐ)",
+      "Giai đoạn cao của CNCS",
+      "Kinh tế phong kiến"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 19",
+      "file": "Tổng hợp",
+      "page": 14,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 19"
+    }
+  },
+  {
+    "id": "th-4-20",
+    "chapter": 3,
+    "question": "Theo Mác — Ăngghen, quá độ lên chủ nghĩa cộng sản (CNCS) diễn ra theo con đường nào?",
+    "choices": [
+      "Quá độ trực tiếp",
+      "Quá độ gián tiếp",
+      "Kết hợp cả trực tiếp và gián tiếp",
+      "Không có quá độ"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 3 · Phần 2 · Câu 20",
+      "file": "Tổng hợp",
+      "page": 14,
+      "related": [],
+      "evidence": "Chương 3 · Phần 2 · Câu 20"
+    }
+  },
+  {
+    "id": "th-5-1",
+    "chapter": 4,
+    "question": "Dân chủ có đồng nghĩa với công bằng không?",
+    "choices": [
+      "Có, vì trong dân chủ, mọi người đều có quyền như nhau",
+      "Không, vì dân chủ chỉ là một phương thức tổ chức quyền lực, không đảm bảo sự công bằng tuyệt đối",
+      "Có, nhưng chỉ trong điều kiện không có bất bình đẳng xã hội",
+      "Không, vì dân chủ luôn gắn liền với sự phân tầng xã hội"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 1",
+      "file": "Tổng hợp",
+      "page": 14,
+      "related": [
+        15
+      ],
+      "evidence": "Chương 4 · Phần 1 · Câu 1"
+    }
+  },
+  {
+    "id": "th-5-2",
+    "chapter": 4,
+    "question": "Khi một cá nhân hoặc tập thể đòi quyền dân chủ, điều đó thể hiện điều gì?",
+    "choices": [
+      "Sự mong muốn được tham gia vào quá trình ra quyết định của xã hội",
+      "Yêu cầu quyền lợi chính trị cao hơn quyền lợi kinh tế",
+      "Chống lại mọi hình thức áp đặt từ nhà nước",
+      "Muốn xóa bỏ toàn bộ hệ thống chính trị hiện tại"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 2",
+      "file": "Tổng hợp",
+      "page": 15,
+      "related": [],
+      "evidence": "Chương 4 · Phần 1 · Câu 2"
+    }
+  },
+  {
+    "id": "th-5-3",
+    "chapter": 4,
+    "question": "\"Demos Kratos\" tiếng Hy Lạp cổ đại có ý nghĩa gì trong lịch sử phát triển của dân chủ?",
+    "choices": [
+      "Quyền lực của người dân",
+      "Quyền lực của quý tộc",
+      "Mọi quyết định đều do số đông quyết định mà không có cơ chế kiểm soát",
+      "Mọi công dân đều có quyền bình đẳng tuyệt đối"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 3",
+      "file": "Tổng hợp",
+      "page": 15,
+      "related": [],
+      "evidence": "Chương 4 · Phần 1 · Câu 3"
+    }
+  },
+  {
+    "id": "th-5-4",
+    "chapter": 4,
+    "question": "Nếu dân chủ là quyền lực của nhân dân, thì quyền lực này được thực thi như thế nào trong nhà nước pháp quyền?",
+    "choices": [
+      "Thông qua bầu cử và các cơ chế giám sát nhà nước",
+      "Bằng cách nhân dân trực tiếp ra quyết định trong mọi vấn đề chính trị",
+      "Qua các tổ chức xã hội dân sự mà không cần đến nhà nước",
+      "Bằng sự lãnh đạo tuyệt đối của một cá nhân hoặc đảng phái"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 4",
+      "file": "Tổng hợp",
+      "page": 15,
+      "related": [],
+      "evidence": "Chương 4 · Phần 1 · Câu 4"
+    }
+  },
+  {
+    "id": "th-5-5",
+    "chapter": 4,
+    "question": "Theo quan điểm của Chủ nghĩa Mác - Lênin, dân chủ được hiểu là gì?",
+    "choices": [
+      "Một hình thức tổ chức nhà nước của giai cấp thống trị",
+      "Một hệ thống chính trị đảm bảo quyền lợi cho tất cả mọi người",
+      "Một hình thái xã hội không có giai cấp",
+      "Một mô hình nhà nước không cần pháp luật"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 5",
+      "file": "Tổng hợp",
+      "page": 16,
+      "related": [],
+      "evidence": "Chương 4 · Phần 1 · Câu 5"
+    }
+  },
+  {
+    "id": "th-5-6",
+    "chapter": 4,
+    "question": "Lênin định nghĩa dân chủ như thế nào?",
+    "choices": [
+      "Dân chủ là quyền lực thuộc về nhân dân",
+      "Dân chủ là sự thống trị của đa số",
+      "Dân chủ là một đặc quyền của giai cấp thống trị",
+      "Dân chủ là một hình thức cai trị không có nhà nước"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 6",
+      "file": "Tổng hợp",
+      "page": 16,
+      "related": [],
+      "evidence": "Chương 4 · Phần 1 · Câu 6"
+    }
+  },
+  {
+    "id": "th-5-7",
+    "chapter": 4,
+    "question": "Theo Hồ Chí Minh, nội dung cốt lõi của dân chủ là gì?",
+    "choices": [
+      "Dân là chủ, dân làm chủ",
+      "Dân chủ là quyền tham gia bầu cử",
+      "Dân chủ chỉ là một hình thức nhà nước",
+      "Dân chủ là hệ thống luật pháp bảo vệ cá nhân"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 7",
+      "file": "Tổng hợp",
+      "page": 16,
+      "related": [],
+      "evidence": "Chương 4 · Phần 1 · Câu 7"
+    }
+  },
+  {
+    "id": "th-5-8",
+    "chapter": 4,
+    "question": "Dân chủ XHCN ra đời sau sự kiện lịch sử nào?",
+    "choices": [
+      "Cách mạng tháng Hai Nga (1917)",
+      "Cách mạng tháng Mười Nga (1917)",
+      "Cách mạng Tân Hợi (1911)",
+      "Sự thành lập Quốc tế Cộng sản (1919)"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 8",
+      "file": "Tổng hợp",
+      "page": 16,
+      "related": [
+        17
+      ],
+      "evidence": "Chương 4 · Phần 1 · Câu 8"
+    }
+  },
+  {
+    "id": "th-5-9",
+    "chapter": 4,
+    "question": "Giai đoạn đầu tiên của sự ra đời dân chủ XHCN là gì?",
+    "choices": [
+      "Giai cấp công nhân dùng dân chủ để tổ chức nhà nước",
+      "Giai cấp công nhân lãnh đạo nông dân giành chính quyền",
+      "Giai cấp công nhân làm cách mạng giành lấy dân chủ",
+      "Giai cấp công nhân liên minh với tư sản để xây dựng nhà nước"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 9",
+      "file": "Tổng hợp",
+      "page": 17,
+      "related": [],
+      "evidence": "Chương 4 · Phần 1 · Câu 9"
+    }
+  },
+  {
+    "id": "th-5-10",
+    "chapter": 4,
+    "question": "Trong giai đoạn thứ hai, giai cấp công nhân sử dụng dân chủ để làm gì?",
+    "choices": [
+      "Xây dựng nền dân chủ tư sản",
+      "Tổ chức nhà nước của giai cấp công nhân và nhân dân lao động",
+      "Hình thành một xã hội không có nhà nước",
+      "Thiết lập chế độ quân chủ lập hiến"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 10",
+      "file": "Tổng hợp",
+      "page": 17,
+      "related": [],
+      "evidence": "Chương 4 · Phần 1 · Câu 10"
+    }
+  },
+  {
+    "id": "th-5-11",
+    "chapter": 4,
+    "question": "Bản chất chính trị của dân chủ xã hội chủ nghĩa KHÔNG bao gồm yếu tố nào sau đây?",
+    "choices": [
+      "Mang bản chất giai cấp công nhân",
+      "Do Đảng Cộng sản lãnh đạo",
+      "Thừa nhận quyền lực thuộc về giai cấp tư sản",
+      "Nhân dân là chủ thể xây dựng Nhà nước"
+    ],
+    "answer": 2,
+    "explanation": "Trang 18 trống. Đáp án này được suy ra từ nội dung câu hỏi.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 11",
+      "file": "Tổng hợp",
+      "page": 17,
+      "related": [],
+      "evidence": "Chương 4 · Phần 1 · Câu 11"
+    }
+  },
+  {
+    "id": "th-5-15",
+    "chapter": 4,
+    "question": "Dân chủ là gì trên phương diện tổ chức và quản lý xã hội?",
+    "choices": [
+      "Dân chủ là quyền tự do cá nhân không bị can thiệp trong xã hội.",
+      "Dân chủ là nguyên tắc tổ chức và quản lý xã hội, đảm bảo quyền tham gia và quyền quyết định của mọi công dân.",
+      "Dân chủ là hệ thống lãnh đạo của một chính phủ mà không cần sự tham gia của người dân.",
+      "Dân chủ là một loại hình chính phủ nơi quyền lực chỉ thuộc về một nhóm nhỏ người lãnh đạo."
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 15",
+      "file": "Tổng hợp",
+      "page": 19,
+      "related": [],
+      "evidence": "Chương 4 · Phần 1 · Câu 15"
+    }
+  },
+  {
+    "id": "th-5-16",
+    "chapter": 4,
+    "question": "Theo Lênin, con đường biện chứng của quá trình phát triển dần chủ diễn ra như thế nào?",
+    "choices": [
+      "Từ chuyên chế đến dân chủ tư sản, từ dân chủ tư sản đến dân chủ vô sản, từ dân chủ vô sản đến không còn dân chủ nữa.",
+      "Từ dân chủ vô sản đến dân chủ tư sản, từ dân chủ tư sản đến chuyên chế, từ chuyên chế đến không còn dân chủ nữa.",
+      "Từ chuyên chế đến dân chủ vô sản, từ dân chủ vô sản đến dân chủ tư sản, từ dân chủ tư sản đến không còn dân chủ nữa.",
+      "Từ không còn dân chủ đến dân chủ tư sản, từ dân chủ tư sản đến dân chủ vô sản, từ dân chủ vô sản đến chuyên chế."
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 16",
+      "file": "Tổng hợp",
+      "page": 19,
+      "related": [],
+      "evidence": "Chương 4 · Phần 1 · Câu 16"
+    }
+  },
+  {
+    "id": "th-5-17",
+    "chapter": 4,
+    "question": "Trình độ thực hiện dân chủ cao hay thấp của mỗi chế độ phụ thuộc vào yếu tố nào?",
+    "choices": [
+      "Ý chí của nhà cầm quyền trong từng giai đoạn lịch sử.",
+      "Mức độ, khả năng tham gia của quần chúng nhân dân vào công việc của Nhà nước và xã hội.",
+      "Sự phát triển kinh tế và khoa học - công nghệ của đất nước.",
+      "Hệ thống pháp luật và các chính sách của chính quyền."
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 17",
+      "file": "Tổng hợp",
+      "page": 19,
+      "related": [
+        20
+      ],
+      "evidence": "Chương 4 · Phần 1 · Câu 17"
+    }
+  },
+  {
+    "id": "th-5-18",
+    "chapter": 4,
+    "question": "Trong các xã hội có giai cấp đối kháng, quyền lực Nhà nước thuộc về giai cấp nào, dẫn đến dân chủ mang bản chất của giai cấp đó?",
+    "choices": [
+      "Giai cấp công nhân.",
+      "Giai cấp nông dân.",
+      "Giai cấp thống trị.",
+      "Toàn thể nhân dân."
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 18",
+      "file": "Tổng hợp",
+      "page": 20,
+      "related": [],
+      "evidence": "Chương 4 · Phần 1 · Câu 18"
+    }
+  },
+  {
+    "id": "th-5-19",
+    "chapter": 4,
+    "question": "Dân chủ là gì?",
+    "choices": [
+      "Công cụ cai trị của giai cấp thống trị.",
+      "Đặc quyền của một nhóm người trong xã hội.",
+      "Giá trị xã hội, thành quả đấu tranh của nhân loại nhằm khẳng định quyền lực của nhân dân.",
+      "Hệ thống luật pháp do nhà nước ban hành."
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 19",
+      "file": "Tổng hợp",
+      "page": 20,
+      "related": [],
+      "evidence": "Chương 4 · Phần 1 · Câu 19"
+    }
+  },
+  {
+    "id": "th-5-20",
+    "chapter": 4,
+    "question": "Đâu là ý sai về đặc trưng cơ bản của dân chủ với tư cách là một hình thức tổ chức Nhà nước?",
+    "choices": [
+      "Thừa nhận quyền lực chính trị thuộc về một nhóm người có quyền lực.",
+      "Thừa nhận quyền lực quyền tự do bình đẳng của công dân",
+      "Thừa nhận quyền lực chính trị của nhân dân.",
+      "Thực hiện nguyên tắc thiểu số phục tùng đa số."
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 1 · Câu 20",
+      "file": "Tổng hợp",
+      "page": 20,
+      "related": [
+        21
+      ],
+      "evidence": "Chương 4 · Phần 1 · Câu 20"
+    }
+  },
+  {
+    "id": "th-6-1",
+    "chapter": 4,
+    "question": "Nguyên nhân ra đời của nhà nước xã hội chủ nghĩa?",
+    "choices": [
+      "Sự phát triển tự nhiên của xã hội mà không cần đấu tranh giai cấp.",
+      "Quyết định của các nước tư bản nhằm chuyển đổi sang chế độ xã hội chủ nghĩa.",
+      "Sự nhượng bộ của giai cấp tư sản trước yêu cầu của công nhân và nông dân.",
+      "Cuộc cách mạng của giai cấp vô sản và NDLĐ dưới sự lãnh đạo của Đảng Cộng sản."
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 1",
+      "file": "Tổng hợp",
+      "page": 21,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 1"
+    }
+  },
+  {
+    "id": "th-6-2",
+    "chapter": 4,
+    "question": "Bản chất của nhà nước XHCN là gì?",
+    "choices": [
+      "Là một kiểu nhà nước mới, khác biệt hoàn toàn so với các nhà nước trước đây.",
+      "Là sự tiếp nối của nhà nước phong kiến với một số cải cách.",
+      "Là hình thức biến đổi từ nhà nước tư bản nhưng giữ nguyên bản chất.",
+      "Là nhà nước không có sự khác biệt so với các nhà nước trước đây."
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 2",
+      "file": "Tổng hợp",
+      "page": 21,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 2"
+    }
+  },
+  {
+    "id": "th-6-3",
+    "chapter": 4,
+    "question": "Nhà nước xã hội chủ nghĩa có những đặc trưng cơ bản nào?",
+    "choices": [
+      "Chính trị, kinh tế, tư tưởng - VHXH.",
+      "Chính trị, kinh tế, xã hội - giai cấp, tư tưởng - VHXH.",
+      "Chính trị, kinh tế, xã hội - giai cấp."
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 3",
+      "file": "Tổng hợp",
+      "page": 21,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 3"
+    }
+  },
+  {
+    "id": "th-6-4",
+    "chapter": 4,
+    "question": "Ai giữ vai trò lãnh đạo trong quá trình xây dựng nhà nước xã hội chủ nghĩa?",
+    "choices": [
+      "Đảng Cộng sản",
+      "Nhà nước xã hội chủ nghĩa",
+      "Mặt trận Tổ quốc",
+      "Các tổ chức chính trị - xã hội và đoàn thể của nhân dân"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 4",
+      "file": "Tổng hợp",
+      "page": 21,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 4"
+    }
+  },
+  {
+    "id": "th-6-5",
+    "chapter": 4,
+    "question": "Nhà nước xã hội chủ nghĩa mang bản chất giai cấp nào?",
+    "choices": [
+      "Giai cấp công nhân",
+      "Giai cấp nông dân",
+      "Giai cấp tư sản",
+      "Giai cấp quý tộc"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 5",
+      "file": "Tổng hợp",
+      "page": 21,
+      "related": [
+        22
+      ],
+      "evidence": "Chương 4 · Phần 2 · Câu 5"
+    }
+  },
+  {
+    "id": "th-6-6",
+    "chapter": 4,
+    "question": "Nền tảng lý luận của Nhà nước xã hội chủ nghĩa là?",
+    "choices": [
+      "Chủ nghĩa Mác - Lênin",
+      "Tư tưởng Hồ Chí Minh",
+      "Chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh",
+      "Tư tưởng của V.I.Lênin"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 6",
+      "file": "Tổng hợp",
+      "page": 22,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 6"
+    }
+  },
+  {
+    "id": "th-6-7",
+    "chapter": 4,
+    "question": "Nhà nước xã hội chủ nghĩa được V.I. Lênin gọi là gì?",
+    "choices": [
+      "Nhà nước của quần chúng lao động",
+      "Nhà nước của nhân dân",
+      "Nửa nhà nước",
+      "Nửa quyền lực"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 7",
+      "file": "Tổng hợp",
+      "page": 22,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 7"
+    }
+  },
+  {
+    "id": "th-6-8",
+    "chapter": 4,
+    "question": "Vì sao nhà nước xã hội chủ nghĩa phải chịu sự quy định của chế độ công hữu về tư liệu sản xuất chủ yếu?",
+    "choices": [
+      "Để đảm bảo quyền lợi của giai cấp công nhân và nhân dân lao động.",
+      "Để thúc đẩy sự phát triển của các giai cấp tư sản.",
+      "Để tạo ra sự phân chia giàu nghèo giữa các tầng lớp xã hội.",
+      "Để tập trung quyền lực vào tay nhà nước và các tổ chức lãnh đạo."
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 8",
+      "file": "Tổng hợp",
+      "page": 22,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 8"
+    }
+  },
+  {
+    "id": "th-6-9",
+    "chapter": 4,
+    "question": "Nhà nước XHCN có mục tiêu gì trong việc xóa bỏ sự phân hóa giai cấp?",
+    "choices": [
+      "Loại bỏ hoàn toàn mọi tầng lớp trong xã hội",
+      "Đảm bảo quyền lợi cho nhân dân",
+      "Thiết lập xã hội công bằng, không có áp bức bóc lột",
+      "Duy trì sự chênh lệch giàu nghèo để thúc đẩy phát triển kinh tế"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 9",
+      "file": "Tổng hợp",
+      "page": 22,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 9"
+    }
+  },
+  {
+    "id": "th-6-10",
+    "chapter": 4,
+    "question": "Trong nhà nước xã hội chủ nghĩa, việc kế thừa những giá trị của các nhà nước trước đó nhằm mục đích gì?",
+    "choices": [
+      "Duy trì mô hình nhà nước cũ nhưng với tên gọi mới.",
+      "Lựa chọn và phát huy những giá trị tiến bộ để phục vụ xây dựng chủ nghĩa xã hội.",
+      "Bảo vệ lợi ích của giai cấp tư sản trong thời kỳ quá độ lên chủ nghĩa xã hội.",
+      "Loại bỏ hoàn toàn ảnh hưởng của các nhà nước trước đó để xây dựng mô hình mới từ đầu."
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 10",
+      "file": "Tổng hợp",
+      "page": 22,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 10"
+    }
+  },
+  {
+    "id": "th-6-11",
+    "chapter": 4,
+    "question": "Chức năng của nhà nước xã hội chủ nghĩa có thể được căn cứ dựa trên những tiêu chí nào?",
+    "choices": [
+      "Căn cứ vào phạm vi tác động của quyền lực nhà nước",
+      "Căn cứ vào lĩnh vực tác động của quyền lực nhà nước",
+      "Căn cứ vào tính chất quyền lực nhà nước",
+      "Tất cả các phương án trên"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 11",
+      "file": "Tổng hợp",
+      "page": 22,
+      "related": [
+        23
+      ],
+      "evidence": "Chương 4 · Phần 2 · Câu 11"
+    }
+  },
+  {
+    "id": "th-6-12",
+    "chapter": 4,
+    "question": "Căn cứ vào phạm vi tác động của quyền lực nhà nước, chức năng của nhà nước xã hội chủ nghĩa được chia thành?",
+    "choices": [
+      "Chức năng đối nội, chức năng đối ngoại, chức năng giai cấp",
+      "Chức năng đối nội và chức năng đối ngoại",
+      "Chức năng giai cấp, chức năng xã hội, chức năng văn hóa, xã hội",
+      "Chức năng kinh tế, chức năng chính trị"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 12",
+      "file": "Tổng hợp",
+      "page": 23,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 12"
+    }
+  },
+  {
+    "id": "th-6-13",
+    "chapter": 4,
+    "question": "Theo căn cứ vào tính chất quyền lực nhà nước, chức năng của nhà nước xã hội chủ nghĩa được chia thành những loại nào?",
+    "choices": [
+      "Chức năng giai cấp (trấn áp) và chức năng xã hội (tổ chức và xây dựng)",
+      "Chức năng chính trị và chức năng kinh tế",
+      "Chức năng giai cấp (trấn áp) và chức năng đối ngoại",
+      "Chức năng quân sự và chức năng dân sự"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 13",
+      "file": "Tổng hợp",
+      "page": 23,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 13"
+    }
+  },
+  {
+    "id": "th-6-14",
+    "chapter": 4,
+    "question": "Căn cứ vào lĩnh vực tác động của quyền lực nhà nước, chức năng của nhà nước xã hội chủ nghĩa được chia thành?",
+    "choices": [
+      "Chức năng kinh tế, chức năng chính trị",
+      "Chức năng đối nội và đối ngoại",
+      "Chức năng kinh tế, chức năng chính trị, chức năng văn hóa - xã hội",
+      "Chức năng văn hóa xã hội"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 14",
+      "file": "Tổng hợp",
+      "page": 23,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 14"
+    }
+  },
+  {
+    "id": "th-6-15",
+    "chapter": 4,
+    "question": "Nhà nước xã hội chủ nghĩa được hình thành trên cơ sở nào?",
+    "choices": [
+      "Chế độ phong kiến tập quyền",
+      "Dân chủ xã hội chủ nghĩa",
+      "Sự áp đặt của giai cấp tư sản",
+      "Các phong trào đấu tranh của giai cấp tư sản"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 15",
+      "file": "Tổng hợp",
+      "page": 23,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 15"
+    }
+  },
+  {
+    "id": "th-6-16",
+    "chapter": 4,
+    "question": "Nhà nước xã hội chủ nghĩa có vai trò gì trong việc thực thi quyền làm chủ của nhân dân?",
+    "choices": [
+      "Không có vai trò trong việc thực hiện quyền làm chủ của nhân dân",
+      "Hạn chế quyền làm chủ của nhân dân trong các lĩnh vực chính trị và kinh tế",
+      "Chỉ tập trung vào kiểm soát xã hội mà không bảo vệ quyền lợi nhân dân",
+      "Là công cụ quan trọng để thực hiện và bảo vệ quyền làm chủ của nhân dân"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 16",
+      "file": "Tổng hợp",
+      "page": 23,
+      "related": [
+        24
+      ],
+      "evidence": "Chương 4 · Phần 2 · Câu 16"
+    }
+  },
+  {
+    "id": "th-6-17",
+    "chapter": 4,
+    "question": "Mối quan hệ giữa dân chủ xã hội chủ nghĩa và nhà nước xã hội chủ nghĩa được thể hiện như thế nào?",
+    "choices": [
+      "Hai yếu tố này hoàn toàn độc lập, không liên quan đến nhau",
+      "Dân chủ xã hội chủ nghĩa và nhà nước xã hội chủ nghĩa có mối quan hệ thống nhất, tác động qua lại lẫn nhau",
+      "Nhà nước xã hội chủ nghĩa quyết định tắt cả mà không cần dân chủ xã hội chủ nghĩa",
+      "Dân chủ xã hội chủ nghĩa tồn tại mà không cần đến nhà nước xã hội chủ nghĩa"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 17",
+      "file": "Tổng hợp",
+      "page": 24,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 17"
+    }
+  },
+  {
+    "id": "th-6-18",
+    "chapter": 4,
+    "question": "Dân chủ xã hội chủ nghĩa có vai trò gì đối với nhà nước xã hội chủ nghĩa?",
+    "choices": [
+      "Chỉ tồn tại trong lĩnh vực kinh tế mà không ảnh hưởng đến chính trị",
+      "Hoàn toàn tách rời và không liên quan đến nhà nước xã hội chủ nghĩa",
+      "Là cơ sở, nền tảng cho việc xây dựng và hoạt động của nhà nước xã hội chủ nghĩa",
+      "Là một hình thức quản lý thay thế nhà nước xã hội chủ nghĩa"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 18",
+      "file": "Tổng hợp",
+      "page": 24,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 18"
+    }
+  },
+  {
+    "id": "th-6-19",
+    "chapter": 4,
+    "question": "Nhà nước xã hội chủ nghĩa là nhà nước mà ở đó, sự thống trị chính trị thuộc về giai cấp ____ do cách mạng xã hội chủ nghĩa sản sinh ra và có sứ mệnh xây dựng thành công ____ đưa nhân dân lao động lên địa vị làm chủ trên tất cả các mặt của đời sống xã hội trong một xã hội phát triển cao — xã hội ____.",
+    "choices": [
+      "Công nhân; chủ nghĩa tư bản; phong kiến",
+      "Công nhân; chủ nghĩa xã hội; xã hội chủ nghĩa",
+      "Tư sản; chủ nghĩa xã hội; xã hội chủ nghĩa",
+      "Địa chủ; chủ nghĩa tư bản; xã hội chiếm hữu nô lệ"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 19",
+      "file": "Tổng hợp",
+      "page": 24,
+      "related": [],
+      "evidence": "Chương 4 · Phần 2 · Câu 19"
+    }
+  },
+  {
+    "id": "th-6-20",
+    "chapter": 4,
+    "question": "Nền dân chủ vô sản hay còn gọi là nền dân chủ xã hội chủ nghĩa chính thức được xác lập khi nào?",
+    "choices": [
+      "Thực tiễn đấu tranh giai cấp ở Pháp và Công xã Pari năm 1871",
+      "Cách mạng Tháng Mười Nga thành công với sự ra đời của nhà nước xã hội chủ nghĩa đầu tiên trên thế giới (1917)",
+      "Chủ nghĩa Mác - Lênin với tư cách cơ sở lý luận tổ chức, tiến hành cách mạng và xây dựng nhà nước của giai cấp công nhân",
+      "Không có câu trả lời đúng"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 4 · Phần 2 · Câu 20",
+      "file": "Tổng hợp",
+      "page": 24,
+      "related": [
+        25
+      ],
+      "evidence": "Chương 4 · Phần 2 · Câu 20"
+    }
+  },
+  {
+    "id": "th-7-1",
+    "chapter": 6,
+    "question": "Một trong những đặc trưng cơ bản của một dân tộc là gì?",
+    "choices": [
+      "Cùng chung ngôn ngữ",
+      "Cùng chung tài nguyên",
+      "Cùng chung lãnh thổ và chính trị",
+      "Không có sự khác biệt văn hóa"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 1",
+      "file": "Tổng hợp",
+      "page": 25,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 1"
+    }
+  },
+  {
+    "id": "th-7-2",
+    "chapter": 6,
+    "question": "Theo quan điểm của chủ nghĩa Mác — Lênin, những nguyên tắc cơ bản trong giải quyết vấn đề dân tộc là gì?",
+    "choices": [
+      "Bình đẳng, tự quyết, liên hiệp công nhân tất cả các dân tộc",
+      "Độc lập, tự quyết, hợp tác",
+      "Bình đẳng, hữu nghị đoàn kết, tiến bộ",
+      "Hợp tác, đoàn kết, tương trợ giúp đỡ lẫn nhau"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 2",
+      "file": "Tổng hợp",
+      "page": 25,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 2"
+    }
+  },
+  {
+    "id": "th-7-3",
+    "chapter": 6,
+    "question": "Loài người đã trải qua những hình thức cộng đồng từ thấp đến cao nào?",
+    "choices": [
+      "Dân tộc, thị tộc, bộ lạc và bộ tộc",
+      "Thị tộc, bộ lạc, bộ tộc và dân tộc",
+      "Thị tộc, bộ tộc, bộ lạc và dân tộc",
+      "Bộ tộc, thị tộc, bộ lạc và dân tộc"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 3",
+      "file": "Tổng hợp",
+      "page": 25,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 3"
+    }
+  },
+  {
+    "id": "th-7-4",
+    "chapter": 6,
+    "question": "“Quyền bình đẳng giữa các dân tộc là quyền ____ của các dân tộc”.",
+    "choices": [
+      "Phát triển",
+      "Sống còn",
+      "Thiêng liêng",
+      "Cao cả"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 4",
+      "file": "Tổng hợp",
+      "page": 25,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 4"
+    }
+  },
+  {
+    "id": "th-7-5",
+    "chapter": 6,
+    "question": "Điểm nổi bật nhất để xác định dân tộc theo nghĩa rộng là gì?",
+    "choices": [
+      "Có chung phạm vi lãnh thổ, hợp nhất nhân dân của một quốc gia",
+      "Có chung điều kiện sinh hoạt vật chất, tâm lý xã hội",
+      "Có chung ngôn ngữ",
+      "Có chung truyền thống lịch sử"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 5",
+      "file": "Tổng hợp",
+      "page": 25,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 5"
+    }
+  },
+  {
+    "id": "th-7-6",
+    "chapter": 6,
+    "question": "Người ta có thể nhận biết điều gì qua sinh hoạt vật chất, cũng như sinh hoạt tinh thần của dân tộc ấy, đặc biệt là qua các phong tục tập quán, tín ngưỡng, đời sống văn hóa.",
+    "choices": [
+      "Tâm lý, tính cách của một dân tộc",
+      "Trình độ phát triển của dân tộc",
+      "Bản chất con người của dân tộc",
+      "Năng lực sản xuất"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 6",
+      "file": "Tổng hợp",
+      "page": 26,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 6"
+    }
+  },
+  {
+    "id": "th-7-7",
+    "chapter": 6,
+    "question": "Các dân tộc được tự do lựa chọn con đường phát triển, lựa chọn chế độ chính trị trong quá trình vận động, phát triển của dân tộc mình là nội dung của quyền nào?",
+    "choices": [
+      "bình đẳng giữa các dân tộc.",
+      "dân tộc tự quyết.",
+      "giao lưu giữa các dân tộc.",
+      "hợp tác giữa các dân tộc."
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 7",
+      "file": "Tổng hợp",
+      "page": 26,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 7"
+    }
+  },
+  {
+    "id": "th-7-8",
+    "chapter": 6,
+    "question": "Ở các nước phương Tây, sự hình thành dân tộc gắn liền với quá trình hình thành và phát triển của:",
+    "choices": [
+      "Phương thức sản xuất tư bản chủ nghĩa",
+      "Phương thức sản xuất phong kiến",
+      "Phương thức sản xuất chiếm hữu nô lệ",
+      "Phương thức sản xuất XHCN"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 8",
+      "file": "Tổng hợp",
+      "page": 26,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 8"
+    }
+  },
+  {
+    "id": "th-7-9",
+    "chapter": 6,
+    "question": "Một trong những nguyên nhân chính dẫn đến xu hướng xích lại gần nhau giữa các dân tộc là gì?",
+    "choices": [
+      "Sự phát triển của khoa học công nghệ và giao lưu kinh tế, văn hóa",
+      "Sự khác biệt ngôn ngữ",
+      "Sự suy giảm lực lượng lao động",
+      "Nhu cầu bảo tồn văn hóa bản địa"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 9",
+      "file": "Tổng hợp",
+      "page": 26,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 9"
+    }
+  },
+  {
+    "id": "th-7-10",
+    "chapter": 6,
+    "question": "Đặc trưng quan trọng nhất của dân tộc là:",
+    "choices": [
+      "Có lãnh thổ chung ổn định không bị chia cắt",
+      "Có sự quản lý của một nhà nước",
+      "Có chung phương thức sinh hoạt kinh tế",
+      "Có ngôn ngữ chung của quốc gia"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 10",
+      "file": "Tổng hợp",
+      "page": 26,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 10"
+    }
+  },
+  {
+    "id": "th-7-11",
+    "chapter": 6,
+    "question": "Tính đặc thù của quan hệ dân tộc trong thời kỳ quá độ là gì?",
+    "choices": [
+      "Sự phát triển không đồng đều giữa các dân tộc",
+      "Tách biệt hoàn toàn giữa các dân tộc",
+      "Phân hóa mạnh về văn hóa",
+      "Xóa bỏ sự khác biệt giữa các dân tộc"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 11",
+      "file": "Tổng hợp",
+      "page": 27,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 11"
+    }
+  },
+  {
+    "id": "th-7-12",
+    "chapter": 6,
+    "question": "Quan hệ dân tộc trong thời kỳ quá độ lên CNXH được xây dựng trên nguyên tắc nào?",
+    "choices": [
+      "Đồng hóa dân tộc thiểu số",
+      "Bình đẳng và đoàn kết giữa các dân tộc",
+      "Tách biệt quyền lợi giữa các dân tộc",
+      "Đề cao dân tộc đa số"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 12",
+      "file": "Tổng hợp",
+      "page": 27,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 12"
+    }
+  },
+  {
+    "id": "th-7-13",
+    "chapter": 6,
+    "question": "Ở các quốc gia đa tộc người, xu hướng cộng đồng dân cư muốn tách ra để thành lập quốc gia dân tộc độc lập chủ yếu xuất phát từ điều nào sau đây?",
+    "choices": [
+      "Mong muốn tăng cường giao lưu văn hóa giữa các tộc người",
+      "Sự trưởng thành của ý thức tộc người và chủ quyền",
+      "Áp lực từ các quốc gia láng giềng",
+      "Sự thay đổi về điều kiện kinh tế và chính trị toàn cầu"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 13",
+      "file": "Tổng hợp",
+      "page": 27,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 13"
+    }
+  },
+  {
+    "id": "th-7-14",
+    "chapter": 6,
+    "question": "Nội dung nào dưới đây trong Cương lĩnh dân tộc của chủ nghĩa Mác – Lênin không chỉ là lời kêu gọi mà còn là giải pháp hữu hiệu đảm bảo việc thực hiện quyền bình đẳng và quyền tự quyết dân tộc?",
+    "choices": [
+      "Các dân tộc tách ra thành quốc gia độc lập.",
+      "Liên hiệp công nhận tất cả các dân tộc.",
+      "Các dân tộc liên hiệp lại với nhau.",
+      "Các dân tộc hoàn toàn bình đẳng."
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 14",
+      "file": "Tổng hợp",
+      "page": 27,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 14"
+    }
+  },
+  {
+    "id": "th-7-15",
+    "chapter": 6,
+    "question": "Đấu tranh chống chủ nghĩa phân biệt chủng tộc, chủ nghĩa bá quyền nước lớn, chống sự áp bức bóc lột, sự vi phạm lợi ích của nước lớn, nước phát triển đối với các nước nhỏ, lạc hậu, chậm phát triển là biểu hiện của quyền",
+    "choices": [
+      "tự do trong quan hệ giữa các quốc gia dân tộc.",
+      "tự quyết trong quan hệ giữa các quốc gia dân tộc.",
+      "giao lưu trong quan hệ giữa các quốc gia dân tộc.",
+      "bình đẳng trong quan hệ giữa các quốc gia dân tộc."
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 15",
+      "file": "Tổng hợp",
+      "page": 27,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 15"
+    }
+  },
+  {
+    "id": "th-7-16",
+    "chapter": 6,
+    "question": "Truyền thống nào giúp dân tộc gắn kết trong suốt quá trình lịch sử?",
+    "choices": [
+      "Truyền thống học tập và vui chơi.",
+      "Truyền thống văn hóa và đấu tranh chung.",
+      "Truyền thống tôn giáo và tín ngưỡng.",
+      "Truyền thống gia đình và làng xã."
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 16",
+      "file": "Tổng hợp",
+      "page": 28,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 16"
+    }
+  },
+  {
+    "id": "th-7-17",
+    "chapter": 6,
+    "question": "Theo khái niệm dân tộc theo nghĩa hẹp, “mối liên hệ chặt chẽ và bền vững” giữa các thành viên dân tộc không bao gồm yếu tố nào dưới đây?",
+    "choices": [
+      "Huyết thống",
+      "Ngôn ngữ",
+      "Ý thức tộc người",
+      "Văn hóa chung"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 17",
+      "file": "Tổng hợp",
+      "page": 28,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 17"
+    }
+  },
+  {
+    "id": "th-7-18",
+    "chapter": 6,
+    "question": "Ở phương Đông, dân tộc ra đời khi nào?",
+    "choices": [
+      "Khi xã hội có sự phân hóa giai cấp đầu tiên.",
+      "Khi nhà nước và giai cấp hình thành, xã hội có sự phân hóa rõ rệt.",
+      "Khi con người biết sử dụng công cụ bằng kim loại.",
+      "Khi các bộ lạc phát triển thành thị tộc và bộ tộc."
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 18",
+      "file": "Tổng hợp",
+      "page": 28,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 18"
+    }
+  },
+  {
+    "id": "th-7-19",
+    "chapter": 6,
+    "question": "Khái niệm “demos kratos” được hiểu là gì?",
+    "choices": [
+      "Một cộng đồng người có cùng huyết thống và ngôn ngữ.",
+      "Một nhóm người sống trên cùng một lãnh thổ, có chung nền kinh tế.",
+      "Quyền lực thuộc về nhân dân",
+      "Một nhóm người chịu sự cai trị của tầng lớp quý tộc."
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 19",
+      "file": "Tổng hợp",
+      "page": 28,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 19"
+    }
+  },
+  {
+    "id": "th-7-20",
+    "chapter": 6,
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, chức năng nào của tôn giáo giúp con người tìm kiếm ý nghĩa cuộc sống và giải thích thế giới xung quanh?",
+    "choices": [
+      "Chức năng điều chỉnh hành vi",
+      "Chức năng giao tiếp",
+      "Chức năng thế giới quan",
+      "Chức năng đến bù hư ảo"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 1 · Câu 20",
+      "file": "Tổng hợp",
+      "page": 28,
+      "related": [],
+      "evidence": "Chương 6 · Phần 1 · Câu 20"
+    }
+  },
+  {
+    "id": "th-8-1",
+    "chapter": 6,
+    "question": "Nguồn gốc kinh tế - xã hội của tôn giáo xuất phát từ những điều kiện nào trong đời sống con người?",
+    "choices": [
+      "Sự phát triển mạnh mẽ của khoa học và công nghệ hiện đại.",
+      "Áp bức, bất công xã hội và sự bấp bệnh của đời sống vật chất.",
+      "Nhu cầu giải trí, vui chơi và thư giãn của con người.",
+      "Mong muốn chinh phục và thống trị các dân tộc khác."
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 1",
+      "file": "Tổng hợp",
+      "page": 28,
+      "related": [
+        29
+      ],
+      "evidence": "Chương 6 · Phần 2 · Câu 1"
+    }
+  },
+  {
+    "id": "th-8-2",
+    "chapter": 6,
+    "question": "Nguồn gốc nhận thức của tôn giáo phản ánh điều gì về sự hiểu biết của con người đối với thế giới tự nhiên và xã hội?",
+    "choices": [
+      "Sự thấu hiểu hoàn toàn các quy luật vận động của tự nhiên và xã hội.",
+      "Sự phản ánh đúng đắn và khách quan thế giới hiện thực.",
+      "Sự nhận thức còn hạn chế, mơ hồ và huyền bí về thế giới tự nhiên và xã hội.",
+      "Sự phủ nhận hoàn toàn các hiện tượng tự nhiên."
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 2",
+      "file": "Tổng hợp",
+      "page": 29,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 2"
+    }
+  },
+  {
+    "id": "th-8-3",
+    "chapter": 6,
+    "question": "Nguồn gốc tâm lý của tôn giáo gắn liền với nhu cầu nào sau đây của con người?",
+    "choices": [
+      "Nhu cầu khám phá và chinh phục thiên nhiên rộng lớn.",
+      "Nhu cầu an ủi, hy vọng trước khó khăn, bất lực cuộc sống.",
+      "Nhu cầu giải trí, tiêu khiển và thư giãn của con người.",
+      "Nhu cầu nghiên cứu, tìm hiểu các vấn đề khoa học hiện đại."
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 3",
+      "file": "Tổng hợp",
+      "page": 29,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 3"
+    }
+  },
+  {
+    "id": "th-8-4",
+    "chapter": 6,
+    "question": "Trong các nguồn gốc hình thành tôn giáo, nguồn gốc kinh tế - xã hội phản ánh:",
+    "choices": [
+      "Sự đau khổ, bất lực trước điều kiện sống khắc nghiệt.",
+      "thịnh vượng, ổn định trong đời sống của nhân dân.",
+      "Sự phát triển vượt bậc của hệ thống giáo dục hiện đại.",
+      "Sự yêu cầu hội nhập, hợp tác với quốc tế."
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 4",
+      "file": "Tổng hợp",
+      "page": 29,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 4"
+    }
+  },
+  {
+    "id": "th-8-5",
+    "chapter": 6,
+    "question": "Khi tôn giáo giúp gắn kết các thành viên trong cộng đồng, tạo nên sự thống nhất về niềm tin và chuẩn mực sống, đó là:",
+    "choices": [
+      "Chức năng thế giới quan",
+      "Chức năng liên kết cộng đồng",
+      "Chức năng điều chỉnh hành vi",
+      "Chức năng truyền ba trị thức"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 5",
+      "file": "Tổng hợp",
+      "page": 29,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 5"
+    }
+  },
+  {
+    "id": "th-8-6",
+    "chapter": 6,
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, tôn giáo có tính chất nào sau đây?",
+    "choices": [
+      "Mang tính chất cá nhân hoàn toàn",
+      "Không còn tồn tại trong xã hội",
+      "Có tính lịch sử, tính quần chúng và tính chính trị",
+      "Chỉ còn mang yếu tố tâm linh"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 6",
+      "file": "Tổng hợp",
+      "page": 29,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 6"
+    }
+  },
+  {
+    "id": "th-8-7",
+    "chapter": 6,
+    "question": "Tính chất nào sau đây KHÔNG phải là tính chất của tôn giáo trong thời kỳ quá độ lên CNXH?",
+    "choices": [
+      "Tính lịch sử",
+      "Tính đạo đức",
+      "Tính quần chúng",
+      "Tính chính trị"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 7",
+      "file": "Tổng hợp",
+      "page": 29,
+      "related": [
+        30
+      ],
+      "evidence": "Chương 6 · Phần 2 · Câu 7"
+    }
+  },
+  {
+    "id": "th-8-8",
+    "chapter": 6,
+    "question": "\"Tính lịch sử của tôn giáo\" có nghĩa là gì?",
+    "choices": [
+      "Tôn giáo không thay đổi theo thời gian",
+      "Tôn giáo hình thành và phát triển gắn với từng giai đoạn lịch sử nhất định",
+      "Tôn giáo chỉ có ở thời cổ đại",
+      "Tôn giáo tồn tại mãi mãi"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 8",
+      "file": "Tổng hợp",
+      "page": 30,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 8"
+    }
+  },
+  {
+    "id": "th-8-9",
+    "chapter": 6,
+    "question": "“Tính quần chúng của tôn giáo” thể hiện ở đặc điểm nào sau đây?",
+    "choices": [
+      "Tôn giáo chỉ dành cho giới tư sĩ",
+      "Tôn giáo gắn bó với đông đảo quần chúng nhân dân",
+      "Tôn giáo luôn đối lập với xã hội",
+      "Tôn giáo không còn tồn tại trong xã hội hiện đại"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 9",
+      "file": "Tổng hợp",
+      "page": 30,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 9"
+    }
+  },
+  {
+    "id": "th-8-10",
+    "chapter": 6,
+    "question": "Tính chính trị của tôn giáo thể hiện ở:",
+    "choices": [
+      "Tôn giáo luôn cổ vũ phong trào cách mạng",
+      "Tôn giáo không bao giờ liên quan đến các vấn đề chính trị",
+      "Tôn giáo có thể bị lợi dụng để phục vụ mục tiêu chính trị",
+      "Tôn giáo chỉ tác động đến tâm linh cá nhân"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 10",
+      "file": "Tổng hợp",
+      "page": 30,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 10"
+    }
+  },
+  {
+    "id": "th-8-11",
+    "chapter": 6,
+    "question": "Chức năng bù đắp hư ảo của tôn giáo thể hiện qua:",
+    "choices": [
+      "Giúp con người sống đúng chuẩn mực đạo đức",
+      "Giải thích thế giới tự nhiên một cách khoa học",
+      "Mang lại sự an ủi tinh thần trong những hoàn cảnh khó khăn",
+      "Tạo ra hệ thống tri thức khách quan"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 11",
+      "file": "Tổng hợp",
+      "page": 30,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 11"
+    }
+  },
+  {
+    "id": "th-8-12",
+    "chapter": 6,
+    "question": "Khi tôn giáo giúp con người lý giải sự tồn tại, ý nghĩa của cuộc sống và vũ trụ, đó là:",
+    "choices": [
+      "Chức năng giáo dục",
+      "Chức năng điều chỉnh hành vi",
+      "Chức năng thế giới quan",
+      "Chức năng giao tiếp"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 12",
+      "file": "Tổng hợp",
+      "page": 30,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 12"
+    }
+  },
+  {
+    "id": "th-8-13",
+    "chapter": 6,
+    "question": "Chức năng nào của tôn giáo giúp điều chỉnh hành vi đạo đức, khuyến khích cái thiện, ngăn ngừa cái ác?",
+    "choices": [
+      "Chức năng điều chỉnh hành vi",
+      "Chức năng thế giới quan",
+      "Chức năng đến bù hư ảo",
+      "Chức năng liên kết cộng đồng"
+    ],
+    "answer": 0,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 13",
+      "file": "Tổng hợp",
+      "page": 30,
+      "related": [
+        31
+      ],
+      "evidence": "Chương 6 · Phần 2 · Câu 13"
+    }
+  },
+  {
+    "id": "th-8-14",
+    "chapter": 6,
+    "question": "Tôn giáo có thể trở thành cầu nối giúp con người chia sẻ, trò chuyện và hiểu nhau hơn. Đó là chức năng nào?",
+    "choices": [
+      "Chức năng đến bù hư ảo",
+      "Chức năng thế giới quan",
+      "Chức năng giao tiếp",
+      "Chức năng giáo dục"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 14",
+      "file": "Tổng hợp",
+      "page": 31,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 14"
+    }
+  },
+  {
+    "id": "th-8-15",
+    "chapter": 6,
+    "question": "Trong chính sách tôn giáo hiện nay, Đảng và Nhà nước xác định nội dung cốt lõi của công tác tôn giáo là công tác ____.",
+    "choices": [
+      "phân tích xã hội",
+      "học thuật",
+      "truyền thông",
+      "vận động quần chúng"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 15",
+      "file": "Tổng hợp",
+      "page": 31,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 15"
+    }
+  },
+  {
+    "id": "th-8-16",
+    "chapter": 6,
+    "question": "Điểm nào sau đây phân biệt tín ngưỡng với tôn giáo?",
+    "choices": [
+      "Tín ngưỡng có tổ chức chặt chẽ, còn tôn giáo thì không",
+      "Tín ngưỡng là nhu cầu tinh thần bản địa, còn tôn giáo là hệ thống giáo lý tổ chức chặt chẽ",
+      "Tín ngưỡng phổ biến toàn cầu, còn tôn giáo chỉ mang tính địa phương",
+      "Tín ngưỡng không liên quan đến tâm linh, còn tôn giáo thì có"
+    ],
+    "answer": 1,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 16",
+      "file": "Tổng hợp",
+      "page": 31,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 16"
+    }
+  },
+  {
+    "id": "th-8-17",
+    "chapter": 6,
+    "question": "Một trong những đặc điểm của tín ngưỡng là:",
+    "choices": [
+      "Có hệ thống giáo lý, giáo luật chặt chẽ",
+      "Là hình thái ý thức xã hội phản ánh hiện thực một cách hư ảo",
+      "Là nhu cầu tinh thần mang tính dân gian, truyền thống",
+      "Có chức sắc tôn giáo và tổ chức giáo hội"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 17",
+      "file": "Tổng hợp",
+      "page": 31,
+      "related": [
+        32
+      ],
+      "evidence": "Chương 6 · Phần 2 · Câu 17"
+    }
+  },
+  {
+    "id": "th-8-18",
+    "chapter": 6,
+    "question": "Chức năng nào không phải là chức năng tiêu biểu của tín ngưỡng truyền thống?",
+    "choices": [
+      "Liên kết cộng đồng",
+      "Điều chỉnh hành vi đạo đức",
+      "Đề ra giáo lý và giáo luật",
+      "Gắn với phong tục tập quán"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 18",
+      "file": "Tổng hợp",
+      "page": 32,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 18"
+    }
+  },
+  {
+    "id": "th-8-19",
+    "chapter": 6,
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, tôn giáo phản ánh hiện thực khách quan một cách ____, chứa đựng những yếu tố tiêu cực và lạc hậu nhất định.",
+    "choices": [
+      "trung lập",
+      "hiện thực hóa",
+      "hợp lý",
+      "hư ảo"
+    ],
+    "answer": 3,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 19",
+      "file": "Tổng hợp",
+      "page": 32,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 19"
+    }
+  },
+  {
+    "id": "th-8-20",
+    "chapter": 6,
+    "question": "Trong xã hội có giai cấp, tôn giáo thường trở thành công cụ phục vụ cho ____.",
+    "choices": [
+      "sự phát triển xã hội",
+      "tư duy khoa học",
+      "lợi ích giai cấp thống trị",
+      "công cuộc cải cách tôn giáo"
+    ],
+    "answer": 2,
+    "explanation": "Đáp án tham khảo theo dấu đánh trong bản tổng hợp. Hãy đối chiếu với bài giảng nếu có khác biệt.",
+    "source": {
+      "kind": "pdf",
+      "label": "Chương 6 · Phần 2 · Câu 20",
+      "file": "Tổng hợp",
+      "page": 32,
+      "related": [],
+      "evidence": "Chương 6 · Phần 2 · Câu 20"
+    }
+  }
+]

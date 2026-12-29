@@ -1,0 +1,1834 @@
+{
+  "title": "Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+  "chapter": 3,
+  "total": 54,
+  "instructions": "Chọn một phương án đúng cho mỗi câu. Tra đáp án theo id ở cuối. Số slide in dưới khung, số trang PDF tính từ 1.",
+  "questions": [
+    {
+      "id": 1,
+      "chapter": 3,
+      "question": "Chủ nghĩa xã hội được tiếp cận theo bao nhiêu nghĩa trong bài giảng?",
+      "options": {
+        "A": "2",
+        "B": "5",
+        "C": "3",
+        "D": "4"
+      }
+    },
+    {
+      "id": 2,
+      "chapter": 3,
+      "question": "Cuộc đấu tranh của người lao động chống áp bức, bất công thể hiện nghĩa nào của CNXH?",
+      "options": {
+        "A": "Trào lưu tư tưởng",
+        "B": "Phong trào thực tiễn",
+        "C": "Chế độ xã hội",
+        "D": "Khoa học về giai cấp công nhân"
+      }
+    },
+    {
+      "id": 3,
+      "chapter": 3,
+      "question": "Khi được hiểu là một khoa học, CNXH nghiên cứu vấn đề nào ở vị trí trung tâm?",
+      "options": {
+        "A": "Quá trình phát triển của mọi hình thái kinh tế",
+        "B": "Lý tưởng giải phóng của các nhà tư tưởng",
+        "C": "Sứ mệnh lịch sử của giai cấp công nhân",
+        "D": "Nguồn gốc của các phong trào dân tộc"
+      }
+    },
+    {
+      "id": 4,
+      "chapter": 3,
+      "question": "Cách hiểu nào nhấn mạnh sự phản ánh lý tưởng giải phóng nhân dân lao động khỏi bóc lột?",
+      "options": {
+        "A": "Một giai đoạn của hình thái kinh tế",
+        "B": "Một trào lưu tư tưởng, lý luận",
+        "C": "Một chế độ xã hội đã hình thành",
+        "D": "Một phong trào đấu tranh thực tiễn"
+      }
+    },
+    {
+      "id": 5,
+      "chapter": 3,
+      "question": "Theo học thuyết hình thái kinh tế – xã hội, sự thay thế hình thái tư bản chủ nghĩa bằng hình thái cộng sản chủ nghĩa diễn ra thế nào?",
+      "options": {
+        "A": "Quá trình tự phát thông qua tích lũy tư bản",
+        "B": "Quá trình lịch sử tự nhiên thông qua cách mạng tư sản",
+        "C": "Quá trình tự phát thông qua cải cách chính trị",
+        "D": "Quá trình lịch sử tự nhiên thông qua cách mạng XHCN"
+      }
+    },
+    {
+      "id": 6,
+      "chapter": 3,
+      "question": "Hai tiền đề vật chất quan trọng nhất cho sự chuyển biến lên hình thái cộng sản chủ nghĩa là gì?",
+      "options": {
+        "A": "Quan hệ sản xuất phát triển và giai cấp tư sản trưởng thành",
+        "B": "Quan hệ sản xuất phát triển và giai cấp công nhân trưởng thành",
+        "C": "Lực lượng sản xuất phát triển và giai cấp công nhân trưởng thành",
+        "D": "Lực lượng sản xuất phát triển và giai cấp tư sản trưởng thành"
+      }
+    },
+    {
+      "id": 7,
+      "chapter": 3,
+      "question": "Xét như một chế độ xã hội, CNXH giữ vị trí nào trong hình thái kinh tế – xã hội cộng sản chủ nghĩa?",
+      "options": {
+        "A": "Bước chuyển giữa hai giai đoạn",
+        "B": "Giai đoạn đầu",
+        "C": "Toàn bộ quá trình phát triển",
+        "D": "Giai đoạn cao"
+      }
+    },
+    {
+      "id": 8,
+      "chapter": 3,
+      "question": "Theo sơ đồ của Lênin, trình tự nào đúng đối với quá độ gián tiếp?",
+      "options": {
+        "A": "Quá độ lên CNCS → CNCS → CNXH",
+        "B": "Quá độ lên CNXH → CNXH → CNCS",
+        "C": "CNXH → CNCS → quá độ lên CNCS",
+        "D": "CNXH → quá độ lên CNXH → CNCS"
+      }
+    },
+    {
+      "id": 9,
+      "chapter": 3,
+      "question": "Sơ đồ nào được gắn với Mác và Ăngghen trong phần phân biệt hai kiểu quá độ?",
+      "options": {
+        "A": "Quá độ trực tiếp, giai đoạn thấp là thời kỳ quá độ lên CNCS",
+        "B": "Quá độ gián tiếp, giai đoạn cao là thời kỳ quá độ lên CNXH",
+        "C": "Quá độ gián tiếp, giai đoạn thấp là thời kỳ quá độ lên CNCS",
+        "D": "Quá độ trực tiếp, giai đoạn cao là thời kỳ quá độ lên CNXH"
+      }
+    },
+    {
+      "id": 10,
+      "chapter": 3,
+      "question": "Trong khoảng thời gian nào giai cấp tư sản đã tạo ra lực lượng sản xuất đồ sộ hơn các thế hệ trước cộng lại theo nhận định được dẫn?",
+      "options": {
+        "A": "Hơn hai thế kỷ",
+        "B": "Gần hai thế kỷ",
+        "C": "Hơn một thế kỷ rưỡi",
+        "D": "Chưa đầy một thế kỷ"
+      }
+    },
+    {
+      "id": 11,
+      "chapter": 3,
+      "question": "Mâu thuẫn kinh tế cơ bản trong lòng CNTB là giữa hai yếu tố nào?",
+      "options": {
+        "A": "Sản xuất có tính cá thể và chiếm hữu tư nhân tư bản chủ nghĩa",
+        "B": "Sản xuất có tính xã hội hóa cao và chiếm hữu tư nhân tư bản chủ nghĩa",
+        "C": "Sản xuất có tính cá thể và sở hữu xã hội về tư liệu sản xuất",
+        "D": "Sản xuất có tính xã hội hóa cao và công hữu tư liệu sản xuất"
+      }
+    },
+    {
+      "id": 12,
+      "chapter": 3,
+      "question": "Khi không còn phù hợp với lực lượng sản xuất, quan hệ sản xuất tư bản chủ nghĩa chuyển biến ra sao?",
+      "options": {
+        "A": "Từ chỗ kìm hãm trở thành động lực",
+        "B": "Từ chỗ mở đường trở thành công hữu",
+        "C": "Từ chỗ kìm hãm trở thành sở hữu chung",
+        "D": "Từ chỗ mở đường trở thành xiềng xích"
+      }
+    },
+    {
+      "id": 13,
+      "chapter": 3,
+      "question": "Mâu thuẫn kinh tế cơ bản của CNTB biểu hiện về mặt xã hội qua mâu thuẫn nào?",
+      "options": {
+        "A": "Giai cấp nông dân với giai cấp địa chủ",
+        "B": "Giai cấp công nhân với giai cấp tư sản",
+        "C": "Giai cấp tư sản với giai cấp địa chủ",
+        "D": "Giai cấp công nhân với giai cấp nông dân"
+      }
+    },
+    {
+      "id": 14,
+      "chapter": 3,
+      "question": "Ai tiến hành cách mạng vô sản và ai giữ vai trò lãnh đạo?",
+      "options": {
+        "A": "Công nhân và nhân dân lao động tiến hành, nhà nước mới lãnh đạo",
+        "B": "Công nhân và nhân dân lao động tiến hành, Đảng Cộng sản lãnh đạo",
+        "C": "Nhà nước vô sản tiến hành, giai cấp công nhân lãnh đạo",
+        "D": "Đảng Cộng sản tiến hành, nhân dân lao động lãnh đạo"
+      }
+    },
+    {
+      "id": 15,
+      "chapter": 3,
+      "question": "Theo bài giảng, con đường hòa bình trong cách mạng vô sản được đánh giá thế nào?",
+      "options": {
+        "A": "Có thể về lý thuyết nhưng vô cùng hiếm",
+        "B": "Đã thay thế con đường bạo lực trong thực tiễn",
+        "C": "Là con đường bắt buộc về lý thuyết",
+        "D": "Là con đường phổ biến trong thực tiễn"
+      }
+    },
+    {
+      "id": 16,
+      "chapter": 3,
+      "question": "Bài giảng khái quát bao nhiêu đặc trưng bản chất của CNXH nói chung?",
+      "options": {
+        "A": "8",
+        "B": "7",
+        "C": "4",
+        "D": "6"
+      }
+    },
+    {
+      "id": 17,
+      "chapter": 3,
+      "question": "Giải phóng giai cấp, dân tộc, xã hội và con người tạo điều kiện trực tiếp cho mục tiêu nào?",
+      "options": {
+        "A": "Các thành phần kinh tế phát triển đồng đều",
+        "B": "Con người phát triển toàn diện",
+        "C": "Quan hệ sản xuất phát triển độc lập",
+        "D": "Nhà nước phát triển toàn diện"
+      }
+    },
+    {
+      "id": 18,
+      "chapter": 3,
+      "question": "Nền kinh tế phát triển cao của CNXH dựa trên cơ sở nào theo phần đặc trưng chung?",
+      "options": {
+        "A": "Lực lượng sản xuất hiện đại và công hữu tư liệu sản xuất chủ yếu",
+        "B": "Quan hệ sản xuất hiện đại và tư hữu mọi sản phẩm tiêu dùng",
+        "C": "Quan hệ sản xuất hiện đại và công hữu mọi sản phẩm tiêu dùng",
+        "D": "Lực lượng sản xuất hiện đại và tư hữu tư liệu sản xuất chủ yếu"
+      }
+    },
+    {
+      "id": 19,
+      "chapter": 3,
+      "question": "Chủ thể làm chủ xã hội XHCN được nêu trong phần đặc trưng chung là ai?",
+      "options": {
+        "A": "Nhân dân lao động",
+        "B": "Đội ngũ trí thức",
+        "C": "Các tổ chức sản xuất",
+        "D": "Đội ngũ cán bộ nhà nước"
+      }
+    },
+    {
+      "id": 20,
+      "chapter": 3,
+      "question": "Nhà nước kiểu mới mang bản chất giai cấp nào và đại biểu cho lợi ích của ai?",
+      "options": {
+        "A": "Nông dân, đại biểu cho nhân dân lao động",
+        "B": "Nông dân, đại biểu riêng cho nông dân",
+        "C": "Công nhân, đại biểu cho nhân dân lao động",
+        "D": "Công nhân, đại biểu riêng cho công nhân"
+      }
+    },
+    {
+      "id": 21,
+      "chapter": 3,
+      "question": "Nền văn hóa phát triển cao của CNXH kế thừa và phát huy những gì?",
+      "options": {
+        "A": "Giá trị văn hóa dân tộc và tinh hoa văn hóa nhân loại",
+        "B": "Văn hóa của giai cấp công nhân và riêng di sản dân tộc",
+        "C": "Văn hóa của giai cấp công nhân và mọi trào lưu quốc tế",
+        "D": "Giá trị văn hóa dân tộc và toàn bộ tập quán cổ truyền"
+      }
+    },
+    {
+      "id": 22,
+      "chapter": 3,
+      "question": "Cặp quan hệ nào phản ánh đúng đặc trưng dân tộc và quốc tế của CNXH?",
+      "options": {
+        "A": "Bình đẳng, đoàn kết giữa các dân tộc và hữu nghị, hợp tác với nhân dân các nước",
+        "B": "Đồng nhất giữa các dân tộc và hợp tác riêng với các nước XHCN",
+        "C": "Bình đẳng, đoàn kết giữa các dân tộc và hợp tác riêng với các nước XHCN",
+        "D": "Đồng nhất giữa các dân tộc và hữu nghị, hợp tác với nhân dân các nước"
+      }
+    },
+    {
+      "id": 23,
+      "chapter": 3,
+      "question": "Thực chất của thời kỳ quá độ lên CNXH là gì?",
+      "options": {
+        "A": "Cải biến cách mạng từ xã hội XHCN sang giai đoạn cao của CNCS",
+        "B": "Cải cách kinh tế từ xã hội tiền tư bản sang xã hội tư bản",
+        "C": "Cải biến cách mạng từ xã hội tiền tư bản hoặc tư bản sang xã hội XHCN",
+        "D": "Cải cách chính trị trong phạm vi xã hội tư bản phát triển"
+      }
+    },
+    {
+      "id": 24,
+      "chapter": 3,
+      "question": "Cặp nào ghép đúng kiểu quá độ với điểm xuất phát của nó?",
+      "options": {
+        "A": "Gián tiếp từ nước tư bản phát triển",
+        "B": "Trực tiếp từ nước tiền tư bản",
+        "C": "Trực tiếp từ nước chưa qua CNTB phát triển",
+        "D": "Trực tiếp từ nước tư bản phát triển"
+      }
+    },
+    {
+      "id": 25,
+      "chapter": 3,
+      "question": "Hình ảnh “những cơn đau đẻ kéo dài” được dùng để nói đến thời kỳ nào?",
+      "options": {
+        "A": "Giai đoạn cao của CNCS",
+        "B": "Thời kỳ phát triển của CNTB",
+        "C": "Thời kỳ quá độ lên CNXH",
+        "D": "Giai đoạn CNXH đã được xây dựng thành công"
+      }
+    },
+    {
+      "id": 26,
+      "chapter": 3,
+      "question": "Theo cách phân loại trong bài, Việt Nam từ xã hội thuộc địa, nửa phong kiến đi lên CNXH thuộc trường hợp nào?",
+      "options": {
+        "A": "Quá độ trực tiếp sau khi CNTB đã phát triển cao",
+        "B": "Quá độ gián tiếp từ điểm xuất phát chưa qua CNTB phát triển",
+        "C": "Quá độ trực tiếp từ điểm xuất phát chưa qua CNTB phát triển",
+        "D": "Quá độ gián tiếp sau khi CNTB đã phát triển cao"
+      }
+    },
+    {
+      "id": 27,
+      "chapter": 3,
+      "question": "Thời kỳ quá độ lên CNXH bắt đầu và kết thúc ở những mốc nào?",
+      "options": {
+        "A": "Thành lập Đảng → giành chính quyền",
+        "B": "Thành lập Đảng → thiết lập nhà nước vô sản",
+        "C": "Giành chính quyền → xây dựng thành công giai đoạn cao của CNCS",
+        "D": "Giành chính quyền → xây dựng thành công CNXH"
+      }
+    },
+    {
+      "id": 28,
+      "chapter": 3,
+      "question": "Đặc điểm nổi bật xuyên suốt thời kỳ quá độ là gì?",
+      "options": {
+        "A": "Yếu tố cũ và mới đan xen trên mọi lĩnh vực",
+        "B": "Yếu tố mới thay thế đồng thời mọi yếu tố cũ",
+        "C": "Yếu tố cũ và mới chỉ đan xen trong kinh tế",
+        "D": "Yếu tố cũ mất đi ngay khi giành chính quyền"
+      }
+    },
+    {
+      "id": 29,
+      "chapter": 3,
+      "question": "Cơ cấu kinh tế trong thời kỳ quá độ có đặc điểm nào?",
+      "options": {
+        "A": "Nhiều thành phần, đều đồng nhất về lợi ích",
+        "B": "Một thành phần với nhiều trình độ sản xuất",
+        "C": "Một thành phần với nhiều hình thức phân phối",
+        "D": "Nhiều thành phần, trong đó có thành phần đối lập"
+      }
+    },
+    {
+      "id": 30,
+      "chapter": 3,
+      "question": "Theo đúng nội dung ghi trên slide 91 về kinh tế thời kỳ quá độ, thành phần nào được nêu là giữ vai trò chủ đạo?",
+      "options": {
+        "A": "Kinh tế cá thể",
+        "B": "Kinh tế tư bản nhà nước",
+        "C": "Kinh tế tư bản tư nhân",
+        "D": "Kinh tế tập thể"
+      }
+    },
+    {
+      "id": 31,
+      "chapter": 3,
+      "question": "Thực chất chính trị của việc tăng cường chuyên chính vô sản là gì?",
+      "options": {
+        "A": "Tư sản sử dụng quyền lực nhà nước để từng bước xóa bỏ giai cấp",
+        "B": "Công nhân sử dụng quyền lực nhà nước để duy trì sự phân chia giai cấp",
+        "C": "Công nhân sử dụng quyền lực nhà nước để trấn áp tư sản và xây dựng xã hội không giai cấp",
+        "D": "Tư sản sử dụng quyền lực nhà nước để xây dựng chế độ công hữu"
+      }
+    },
+    {
+      "id": 32,
+      "chapter": 3,
+      "question": "Hai hệ tư tưởng chủ yếu cùng tồn tại trong thời kỳ quá độ là gì?",
+      "options": {
+        "A": "Tư sản và chủ nô",
+        "B": "Vô sản và phong kiến",
+        "C": "Phong kiến và chủ nô",
+        "D": "Vô sản và tư sản"
+      }
+    },
+    {
+      "id": 33,
+      "chapter": 3,
+      "question": "Hiện tượng nào thuộc đặc điểm xã hội của thời kỳ quá độ?",
+      "options": {
+        "A": "Các giai cấp, tầng lớp còn khác biệt",
+        "B": "Các thành phần kinh tế còn đối lập",
+        "C": "Các hình thức phân phối cùng tồn tại",
+        "D": "Các hệ tư tưởng còn đan xen"
+      }
+    },
+    {
+      "id": 34,
+      "chapter": 3,
+      "question": "Việt Nam bắt đầu quá độ lên CNXH từ hoàn cảnh nào?",
+      "options": {
+        "A": "Tư bản phát triển, lực lượng sản xuất hiện đại",
+        "B": "Thuộc địa, nửa phong kiến, lực lượng sản xuất rất thấp",
+        "C": "Thuộc địa, nửa phong kiến, lực lượng sản xuất hiện đại",
+        "D": "Tư bản phát triển, lực lượng sản xuất rất thấp"
+      }
+    },
+    {
+      "id": 35,
+      "chapter": 3,
+      "question": "Trong nhiều hình thức phân phối ở Việt Nam thời kỳ quá độ, hình thức nào giữ vai trò chủ đạo?",
+      "options": {
+        "A": "Theo quỹ phúc lợi",
+        "B": "Theo nhu cầu",
+        "C": "Theo vốn góp",
+        "D": "Theo lao động"
+      }
+    },
+    {
+      "id": 36,
+      "chapter": 3,
+      "question": "Hai nét nào cùng phản ánh bối cảnh quốc tế của thời kỳ quá độ ở Việt Nam?",
+      "options": {
+        "A": "Khoa học và công nghệ phát triển mạnh, cạnh tranh giữa các nước chấm dứt",
+        "B": "Khoa học và công nghệ chững lại, các nước đồng nhất về chế độ",
+        "C": "Khoa học và công nghệ phát triển mạnh, các nước vừa hợp tác vừa đấu tranh",
+        "D": "Khoa học và công nghệ chững lại, các nước vừa hợp tác vừa đấu tranh"
+      }
+    },
+    {
+      "id": 37,
+      "chapter": 3,
+      "question": "Con đường quá độ bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam được xác định có tính chất gì?",
+      "options": {
+        "A": "Tất yếu khách quan",
+        "B": "Tự phát về kinh tế",
+        "C": "Tạm thời về chính trị",
+        "D": "Ngẫu nhiên về lịch sử"
+      }
+    },
+    {
+      "id": 38,
+      "chapter": 3,
+      "question": "Bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam có nghĩa chính xác là gì?",
+      "options": {
+        "A": "Bỏ qua việc sử dụng kinh tế thị trường và những thành tựu kỹ thuật của CNTB",
+        "B": "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa",
+        "C": "Bỏ qua quá trình phát triển lực lượng sản xuất hiện đại và quan hệ sản xuất mới",
+        "D": "Bỏ qua sự tồn tại của mọi hình thức sở hữu tư nhân và mọi thành phần kinh tế tư nhân"
+      }
+    },
+    {
+      "id": 39,
+      "chapter": 3,
+      "question": "Việt Nam ứng xử thế nào với những thành tựu nhân loại đạt được dưới CNTB?",
+      "options": {
+        "A": "Tiếp thu, kế thừa để phát triển lực lượng sản xuất",
+        "B": "Giới hạn việc kế thừa trong kiến trúc thượng tầng tư bản",
+        "C": "Kế thừa đồng thời vị trí thống trị của quan hệ sản xuất tư bản",
+        "D": "Trì hoãn tiếp thu đến khi hoàn tất thời kỳ quá độ"
+      }
+    },
+    {
+      "id": 40,
+      "chapter": 3,
+      "question": "Vì sao quá độ ở Việt Nam phải trải qua nhiều chặng đường?",
+      "options": {
+        "A": "Vì phải thiết lập trước nhà nước tư sản",
+        "B": "Vì phải hoàn tất riêng việc thay đổi sở hữu",
+        "C": "Vì phải biến đổi về chất trên mọi lĩnh vực",
+        "D": "Vì phải giữ nguyên cơ cấu kinh tế cũ"
+      }
+    },
+    {
+      "id": 41,
+      "chapter": 3,
+      "question": "Số đặc trưng của CNXH Việt Nam trong Cương lĩnh 1991 và bản bổ sung năm 2011 lần lượt là bao nhiêu?",
+      "options": {
+        "A": "7 và 8",
+        "B": "6 và 8",
+        "C": "8 và 6",
+        "D": "6 và 7"
+      }
+    },
+    {
+      "id": 42,
+      "chapter": 3,
+      "question": "Đại hội nào phát triển mô hình CNXH Việt Nam trên cơ sở tổng kết 25 năm đổi mới?",
+      "options": {
+        "A": "Đại hội X",
+        "B": "Đại hội IX",
+        "C": "Đại hội XI",
+        "D": "Đại hội XII"
+      }
+    },
+    {
+      "id": 43,
+      "chapter": 3,
+      "question": "Cụm nào đúng thứ tự các thành tố trong đặc trưng đầu tiên của CNXH ở Việt Nam?",
+      "options": {
+        "A": "Dân giàu, nước mạnh, công bằng, dân chủ, văn minh",
+        "B": "Dân giàu, dân chủ, nước mạnh, văn minh, công bằng",
+        "C": "Dân giàu, nước mạnh, văn minh, dân chủ, công bằng",
+        "D": "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh"
+      }
+    },
+    {
+      "id": 44,
+      "chapter": 3,
+      "question": "Điền vào chỗ trống. Nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất …",
+      "options": {
+        "A": "tập trung, thống nhất",
+        "B": "hiện đại, đồng đều",
+        "C": "tiến bộ, phù hợp",
+        "D": "đồng nhất, ổn định"
+      }
+    },
+    {
+      "id": 45,
+      "chapter": 3,
+      "question": "Đặc trưng về đời sống con người trong mô hình CNXH Việt Nam là gì?",
+      "options": {
+        "A": "Ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện",
+        "B": "Ấm no, công bằng, dân chủ, có điều kiện phát triển sản xuất",
+        "C": "Ấm no, bình đẳng, tự chủ, có điều kiện phát triển kinh tế",
+        "D": "Tự do, tự chủ, văn minh, có điều kiện phát triển văn hóa"
+      }
+    },
+    {
+      "id": 46,
+      "chapter": 3,
+      "question": "Theo đặc trưng thứ sáu, các dân tộc bình đẳng, đoàn kết và còn có quan hệ nào?",
+      "options": {
+        "A": "Hợp tác, đồng nhất về trình độ",
+        "B": "Hội nhập, thống nhất về văn hóa",
+        "C": "Tôn trọng, giúp nhau cùng phát triển",
+        "D": "Cạnh tranh, phân công theo lãnh thổ"
+      }
+    },
+    {
+      "id": 47,
+      "chapter": 3,
+      "question": "Số phương hướng xây dựng CNXH trong Cương lĩnh 1991 và tại Đại hội XI lần lượt là bao nhiêu?",
+      "options": {
+        "A": "7 và 8",
+        "B": "8 và 7",
+        "C": "6 và 8",
+        "D": "7 và 9"
+      }
+    },
+    {
+      "id": 48,
+      "chapter": 3,
+      "question": "Đẩy mạnh công nghiệp hóa, hiện đại hóa phải gắn với nội dung nào?",
+      "options": {
+        "A": "Phát triển kinh tế tri thức, mở rộng mặt trận dân tộc",
+        "B": "Phát triển kinh tế tập thể, mở rộng hợp tác quốc tế",
+        "C": "Phát triển kinh tế tri thức, bảo vệ tài nguyên và môi trường",
+        "D": "Phát triển kinh tế tư nhân, tăng cường an ninh quốc gia"
+      }
+    },
+    {
+      "id": 49,
+      "chapter": 3,
+      "question": "Mô hình kinh tế nào được xác định ở phương hướng thứ hai?",
+      "options": {
+        "A": "Kinh tế thị trường do tư bản tư nhân chi phối",
+        "B": "Kinh tế tập trung dựa trên một thành phần",
+        "C": "Kinh tế tự cấp dựa trên sở hữu tập thể",
+        "D": "Kinh tế thị trường định hướng XHCN"
+      }
+    },
+    {
+      "id": 50,
+      "chapter": 3,
+      "question": "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc được đặt cùng nhiệm vụ nào trong phương hướng thứ ba?",
+      "options": {
+        "A": "Củng cố quốc phòng, bảo đảm trật tự và an toàn xã hội",
+        "B": "Mở rộng mặt trận, tăng cường đại đoàn kết dân tộc",
+        "C": "Giữ vững độc lập, chủ động và tích cực hội nhập quốc tế",
+        "D": "Nâng cao đời sống, thực hiện tiến bộ và công bằng xã hội"
+      }
+    },
+    {
+      "id": 51,
+      "chapter": 3,
+      "question": "Nội dung nào thuộc phương hướng đối ngoại của Việt Nam?",
+      "options": {
+        "A": "Độc lập, tự chủ và chủ động hội nhập quốc tế",
+        "B": "Hợp tác, phát triển và giảm dần tính tự chủ",
+        "C": "Hòa bình, hữu nghị và chỉ hội nhập về văn hóa",
+        "D": "Độc lập, tự chủ và giới hạn hợp tác theo chế độ"
+      }
+    },
+    {
+      "id": 52,
+      "chapter": 3,
+      "question": "Phương hướng nào gắn trực tiếp với tăng cường và mở rộng mặt trận dân tộc thống nhất?",
+      "options": {
+        "A": "Xây dựng dân chủ XHCN và đại đoàn kết toàn dân tộc",
+        "B": "Xây dựng Nhà nước pháp quyền của dân, do dân, vì dân",
+        "C": "Bảo đảm quốc phòng, an ninh và trật tự xã hội",
+        "D": "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc"
+      }
+    },
+    {
+      "id": 53,
+      "chapter": 3,
+      "question": "Hai phương hướng cuối cùng theo đúng thứ tự là gì?",
+      "options": {
+        "A": "Xây dựng dân chủ XHCN rồi mở rộng quan hệ đối ngoại",
+        "B": "Mở rộng quan hệ đối ngoại rồi củng cố quốc phòng, an ninh",
+        "C": "Xây dựng Nhà nước pháp quyền XHCN rồi xây dựng Đảng trong sạch, vững mạnh",
+        "D": "Xây dựng Đảng trong sạch, vững mạnh rồi xây dựng Nhà nước pháp quyền XHCN"
+      }
+    },
+    {
+      "id": 54,
+      "chapter": 3,
+      "question": "Cùng với Cương lĩnh bổ sung năm 2011, bài giảng lưu ý ôn kỹ kỳ Đại hội nào?",
+      "options": {
+        "A": "Đại hội XIII năm 2021",
+        "B": "Đại hội XII năm 2016",
+        "C": "Đại hội XI năm 2011",
+        "D": "Đại hội X năm 2006"
+      }
+    }
+  ],
+  "slide_index": [
+    {
+      "slide": 74,
+      "pdf_page": 19,
+      "position": "trên phải",
+      "section": "3.1. Chủ nghĩa xã hội",
+      "question_ids": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "slide": 75,
+      "pdf_page": 19,
+      "position": "dưới trái",
+      "section": "3.1.1. Hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+      "question_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "slide": 76,
+      "pdf_page": 19,
+      "position": "dưới phải",
+      "section": "3.1.1. Hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+      "question_ids": [
+        7
+      ]
+    },
+    {
+      "slide": 77,
+      "pdf_page": 20,
+      "position": "trên trái",
+      "section": "3.1.1. Hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+      "question_ids": [
+        8,
+        9
+      ]
+    },
+    {
+      "slide": 78,
+      "pdf_page": 20,
+      "position": "trên phải",
+      "section": "3.1.2. Điều kiện ra đời",
+      "question_ids": [
+        10,
+        11
+      ]
+    },
+    {
+      "slide": 79,
+      "pdf_page": 20,
+      "position": "dưới trái",
+      "section": "3.1.2. Điều kiện ra đời",
+      "question_ids": [
+        11,
+        12
+      ]
+    },
+    {
+      "slide": 80,
+      "pdf_page": 20,
+      "position": "dưới phải",
+      "section": "3.1.2. Điều kiện ra đời",
+      "question_ids": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "slide": 81,
+      "pdf_page": 21,
+      "position": "trên trái",
+      "section": "3.1.2. Điều kiện ra đời",
+      "question_ids": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "slide": 82,
+      "pdf_page": 21,
+      "position": "trên phải",
+      "section": "3.1.3. Đặc trưng của CNXH",
+      "question_ids": [
+        16,
+        17
+      ]
+    },
+    {
+      "slide": 83,
+      "pdf_page": 21,
+      "position": "dưới trái",
+      "section": "3.1.3. Đặc trưng của CNXH",
+      "question_ids": [
+        16,
+        18
+      ]
+    },
+    {
+      "slide": 84,
+      "pdf_page": 21,
+      "position": "dưới phải",
+      "section": "3.1.3. Đặc trưng của CNXH",
+      "question_ids": [
+        16,
+        19
+      ]
+    },
+    {
+      "slide": 85,
+      "pdf_page": 22,
+      "position": "trên trái",
+      "section": "3.1.3. Đặc trưng của CNXH",
+      "question_ids": [
+        16,
+        20
+      ]
+    },
+    {
+      "slide": 86,
+      "pdf_page": 22,
+      "position": "trên phải",
+      "section": "3.1.3. Đặc trưng của CNXH",
+      "question_ids": [
+        16,
+        21
+      ]
+    },
+    {
+      "slide": 87,
+      "pdf_page": 22,
+      "position": "dưới trái",
+      "section": "3.1.3. Đặc trưng của CNXH",
+      "question_ids": [
+        16,
+        22
+      ]
+    },
+    {
+      "slide": 88,
+      "pdf_page": 22,
+      "position": "dưới phải",
+      "section": "3.2.1. Tính tất yếu của thời kỳ quá độ",
+      "question_ids": [
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "slide": 89,
+      "pdf_page": 23,
+      "position": "trên trái",
+      "section": "3.2.1. Tính tất yếu của thời kỳ quá độ",
+      "question_ids": [
+        8,
+        9,
+        24
+      ]
+    },
+    {
+      "slide": 90,
+      "pdf_page": 23,
+      "position": "trên phải",
+      "section": "3.2.2. Đặc điểm thời kỳ quá độ",
+      "question_ids": [
+        27,
+        28
+      ]
+    },
+    {
+      "slide": 91,
+      "pdf_page": 23,
+      "position": "dưới trái",
+      "section": "3.2.2. Đặc điểm thời kỳ quá độ",
+      "question_ids": [
+        29,
+        30
+      ]
+    },
+    {
+      "slide": 92,
+      "pdf_page": 23,
+      "position": "dưới phải",
+      "section": "3.2.2. Đặc điểm thời kỳ quá độ",
+      "question_ids": [
+        31
+      ]
+    },
+    {
+      "slide": 93,
+      "pdf_page": 24,
+      "position": "trên trái",
+      "section": "3.2.2. Đặc điểm thời kỳ quá độ",
+      "question_ids": [
+        32
+      ]
+    },
+    {
+      "slide": 94,
+      "pdf_page": 24,
+      "position": "trên phải",
+      "section": "3.2.2. Đặc điểm thời kỳ quá độ",
+      "question_ids": [
+        33
+      ]
+    },
+    {
+      "slide": 95,
+      "pdf_page": 24,
+      "position": "dưới trái",
+      "section": "3.3.1. Quá độ ở Việt Nam",
+      "question_ids": [
+        26,
+        34,
+        35,
+        38
+      ]
+    },
+    {
+      "slide": 96,
+      "pdf_page": 24,
+      "position": "dưới phải",
+      "section": "3.3.1. Quá độ ở Việt Nam",
+      "question_ids": [
+        36
+      ]
+    },
+    {
+      "slide": 97,
+      "pdf_page": 25,
+      "position": "trên trái",
+      "section": "3.3.1. Quá độ ở Việt Nam",
+      "question_ids": [
+        36
+      ]
+    },
+    {
+      "slide": 98,
+      "pdf_page": 25,
+      "position": "trên phải",
+      "section": "3.3.1. Quá độ ở Việt Nam",
+      "question_ids": [
+        37,
+        38
+      ]
+    },
+    {
+      "slide": 99,
+      "pdf_page": 25,
+      "position": "dưới trái",
+      "section": "3.3.1. Quá độ ở Việt Nam",
+      "question_ids": [
+        38
+      ]
+    },
+    {
+      "slide": 100,
+      "pdf_page": 25,
+      "position": "dưới phải",
+      "section": "3.3.1. Quá độ ở Việt Nam",
+      "question_ids": [
+        39
+      ]
+    },
+    {
+      "slide": 101,
+      "pdf_page": 26,
+      "position": "trên trái",
+      "section": "3.3.1. Quá độ ở Việt Nam",
+      "question_ids": [
+        40
+      ]
+    },
+    {
+      "slide": 102,
+      "pdf_page": 26,
+      "position": "trên phải",
+      "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+      "question_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "slide": 103,
+      "pdf_page": 26,
+      "position": "dưới trái",
+      "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+      "question_ids": [
+        43,
+        44,
+        45,
+        46
+      ]
+    },
+    {
+      "slide": 104,
+      "pdf_page": 26,
+      "position": "dưới phải",
+      "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+      "question_ids": [
+        43,
+        44
+      ]
+    },
+    {
+      "slide": 105,
+      "pdf_page": 27,
+      "position": "trên trái",
+      "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+      "question_ids": [
+        47
+      ]
+    },
+    {
+      "slide": 106,
+      "pdf_page": 27,
+      "position": "trên phải",
+      "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+      "question_ids": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "slide": 107,
+      "pdf_page": 27,
+      "position": "dưới trái",
+      "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+      "question_ids": [
+        54
+      ]
+    }
+  ],
+  "answer_key": [
+    {
+      "id": 1,
+      "correct_answer": "D",
+      "answer_text": "4",
+      "explanation": "Bốn nghĩa gồm phong trào thực tiễn, trào lưu tư tưởng, khoa học và chế độ xã hội.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 74,
+        "pdf_page": 19,
+        "position": "trên phải",
+        "section": "3.1. Chủ nghĩa xã hội",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 2,
+      "correct_answer": "B",
+      "answer_text": "Phong trào thực tiễn",
+      "explanation": "Dấu hiệu phân biệt là hoạt động đấu tranh thực tế của người lao động.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 74,
+        "pdf_page": 19,
+        "position": "trên phải",
+        "section": "3.1. Chủ nghĩa xã hội",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 3,
+      "correct_answer": "C",
+      "answer_text": "Sứ mệnh lịch sử của giai cấp công nhân",
+      "explanation": "Nghĩa khoa học gắn với sứ mệnh lịch sử của giai cấp công nhân.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 74,
+        "pdf_page": 19,
+        "position": "trên phải",
+        "section": "3.1. Chủ nghĩa xã hội",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 4,
+      "correct_answer": "B",
+      "answer_text": "Một trào lưu tư tưởng, lý luận",
+      "explanation": "Từ khóa là phản ánh lý tưởng giải phóng trong tư tưởng và lý luận.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 74,
+        "pdf_page": 19,
+        "position": "trên phải",
+        "section": "3.1. Chủ nghĩa xã hội",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 5,
+      "correct_answer": "D",
+      "answer_text": "Quá trình lịch sử tự nhiên thông qua cách mạng XHCN",
+      "explanation": "Tính lịch sử tự nhiên gắn với vai trò của cách mạng XHCN.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 75,
+        "pdf_page": 19,
+        "position": "dưới trái",
+        "section": "3.1.1. Hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 6,
+      "correct_answer": "C",
+      "answer_text": "Lực lượng sản xuất phát triển và giai cấp công nhân trưởng thành",
+      "explanation": "Một tiền đề thuộc sản xuất, tiền đề kia thuộc sự trưởng thành của lực lượng cách mạng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 75,
+        "pdf_page": 19,
+        "position": "dưới trái",
+        "section": "3.1.1. Hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 7,
+      "correct_answer": "B",
+      "answer_text": "Giai đoạn đầu",
+      "explanation": "CNXH tương ứng với giai đoạn thấp của hình thái này.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 76,
+        "pdf_page": 19,
+        "position": "dưới phải",
+        "section": "3.1.1. Hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+        "related_slides": [
+          {
+            "slide": 74,
+            "pdf_page": 19,
+            "position": "trên phải",
+            "section": "3.1. Chủ nghĩa xã hội"
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "correct_answer": "B",
+      "answer_text": "Quá độ lên CNXH → CNXH → CNCS",
+      "explanation": "Sơ đồ tách thời kỳ quá độ lên CNXH khỏi giai đoạn thấp và giai đoạn cao.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 77,
+        "pdf_page": 20,
+        "position": "trên trái",
+        "section": "3.1.1. Hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+        "related_slides": [
+          {
+            "slide": 89,
+            "pdf_page": 23,
+            "position": "trên trái",
+            "section": "3.2.1. Tính tất yếu của thời kỳ quá độ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "correct_answer": "A",
+      "answer_text": "Quá độ trực tiếp, giai đoạn thấp là thời kỳ quá độ lên CNCS",
+      "explanation": "Sơ đồ trực tiếp đặt thời kỳ quá độ lên CNCS ở giai đoạn thấp.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 77,
+        "pdf_page": 20,
+        "position": "trên trái",
+        "section": "3.1.1. Hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+        "related_slides": [
+          {
+            "slide": 89,
+            "pdf_page": 23,
+            "position": "trên trái",
+            "section": "3.2.1. Tính tất yếu của thời kỳ quá độ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "correct_answer": "D",
+      "answer_text": "Chưa đầy một thế kỷ",
+      "explanation": "Nhận định nhấn mạnh tốc độ phát triển lực lượng sản xuất trong chưa đầy một thế kỷ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 78,
+        "pdf_page": 20,
+        "position": "trên phải",
+        "section": "3.1.2. Điều kiện ra đời",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 11,
+      "correct_answer": "B",
+      "answer_text": "Sản xuất có tính xã hội hóa cao và chiếm hữu tư nhân tư bản chủ nghĩa",
+      "explanation": "Lực lượng sản xuất xã hội hóa ngày càng cao xung đột với quan hệ chiếm hữu tư nhân.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 78,
+        "pdf_page": 20,
+        "position": "trên phải",
+        "section": "3.1.2. Điều kiện ra đời",
+        "related_slides": [
+          {
+            "slide": 79,
+            "pdf_page": 20,
+            "position": "dưới trái",
+            "section": "3.1.2. Điều kiện ra đời"
+          },
+          {
+            "slide": 80,
+            "pdf_page": 20,
+            "position": "dưới phải",
+            "section": "3.1.2. Điều kiện ra đời"
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "correct_answer": "D",
+      "answer_text": "Từ chỗ mở đường trở thành xiềng xích",
+      "explanation": "Quan hệ sản xuất từng thúc đẩy phát triển nay trở thành lực cản.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 79,
+        "pdf_page": 20,
+        "position": "dưới trái",
+        "section": "3.1.2. Điều kiện ra đời",
+        "related_slides": [
+          {
+            "slide": 80,
+            "pdf_page": 20,
+            "position": "dưới phải",
+            "section": "3.1.2. Điều kiện ra đời"
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "correct_answer": "B",
+      "answer_text": "Giai cấp công nhân với giai cấp tư sản",
+      "explanation": "Hai lực lượng đối lập là công nhân hiện đại và tư sản.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 81,
+        "pdf_page": 21,
+        "position": "trên trái",
+        "section": "3.1.2. Điều kiện ra đời",
+        "related_slides": [
+          {
+            "slide": 80,
+            "pdf_page": 20,
+            "position": "dưới phải",
+            "section": "3.1.2. Điều kiện ra đời"
+          }
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "correct_answer": "B",
+      "answer_text": "Công nhân và nhân dân lao động tiến hành, Đảng Cộng sản lãnh đạo",
+      "explanation": "Bài giảng phân biệt lực lượng tham gia cách mạng với đội tiên phong lãnh đạo.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 81,
+        "pdf_page": 21,
+        "position": "trên trái",
+        "section": "3.1.2. Điều kiện ra đời",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 15,
+      "correct_answer": "A",
+      "answer_text": "Có thể về lý thuyết nhưng vô cùng hiếm",
+      "explanation": "Slide nêu khả năng hòa bình về lý thuyết và nhấn mạnh bạo lực cách mạng trong thực tế.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 81,
+        "pdf_page": 21,
+        "position": "trên trái",
+        "section": "3.1.2. Điều kiện ra đời",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 16,
+      "correct_answer": "D",
+      "answer_text": "6",
+      "explanation": "Sáu nhóm gồm giải phóng, kinh tế, làm chủ, nhà nước, văn hóa và quan hệ dân tộc, quốc tế.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 82,
+        "pdf_page": 21,
+        "position": "trên phải",
+        "section": "3.1.3. Đặc trưng của CNXH",
+        "related_slides": [
+          {
+            "slide": 83,
+            "pdf_page": 21,
+            "position": "dưới trái",
+            "section": "3.1.3. Đặc trưng của CNXH"
+          },
+          {
+            "slide": 84,
+            "pdf_page": 21,
+            "position": "dưới phải",
+            "section": "3.1.3. Đặc trưng của CNXH"
+          },
+          {
+            "slide": 85,
+            "pdf_page": 22,
+            "position": "trên trái",
+            "section": "3.1.3. Đặc trưng của CNXH"
+          },
+          {
+            "slide": 86,
+            "pdf_page": 22,
+            "position": "trên phải",
+            "section": "3.1.3. Đặc trưng của CNXH"
+          },
+          {
+            "slide": 87,
+            "pdf_page": 22,
+            "position": "dưới trái",
+            "section": "3.1.3. Đặc trưng của CNXH"
+          }
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "correct_answer": "B",
+      "answer_text": "Con người phát triển toàn diện",
+      "explanation": "Đích hướng tới của đặc trưng giải phóng là sự phát triển toàn diện của con người.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 82,
+        "pdf_page": 21,
+        "position": "trên phải",
+        "section": "3.1.3. Đặc trưng của CNXH",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 18,
+      "correct_answer": "A",
+      "answer_text": "Lực lượng sản xuất hiện đại và công hữu tư liệu sản xuất chủ yếu",
+      "explanation": "Phạm vi công hữu được nêu là tư liệu sản xuất chủ yếu.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 83,
+        "pdf_page": 21,
+        "position": "dưới trái",
+        "section": "3.1.3. Đặc trưng của CNXH",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 19,
+      "correct_answer": "A",
+      "answer_text": "Nhân dân lao động",
+      "explanation": "Đặc trưng này xác định quyền làm chủ của nhân dân lao động.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 84,
+        "pdf_page": 21,
+        "position": "dưới phải",
+        "section": "3.1.3. Đặc trưng của CNXH",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 20,
+      "correct_answer": "C",
+      "answer_text": "Công nhân, đại biểu cho nhân dân lao động",
+      "explanation": "Bản chất giai cấp công nhân đi cùng quyền lực, ý chí và lợi ích của nhân dân lao động.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 85,
+        "pdf_page": 22,
+        "position": "trên trái",
+        "section": "3.1.3. Đặc trưng của CNXH",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 21,
+      "correct_answer": "A",
+      "answer_text": "Giá trị văn hóa dân tộc và tinh hoa văn hóa nhân loại",
+      "explanation": "Hai nguồn là giá trị dân tộc và phần tinh hoa của văn hóa nhân loại.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 86,
+        "pdf_page": 22,
+        "position": "trên phải",
+        "section": "3.1.3. Đặc trưng của CNXH",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 22,
+      "correct_answer": "A",
+      "answer_text": "Bình đẳng, đoàn kết giữa các dân tộc và hữu nghị, hợp tác với nhân dân các nước",
+      "explanation": "Bình đẳng đi cùng đoàn kết, còn hữu nghị và hợp tác có phạm vi quốc tế.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 87,
+        "pdf_page": 22,
+        "position": "dưới trái",
+        "section": "3.1.3. Đặc trưng của CNXH",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 23,
+      "correct_answer": "C",
+      "answer_text": "Cải biến cách mạng từ xã hội tiền tư bản hoặc tư bản sang xã hội XHCN",
+      "explanation": "Thời kỳ này chuyển biến toàn xã hội để hình thành CNXH.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 88,
+        "pdf_page": 22,
+        "position": "dưới phải",
+        "section": "3.2.1. Tính tất yếu của thời kỳ quá độ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 24,
+      "correct_answer": "D",
+      "answer_text": "Trực tiếp từ nước tư bản phát triển",
+      "explanation": "Tiêu chí của quá độ trực tiếp là điểm xuất phát tư bản phát triển.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 88,
+        "pdf_page": 22,
+        "position": "dưới phải",
+        "section": "3.2.1. Tính tất yếu của thời kỳ quá độ",
+        "related_slides": [
+          {
+            "slide": 89,
+            "pdf_page": 23,
+            "position": "trên trái",
+            "section": "3.2.1. Tính tất yếu của thời kỳ quá độ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "correct_answer": "C",
+      "answer_text": "Thời kỳ quá độ lên CNXH",
+      "explanation": "Hình ảnh nhấn mạnh tính kéo dài của quá trình chuyển sang xã hội mới.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 88,
+        "pdf_page": 22,
+        "position": "dưới phải",
+        "section": "3.2.1. Tính tất yếu của thời kỳ quá độ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 26,
+      "correct_answer": "B",
+      "answer_text": "Quá độ gián tiếp từ điểm xuất phát chưa qua CNTB phát triển",
+      "explanation": "Đối chiếu xuất phát điểm ở slide 95 với tiêu chí gián tiếp ở slide 88.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 88,
+        "pdf_page": 22,
+        "position": "dưới phải",
+        "section": "3.2.1. Tính tất yếu của thời kỳ quá độ",
+        "related_slides": [
+          {
+            "slide": 95,
+            "pdf_page": 24,
+            "position": "dưới trái",
+            "section": "3.3.1. Quá độ ở Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "correct_answer": "D",
+      "answer_text": "Giành chính quyền → xây dựng thành công CNXH",
+      "explanation": "Mốc đầu là công nhân và nhân dân lao động giành chính quyền, mốc cuối là xây dựng thành công CNXH.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 90,
+        "pdf_page": 23,
+        "position": "trên phải",
+        "section": "3.2.2. Đặc điểm thời kỳ quá độ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 28,
+      "correct_answer": "A",
+      "answer_text": "Yếu tố cũ và mới đan xen trên mọi lĩnh vực",
+      "explanation": "Sự đan xen rộng khắp khiến quá trình cải biến lâu dài và gian khổ.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 90,
+        "pdf_page": 23,
+        "position": "trên phải",
+        "section": "3.2.2. Đặc điểm thời kỳ quá độ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 29,
+      "correct_answer": "D",
+      "answer_text": "Nhiều thành phần, trong đó có thành phần đối lập",
+      "explanation": "Đặc điểm kinh tế là cùng tồn tại nhiều thành phần, kể cả các thành phần đối lập.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 91,
+        "pdf_page": 23,
+        "position": "dưới trái",
+        "section": "3.2.2. Đặc điểm thời kỳ quá độ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 30,
+      "correct_answer": "B",
+      "answer_text": "Kinh tế tư bản nhà nước",
+      "explanation": "Slide 91 ghi “Kinh tế tư bản nhà nước”. Câu này chỉ hỏi cách ghi trên slide về thời kỳ quá độ nói chung.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 91,
+        "pdf_page": 23,
+        "position": "dưới trái",
+        "section": "3.2.2. Đặc điểm thời kỳ quá độ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 31,
+      "correct_answer": "C",
+      "answer_text": "Công nhân sử dụng quyền lực nhà nước để trấn áp tư sản và xây dựng xã hội không giai cấp",
+      "explanation": "Giai cấp công nhân nắm quyền nhà nước và hướng đến xã hội không giai cấp.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 92,
+        "pdf_page": 23,
+        "position": "dưới phải",
+        "section": "3.2.2. Đặc điểm thời kỳ quá độ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 32,
+      "correct_answer": "D",
+      "answer_text": "Vô sản và tư sản",
+      "explanation": "Slide phân biệt sự đa dạng tư tưởng với hai dòng chủ yếu là vô sản và tư sản.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 93,
+        "pdf_page": 24,
+        "position": "trên trái",
+        "section": "3.2.2. Đặc điểm thời kỳ quá độ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 33,
+      "correct_answer": "A",
+      "answer_text": "Các giai cấp, tầng lớp còn khác biệt",
+      "explanation": "Tiêu chí xã hội tập trung vào cơ cấu giai cấp và tầng lớp.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 94,
+        "pdf_page": 24,
+        "position": "trên phải",
+        "section": "3.2.2. Đặc điểm thời kỳ quá độ",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 34,
+      "correct_answer": "B",
+      "answer_text": "Thuộc địa, nửa phong kiến, lực lượng sản xuất rất thấp",
+      "explanation": "Điểm xuất phát thấp gắn với di sản của xã hội thuộc địa, nửa phong kiến.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 95,
+        "pdf_page": 24,
+        "position": "dưới trái",
+        "section": "3.3.1. Quá độ ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 35,
+      "correct_answer": "D",
+      "answer_text": "Theo lao động",
+      "explanation": "Phân phối theo lao động giữ vai trò chính bên cạnh đóng góp và phúc lợi.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 95,
+        "pdf_page": 24,
+        "position": "dưới trái",
+        "section": "3.3.1. Quá độ ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 36,
+      "correct_answer": "C",
+      "answer_text": "Khoa học và công nghệ phát triển mạnh, các nước vừa hợp tác vừa đấu tranh",
+      "explanation": "Các nước khác nhau về chế độ và trình độ vẫn hợp tác, cạnh tranh vì lợi ích quốc gia.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 96,
+        "pdf_page": 24,
+        "position": "dưới phải",
+        "section": "3.3.1. Quá độ ở Việt Nam",
+        "related_slides": [
+          {
+            "slide": 97,
+            "pdf_page": 25,
+            "position": "trên trái",
+            "section": "3.3.1. Quá độ ở Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "correct_answer": "A",
+      "answer_text": "Tất yếu khách quan",
+      "explanation": "Bài giảng xác định đây là con đường cách mạng tất yếu khách quan.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 98,
+        "pdf_page": 25,
+        "position": "trên phải",
+        "section": "3.3.1. Quá độ ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 38,
+      "correct_answer": "B",
+      "answer_text": "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa",
+      "explanation": "Từ khóa là vị trí thống trị. Nhiều hình thức sở hữu vẫn tồn tại.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 99,
+        "pdf_page": 25,
+        "position": "dưới trái",
+        "section": "3.3.1. Quá độ ở Việt Nam",
+        "related_slides": [
+          {
+            "slide": 95,
+            "pdf_page": 24,
+            "position": "dưới trái",
+            "section": "3.3.1. Quá độ ở Việt Nam"
+          },
+          {
+            "slide": 98,
+            "pdf_page": 25,
+            "position": "trên phải",
+            "section": "3.3.1. Quá độ ở Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "correct_answer": "A",
+      "answer_text": "Tiếp thu, kế thừa để phát triển lực lượng sản xuất",
+      "explanation": "Đối tượng được kế thừa là thành tựu của nhân loại đạt được dưới CNTB.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 100,
+        "pdf_page": 25,
+        "position": "dưới phải",
+        "section": "3.3.1. Quá độ ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 40,
+      "correct_answer": "C",
+      "answer_text": "Vì phải biến đổi về chất trên mọi lĩnh vực",
+      "explanation": "Sự biến đổi toàn diện là quá trình khó khăn, phức tạp và lâu dài.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 101,
+        "pdf_page": 26,
+        "position": "trên trái",
+        "section": "3.3.1. Quá độ ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 41,
+      "correct_answer": "B",
+      "answer_text": "6 và 8",
+      "explanation": "Mô hình năm 1991 có sáu đặc trưng, đến năm 2011 có tám.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 102,
+        "pdf_page": 26,
+        "position": "trên phải",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 42,
+      "correct_answer": "C",
+      "answer_text": "Đại hội XI",
+      "explanation": "Đại hội XI gắn với Cương lĩnh bổ sung, phát triển năm 2011.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 102,
+        "pdf_page": 26,
+        "position": "trên phải",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 43,
+      "correct_answer": "D",
+      "answer_text": "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh",
+      "explanation": "Sau dân giàu, nước mạnh là dân chủ, công bằng rồi văn minh.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 103,
+        "pdf_page": 26,
+        "position": "dưới trái",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": [
+          {
+            "slide": 104,
+            "pdf_page": 26,
+            "position": "dưới phải",
+            "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 44,
+      "correct_answer": "C",
+      "answer_text": "tiến bộ, phù hợp",
+      "explanation": "Cương lĩnh nhấn mạnh cả tính tiến bộ và sự phù hợp của quan hệ sản xuất.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 103,
+        "pdf_page": 26,
+        "position": "dưới trái",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": [
+          {
+            "slide": 104,
+            "pdf_page": 26,
+            "position": "dưới phải",
+            "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam"
+          }
+        ]
+      }
+    },
+    {
+      "id": 45,
+      "correct_answer": "A",
+      "answer_text": "Ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện",
+      "explanation": "Đặc trưng thứ năm gắn chất lượng cuộc sống với phát triển toàn diện cá nhân.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 103,
+        "pdf_page": 26,
+        "position": "dưới trái",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 46,
+      "correct_answer": "C",
+      "answer_text": "Tôn trọng, giúp nhau cùng phát triển",
+      "explanation": "Tôn trọng và giúp nhau phát triển bổ sung cho bình đẳng và đoàn kết.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 103,
+        "pdf_page": 26,
+        "position": "dưới trái",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 47,
+      "correct_answer": "A",
+      "answer_text": "7 và 8",
+      "explanation": "Năm 1991 có bảy phương hướng, khác với sáu đặc trưng cùng thời điểm.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 105,
+        "pdf_page": 27,
+        "position": "trên trái",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 48,
+      "correct_answer": "C",
+      "answer_text": "Phát triển kinh tế tri thức, bảo vệ tài nguyên và môi trường",
+      "explanation": "Phương hướng đầu tiên gắn hiện đại hóa với tri thức và bảo vệ môi trường.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 106,
+        "pdf_page": 27,
+        "position": "trên phải",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 49,
+      "correct_answer": "D",
+      "answer_text": "Kinh tế thị trường định hướng XHCN",
+      "explanation": "Phương hướng thứ hai kết hợp cơ chế thị trường và định hướng XHCN.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 106,
+        "pdf_page": 27,
+        "position": "trên phải",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 50,
+      "correct_answer": "D",
+      "answer_text": "Nâng cao đời sống, thực hiện tiến bộ và công bằng xã hội",
+      "explanation": "Phương hướng văn hóa gắn xây dựng con người với đời sống và công bằng xã hội.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 106,
+        "pdf_page": 27,
+        "position": "trên phải",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 51,
+      "correct_answer": "A",
+      "answer_text": "Độc lập, tự chủ và chủ động hội nhập quốc tế",
+      "explanation": "Đường lối đối ngoại kết hợp tự chủ với hòa bình, hữu nghị, hợp tác và hội nhập.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 106,
+        "pdf_page": 27,
+        "position": "trên phải",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 52,
+      "correct_answer": "A",
+      "answer_text": "Xây dựng dân chủ XHCN và đại đoàn kết toàn dân tộc",
+      "explanation": "Mặt trận dân tộc thống nhất nằm trong phương hướng thứ sáu về dân chủ và đoàn kết.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 106,
+        "pdf_page": 27,
+        "position": "trên phải",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 53,
+      "correct_answer": "C",
+      "answer_text": "Xây dựng Nhà nước pháp quyền XHCN rồi xây dựng Đảng trong sạch, vững mạnh",
+      "explanation": "Phương hướng thứ bảy về Nhà nước, thứ tám về Đảng.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 106,
+        "pdf_page": 27,
+        "position": "trên phải",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": []
+      }
+    },
+    {
+      "id": 54,
+      "correct_answer": "B",
+      "answer_text": "Đại hội XII năm 2016",
+      "explanation": "Phần lưu ý cuối chương ghi rõ Đại hội XII năm 2016.",
+      "source": {
+        "file": "SLIDE - CNXHKH - FULL.pdf",
+        "slide": 107,
+        "pdf_page": 27,
+        "position": "dưới trái",
+        "section": "3.3.2. Đặc trưng và phương hướng xây dựng CNXH ở Việt Nam",
+        "related_slides": []
+      }
+    }
+  ]
+}

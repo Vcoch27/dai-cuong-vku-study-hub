@@ -1,0 +1,87 @@
+"""Build the current CNXH course independently of the archived midterm."""
+import json
+import re
+import argparse
+from PIL import Image
+from pathlib import Path
+import pymupdf
+
+SOURCE = Path("content/cnxh")
+OUT = Path("dist")
+parser = argparse.ArgumentParser()
+parser.add_argument('folder', nargs='?', type=Path, default=Path.home()/'Downloads')
+parser.add_argument('--refresh', action='store_true', help='Render all images again')
+args = parser.parse_args()
+DOWNLOADS = args.folder
+SLIDES = "SLIDE - CNXHKH - FULL.pdf"
+STARTS = [1,26,71,108,167,201,257]
+IMAGES = OUT/"cnxh"
+IMAGES.mkdir(exist_ok=True)
+
+def read(name):
+    return json.loads((SOURCE/name).read_text("utf8"))
+
+def preview(page, rect, scale, name):
+    path = IMAGES/name
+    if not path.exists() or args.refresh:
+        pix = page.get_pixmap(matrix=pymupdf.Matrix(scale,scale),clip=rect)
+        pix.pil_save(str(path), quality=86,method=4)
+    with Image.open(path) as image:
+        w,h=image.size
+    return dict(image='/cnxh/'+name,imageWidth=w,imageHeight=h)
+
+slides=[]
+with pymupdf.open(DOWNLOADS/SLIDES) as pdf:
+    for i in range(269):
+        page=pdf[i//4]
+        x,y=36+243*(i%2),140+313*(i%4//2)
+        rect=pymupdf.Rect(x,y,x+225,y+127)
+        text=page.get_text(clip=rect,sort=True)
+        text='\n'.join(line.strip() for line in text.splitlines() if line.strip() and line.strip()!=str(i+1) and 'GV:' not in line)
+        slides.append(dict(file=SLIDES,slide=i+1,chapter=sum(i>=s-1 for s in STARTS),text=text,
+                           **preview(page,rect,6,f'slide-{i+1}.webp')))
+
+notes=[]
+chapter=0
+for line in (SOURCE/'doc.jsonl').read_text('utf8').splitlines():
+    text=json.loads(line)
+    if re.search(r'Chương [1-7]:',text):
+        chapter+=1
+    if chapter:
+        notes.append(dict(chapter=chapter,text=text))
+assert chapter==7
+
+questions=[]
+for n in range(8):
+    data=read(f'CNXHKH_Chuong_{n}.json' if n else 'ggdocx.json')
+    keys={a['id']:a for a in data['answer_key']}
+    assert len(keys)==len(data['questions'])==data['total']
+    for q in data['questions']:
+        a=keys[q['id']]
+        s=a['source']
+        options=q['options']
+        assert options[a['correct_answer']]==a['answer_text']
+        if n:
+            page=s['slide']
+            assert slides[page-1]['chapter']==n and (page-1)//4+1==s['pdf_page']
+            source=dict(kind='slide',file=SLIDES,page=page,pdf=s['pdf_page'],
+                        label=f"Slide {page} · {s['section']}",evidence=slides[page-1]['text'],
+                        related=[r['slide'] for r in s['related_slides']])
+        else:
+            source=dict(kind='doc',url=s['url'],label=s['section'],
+                        evidence='\n\n'.join(p['quote'] for p in s['paragraphs']))
+        questions.append(dict(id=f"cn-{n}-{q['id']}",chapter=q['chapter'],question=q['question'],
+                              choices=list(options.values()),answer=list(options).index(a['correct_answer']),
+                              explanation=a['explanation'],source=source))
+
+bank=read('tong-hop.json')
+with pymupdf.open(next(DOWNLOADS.glob('*CNXH*Studocu.pdf'))) as pdf:
+    for i,page in enumerate(pdf):
+        if i==17: continue
+        slides.append(dict(file='Tổng hợp',slide=i+1,text='',**preview(page,(65,45,515,660),3,f'page-{i+1}.webp')))
+questions.extend(bank)
+
+assert len(set(q['id'] for q in questions))==len(questions)
+print(len(questions),len(slides))
+(OUT/'cnxh-data.json').write_text(json.dumps(dict(questionRevision='full-v1',questions=questions,
+    notes=notes,slidePages=slides),ensure_ascii=False),encoding='utf8')
