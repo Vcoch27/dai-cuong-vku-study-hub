@@ -7,7 +7,7 @@
     {
       "id": 1,
       "chapter": 5,
-      "question": "Theo biểu đồ mở đầu chương, dịch vụ và công nghiệp – xây dựng lần lượt chiếm tỷ trọng nào?",
+      "question": "Trong một nền kinh tế, dịch vụ và công nghiệp – xây dựng chiếm tổng cộng 76% GDP. Tỷ trọng dịch vụ cao hơn công nghiệp – xây dựng 8 điểm phần trăm. Tỷ trọng của hai khu vực này lần lượt là bao nhiêu?",
       "options": {
         "A": "42% và 34%",
         "B": "34% và 14%",
@@ -18,7 +18,7 @@
     {
       "id": 2,
       "chapter": 5,
-      "question": "Trong biểu đồ cơ cấu kinh tế, phần 14% và phần 10% lần lượt ứng với nhóm nào?",
+      "question": "Trong cơ cấu GDP, dịch vụ chiếm 42%, công nghiệp và xây dựng chiếm 34%. Giá trị tăng thêm của khu vực sản xuất còn lại chiếm 14%, khoản điều chỉnh về thuế chiếm 10%. Hai tỷ trọng 14% và 10% lần lượt thuộc về những nhóm nào?",
       "options": {
         "A": "Công nghiệp và xây dựng rồi thuế sản phẩm trừ trợ cấp",
         "B": "Thuế sản phẩm trừ trợ cấp rồi nông, lâm nghiệp và thủy sản",
@@ -51,7 +51,7 @@
     {
       "id": 5,
       "chapter": 5,
-      "question": "Nhóm quan hệ nào được nêu trực tiếp trong định nghĩa cơ cấu xã hội – giai cấp?",
+      "question": "Cơ cấu xã hội – giai cấp phản ánh những mối quan hệ cơ bản nào giữa các giai cấp, tầng lớp trong một hệ thống sản xuất nhất định?",
       "options": {
         "A": "Sở hữu, ngôn ngữ, trình độ chuyên môn",
         "B": "Quản lý, cư trú, truyền thống văn hóa",
@@ -95,7 +95,7 @@
     {
       "id": 9,
       "chapter": 5,
-      "question": "Có bao nhiêu biểu hiện biến đổi mang tính quy luật của cơ cấu xã hội – giai cấp trong thời kỳ quá độ?",
+      "question": "Sự biến đổi của cơ cấu xã hội – giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội có bao nhiêu biểu hiện mang tính quy luật?",
       "options": {
         "A": "5",
         "B": "3",
@@ -106,7 +106,7 @@
     {
       "id": 10,
       "chapter": 5,
-      "question": "Quan hệ nào gắn với quá trình từng bước xóa bỏ bất bình đẳng, làm các giai cấp xích lại gần nhau?",
+      "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, quan hệ nào giữa các giai cấp góp phần từng bước xóa bỏ bất bình đẳng và làm các giai cấp xích lại gần nhau?",
       "options": {
         "A": "Từ đấu tranh chuyển hẳn sang liên minh",
         "B": "Vừa đấu tranh vừa liên minh",
@@ -117,7 +117,7 @@
     {
       "id": 11,
       "chapter": 5,
-      "question": "Cơ cấu nào quy định sự biến đổi của cơ cấu xã hội – giai cấp trong thời kỳ quá độ?",
+      "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, sự biến đổi của cơ cấu xã hội – giai cấp do cơ cấu nào quy định?",
       "options": {
         "A": "Cơ cấu tôn giáo",
         "B": "Cơ cấu dân tộc",
@@ -128,7 +128,7 @@
     {
       "id": 12,
       "chapter": 5,
-      "question": "Dấu hiệu nào thể hiện trực tiếp tính phức tạp, đa dạng của biến đổi cơ cấu xã hội – giai cấp?",
+      "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, biểu hiện nào cho thấy sự biến đổi phức tạp, đa dạng của cơ cấu xã hội – giai cấp?",
       "options": {
         "A": "Các giai cấp từng bước xích lại gần nhau",
         "B": "Xuất hiện các tầng lớp xã hội mới",
@@ -139,7 +139,7 @@
     {
       "id": 13,
       "chapter": 5,
-      "question": "Xét về chính trị, điều gì làm nảy sinh nhu cầu khách quan phải liên minh giai cấp?",
+      "question": "Xét về chính trị, vì sao các giai cấp, tầng lớp cần liên minh với nhau trong thời kỳ quá độ lên chủ nghĩa xã hội?",
       "options": {
         "A": "Đổi mới công nghệ trong các ngành sản xuất",
         "B": "Sự phát triển của công nghiệp và dịch vụ",
@@ -150,7 +150,7 @@
     {
       "id": 14,
       "chapter": 5,
-      "question": "Giai cấp ở vị trí trung tâm lựa chọn lực lượng liên minh theo tiêu chí nào?",
+      "question": "Trong đấu tranh giai cấp, giai cấp giữ vị trí trung tâm dựa vào tiêu chí nào để lựa chọn lực lượng liên minh?",
       "options": {
         "A": "Có địa vị chính trị giống mình",
         "B": "Có cùng hình thức sở hữu với mình",
@@ -172,7 +172,7 @@
     {
       "id": 16,
       "chapter": 5,
-      "question": "Sức mạnh tổng hợp của liên minh cần thiết trong hai giai đoạn nào của cách mạng XHCN?",
+      "question": "Giai cấp công nhân cần phát huy sức mạnh của liên minh với các giai cấp, tầng lớp lao động khác trong hai giai đoạn nào của cách mạng xã hội chủ nghĩa?",
       "options": {
         "A": "Xây dựng chế độ mới và hoàn tất công nghiệp hóa",
         "B": "Giành chính quyền và xây dựng chế độ mới",
@@ -183,7 +183,7 @@
     {
       "id": 17,
       "chapter": 5,
-      "question": "Xét về kinh tế, quá trình chuyển dịch nào đặt ra yêu cầu khách quan phải liên minh?",
+      "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, sự chuyển dịch nào của nền sản xuất đặt ra yêu cầu khách quan phải liên minh giữa các giai cấp, tầng lớp?",
       "options": {
         "A": "Sản xuất hàng hóa lớn sang sản xuất nhỏ chủ yếu là nông nghiệp",
         "B": "Sản xuất nhỏ chủ yếu là nông nghiệp sang sản xuất hàng hóa lớn",
@@ -194,7 +194,7 @@
     {
       "id": 18,
       "chapter": 5,
-      "question": "Phát triển công nghiệp, dịch vụ và khoa học – công nghệ trong liên minh kinh tế hướng tới mục tiêu nào?",
+      "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, liên minh giữa các giai cấp, tầng lớp để phát triển công nghiệp, dịch vụ và khoa học – công nghệ nhằm mục tiêu kinh tế nào?",
       "options": {
         "A": "Xác lập vai trò lãnh đạo chính trị của công nhân",
         "B": "Hình thành hệ thống chính sách xã hội tổng thể",
@@ -238,7 +238,7 @@
     {
       "id": 22,
       "chapter": 5,
-      "question": "Bên cạnh số lượng và cơ cấu, hai mặt nào của đội ngũ công nhân còn chưa đáp ứng yêu cầu?",
+      "question": "Ngoài số lượng và cơ cấu, đội ngũ công nhân Việt Nam còn hạn chế ở hai mặt nào so với yêu cầu công nghiệp hóa, hiện đại hóa?",
       "options": {
         "A": "Trình độ chuyên môn và kỹ năng nghề nghiệp",
         "B": "Trình độ chuyên môn và quy mô sở hữu",
@@ -249,7 +249,7 @@
     {
       "id": 23,
       "chapter": 5,
-      "question": "Lực lượng nào cùng với nông nghiệp và nông thôn giữ vị trí chiến lược trong công nghiệp hóa, hiện đại hóa?",
+      "question": "Ở Việt Nam, giai cấp nào cùng với nông nghiệp và nông thôn giữ vị trí chiến lược trong quá trình công nghiệp hóa, hiện đại hóa?",
       "options": {
         "A": "Đội ngũ trí thức",
         "B": "Đội ngũ doanh nhân",
@@ -260,7 +260,7 @@
     {
       "id": 24,
       "chapter": 5,
-      "question": "Lực lượng nào được gọi là lực lượng lao động sáng tạo đặc biệt quan trọng trong xây dựng kinh tế tri thức và hội nhập quốc tế?",
+      "question": "Ở Việt Nam, lực lượng nào giữ vai trò đặc biệt quan trọng trong lao động sáng tạo, xây dựng kinh tế tri thức và hội nhập quốc tế?",
       "options": {
         "A": "Đội ngũ doanh nhân",
         "B": "Đội ngũ trí thức",
@@ -271,7 +271,7 @@
     {
       "id": 25,
       "chapter": 5,
-      "question": "Tầng lớp nào được mô tả là phát triển nhanh cả về số lượng và quy mô, có vai trò ngày càng tăng và được chủ trương xây dựng thành đội ngũ vững mạnh?",
+      "question": "Trong thời kỳ đổi mới ở Việt Nam, tầng lớp nào phát triển nhanh về số lượng và quy mô, có vai trò ngày càng lớn trong tổ chức sản xuất, kinh doanh?",
       "options": {
         "A": "Đội ngũ doanh nhân",
         "B": "Giai cấp công nhân",
@@ -293,7 +293,7 @@
     {
       "id": 27,
       "chapter": 5,
-      "question": "Nội dung nào cơ bản, quyết định nhất và tạo cơ sở vật chất – kỹ thuật cho liên minh?",
+      "question": "Trong liên minh giữa công nhân, nông dân và trí thức ở Việt Nam, nội dung nào giữ vai trò quyết định và tạo cơ sở vật chất – kỹ thuật cho liên minh?",
       "options": {
         "A": "Tư tưởng",
         "B": "Kinh tế",
@@ -315,7 +315,7 @@
     {
       "id": 29,
       "chapter": 5,
-      "question": "Khi xây dựng liên minh kinh tế, cần xác định đúng những gì ở từng giai cấp tham gia?",
+      "question": "Khi xây dựng liên minh kinh tế giữa công nhân, nông dân và trí thức ở Việt Nam, cần xác định những yếu tố nào của từng lực lượng tham gia?",
       "options": {
         "A": "Tiềm lực kinh tế và nhu cầu kinh tế",
         "B": "Nhu cầu kinh tế và thành phần dân cư",
@@ -326,7 +326,7 @@
     {
       "id": 30,
       "chapter": 5,
-      "question": "Mô hình liên kết được nêu để phát triển các lĩnh vực kinh tế là liên kết mấy “nhà”?",
+      "question": "Mô hình liên kết truyền thống trong nông nghiệp Việt Nam nhằm phối hợp sản xuất, ứng dụng khoa học, tiêu thụ nông sản và hỗ trợ chính sách thường được gọi là liên kết mấy “nhà”?",
       "options": {
         "A": "3 nhà",
         "B": "4 nhà",
@@ -337,7 +337,7 @@
     {
       "id": 31,
       "chapter": 5,
-      "question": "Sau khi xác định tiềm lực và nhu cầu kinh tế, hai việc tiếp theo theo trình tự trong bài là gì?",
+      "question": "Sau khi xác định tiềm lực và nhu cầu kinh tế của công nhân, nông dân và trí thức, cần thực hiện hai bước nào tiếp theo để xây dựng liên minh kinh tế giữa các lực lượng này?",
       "options": {
         "A": "Xác định cơ cấu kinh tế hợp lý rồi xây dựng chính sách xã hội",
         "B": "Xây dựng chính sách xã hội rồi tổ chức giao lưu, hợp tác",
@@ -348,7 +348,7 @@
     {
       "id": 32,
       "chapter": 5,
-      "question": "Nội dung chính trị của liên minh yêu cầu giữ vững lập trường của lực lượng nào và vai trò lãnh đạo của tổ chức nào?",
+      "question": "Về chính trị, liên minh công nhân, nông dân và trí thức ở Việt Nam phải giữ vững lập trường của giai cấp nào và vai trò lãnh đạo của tổ chức nào?",
       "options": {
         "A": "Giai cấp nông dân và Đảng Cộng sản Việt Nam",
         "B": "Giai cấp công nhân và Đảng Cộng sản Việt Nam",
@@ -359,7 +359,7 @@
     {
       "id": 33,
       "chapter": 5,
-      "question": "Đấu tranh chống âm mưu “diễn biến hòa bình” gắn trực tiếp với mục tiêu nào của liên minh?",
+      "question": "Đấu tranh chống âm mưu “diễn biến hòa bình” phục vụ mục tiêu chính trị nào của liên minh công nhân, nông dân và trí thức ở Việt Nam?",
       "options": {
         "A": "Bảo vệ chế độ chính trị, độc lập dân tộc và định hướng XHCN",
         "B": "Phát triển văn hóa, bảo tồn bản sắc và tiếp thu tinh hoa",
@@ -370,7 +370,7 @@
     {
       "id": 34,
       "chapter": 5,
-      "question": "Trong lĩnh vực văn hóa, liên minh kết hợp hai yêu cầu nào?",
+      "question": "Trên lĩnh vực văn hóa, liên minh giữa công nhân, nông dân và trí thức ở Việt Nam cần kết hợp hai yêu cầu nào?",
       "options": {
         "A": "Giữ bản sắc dân tộc và tiếp thu tinh hoa nhân loại",
         "B": "Thay thế văn hóa dân tộc bằng giá trị văn hóa thời đại",
@@ -381,7 +381,7 @@
     {
       "id": 35,
       "chapter": 5,
-      "question": "Nhóm nhiệm vụ nào cùng thuộc nội dung văn hóa – xã hội của liên minh?",
+      "question": "Nhóm nhiệm vụ nào đều thuộc nội dung văn hóa – xã hội của liên minh giữa công nhân, nông dân và trí thức ở Việt Nam?",
       "options": {
         "A": "Giảm nghèo, liên kết bốn nhà, thực hiện chính sách xã hội",
         "B": "Nâng chất lượng nhân lực, giao lưu kinh tế, liên kết bốn nhà",
@@ -392,7 +392,7 @@
     {
       "id": 36,
       "chapter": 5,
-      "question": "Có bao nhiêu phương hướng cơ bản để xây dựng cơ cấu xã hội – giai cấp và tăng cường liên minh ở Việt Nam theo phần cuối chương?",
+      "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam, có bao nhiêu phương hướng cơ bản để xây dựng cơ cấu xã hội – giai cấp và tăng cường liên minh giữa các giai cấp, tầng lớp?",
       "options": {
         "A": "5",
         "B": "4",
@@ -414,7 +414,7 @@
     {
       "id": 38,
       "chapter": 5,
-      "question": "Công cụ nào tác động tổng thể đến biến đổi tích cực của cơ cấu xã hội, nhất là cơ cấu giai cấp?",
+      "question": "Ở Việt Nam, công cụ nào tác động toàn diện đến sự biến đổi tích cực của cơ cấu xã hội, đặc biệt là cơ cấu xã hội – giai cấp?",
       "options": {
         "A": "Cơ chế liên kết trong một ngành sản xuất",
         "B": "Kế hoạch phân phối của từng doanh nghiệp",
@@ -425,7 +425,7 @@
     {
       "id": 39,
       "chapter": 5,
-      "question": "Phạm vi tạo đồng thuận và phát huy đoàn kết trong phương hướng thứ ba là gì?",
+      "question": "Để củng cố liên minh giữa các giai cấp, tầng lớp ở Việt Nam, cần tạo đồng thuận và phát huy tinh thần đoàn kết trong phạm vi nào?",
       "options": {
         "A": "Các lực lượng trong khối liên minh và toàn xã hội",
         "B": "Các lực lượng sản xuất trong từng địa phương",
@@ -436,7 +436,7 @@
     {
       "id": 40,
       "chapter": 5,
-      "question": "Hoàn thiện thể chế kinh tế thị trường định hướng XHCN đi cùng biện pháp nào trong phương hướng thứ tư?",
+      "question": "Để tạo cơ sở kinh tế cho liên minh giữa các giai cấp, tầng lớp ở Việt Nam, cần kết hợp hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa với biện pháp nào nhằm nâng cao trình độ sản xuất?",
       "options": {
         "A": "Đẩy mạnh phát triển khoa học và công nghệ",
         "B": "Củng cố đoàn kết giữa các lực lượng xã hội",
@@ -447,7 +447,7 @@
     {
       "id": 41,
       "chapter": 5,
-      "question": "Phương hướng thứ năm yêu cầu đổi mới hoạt động của những chủ thể nào để củng cố đại đoàn kết toàn dân?",
+      "question": "Để củng cố liên minh giữa các giai cấp, tầng lớp và khối đại đoàn kết toàn dân tộc ở Việt Nam, cần đổi mới hoạt động của những tổ chức, cơ quan nào?",
       "options": {
         "A": "Đảng, Nhà nước và đội ngũ doanh nhân",
         "B": "Nhà nước, Mặt trận Tổ quốc và đội ngũ trí thức",
@@ -780,7 +780,7 @@
       "id": 1,
       "correct_answer": "A",
       "answer_text": "42% và 34%",
-      "explanation": "Dịch vụ lớn nhất với 42%, tiếp theo là công nghiệp và xây dựng với 34%.",
+      "explanation": "Tỷ trọng dịch vụ bằng (76% + 8%)/2 = 42%. Công nghiệp và xây dựng chiếm 76% − 42% = 34%.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 168,
@@ -794,7 +794,7 @@
       "id": 2,
       "correct_answer": "D",
       "answer_text": "Nông, lâm nghiệp và thủy sản rồi thuế sản phẩm trừ trợ cấp",
-      "explanation": "Hai phần nhỏ nhất là nhóm nông nghiệp 14% và thuế sản phẩm trừ trợ cấp sản phẩm 10%.",
+      "explanation": "Ngoài dịch vụ và công nghiệp – xây dựng, khu vực sản xuất còn lại là nông, lâm nghiệp và thủy sản, chiếm 14%. Phần 10% là thuế sản phẩm trừ trợ cấp sản phẩm.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 168,
@@ -1066,7 +1066,7 @@
       "id": 19,
       "correct_answer": "C",
       "answer_text": "Vừa tuân theo quy luật chung vừa có đặc thù Việt Nam",
-      "explanation": "Bài giảng kết hợp tính quy luật với điều kiện cụ thể của Việt Nam.",
+      "explanation": "Cơ cấu xã hội – giai cấp ở Việt Nam vận động theo quy luật chung của thời kỳ quá độ, đồng thời chịu tác động của điều kiện lịch sử và kinh tế riêng của Việt Nam.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 180,
@@ -1227,7 +1227,7 @@
       "id": 30,
       "correct_answer": "B",
       "answer_text": "4 nhà",
-      "explanation": "Slide dùng cụm liên kết “4 nhà”, khác với ba lực lượng công – nông – trí thức.",
+      "explanation": "Bốn chủ thể phối hợp là nhà nông, nhà doanh nghiệp, nhà khoa học và Nhà nước.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 190,

@@ -62,7 +62,7 @@
     {
       "id": 6,
       "chapter": 6,
-      "question": "Theo nghĩa rộng, điều gì gắn kết nhân dân một nước trong lịch sử dựng nước và giữ nước?",
+      "question": "Xét dân tộc theo nghĩa quốc gia – dân tộc, những yếu tố nào gắn kết nhân dân một nước trong lịch sử dựng nước và giữ nước?",
       "options": {
         "A": "Truyền thống văn hóa, tín ngưỡng, huyết thống và tổ chức dòng họ chung",
         "B": "Địa bàn cư trú, nghề nghiệp, tín ngưỡng và nguồn gốc dòng họ chung",
@@ -73,7 +73,7 @@
     {
       "id": 7,
       "chapter": 6,
-      "question": "Theo nghĩa rộng, bài giảng liệt kê bao nhiêu đặc trưng của dân tộc khi tính cả nhà nước chung?",
+      "question": "Nếu tính cả sự thống nhất về tổ chức nhà nước, dân tộc theo nghĩa quốc gia – dân tộc có bao nhiêu đặc trưng cơ bản?",
       "options": {
         "A": "5",
         "B": "6",
@@ -84,7 +84,7 @@
     {
       "id": 8,
       "chapter": 6,
-      "question": "Đặc trưng nào được liệt kê thành mục riêng sau đặc trưng chung về văn hóa và tâm lý của quốc gia – dân tộc?",
+      "question": "Đặc trưng nào thể hiện sự thống nhất về tổ chức quyền lực chính trị của một quốc gia – dân tộc?",
       "options": {
         "A": "Có chung một ngôn ngữ",
         "B": "Có chung lãnh thổ ổn định",
@@ -106,7 +106,7 @@
     {
       "id": 10,
       "chapter": 6,
-      "question": "Theo ví dụ trong bài giảng, Việt Nam có bao nhiêu tộc người?",
+      "question": "Cộng đồng các dân tộc Việt Nam gồm bao nhiêu tộc người?",
       "options": {
         "A": "55",
         "B": "56",
@@ -128,7 +128,7 @@
     {
       "id": 12,
       "chapter": 6,
-      "question": "Đâu là tiêu chí cơ bản để phân biệt các tộc người theo cách dùng từ của bài giảng?",
+      "question": "Đâu là tiêu chí cơ bản để phân biệt các tộc người xét về phương tiện giao tiếp?",
       "options": {
         "A": "Cộng đồng về văn hóa",
         "B": "Cộng đồng về ngôn ngữ",
@@ -139,7 +139,7 @@
     {
       "id": 13,
       "chapter": 6,
-      "question": "Một tộc người có ngôn ngữ nói riêng nhưng chưa có chữ viết. Theo tiêu chí ngôn ngữ trong bài, nhận định nào đúng?",
+      "question": "Một cộng đồng người có tiếng nói riêng nhưng chưa có chữ viết. Cộng đồng này có đáp ứng tiêu chí về ngôn ngữ của một tộc người không?",
       "options": {
         "A": "Có thể đáp ứng vì có thể chỉ có ngôn ngữ nói",
         "B": "Chưa đáp ứng vì phải có cả tiếng nói và chữ viết",
@@ -172,7 +172,7 @@
     {
       "id": 16,
       "chapter": 6,
-      "question": "Hai xu hướng khách quan của sự phát triển quan hệ dân tộc theo trình tự trong bài là gì?",
+      "question": "Theo V.I. Lênin, sự phát triển của quan hệ dân tộc có hai xu hướng khách quan nào?",
       "options": {
         "A": "Tách ra thành dân tộc độc lập và đồng hóa văn hóa",
         "B": "Liên hiệp lại và tách ra thành dân tộc độc lập",
@@ -183,7 +183,7 @@
     {
       "id": 17,
       "chapter": 6,
-      "question": "ASEAN, APEC và WTO minh họa cho biểu hiện nào trong sơ đồ quan hệ dân tộc?",
+      "question": "Sự hình thành các tổ chức và diễn đàn quốc tế như ASEAN, APEC và WTO phản ánh xu hướng nào trong quan hệ giữa các dân tộc?",
       "options": {
         "A": "Tách khỏi cộng đồng để lập quốc gia độc lập",
         "B": "Liên hiệp giới hạn trong một quốc gia",
@@ -249,7 +249,7 @@
     {
       "id": 23,
       "chapter": 6,
-      "question": "Trong phần đặc điểm dân tộc Việt Nam, bài giảng nêu bao nhiêu đặc điểm?",
+      "question": "Cộng đồng các dân tộc ở Việt Nam có bao nhiêu đặc điểm cơ bản?",
       "options": {
         "A": "5",
         "B": "4",
@@ -271,7 +271,7 @@
     {
       "id": 25,
       "chapter": 6,
-      "question": "Các dân tộc thiểu số ở Việt Nam phân bố chủ yếu trên những địa bàn nào theo bài giảng?",
+      "question": "Địa bàn cư trú chủ yếu của các dân tộc thiểu số ở Việt Nam có đặc điểm gì về vị trí địa lý đối với quốc phòng, an ninh?",
       "options": {
         "A": "Địa bàn tập trung các trung tâm công nghiệp",
         "B": "Địa bàn có trình độ phát triển đồng đều",
@@ -326,7 +326,7 @@
     {
       "id": 30,
       "chapter": 6,
-      "question": "Đầu tư phát triển vùng dân tộc và miền núi trước hết tập trung vào nội dung nào?",
+      "question": "Trong chính sách dân tộc của Việt Nam, đầu tư phát triển vùng dân tộc thiểu số và miền núi trước hết tập trung vào nội dung nào?",
       "options": {
         "A": "Giao thông, cơ sở hạ tầng và xóa đói giảm nghèo",
         "B": "Giao lưu văn hóa, quốc phòng và phân bố dân cư",
@@ -337,7 +337,7 @@
     {
       "id": 31,
       "chapter": 6,
-      "question": "Khai thác thế mạnh từng vùng dân tộc và miền núi phải đi đôi với nhiệm vụ nào?",
+      "question": "Theo chính sách dân tộc của Việt Nam, khai thác thế mạnh của từng vùng dân tộc thiểu số và miền núi phải đi đôi với nhiệm vụ nào?",
       "options": {
         "A": "Tập trung dân cư theo từng tộc người",
         "B": "Bảo vệ bền vững môi trường sinh thái",
@@ -348,7 +348,7 @@
     {
       "id": 32,
       "chapter": 6,
-      "question": "Trong chính sách dân tộc, yêu cầu bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển thuộc lĩnh vực nào?",
+      "question": "Trong chính sách dân tộc của Việt Nam, yêu cầu bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển thuộc lĩnh vực nào?",
       "options": {
         "A": "An ninh – quốc phòng",
         "B": "Văn hóa",
@@ -359,7 +359,7 @@
     {
       "id": 33,
       "chapter": 6,
-      "question": "Nội dung nào thuộc chính sách dân tộc về an ninh – quốc phòng?",
+      "question": "Nội dung nào thuộc chính sách của Việt Nam về dân tộc trên lĩnh vực quốc phòng và an ninh?",
       "options": {
         "A": "Phát triển kinh tế – xã hội vùng đồng bào thiểu số",
         "B": "Xây dựng nền văn hóa đậm đà bản sắc dân tộc",
@@ -370,7 +370,7 @@
     {
       "id": 34,
       "chapter": 6,
-      "question": "Theo ví dụ thần thoại Hindu ở đầu phần tôn giáo, thần Brahma (Phạm Thiên) có vai trò nào?",
+      "question": "Trong thần thoại Hindu, thần Brahma (Phạm Thiên) giữ vai trò gì?",
       "options": {
         "A": "Sáng tạo và lèo lái vũ trụ",
         "B": "Hủy diệt và tái tạo thế giới",
@@ -414,7 +414,7 @@
     {
       "id": 38,
       "chapter": 6,
-      "question": "Ba thành phần được liệt kê trong hệ thống giáo thuyết là gì?",
+      "question": "Hệ thống giáo thuyết của một tôn giáo gồm ba thành phần cơ bản nào?",
       "options": {
         "A": "Giáo luật, lễ nghi, chức sắc",
         "B": "Giáo lý, giáo luật, tín đồ",
@@ -425,7 +425,7 @@
     {
       "id": 39,
       "chapter": 6,
-      "question": "Một người được xác định là tín đồ theo tiêu chí nào trong bài?",
+      "question": "Một người cần đáp ứng những điều kiện nào để được coi là tín đồ của một tôn giáo?",
       "options": {
         "A": "Tự nguyện tin theo và trực tiếp quản lý việc đạo",
         "B": "Tự nguyện tin theo và được tôn giáo đó thừa nhận",
@@ -436,7 +436,7 @@
     {
       "id": 40,
       "chapter": 6,
-      "question": "Theo tiêu chí tổ chức nhân sự, người quản lý, điều hành việc đạo có thể thuộc nhóm nào?",
+      "question": "Xét về tính chất hoạt động, những người quản lý và điều hành công việc của một tổ chức tôn giáo có thể thuộc các nhóm nào?",
       "options": {
         "A": "Người hoạt động chuyên nghiệp hoặc không chuyên nghiệp",
         "B": "Riêng người hoạt động tôn giáo không chuyên nghiệp",
@@ -458,7 +458,7 @@
     {
       "id": 42,
       "chapter": 6,
-      "question": "Thờ cúng tổ tiên, thờ anh hùng dân tộc và thờ Mẫu được xếp vào nhóm nào trong bài?",
+      "question": "Thờ cúng tổ tiên, thờ anh hùng dân tộc và thờ Mẫu ở Việt Nam thuộc loại hình sinh hoạt tinh thần nào?",
       "options": {
         "A": "Các hệ thống giáo luật",
         "B": "Các hình thức mê tín dị đoan",
@@ -491,7 +491,7 @@
     {
       "id": 45,
       "chapter": 6,
-      "question": "Theo bài giảng, về cơ bản các tôn giáo mang thế giới quan nào?",
+      "question": "Theo quan điểm của chủ nghĩa Mác – Lênin, về cơ bản các tôn giáo mang thế giới quan nào?",
       "options": {
         "A": "Duy vật siêu hình",
         "B": "Duy vật chất phác",
@@ -535,7 +535,7 @@
     {
       "id": 49,
       "chapter": 6,
-      "question": "Theo bài giảng, thực chất nguồn gốc nhận thức của tôn giáo là gì?",
+      "question": "Theo chủ nghĩa Mác – Lênin, thực chất nguồn gốc nhận thức của tôn giáo là gì?",
       "options": {
         "A": "Cường điệu mặt chủ thể, biến nội dung khách quan thành cái thần thánh",
         "B": "Cường điệu mặt khách thể, biến cái thần thánh thành nội dung khách quan",
@@ -557,7 +557,7 @@
     {
       "id": 51,
       "chapter": 6,
-      "question": "Sơ đồ tổng kết phân nguồn gốc tôn giáo thành những nhóm nào?",
+      "question": "Theo chủ nghĩa Mác – Lênin, tôn giáo có những nhóm nguồn gốc nào?",
       "options": {
         "A": "Nhận thức, quần chúng, chính trị",
         "B": "Kinh tế – xã hội, lịch sử, tâm lý",
@@ -590,7 +590,7 @@
     {
       "id": 54,
       "chapter": 6,
-      "question": "Theo bài giảng, khi nào tôn giáo mang tính chính trị tiêu cực, phản tiến bộ?",
+      "question": "Trong xã hội có giai cấp, khi nào tôn giáo mang tính chính trị tiêu cực, phản tiến bộ?",
       "options": {
         "A": "Khi các tổ chức tôn giáo duy trì quan hệ với tín đồ ở nước ngoài",
         "B": "Khi bị dùng phục vụ lợi ích giai cấp thống trị chống lại người lao động",
@@ -601,7 +601,7 @@
     {
       "id": 55,
       "chapter": 6,
-      "question": "Nguyên tắc về tự do tín ngưỡng bảo đảm quyền nào của nhân dân?",
+      "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, nguyên tắc tôn trọng tự do tín ngưỡng, tôn giáo bảo đảm cho người dân những quyền nào?",
       "options": {
         "A": "Tự do không tín ngưỡng riêng cho người chưa theo đạo",
         "B": "Tự do lựa chọn trong phạm vi tín ngưỡng gia đình",
@@ -612,7 +612,7 @@
     {
       "id": 56,
       "chapter": 6,
-      "question": "Nguyên tắc xử lý những ảnh hưởng tiêu cực của tôn giáo nhấn mạnh cách làm nào?",
+      "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, cần khắc phục những ảnh hưởng tiêu cực của tôn giáo bằng cách nào?",
       "options": {
         "A": "Khắc phục dần các ảnh hưởng tiêu cực",
         "B": "Xóa bỏ ngay mọi hình thức tín ngưỡng",
@@ -623,7 +623,7 @@
     {
       "id": 57,
       "chapter": 6,
-      "question": "Ngoài phân biệt tín ngưỡng tôn giáo với việc lợi dụng tín ngưỡng tôn giáo, cần phân biệt hai mặt nào?",
+      "question": "Khi giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội, cần phân biệt hai mặt nào trong hoạt động tôn giáo?",
       "options": {
         "A": "Chính trị và kinh tế",
         "B": "Chính trị và tư tưởng",
@@ -645,7 +645,7 @@
     {
       "id": 59,
       "chapter": 6,
-      "question": "Theo phần đặc điểm tôn giáo ở Việt Nam, quan hệ giữa các tôn giáo được mô tả thế nào?",
+      "question": "Các tôn giáo ở Việt Nam có mối quan hệ với nhau như thế nào?",
       "options": {
         "A": "Đa dạng, đan xen và chung sống hòa bình",
         "B": "Đan xen về địa bàn và thống nhất về giáo luật",
@@ -656,7 +656,7 @@
     {
       "id": 60,
       "chapter": 6,
-      "question": "Phần lớn tín đồ các tôn giáo ở Việt Nam thuộc lực lượng nào theo bài giảng?",
+      "question": "Phần lớn tín đồ các tôn giáo ở Việt Nam thuộc lực lượng xã hội nào?",
       "options": {
         "A": "Đội ngũ doanh nhân",
         "B": "Hàng ngũ chức sắc",
@@ -667,7 +667,7 @@
     {
       "id": 61,
       "chapter": 6,
-      "question": "Nhóm nào được nhấn mạnh có vị trí quan trọng trong giáo hội và uy tín, ảnh hưởng đối với tín đồ?",
+      "question": "Ở Việt Nam, nhóm người nào giữ vị trí quan trọng trong giáo hội và có uy tín, ảnh hưởng lớn đối với tín đồ?",
       "options": {
         "A": "Toàn thể tín đồ",
         "B": "Người thực hành tín ngưỡng gia đình",
@@ -678,7 +678,7 @@
     {
       "id": 62,
       "chapter": 6,
-      "question": "Theo đặc điểm thứ năm, các tôn giáo ở Việt Nam có quan hệ với những chủ thể nào ở nước ngoài?",
+      "question": "Các tôn giáo ở Việt Nam có quan hệ với những chủ thể nào ở nước ngoài?",
       "options": {
         "A": "Riêng tổ chức quản lý giáo hội",
         "B": "Tổ chức và cá nhân tôn giáo",
@@ -711,7 +711,7 @@
     {
       "id": 65,
       "chapter": 6,
-      "question": "Theo bài giảng, các hiện tượng tôn giáo mới có xu hướng phát triển mạnh và tác động đến đâu?",
+      "question": "Sự phát triển của các hiện tượng tôn giáo mới ở Việt Nam tác động trực tiếp đến những mặt nào của đời sống xã hội?",
       "options": {
         "A": "Hệ thống giáo luật và cơ cấu nhân sự của từng giáo hội",
         "B": "Ngôn ngữ giao tiếp và ý thức tự giác của mỗi tộc người",
@@ -1505,7 +1505,7 @@
       "id": 12,
       "correct_answer": "B",
       "answer_text": "Cộng đồng về ngôn ngữ",
-      "explanation": "Bài giảng gọi ngôn ngữ là tiêu chí cơ bản để phân biệt các tộc người.",
+      "explanation": "Ngôn ngữ chung là phương tiện giao tiếp cơ bản của các thành viên trong một tộc người, kể cả khi chưa có chữ viết riêng.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 211,
@@ -1665,7 +1665,7 @@
       "id": 22,
       "correct_answer": "D",
       "answer_text": "Chủ nghĩa yêu nước và chủ nghĩa quốc tế chân chính",
-      "explanation": "Bài giảng nhấn mạnh sự gắn bó giữa tình yêu nước và tinh thần quốc tế chân chính.",
+      "explanation": "Liên hiệp công nhân các dân tộc gắn tình yêu nước với tinh thần quốc tế chân chính của giai cấp công nhân.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 218,
@@ -2006,7 +2006,7 @@
       "id": 44,
       "correct_answer": "B",
       "answer_text": "Là hiện tượng do con người sáng tạo ra",
-      "explanation": "Bài giảng xác định con người là chủ thể sáng tạo hiện tượng xã hội – văn hóa này.",
+      "explanation": "Xét từ góc độ xã hội – văn hóa, tôn giáo là một hiện tượng do con người sáng tạo ra trong quá trình lịch sử.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 230,
@@ -2069,7 +2069,7 @@
       "id": 47,
       "correct_answer": "C",
       "answer_text": "Áp bức, bóc lột và bất công xã hội",
-      "explanation": "Câu hỏi nhấn mạnh nguồn gốc xã hội trong điều kiện có đối kháng giai cấp.",
+      "explanation": "Áp bức, bóc lột và bất công xã hội khiến con người cảm thấy bất lực trước các thế lực xã hội, từ đó có thể tìm kiếm sự giải thoát ở lực lượng siêu nhiên.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 234,

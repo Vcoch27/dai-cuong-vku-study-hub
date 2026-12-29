@@ -62,7 +62,7 @@
     {
       "id": 6,
       "chapter": 4,
-      "question": "Nhóm hoạt động nào đều được liệt kê trong phần dân chủ trực tiếp?",
+      "question": "Nhóm hoạt động nào sau đây đều là hình thức thực hiện dân chủ trực tiếp?",
       "options": {
         "A": "Sáng kiến công dân, sáng kiến nghị sự, ủy quyền đại biểu",
         "B": "Sáng kiến công dân, ủy quyền đại biểu, bãi miễn",
@@ -216,7 +216,7 @@
     {
       "id": 20,
       "chapter": 4,
-      "question": "Trình tự nào dẫn đến sự tan rã của dân chủ nguyên thủy theo bài giảng?",
+      "question": "Những biến đổi về lực lượng sản xuất, chế độ sở hữu và cơ cấu giai cấp dẫn đến sự tan rã của nền dân chủ nguyên thủy theo trình tự nào?",
       "options": {
         "A": "Tư hữu → lực lượng sản xuất phát triển → giai cấp",
         "B": "Lực lượng sản xuất phát triển → tư hữu → giai cấp",
@@ -227,7 +227,7 @@
     {
       "id": 21,
       "chapter": 4,
-      "question": "Giữa dân chủ chủ nô và dân chủ tư sản, sơ đồ lịch sử đặt hình thức chính trị nào?",
+      "question": "Trong lịch sử, chế độ chính trị nào tồn tại ở châu Âu sau nền dân chủ chủ nô và trước nền dân chủ tư sản?",
       "options": {
         "A": "Quân chủ phong kiến chuyên chế",
         "B": "Dân chủ vô sản",
@@ -238,7 +238,7 @@
     {
       "id": 22,
       "chapter": 4,
-      "question": "Vì sao sơ đồ ghi “không còn nền dân chủ” ở xã hội cộng sản chủ nghĩa?",
+      "question": "Theo chủ nghĩa Mác – Lênin, vì sao dân chủ với tư cách là một chế độ chính trị sẽ tiêu vong ở giai đoạn cao của xã hội cộng sản chủ nghĩa?",
       "options": {
         "A": "Quyền đại diện thay thế quyền trực tiếp",
         "B": "Giai cấp còn nhưng nhà nước không còn",
@@ -282,7 +282,7 @@
     {
       "id": 26,
       "chapter": 4,
-      "question": "Theo định nghĩa trong bài giảng, dân chủ XHCN cao hơn dân chủ tư sản về mặt nào?",
+      "question": "Theo chủ nghĩa Mác – Lênin, nền dân chủ xã hội chủ nghĩa cao hơn nền dân chủ tư sản về mặt nào?",
       "options": {
         "A": "Về chất của nền dân chủ",
         "B": "Về số lượng cơ quan đại diện",
@@ -370,7 +370,7 @@
     {
       "id": 34,
       "chapter": 4,
-      "question": "Khát vọng xã hội nào được nêu khi mở đầu phần sự ra đời của nhà nước XHCN?",
+      "question": "Sự ra đời của nhà nước xã hội chủ nghĩa đáp ứng khát vọng của nhân dân lao động về một xã hội có những giá trị nào?",
       "options": {
         "A": "Công bằng, tự chủ, đoàn kết và bác ái",
         "B": "Bình đẳng, thống nhất, tự do và đoàn kết",
@@ -414,7 +414,7 @@
     {
       "id": 38,
       "chapter": 4,
-      "question": "Theo bài giảng, sự thống trị chính trị của giai cấp vô sản khác về chất với các giai cấp bóc lột trước đây ở điểm nào?",
+      "question": "Xét về chủ thể và mục đích, sự thống trị chính trị của giai cấp vô sản khác với sự thống trị của các giai cấp bóc lột trước đây như thế nào?",
       "options": {
         "A": "Đa số đối với thiểu số nhằm giải phóng người lao động",
         "B": "Đa số đối với thiểu số nhằm duy trì địa vị bóc lột",
@@ -447,7 +447,7 @@
     {
       "id": 41,
       "chapter": 4,
-      "question": "Phân chia chức năng nhà nước thành đối nội và đối ngoại dựa trên tiêu chí nào?",
+      "question": "Việc phân chia chức năng của nhà nước xã hội chủ nghĩa thành đối nội và đối ngoại dựa trên tiêu chí nào?",
       "options": {
         "A": "Cấp thực hiện quyền lực",
         "B": "Lĩnh vực tác động của quyền lực",
@@ -458,7 +458,7 @@
     {
       "id": 42,
       "chapter": 4,
-      "question": "Nếu căn cứ vào lĩnh vực tác động của quyền lực, chức năng nhà nước được chia thành những nhóm nào?",
+      "question": "Căn cứ vào lĩnh vực tác động của quyền lực nhà nước, chức năng của nhà nước xã hội chủ nghĩa được chia thành những nhóm nào?",
       "options": {
         "A": "Chính trị, đối nội, tổ chức xây dựng",
         "B": "Trấn áp, đối ngoại, tổ chức xây dựng",
@@ -469,7 +469,7 @@
     {
       "id": 43,
       "chapter": 4,
-      "question": "Theo tính chất quyền lực nhà nước, cặp chức năng nào được ghép đúng với nội dung của nó?",
+      "question": "Xét theo tính chất quyền lực của nhà nước xã hội chủ nghĩa, phương án nào ghép đúng từng chức năng với nội dung tương ứng?",
       "options": {
         "A": "Giai cấp – đối nội, xã hội – đối ngoại",
         "B": "Giai cấp – đối ngoại, xã hội – đối nội",
@@ -502,7 +502,7 @@
     {
       "id": 46,
       "chapter": 4,
-      "question": "Theo phần về Việt Nam, mỗi thành viên xã hội tham gia nền dân chủ XHCN với hai tư cách nào?",
+      "question": "Ở Việt Nam, mỗi thành viên xã hội tham gia nền dân chủ xã hội chủ nghĩa với hai tư cách nào?",
       "options": {
         "A": "Công dân và người làm chủ",
         "B": "Người đại diện và người quản lý",
@@ -513,7 +513,7 @@
     {
       "id": 47,
       "chapter": 4,
-      "question": "Trong cụm “dân giàu, nước mạnh, dân chủ, công bằng, văn minh”, dân chủ được nhấn mạnh ở vai trò nào?",
+      "question": "Trong mục tiêu xây dựng nước Việt Nam “dân giàu, nước mạnh, dân chủ, công bằng, văn minh”, dân chủ giữ vai trò nào đối với chế độ xã hội chủ nghĩa?",
       "options": {
         "A": "Phương thức giám sát",
         "B": "Mục tiêu của chế độ",
@@ -546,7 +546,7 @@
     {
       "id": 50,
       "chapter": 4,
-      "question": "Dân chủ gắn với pháp luật được cụ thể hóa bằng yêu cầu nào?",
+      "question": "Ở Việt Nam, yêu cầu nào thể hiện mối quan hệ giữa thực hành dân chủ xã hội chủ nghĩa và thực thi pháp luật?",
       "options": {
         "A": "Gắn với bầu cử, ủy quyền",
         "B": "Gắn với giám sát, phản biện",
@@ -557,7 +557,7 @@
     {
       "id": 51,
       "chapter": 4,
-      "question": "Dân chủ phải được thực hiện trong đời sống thực tiễn ở phạm vi nào?",
+      "question": "Ở Việt Nam, dân chủ xã hội chủ nghĩa phải được thực hiện trong phạm vi nào của đời sống xã hội?",
       "options": {
         "A": "Cấp trung ương trong lĩnh vực quản lý",
         "B": "Tất cả các cấp và mọi lĩnh vực",
@@ -601,7 +601,7 @@
     {
       "id": 55,
       "chapter": 4,
-      "question": "Bài giảng dẫn điều nào của Hiến pháp năm 2013 khi nói về vai trò lãnh đạo của Đảng Cộng sản Việt Nam?",
+      "question": "Điều nào của Hiến pháp Việt Nam năm 2013 quy định vai trò lãnh đạo của Đảng Cộng sản Việt Nam đối với Nhà nước và xã hội?",
       "options": {
         "A": "Điều 4",
         "B": "Điều 2",
@@ -612,7 +612,7 @@
     {
       "id": 56,
       "chapter": 4,
-      "question": "Phương châm nào được dẫn khi nói về sự giám sát của nhân dân đối với Nhà nước?",
+      "question": "Phương châm nào thể hiện quyền của nhân dân Việt Nam trong việc tham gia quản lý và giám sát hoạt động của Nhà nước?",
       "options": {
         "A": "Dân bàn, dân biết, dân kiểm tra, dân làm",
         "B": "Dân biết, dân bàn, dân làm, dân kiểm tra",
@@ -623,7 +623,7 @@
     {
       "id": 57,
       "chapter": 4,
-      "question": "Trong đặc điểm về tôn trọng quyền con người, con người được đặt ở vị trí nào?",
+      "question": "Trong việc bảo đảm quyền con người, Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam xác định con người giữ vị trí nào trong quá trình phát triển?",
       "options": {
         "A": "Chủ thể và phương tiện của quản lý",
         "B": "Đối tượng và nguồn lực của quản lý",
@@ -634,7 +634,7 @@
     {
       "id": 58,
       "chapter": 4,
-      "question": "Nguyên tắc nào cho phép phân cấp nhưng vẫn bảo đảm sự chỉ đạo thống nhất của Trung ương?",
+      "question": "Trong tổ chức và hoạt động của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam, nguyên tắc nào cho phép phân cấp nhưng vẫn bảo đảm sự chỉ đạo thống nhất của Trung ương?",
       "options": {
         "A": "Tự quản độc lập",
         "B": "Tập trung dân chủ",
@@ -645,7 +645,7 @@
     {
       "id": 59,
       "chapter": 4,
-      "question": "Theo phần tổng kết, Nhà nước pháp quyền XHCN Việt Nam là công cụ chủ yếu để Đảng thực hiện nhiệm vụ nào?",
+      "question": "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là công cụ chủ yếu để Đảng Cộng sản Việt Nam thực hiện nhiệm vụ nào?",
       "options": {
         "A": "Thực hiện dân chủ trực tiếp",
         "B": "Tổ chức phản biện xã hội",
@@ -667,7 +667,7 @@
     {
       "id": 61,
       "chapter": 4,
-      "question": "Cần từng bước hoàn thiện hệ thống nào để phát huy quyền làm chủ của nhân dân?",
+      "question": "Để phát huy quyền làm chủ của nhân dân ở Việt Nam, cần hoàn thiện hệ thống nào giúp người dân theo dõi và góp ý cho hoạt động của các cơ quan công quyền?",
       "options": {
         "A": "Đào tạo và tuyển dụng công chức",
         "B": "Phân công và phân cấp hành chính",
@@ -678,7 +678,7 @@
     {
       "id": 62,
       "chapter": 4,
-      "question": "Cải cách Nhà nước trong nhóm giải pháp cuối chương tập trung vào hai mặt nào?",
+      "question": "Để xây dựng nền dân chủ xã hội chủ nghĩa ở Việt Nam, việc cải cách Nhà nước cần tập trung vào hai mặt nào?",
       "options": {
         "A": "Cơ cấu và tiêu chuẩn công chức",
         "B": "Tổ chức và phương thức bầu cử",
@@ -689,7 +689,7 @@
     {
       "id": 63,
       "chapter": 4,
-      "question": "Cặp giải pháp nào được nêu cùng với cải cách thể chế và phương thức hoạt động của Nhà nước?",
+      "question": "Để xây dựng nền dân chủ xã hội chủ nghĩa ở Việt Nam, cặp giải pháp nào trực tiếp nâng cao chất lượng đội ngũ công chức và ngăn ngừa việc lợi dụng chức vụ để trục lợi?",
       "options": {
         "A": "Hoàn thiện hệ thống phản biện xã hội và phòng chống tham nhũng",
         "B": "Xây dựng đội ngũ cán bộ có năng lực và mở rộng dân chủ trực tiếp",
@@ -1269,7 +1269,7 @@
       "id": 2,
       "correct_answer": "A",
       "answer_text": "Thế kỷ VII–VI trước Công nguyên",
-      "explanation": "Bài giảng đặt sự ra đời của thuật ngữ vào khoảng thế kỷ VII–VI trước Công nguyên.",
+      "explanation": "Thuật ngữ dân chủ xuất hiện ở Hy Lạp cổ đại vào khoảng thế kỷ VII–VI trước Công nguyên.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 111,
@@ -1808,7 +1808,7 @@
       "id": 32,
       "correct_answer": "B",
       "answer_text": "Chủ nghĩa Mác – Lênin",
-      "explanation": "Bài giảng xác định hệ tư tưởng của giai cấp công nhân là chủ nghĩa Mác – Lênin.",
+      "explanation": "Chủ nghĩa Mác – Lênin là hệ tư tưởng của giai cấp công nhân, giữ vai trò chủ đạo trong nền dân chủ xã hội chủ nghĩa.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 146,
@@ -2263,7 +2263,7 @@
       "id": 62,
       "correct_answer": "C",
       "answer_text": "Thể chế và phương thức hoạt động",
-      "explanation": "Bài giảng nêu cải cách cả thể chế lẫn cách thức hoạt động của Nhà nước.",
+      "explanation": "Cải cách Nhà nước bao gồm cả việc hoàn thiện thể chế và đổi mới phương thức hoạt động của các cơ quan nhà nước.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 166,

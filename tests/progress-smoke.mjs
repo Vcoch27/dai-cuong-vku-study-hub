@@ -899,3 +899,15 @@ console.log('PASS: revised syllabus preserves retained progress, isolates old te
  assert(page.html.includes('Hôm nay · 7 câu'));
  console.log('PASS: focus stages, retries, daily count, resume, skipped questions and full-round scoring');
 }
+
+{
+ const {questions}=JSON.parse(await fs.readFile(new URL('../dist/cnxh-data.json',import.meta.url),'utf8'));
+ const practice=questions.filter(q=>['doc','slide'].includes(q.source.kind));
+ for(const q of practice){
+  assert.doesNotMatch(q.question,/slide|tài liệu|ghi chú|bài giảng|bản tổng hợp|ghi chép|sơ đồ|biểu đồ|theo bảng|trong bảng|trong bài\b|cuối chương|theo mục \d|trong mục \d|theo phần /iu,q.id);
+ }
+ for(const id of ['cn-0-23','cn-0-24','cn-2-35']){
+  assert.match(practice.find(q=>q.id===id).question,/giai cấp công nhân hiện đại/i);
+ }
+ console.log('PASS: standalone CNXH question stems across Google Docs and slides');
+}

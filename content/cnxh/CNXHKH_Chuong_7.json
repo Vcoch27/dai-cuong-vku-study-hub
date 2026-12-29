@@ -7,7 +7,7 @@
     {
       "id": 1,
       "chapter": 7,
-      "question": "Theo định nghĩa trong bài giảng, gia đình là một hình thức cộng đồng xã hội đặc biệt được hình thành, duy trì và củng cố chủ yếu dựa trên những quan hệ nào?",
+      "question": "Gia đình là một hình thức cộng đồng xã hội đặc biệt được hình thành, duy trì và củng cố chủ yếu dựa trên những mối quan hệ nào?",
       "options": {
         "A": "Hôn nhân, nuôi dưỡng và sở hữu chung",
         "B": "Hôn nhân, huyết thống và cùng cư trú",
@@ -18,7 +18,7 @@
     {
       "id": 2,
       "chapter": 7,
-      "question": "Khi xét riêng cơ sở hình thành gia đình, hai mối quan hệ nào được bài giảng xác định là cơ bản?",
+      "question": "Hai mối quan hệ cơ bản nào làm cơ sở hình thành gia đình?",
       "options": {
         "A": "Hôn nhân và sở hữu",
         "B": "Huyết thống và nuôi dưỡng",
@@ -29,7 +29,7 @@
     {
       "id": 3,
       "chapter": 7,
-      "question": "Ngoài các quan hệ hôn nhân, huyết thống và nuôi dưỡng, định nghĩa gia đình còn đề cập đến những quy định nào?",
+      "question": "Bên cạnh quan hệ hôn nhân, huyết thống và nuôi dưỡng, sự gắn kết giữa các thành viên trong gia đình còn được bảo đảm bằng những quy định nào?",
       "options": {
         "A": "Quyền và nghĩa vụ của các thành viên",
         "B": "Thứ tự thừa kế của các thế hệ",
@@ -40,7 +40,7 @@
     {
       "id": 4,
       "chapter": 7,
-      "question": "Theo bảng phân loại, Polygyny và Polyandry lần lượt chỉ hai hình thức nào?",
+      "question": "Trong phân loại hôn nhân theo số lượng vợ và chồng, hai thuật ngữ “polygyny” và “polyandry” lần lượt chỉ những hình thức nào?",
       "options": {
         "A": "Đa thê và hôn nhân nhóm",
         "B": "Đa thê và đa phu",
@@ -51,7 +51,7 @@
     {
       "id": 5,
       "chapter": 7,
-      "question": "Một cặp đôi sống chung hợp pháp theo chế độ một vợ một chồng. Tên tiếng Anh tương ứng trong bảng là gì?",
+      "question": "Thuật ngữ tiếng Anh nào chỉ hình thức hôn nhân một vợ một chồng?",
       "options": {
         "A": "Polygyny",
         "B": "Monogamy",
@@ -62,7 +62,7 @@
     {
       "id": 6,
       "chapter": 7,
-      "question": "Theo bảng lịch sử, mục đích xã hội nào gắn với hôn nhân một vợ một chồng?",
+      "question": "Xét về phương diện tổ chức đời sống gia đình, chế độ hôn nhân một vợ một chồng có mục đích xã hội nào?",
       "options": {
         "A": "Khẳng định địa vị nam giới và tối đa hóa sinh sản",
         "B": "Thể hiện mô hình sở hữu chung trong cộng đồng nguyên thủy",
@@ -73,7 +73,7 @@
     {
       "id": 7,
       "chapter": 7,
-      "question": "Hình thức hôn nhân nào được bảng liên hệ với châu Phi, Trung Đông và Đông Nam Á cổ truyền?",
+      "question": "Hình thức hôn nhân nào từng tồn tại ở một số cộng đồng tại châu Phi, Trung Đông và Đông Nam Á, trong đó một người chồng có thể đồng thời chung sống với nhiều người vợ?",
       "options": {
         "A": "Hôn nhân đa thê",
         "B": "Hôn nhân nhóm",
@@ -84,7 +84,7 @@
     {
       "id": 8,
       "chapter": 7,
-      "question": "Vì sao hình thức một phụ nữ có nhiều chồng được nhắc đến ở Tây Tạng, Nepal và một số dân tộc tại Trung Quốc theo bảng lịch sử?",
+      "question": "Vì sao hôn nhân đa phu từng tồn tại ở một số cộng đồng tại Tây Tạng, Nepal và Trung Quốc?",
       "options": {
         "A": "Thể hiện sở hữu chung, duy trì mô hình cộng đồng nguyên thủy",
         "B": "Hạn chế phân tán tài sản, thích nghi với điều kiện khắc nghiệt",
@@ -106,7 +106,7 @@
     {
       "id": 10,
       "chapter": 7,
-      "question": "Theo bảng lịch sử, hình thức hôn nhân nào cực kỳ hiếm và gắn với mô hình “sở hữu chung” thời kỳ đầu của xã hội loài người?",
+      "question": "Hình thức hôn nhân nào rất hiếm gặp, gắn với chế độ sở hữu chung thời kỳ đầu của xã hội loài người?",
       "options": {
         "A": "Hôn nhân một vợ một chồng",
         "B": "Hôn nhân đa phu",
@@ -139,7 +139,7 @@
     {
       "id": 13,
       "chapter": 7,
-      "question": "Dấu hiệu nào được dùng để nhận diện gia đình mẫu hệ qua ví dụ người Minangkabau và người Chăm xưa?",
+      "question": "Ở người Minangkabau và người Chăm xưa, dấu hiệu nào cho thấy gia đình được tổ chức theo chế độ mẫu hệ?",
       "options": {
         "A": "Cha giữ vai trò quyết định, con cái mang họ cha",
         "B": "Mẹ giữ vai trò trung tâm, tài sản truyền theo dòng mẹ",
@@ -194,7 +194,7 @@
     {
       "id": 18,
       "chapter": 7,
-      "question": "Sơ đồ chia các chức năng cơ bản của gia đình thành bao nhiêu nhóm?",
+      "question": "Gia đình có bao nhiêu chức năng cơ bản?",
       "options": {
         "A": "4",
         "B": "6",
@@ -205,7 +205,7 @@
     {
       "id": 19,
       "chapter": 7,
-      "question": "Cha mẹ hướng dẫn con cách ứng xử và rèn thói quen tự học. Chức năng nào được thể hiện trực tiếp nhất?",
+      "question": "Cha mẹ hướng dẫn con cách ứng xử và rèn thói quen tự học. Hoạt động này trực tiếp thể hiện chức năng nào của gia đình?",
       "options": {
         "A": "Tái sản xuất con người",
         "B": "Thỏa mãn nhu cầu tâm sinh lý",
@@ -216,7 +216,7 @@
     {
       "id": 20,
       "chapter": 7,
-      "question": "Các thành viên cùng lập ngân sách, cân đối thu nhập và phân bổ chi tiêu. Hoạt động này thuộc chức năng nào?",
+      "question": "Các thành viên trong gia đình cùng lập ngân sách, cân đối thu nhập và phân bổ chi tiêu. Hoạt động này thể hiện chức năng nào của gia đình?",
       "options": {
         "A": "Nuôi dưỡng, giáo dục",
         "B": "Kinh tế, tổ chức tiêu dùng",
@@ -227,7 +227,7 @@
     {
       "id": 21,
       "chapter": 7,
-      "question": "Khi một thành viên gặp chuyện buồn, người thân lắng nghe và động viên để người ấy cảm thấy được chia sẻ. Chức năng nào nổi bật nhất?",
+      "question": "Khi một thành viên gặp chuyện buồn, người thân lắng nghe và động viên để người ấy cảm thấy được chia sẻ. Tình huống này thể hiện rõ nhất chức năng nào của gia đình?",
       "options": {
         "A": "Nuôi dưỡng, giáo dục các thành viên",
         "B": "Sinh đẻ, tái sản xuất ra con người",
@@ -238,7 +238,7 @@
     {
       "id": 22,
       "chapter": 7,
-      "question": "Chức năng đặc thù nào của gia đình được bài giảng xác định là không một cộng đồng nào có thể thay thế?",
+      "question": "Chức năng đặc thù nào của gia đình mà không một cộng đồng xã hội nào khác có thể thay thế?",
       "options": {
         "A": "Kinh tế và tổ chức tiêu dùng",
         "B": "Nuôi dưỡng và giáo dục",
@@ -249,7 +249,7 @@
     {
       "id": 23,
       "chapter": 7,
-      "question": "Ngoài kinh tế – xã hội, chính trị – xã hội và văn hóa, sơ đồ còn nêu cơ sở nào để xây dựng gia đình trong thời kỳ quá độ?",
+      "question": "Ngoài các cơ sở kinh tế – xã hội, chính trị – xã hội và văn hóa, việc xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội còn dựa trên cơ sở nào?",
       "options": {
         "A": "Chính quyền của nhân dân lao động",
         "B": "Hệ thống giáo dục và đào tạo",
@@ -260,7 +260,7 @@
     {
       "id": 24,
       "chapter": 7,
-      "question": "Nội dung nào trực tiếp tạo nên cơ sở chính trị – xã hội để xây dựng gia đình trong thời kỳ quá độ?",
+      "question": "Yếu tố nào trực tiếp tạo nên cơ sở chính trị – xã hội cho việc xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội?",
       "options": {
         "A": "Phát triển hệ thống giáo dục, đào tạo, khoa học và công nghệ",
         "B": "Bảo đảm về pháp lý cho quan hệ hôn nhân tự nguyện",
@@ -271,7 +271,7 @@
     {
       "id": 25,
       "chapter": 7,
-      "question": "Trong cơ sở kinh tế – xã hội của việc xây dựng gia đình, quan hệ sản xuất mới phải tương ứng với yếu tố nào?",
+      "question": "Xét về cơ sở kinh tế – xã hội của việc xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội, quan hệ sản xuất mới phải phù hợp với yếu tố nào?",
       "options": {
         "A": "Trình độ phát triển của hệ thống giáo dục",
         "B": "Mức độ hoàn thiện của chế độ hôn nhân",
@@ -282,7 +282,7 @@
     {
       "id": 26,
       "chapter": 7,
-      "question": "Chế độ sở hữu XHCN từng bước hình thành và củng cố đối với đối tượng nào theo phần cơ sở xây dựng gia đình?",
+      "question": "Để tạo cơ sở kinh tế cho việc xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội, chế độ sở hữu xã hội chủ nghĩa từng bước được xác lập và củng cố đối với đối tượng nào?",
       "options": {
         "A": "Tư liệu sản xuất",
         "B": "Tài sản thừa kế của dòng họ",
@@ -304,7 +304,7 @@
     {
       "id": 28,
       "chapter": 7,
-      "question": "Phương án nào nêu đầy đủ các yêu cầu của chế độ hôn nhân tiến bộ theo bài giảng?",
+      "question": "Những yêu cầu nào hợp thành chế độ hôn nhân tiến bộ trong thời kỳ quá độ lên chủ nghĩa xã hội?",
       "options": {
         "A": "Tự nguyện, một vợ một chồng, vợ chồng bình đẳng, được bảo đảm về pháp lý",
         "B": "Tự nguyện, một vợ một chồng, chồng quyết định, được bảo đảm về pháp lý",
@@ -315,7 +315,7 @@
     {
       "id": 29,
       "chapter": 7,
-      "question": "Theo bài giảng, hôn nhân xuất phát từ tình yêu tất yếu dẫn đến nguyên tắc nào?",
+      "question": "Trong chế độ hôn nhân tiến bộ, việc kết hôn trên cơ sở tình yêu của hai người trực tiếp thể hiện nguyên tắc nào?",
       "options": {
         "A": "Hôn nhân một vợ một chồng",
         "B": "Hôn nhân được bảo đảm về pháp lý",
@@ -337,7 +337,7 @@
     {
       "id": 31,
       "chapter": 7,
-      "question": "Ba phương diện biến đổi của gia đình Việt Nam trong thời kỳ quá độ là gì?",
+      "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, gia đình Việt Nam biến đổi trên ba phương diện nào?",
       "options": {
         "A": "Quy mô và kết cấu, quan hệ cơ bản, hệ thống giáo dục",
         "B": "Quy mô và kết cấu, chức năng, chế độ sở hữu",
@@ -348,7 +348,7 @@
     {
       "id": 32,
       "chapter": 7,
-      "question": "Vì sao gia đình Việt Nam ngày nay có thể được gọi là “gia đình quá độ” theo bài giảng?",
+      "question": "Vì sao gia đình Việt Nam ngày nay được coi là “gia đình quá độ”?",
       "options": {
         "A": "Gắn với bước chuyển từ chế độ mẫu hệ sang chế độ phụ hệ trong từng dòng họ",
         "B": "Gắn với bước chuyển từ hôn nhân nhóm sang hôn nhân một vợ một chồng",
@@ -359,7 +359,7 @@
     {
       "id": 33,
       "chapter": 7,
-      "question": "Xu hướng thay đổi kết cấu gia đình Việt Nam được mô tả như thế nào?",
+      "question": "Kết cấu gia đình Việt Nam hiện nay có xu hướng biến đổi như thế nào?",
       "options": {
         "A": "Gia đình hạt nhân dần thay gia đình truyền thống riêng ở khu vực đô thị",
         "B": "Gia đình hạt nhân dần thay gia đình truyền thống ở cả đô thị và nông thôn",
@@ -370,7 +370,7 @@
     {
       "id": 34,
       "chapter": 7,
-      "question": "Phần cuối chương nêu bao nhiêu phương hướng cơ bản xây dựng và phát triển gia đình Việt Nam?",
+      "question": "Có bao nhiêu phương hướng cơ bản để xây dựng và phát triển gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội?",
       "options": {
         "A": "4",
         "B": "3",
@@ -381,7 +381,7 @@
     {
       "id": 35,
       "chapter": 7,
-      "question": "Tăng cường sự lãnh đạo của Đảng được đặt cùng nhiệm vụ nào trong phương hướng thứ nhất?",
+      "question": "Trong xây dựng gia đình Việt Nam, nhiệm vụ nào cần đi đôi với tăng cường sự lãnh đạo của Đảng để thay đổi cách cộng đồng nhìn nhận vai trò của gia đình?",
       "options": {
         "A": "Tiếp thu những tiến bộ của nhân loại về xây dựng gia đình",
         "B": "Nâng cao chất lượng phong trào xây dựng gia đình văn hóa",
@@ -403,7 +403,7 @@
     {
       "id": 37,
       "chapter": 7,
-      "question": "Hai phương hướng cuối cùng về xây dựng và phát triển gia đình Việt Nam được nêu theo thứ tự nào?",
+      "question": "Trong xây dựng gia đình Việt Nam, hai nhiệm vụ nào lần lượt hướng tới cải thiện phong trào ở khu dân cư và huy động các nguồn lực ngoài Nhà nước?",
       "options": {
         "A": "Nâng cao nhận thức xã hội rồi nâng cao chất lượng phong trào gia đình văn hóa",
         "B": "Xã hội hóa việc xây dựng gia đình rồi nâng cao chất lượng phong trào gia đình văn hóa",
@@ -1088,7 +1088,7 @@
       "id": 37,
       "correct_answer": "C",
       "answer_text": "Nâng cao chất lượng phong trào gia đình văn hóa rồi xã hội hóa việc xây dựng gia đình",
-      "explanation": "Phương hướng thứ ba là phát triển phong trào xây dựng gia đình văn hóa, thứ tư là xã hội hóa việc xây dựng và phát triển gia đình.",
+      "explanation": "Phong trào xây dựng gia đình văn hóa gắn với đời sống ở khu dân cư. Xã hội hóa là huy động thêm nguồn lực và sự tham gia của các tổ chức, cá nhân trong xây dựng gia đình.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 269,

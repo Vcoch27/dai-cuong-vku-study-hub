@@ -51,7 +51,7 @@
     {
       "id": 5,
       "chapter": 1,
-      "question": "Phong trào nào của người lao động Anh kéo dài hơn mười năm?",
+      "question": "Phong trào đấu tranh chính trị nào của công nhân Anh kéo dài hơn mười năm trong nửa đầu thế kỷ XIX?",
       "options": {
         "A": "Phong trào công nhân dệt Xi-lê-di",
         "B": "Phong trào công nhân dệt Li-ông",
@@ -106,7 +106,7 @@
     {
       "id": 10,
       "chapter": 1,
-      "question": "Bên cạnh thuyết tế bào và thuyết tiến hóa, phát minh nào hoàn thành bộ ba tiền đề khoa học tự nhiên?",
+      "question": "Ngoài thuyết tế bào và thuyết tiến hóa, phát minh nào là tiền đề khoa học tự nhiên cho sự ra đời của chủ nghĩa xã hội khoa học?",
       "options": {
         "A": "Định luật bảo toàn và chuyển hóa động lượng",
         "B": "Định luật bảo toàn và chuyển hóa khối lượng",
@@ -117,7 +117,7 @@
     {
       "id": 11,
       "chapter": 1,
-      "question": "Nhóm nào ghép đúng các tiền đề tư tưởng lý luận với quốc gia?",
+      "question": "Phương án nào ghép đúng các tiền đề tư tưởng, lý luận của chủ nghĩa xã hội khoa học với quốc gia nơi chúng hình thành?",
       "options": {
         "A": "Triết học Đức, kinh tế chính trị học Anh, CNXH không tưởng phê phán Pháp và Anh",
         "B": "Triết học Đức, kinh tế chính trị học Pháp, CNXH không tưởng phê phán Đức và Anh",
@@ -128,7 +128,7 @@
     {
       "id": 12,
       "chapter": 1,
-      "question": "Các phát minh khoa học tự nhiên tạo tiền đề cho hai cơ sở phương pháp luận nào?",
+      "question": "Các phát minh về năng lượng, tế bào và tiến hóa đã tạo tiền đề khoa học tự nhiên cho sự hình thành hai cơ sở phương pháp luận nào của chủ nghĩa xã hội khoa học?",
       "options": {
         "A": "Học thuyết giá trị thặng dư và học thuyết sứ mệnh lịch sử",
         "B": "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử",
@@ -139,7 +139,7 @@
     {
       "id": 13,
       "chapter": 1,
-      "question": "Các thành tựu khoa học tạo nền tảng phát triển tư duy lý luận được slide đặt vào thời gian nào?",
+      "question": "Những thành tựu khoa học tự nhiên tạo tiền đề cho sự ra đời của chủ nghĩa xã hội khoa học xuất hiện trong khoảng thời gian nào?",
       "options": {
         "A": "Giữa thế kỷ XVIII, cuối thế kỷ XVIII",
         "B": "Cuối thế kỷ XVIII, đầu thế kỷ XIX",
@@ -150,7 +150,7 @@
     {
       "id": 14,
       "chapter": 1,
-      "question": "Hai ngành khoa học tự nhiên nào có những phát minh vạch thời đại được nhấn mạnh?",
+      "question": "Các phát minh về năng lượng, tế bào và sự tiến hóa của sinh vật thuộc hai ngành khoa học tự nhiên nào?",
       "options": {
         "A": "Vật lý học và hóa học",
         "B": "Sinh học và hóa học",
@@ -172,7 +172,7 @@
     {
       "id": 16,
       "chapter": 1,
-      "question": "Hai đại biểu kinh tế chính trị học cổ điển Anh được nêu là ai?",
+      "question": "Hai nhà tư tưởng nào là đại biểu tiêu biểu của kinh tế chính trị học cổ điển Anh?",
       "options": {
         "A": "R. Oen và Xanh Ximông",
         "B": "A. Smith và R. Oen",
@@ -183,7 +183,7 @@
     {
       "id": 17,
       "chapter": 1,
-      "question": "Nhóm nào gồm đủ ba đại biểu CNXH không tưởng phê phán được nêu?",
+      "question": "Những nhà tư tưởng nào sau đây đều là đại biểu của chủ nghĩa xã hội không tưởng phê phán đầu thế kỷ XIX?",
       "options": {
         "A": "Xanh Ximông, Ricardo, Oen",
         "B": "Xanh Ximông, Phuriê, Smith",
@@ -194,7 +194,7 @@
     {
       "id": 18,
       "chapter": 1,
-      "question": "Hai đại biểu nào cùng sinh năm 1772 nhưng thuộc hai trường phái khác nhau?",
+      "question": "Hai đại biểu nào của kinh tế chính trị học cổ điển Anh và chủ nghĩa xã hội không tưởng phê phán cùng sinh năm 1772?",
       "options": {
         "A": "Hêghen và Ricardo",
         "B": "Phuriê và Phoiơbắc",
@@ -205,7 +205,7 @@
     {
       "id": 19,
       "chapter": 1,
-      "question": "Theo slide, Mác và Ăngghen bắt đầu hoạt động chung trong khoảng nào?",
+      "question": "C. Mác và Ph. Ăngghen bắt đầu cộng tác với nhau trong khoảng thời gian nào?",
       "options": {
         "A": "1831–1834",
         "B": "1847–1848",
@@ -249,7 +249,7 @@
     {
       "id": 23,
       "chapter": 1,
-      "question": "Phát kiến thứ ba khắc phục hạn chế của CNXH không tưởng phê phán bằng cách xác định điều gì?",
+      "question": "C. Mác và Ph. Ăngghen đã khắc phục hạn chế của chủ nghĩa xã hội không tưởng phê phán bằng cách xác định điều gì về lực lượng thực hiện cách mạng?",
       "options": {
         "A": "Cơ sở phương pháp luận của khoa học tự nhiên hiện đại",
         "B": "Giai cấp có sứ mệnh thủ tiêu CNTB và xây dựng CNXH, CNCS",
@@ -326,7 +326,7 @@
     {
       "id": 30,
       "chapter": 1,
-      "question": "Nhóm vấn đề nào được liệt kê cùng tư tưởng cách mạng không ngừng trong giai đoạn 1848–1871?",
+      "question": "Ngoài tư tưởng cách mạng không ngừng, C. Mác và Ph. Ăngghen đã phát triển những luận điểm nào về cách mạng vô sản trong giai đoạn 1848–1871?",
       "options": {
         "A": "Nhà nước kiểu mới, chuyên chính vô sản, vấn đề gia đình",
         "B": "Chuyên chính vô sản, liên minh công – nông, chính đảng vô sản",
@@ -337,7 +337,7 @@
     {
       "id": 31,
       "chapter": 1,
-      "question": "Thời kỳ sau Công xã Pari đến năm 1895 gồm tư tưởng nhà nước kiểu mới, xây dựng chính đảng công nhân, thời kỳ quá độ lên CNCS và nội dung nào?",
+      "question": "Trong giai đoạn từ sau Công xã Pari đến năm 1895, C. Mác và Ph. Ăngghen đã bổ sung lý luận về vấn đề xã hội nào liên quan đến đời sống cá nhân và quan hệ thân tộc?",
       "options": {
         "A": "Vấn đề gia đình",
         "B": "Thành phần kinh tế sau cách mạng Nga",
@@ -348,7 +348,7 @@
     {
       "id": 32,
       "chapter": 1,
-      "question": "Trong sơ đồ Mác – Ăngghen, giai đoạn thấp của hình thái kinh tế – xã hội cộng sản chủ nghĩa được ghi thế nào?",
+      "question": "Theo C. Mác và Ph. Ăngghen, giai đoạn thấp của hình thái kinh tế – xã hội cộng sản chủ nghĩa có vai trò chuyển tiếp như thế nào?",
       "options": {
         "A": "Thời kỳ quá độ lên CNTB",
         "B": "Giai đoạn cao của CNCS",
@@ -359,7 +359,7 @@
     {
       "id": 33,
       "chapter": 1,
-      "question": "Công lao lớn nhất của Lênin đối với CNXH khoa học theo bài giảng là gì?",
+      "question": "Công lao lớn nhất của V.I. Lênin đối với chủ nghĩa xã hội khoa học là gì?",
       "options": {
         "A": "Đưa lý luận CNXH khoa học thành hiện thực",
         "B": "Soạn thảo cương lĩnh đầu tiên đánh dấu sự ra đời của CNXH khoa học",
@@ -370,7 +370,7 @@
     {
       "id": 34,
       "chapter": 1,
-      "question": "Nội dung nào thuộc thời kỳ Lênin hoạt động trước Cách mạng Tháng Mười Nga?",
+      "question": "Trước Cách mạng Tháng Mười Nga năm 1917, V.I. Lênin đã phát triển chủ nghĩa xã hội khoa học ở nội dung nào?",
       "options": {
         "A": "Đề ra các biện pháp xây dựng xã hội XHCN",
         "B": "Lý luận về cách mạng dân chủ tư sản kiểu mới",
@@ -392,7 +392,7 @@
     {
       "id": 36,
       "chapter": 1,
-      "question": "Sau Cách mạng Tháng Mười Nga, cặp vấn đề nào được xếp vào lĩnh vực chính trị?",
+      "question": "Sau Cách mạng Tháng Mười Nga năm 1917, V.I. Lênin đã phát triển những vấn đề chính trị nào trong quá trình xây dựng chủ nghĩa xã hội?",
       "options": {
         "A": "Dân chủ và chuyên chính vô sản",
         "B": "Dân chủ và thành phần kinh tế",
@@ -403,7 +403,7 @@
     {
       "id": 37,
       "chapter": 1,
-      "question": "Theo slide về giai đoạn sau Lênin, Liên Xô, Việt Nam và Lào lần lượt gắn với tư tưởng của ai bên cạnh chủ nghĩa Mác – Lênin?",
+      "question": "Sau khi V.I. Lênin qua đời, sự vận dụng chủ nghĩa Mác – Lênin ở Liên Xô, Việt Nam và Lào lần lượt gắn với những nhà lãnh đạo nào?",
       "options": {
         "A": "Stalin, Hồ Chí Minh, Hôxê Mácti",
         "B": "Stalin, Cayxon Phômvihan, Hồ Chí Minh",
@@ -414,7 +414,7 @@
     {
       "id": 38,
       "chapter": 1,
-      "question": "Theo slide, “Ba đại diện”, “CNXH hài hòa” và “Bốn toàn diện” lần lượt gắn với ai?",
+      "question": "Ở Trung Quốc, “Ba đại diện”, “CNXH hài hòa” và “Bốn toàn diện” lần lượt gắn với những nhà lãnh đạo nào?",
       "options": {
         "A": "Giang Trạch Dân, Tập Cận Bình, Hồ Cẩm Đào",
         "B": "Đặng Tiểu Bình, Hồ Cẩm Đào, Giang Trạch Dân",
@@ -425,7 +425,7 @@
     {
       "id": 39,
       "chapter": 1,
-      "question": "Theo slide, tư tưởng của ai được kết tinh trong tư tưởng và hành động của Phiđen ở Cuba?",
+      "question": "Tư tưởng của nhà cách mạng Cuba nào có ảnh hưởng sâu sắc đến tư tưởng và hành động của Phiđen Cátxtơrô?",
       "options": {
         "A": "Hôxê Mácti",
         "B": "Kim Nhật Thành",
@@ -436,7 +436,7 @@
     {
       "id": 40,
       "chapter": 1,
-      "question": "Ngoài chủ nghĩa Mác – Lênin, dòng “CNXH thế kỷ XXI” trên slide còn nêu những yếu tố nào?",
+      "question": "Ngoài chủ nghĩa Mác – Lênin, những yếu tố tư tưởng nào ảnh hưởng đến mô hình “chủ nghĩa xã hội thế kỷ XXI” ở Mỹ Latinh?",
       "options": {
         "A": "Tư tưởng Hôxê Mácti và Kinh thánh",
         "B": "Tư tưởng Bôlivia và Kinh thánh",
@@ -458,7 +458,7 @@
     {
       "id": 42,
       "chapter": 1,
-      "question": "Việc nghiên cứu nguyên tắc, điều kiện và phương pháp đấu tranh của công nhân và nhân dân lao động hướng đến sự chuyển biến nào?",
+      "question": "Chủ nghĩa xã hội khoa học nghiên cứu các nguyên tắc, điều kiện và phương pháp đấu tranh của giai cấp công nhân và nhân dân lao động nhằm thực hiện sự chuyển biến xã hội nào?",
       "options": {
         "A": "Từ CNCS sang CNXH và CNTB",
         "B": "Từ CNXH sang CNTB và CNCS",
@@ -480,7 +480,7 @@
     {
       "id": 44,
       "chapter": 1,
-      "question": "Ngoài lịch sử – lôgíc, so sánh và các phương pháp liên ngành, nhóm phương pháp còn lại là gì?",
+      "question": "Ngoài phương pháp lịch sử – lôgíc, so sánh và các phương pháp liên ngành, nghiên cứu chủ nghĩa xã hội khoa học còn sử dụng nhóm phương pháp nào?",
       "options": {
         "A": "Khảo sát và phân tích ngôn ngữ – văn học",
         "B": "Khảo sát và phân tích kỹ thuật – công nghệ",
@@ -1217,7 +1217,7 @@
       "id": 31,
       "correct_answer": "A",
       "answer_text": "Vấn đề gia đình",
-      "explanation": "Gia đình là nội dung thứ tư của giai đoạn này.",
+      "explanation": "Trong giai đoạn sau Công xã Pari, Ph. Ăngghen nghiên cứu sự biến đổi của gia đình trong mối liên hệ với chế độ tư hữu và nhà nước.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 18,
@@ -1357,7 +1357,7 @@
       "id": 40,
       "correct_answer": "B",
       "answer_text": "Tư tưởng Bôlivia và Kinh thánh",
-      "explanation": "Đây là cách ghi cụ thể ở dòng cuối slide 22.",
+      "explanation": "Ngoài chủ nghĩa Mác – Lênin, hai yếu tố được nhắc đến trong mô hình này là tư tưởng Bôlivia và Kinh thánh.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 22,

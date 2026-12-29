@@ -7,7 +7,7 @@
     {
       "id": 1,
       "chapter": 3,
-      "question": "Chủ nghĩa xã hội được tiếp cận theo bao nhiêu nghĩa trong bài giảng?",
+      "question": "Khái niệm chủ nghĩa xã hội có bao nhiêu nghĩa cơ bản?",
       "options": {
         "A": "2",
         "B": "5",
@@ -40,7 +40,7 @@
     {
       "id": 4,
       "chapter": 3,
-      "question": "Cách hiểu nào nhấn mạnh sự phản ánh lý tưởng giải phóng nhân dân lao động khỏi bóc lột?",
+      "question": "Khi phản ánh lý tưởng giải phóng nhân dân lao động khỏi áp bức, bóc lột, chủ nghĩa xã hội được hiểu theo nghĩa nào?",
       "options": {
         "A": "Một giai đoạn của hình thái kinh tế",
         "B": "Một trào lưu tư tưởng, lý luận",
@@ -84,7 +84,7 @@
     {
       "id": 8,
       "chapter": 3,
-      "question": "Theo sơ đồ của Lênin, trình tự nào đúng đối với quá độ gián tiếp?",
+      "question": "Theo V.I. Lênin, quá trình quá độ gián tiếp lên chủ nghĩa xã hội và phát triển lên chủ nghĩa cộng sản diễn ra theo trình tự nào?",
       "options": {
         "A": "Quá độ lên CNCS → CNCS → CNXH",
         "B": "Quá độ lên CNXH → CNXH → CNCS",
@@ -95,7 +95,7 @@
     {
       "id": 9,
       "chapter": 3,
-      "question": "Sơ đồ nào được gắn với Mác và Ăngghen trong phần phân biệt hai kiểu quá độ?",
+      "question": "Quan điểm của C. Mác và Ph. Ăngghen về quá trình chuyển từ chủ nghĩa tư bản phát triển lên chủ nghĩa cộng sản tương ứng với kiểu quá độ nào?",
       "options": {
         "A": "Quá độ trực tiếp, giai đoạn thấp là thời kỳ quá độ lên CNCS",
         "B": "Quá độ gián tiếp, giai đoạn cao là thời kỳ quá độ lên CNXH",
@@ -106,7 +106,7 @@
     {
       "id": 10,
       "chapter": 3,
-      "question": "Trong khoảng thời gian nào giai cấp tư sản đã tạo ra lực lượng sản xuất đồ sộ hơn các thế hệ trước cộng lại theo nhận định được dẫn?",
+      "question": "Theo nhận định của C. Mác và Ph. Ăngghen trong Tuyên ngôn của Đảng Cộng sản, giai cấp tư sản đã tạo ra lực lượng sản xuất đồ sộ hơn tất cả các thế hệ trước cộng lại trong khoảng thời gian nào?",
       "options": {
         "A": "Hơn hai thế kỷ",
         "B": "Gần hai thế kỷ",
@@ -161,7 +161,7 @@
     {
       "id": 15,
       "chapter": 3,
-      "question": "Theo bài giảng, con đường hòa bình trong cách mạng vô sản được đánh giá thế nào?",
+      "question": "Khả năng thực hiện cách mạng vô sản bằng con đường hòa bình được đánh giá như thế nào?",
       "options": {
         "A": "Có thể về lý thuyết nhưng vô cùng hiếm",
         "B": "Đã thay thế con đường bạo lực trong thực tiễn",
@@ -172,7 +172,7 @@
     {
       "id": 16,
       "chapter": 3,
-      "question": "Bài giảng khái quát bao nhiêu đặc trưng bản chất của CNXH nói chung?",
+      "question": "Chủ nghĩa xã hội nói chung có bao nhiêu đặc trưng bản chất?",
       "options": {
         "A": "8",
         "B": "7",
@@ -183,7 +183,7 @@
     {
       "id": 17,
       "chapter": 3,
-      "question": "Giải phóng giai cấp, dân tộc, xã hội và con người tạo điều kiện trực tiếp cho mục tiêu nào?",
+      "question": "Trong chủ nghĩa xã hội, việc giải phóng giai cấp, dân tộc, xã hội và con người tạo điều kiện trực tiếp để đạt mục tiêu nào?",
       "options": {
         "A": "Các thành phần kinh tế phát triển đồng đều",
         "B": "Con người phát triển toàn diện",
@@ -194,7 +194,7 @@
     {
       "id": 18,
       "chapter": 3,
-      "question": "Nền kinh tế phát triển cao của CNXH dựa trên cơ sở nào theo phần đặc trưng chung?",
+      "question": "Nền kinh tế phát triển cao của chủ nghĩa xã hội dựa trên những cơ sở nào?",
       "options": {
         "A": "Lực lượng sản xuất hiện đại và công hữu tư liệu sản xuất chủ yếu",
         "B": "Quan hệ sản xuất hiện đại và tư hữu mọi sản phẩm tiêu dùng",
@@ -205,7 +205,7 @@
     {
       "id": 19,
       "chapter": 3,
-      "question": "Chủ thể làm chủ xã hội XHCN được nêu trong phần đặc trưng chung là ai?",
+      "question": "Trong chủ nghĩa xã hội, ai là người làm chủ xã hội?",
       "options": {
         "A": "Nhân dân lao động",
         "B": "Đội ngũ trí thức",
@@ -216,7 +216,7 @@
     {
       "id": 20,
       "chapter": 3,
-      "question": "Nhà nước kiểu mới mang bản chất giai cấp nào và đại biểu cho lợi ích của ai?",
+      "question": "Nhà nước kiểu mới trong chủ nghĩa xã hội mang bản chất giai cấp nào và đại diện cho lợi ích của ai?",
       "options": {
         "A": "Nông dân, đại biểu cho nhân dân lao động",
         "B": "Nông dân, đại biểu riêng cho nông dân",
@@ -260,7 +260,7 @@
     {
       "id": 24,
       "chapter": 3,
-      "question": "Cặp nào ghép đúng kiểu quá độ với điểm xuất phát của nó?",
+      "question": "Phương án nào ghép đúng hình thức quá độ lên chủ nghĩa xã hội với trình độ phát triển của quốc gia khi bắt đầu quá độ?",
       "options": {
         "A": "Gián tiếp từ nước tư bản phát triển",
         "B": "Trực tiếp từ nước tiền tư bản",
@@ -271,7 +271,7 @@
     {
       "id": 25,
       "chapter": 3,
-      "question": "Hình ảnh “những cơn đau đẻ kéo dài” được dùng để nói đến thời kỳ nào?",
+      "question": "Trong lý luận về sự chuyển biến từ chủ nghĩa tư bản lên chủ nghĩa cộng sản, hình ảnh “những cơn đau đẻ kéo dài” chỉ thời kỳ nào?",
       "options": {
         "A": "Giai đoạn cao của CNCS",
         "B": "Thời kỳ phát triển của CNTB",
@@ -282,7 +282,7 @@
     {
       "id": 26,
       "chapter": 3,
-      "question": "Theo cách phân loại trong bài, Việt Nam từ xã hội thuộc địa, nửa phong kiến đi lên CNXH thuộc trường hợp nào?",
+      "question": "Việt Nam đi lên chủ nghĩa xã hội từ một xã hội thuộc địa, nửa phong kiến. Đây là trường hợp quá độ nào?",
       "options": {
         "A": "Quá độ trực tiếp sau khi CNTB đã phát triển cao",
         "B": "Quá độ gián tiếp từ điểm xuất phát chưa qua CNTB phát triển",
@@ -304,7 +304,7 @@
     {
       "id": 28,
       "chapter": 3,
-      "question": "Đặc điểm nổi bật xuyên suốt thời kỳ quá độ là gì?",
+      "question": "Đặc điểm nổi bật xuyên suốt thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
       "options": {
         "A": "Yếu tố cũ và mới đan xen trên mọi lĩnh vực",
         "B": "Yếu tố mới thay thế đồng thời mọi yếu tố cũ",
@@ -315,7 +315,7 @@
     {
       "id": 29,
       "chapter": 3,
-      "question": "Cơ cấu kinh tế trong thời kỳ quá độ có đặc điểm nào?",
+      "question": "Cơ cấu kinh tế trong thời kỳ quá độ lên chủ nghĩa xã hội có đặc điểm gì?",
       "options": {
         "A": "Nhiều thành phần, đều đồng nhất về lợi ích",
         "B": "Một thành phần với nhiều trình độ sản xuất",
@@ -326,7 +326,7 @@
     {
       "id": 30,
       "chapter": 3,
-      "question": "Theo đúng nội dung ghi trên slide 91 về kinh tế thời kỳ quá độ, thành phần nào được nêu là giữ vai trò chủ đạo?",
+      "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, một chính quyền công nông cùng nhà đầu tư tư nhân tổ chức kinh doanh và trực tiếp kiểm soát hoạt động của doanh nghiệp. Mô hình này thuộc thành phần kinh tế nào?",
       "options": {
         "A": "Kinh tế cá thể",
         "B": "Kinh tế tư bản nhà nước",
@@ -337,7 +337,7 @@
     {
       "id": 31,
       "chapter": 3,
-      "question": "Thực chất chính trị của việc tăng cường chuyên chính vô sản là gì?",
+      "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, thực chất chính trị của việc tăng cường chuyên chính vô sản là gì?",
       "options": {
         "A": "Tư sản sử dụng quyền lực nhà nước để từng bước xóa bỏ giai cấp",
         "B": "Công nhân sử dụng quyền lực nhà nước để duy trì sự phân chia giai cấp",
@@ -348,7 +348,7 @@
     {
       "id": 32,
       "chapter": 3,
-      "question": "Hai hệ tư tưởng chủ yếu cùng tồn tại trong thời kỳ quá độ là gì?",
+      "question": "Hai hệ tư tưởng chủ yếu nào cùng tồn tại trong thời kỳ quá độ lên chủ nghĩa xã hội?",
       "options": {
         "A": "Tư sản và chủ nô",
         "B": "Vô sản và phong kiến",
@@ -359,7 +359,7 @@
     {
       "id": 33,
       "chapter": 3,
-      "question": "Hiện tượng nào thuộc đặc điểm xã hội của thời kỳ quá độ?",
+      "question": "Hiện tượng nào phản ánh đặc điểm xã hội của thời kỳ quá độ lên chủ nghĩa xã hội?",
       "options": {
         "A": "Các giai cấp, tầng lớp còn khác biệt",
         "B": "Các thành phần kinh tế còn đối lập",
@@ -469,7 +469,7 @@
     {
       "id": 43,
       "chapter": 3,
-      "question": "Cụm nào đúng thứ tự các thành tố trong đặc trưng đầu tiên của CNXH ở Việt Nam?",
+      "question": "Theo Cương lĩnh bổ sung, phát triển năm 2011, mục tiêu tổng quát của chủ nghĩa xã hội ở Việt Nam được diễn đạt theo thứ tự nào?",
       "options": {
         "A": "Dân giàu, nước mạnh, công bằng, dân chủ, văn minh",
         "B": "Dân giàu, dân chủ, nước mạnh, văn minh, công bằng",
@@ -480,7 +480,7 @@
     {
       "id": 44,
       "chapter": 3,
-      "question": "Điền vào chỗ trống. Nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất …",
+      "question": "Theo Cương lĩnh bổ sung, phát triển năm 2011, nền kinh tế phát triển cao của Việt Nam dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất như thế nào?",
       "options": {
         "A": "tập trung, thống nhất",
         "B": "hiện đại, đồng đều",
@@ -502,7 +502,7 @@
     {
       "id": 46,
       "chapter": 3,
-      "question": "Theo đặc trưng thứ sáu, các dân tộc bình đẳng, đoàn kết và còn có quan hệ nào?",
+      "question": "Theo Cương lĩnh bổ sung, phát triển năm 2011, ngoài bình đẳng và đoàn kết, các dân tộc trong cộng đồng Việt Nam còn có quan hệ như thế nào?",
       "options": {
         "A": "Hợp tác, đồng nhất về trình độ",
         "B": "Hội nhập, thống nhất về văn hóa",
@@ -524,7 +524,7 @@
     {
       "id": 48,
       "chapter": 3,
-      "question": "Đẩy mạnh công nghiệp hóa, hiện đại hóa phải gắn với nội dung nào?",
+      "question": "Theo Cương lĩnh bổ sung, phát triển năm 2011, Việt Nam cần gắn công nghiệp hóa, hiện đại hóa đất nước với những nhiệm vụ nào?",
       "options": {
         "A": "Phát triển kinh tế tri thức, mở rộng mặt trận dân tộc",
         "B": "Phát triển kinh tế tập thể, mở rộng hợp tác quốc tế",
@@ -535,7 +535,7 @@
     {
       "id": 49,
       "chapter": 3,
-      "question": "Mô hình kinh tế nào được xác định ở phương hướng thứ hai?",
+      "question": "Việt Nam chủ trương phát triển mô hình kinh tế nào trong thời kỳ quá độ lên chủ nghĩa xã hội?",
       "options": {
         "A": "Kinh tế thị trường do tư bản tư nhân chi phối",
         "B": "Kinh tế tập trung dựa trên một thành phần",
@@ -546,7 +546,7 @@
     {
       "id": 50,
       "chapter": 3,
-      "question": "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc được đặt cùng nhiệm vụ nào trong phương hướng thứ ba?",
+      "question": "Theo Cương lĩnh bổ sung, phát triển năm 2011, xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc phải gắn với nhiệm vụ xã hội nào?",
       "options": {
         "A": "Củng cố quốc phòng, bảo đảm trật tự và an toàn xã hội",
         "B": "Mở rộng mặt trận, tăng cường đại đoàn kết dân tộc",
@@ -568,7 +568,7 @@
     {
       "id": 52,
       "chapter": 3,
-      "question": "Phương hướng nào gắn trực tiếp với tăng cường và mở rộng mặt trận dân tộc thống nhất?",
+      "question": "Trong quá trình xây dựng chủ nghĩa xã hội ở Việt Nam, phương hướng nào gắn trực tiếp với việc tăng cường và mở rộng mặt trận dân tộc thống nhất?",
       "options": {
         "A": "Xây dựng dân chủ XHCN và đại đoàn kết toàn dân tộc",
         "B": "Xây dựng Nhà nước pháp quyền của dân, do dân, vì dân",
@@ -579,7 +579,7 @@
     {
       "id": 53,
       "chapter": 3,
-      "question": "Hai phương hướng cuối cùng theo đúng thứ tự là gì?",
+      "question": "Theo Cương lĩnh bổ sung, phát triển năm 2011, phương hướng thứ bảy và thứ tám để xây dựng chủ nghĩa xã hội ở Việt Nam lần lượt là gì?",
       "options": {
         "A": "Xây dựng dân chủ XHCN rồi mở rộng quan hệ đối ngoại",
         "B": "Mở rộng quan hệ đối ngoại rồi củng cố quốc phòng, an ninh",
@@ -590,7 +590,7 @@
     {
       "id": 54,
       "chapter": 3,
-      "question": "Cùng với Cương lĩnh bổ sung năm 2011, bài giảng lưu ý ôn kỹ kỳ Đại hội nào?",
+      "question": "Đại hội đại biểu toàn quốc nào của Đảng Cộng sản Việt Nam kế tiếp đại hội thông qua Cương lĩnh bổ sung, phát triển năm 2011?",
       "options": {
         "A": "Đại hội XIII năm 2021",
         "B": "Đại hội XII năm 2016",
@@ -1181,7 +1181,7 @@
       "id": 14,
       "correct_answer": "B",
       "answer_text": "Công nhân và nhân dân lao động tiến hành, Đảng Cộng sản lãnh đạo",
-      "explanation": "Bài giảng phân biệt lực lượng tham gia cách mạng với đội tiên phong lãnh đạo.",
+      "explanation": "Giai cấp công nhân cùng nhân dân lao động tiến hành cách mạng vô sản dưới sự lãnh đạo của Đảng Cộng sản.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 81,
@@ -1450,7 +1450,7 @@
       "id": 30,
       "correct_answer": "B",
       "answer_text": "Kinh tế tư bản nhà nước",
-      "explanation": "Slide 91 ghi “Kinh tế tư bản nhà nước”. Câu này chỉ hỏi cách ghi trên slide về thời kỳ quá độ nói chung.",
+      "explanation": "Kinh tế tư bản nhà nước kết hợp hoạt động kinh doanh của tư bản với sự quản lý và kiểm soát của nhà nước. Điểm phân biệt với kinh tế tư bản tư nhân là sự tham gia trực tiếp của nhà nước vào hình thức tổ chức kinh tế này.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 91,
@@ -1555,7 +1555,7 @@
       "id": 37,
       "correct_answer": "A",
       "answer_text": "Tất yếu khách quan",
-      "explanation": "Bài giảng xác định đây là con đường cách mạng tất yếu khách quan.",
+      "explanation": "Theo quan điểm của Đảng Cộng sản Việt Nam, quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là con đường cách mạng tất yếu khách quan ở Việt Nam.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 98,
@@ -1820,7 +1820,7 @@
       "id": 54,
       "correct_answer": "B",
       "answer_text": "Đại hội XII năm 2016",
-      "explanation": "Phần lưu ý cuối chương ghi rõ Đại hội XII năm 2016.",
+      "explanation": "Đại hội XI năm 2011 thông qua Cương lĩnh bổ sung, phát triển. Đại hội kế tiếp là Đại hội XII, diễn ra năm 2016.",
       "source": {
         "file": "SLIDE - CNXHKH - FULL.pdf",
         "slide": 107,
