@@ -60,6 +60,8 @@ body:has(#deck[open]){overflow:hidden}
 #deck::backdrop{background:#122843a6}
 .deck-bar{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:14px 18px}
 #position{margin-right:auto;letter-spacing:.03em}
+#deck .deck-bar:first-child{flex-wrap:wrap}
+@media(max-width:420px){#position{width:100%;text-align:center}}
 #face{overflow:auto;overscroll-behavior:contain;cursor:pointer;text-align:center;padding:24px 14px;background:#f3f7fc;border-block:1px solid #e2eaf6}
 #face:has(#answer[hidden]){padding-block:clamp(36px,12vh,110px)}
 #prompt{font-size:clamp(20px,4vw,28px);max-width:32ch;margin:auto}

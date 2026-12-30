@@ -182,31 +182,54 @@ const mark = deck.querySelector('#mark')
 const flip = deck.querySelector('#flip')
 const prev = deck.querySelector('#prev')
 const next = deck.querySelector('#next')
+const shuffle = deck.querySelector('#shuffle')
 let visible = []
+let round = []
+let shuffled = false
 let index = 0
 let changed = false
 
 function startDeck(group) {
-  index = visible.indexOf(group)
+  round = visible.slice()
+  shuffled = false
+  shuffle.disabled = round.length < 2
+  index = round.indexOf(group)
   showCard()
   deck.showModal()
 }
 
+function shuffleRound() {
+  if (round.length < 2) return
+  const current = round[index]
+  for (let i = round.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[round[i], round[j]] = [round[j], round[i]]
+  }
+  // Avoid showing the same prompt immediately after starting a new round.
+  if (round[0] === current) {
+    const j = 1 + Math.floor(Math.random() * (round.length - 1))
+    ;[round[0], round[j]] = [round[j], round[0]]
+  }
+  shuffled = true
+  index = 0
+  showCard()
+}
+
 function updateMark() {
-  const active = saved.has(visible[index].id)
+  const active = saved.has(round[index].id)
   mark.textContent = active ? '★ Đã lưu' : '☆ Lưu'
   mark.setAttribute('aria-pressed', active)
 }
 
 function showCard() {
-  const group = visible[index]
-  deck.querySelector('#position').textContent = 'Ch. ' + group.chapter + ' · ' + (index + 1) + '/' + visible.length
+  const group = round[index]
+  deck.querySelector('#position').textContent = 'Ch. ' + group.chapter + ' · ' + (index + 1) + '/' + round.length + (shuffled ? ' · Đã trộn' : '')
   deck.querySelector('#prompt').textContent = group.title
   answer.replaceChildren()
   add(answer, 'strong', String(group.items.length))
   addAnswer(answer, group)
   prev.disabled = index === 0
-  next.textContent = index === visible.length - 1 ? 'Ôn lại' : 'Tiếp →'
+  next.textContent = index === round.length - 1 ? 'Ôn lại' : 'Tiếp →'
   updateMark()
   showAnswer(false)
 }
@@ -222,9 +245,14 @@ cards.onclick = () => startDeck(visible[0])
 flip.onclick = () => showAnswer(answer.hidden)
 face.onclick = e => { if (!e.target.closest('a') && !window.getSelection().toString()) flip.click() }
 prev.onclick = () => { index--; showCard() }
-next.onclick = () => { index = (index + 1) % visible.length; showCard() }
+shuffle.onclick = shuffleRound
+next.onclick = () => {
+  if (shuffled && index === round.length - 1) return shuffleRound()
+  index = (index + 1) % round.length
+  showCard()
+}
 mark.onclick = () => {
-  toggleSaved(visible[index])
+  toggleSaved(round[index])
   changed = true
   updateMark()
 }
