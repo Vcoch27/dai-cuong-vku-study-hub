@@ -309,3 +309,10 @@
 @media(max-width:720px){
  .stage-heading small{display:block;margin-left:auto;color:#516781}
 }
+@media(max-width:720px){
+ .sidebar .cnxh-tracks{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sidebar .cnxh-tracks .source-card{flex-direction:row;justify-content:space-between;padding:6px 8px}
+ .focus-mode .sidebar .cnxh-tracks .source-card{min-height:36px;justify-content:center}
+}
+.reader-item .de-open{margin:0 6px 12px 14px}
+.de-caption{margin:0 0 10px;color:#526780;font-size:12px;line-height:1.5}

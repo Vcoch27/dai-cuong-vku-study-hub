@@ -81,7 +81,29 @@ with pymupdf.open(next(DOWNLOADS.glob('*CNXH*Studocu.pdf'))) as pdf:
         slides.append(dict(file='Tổng hợp',slide=i+1,text='',**preview(page,(65,45,515,660),3,f'page-{i+1}.webp')))
 questions.extend(bank)
 
+# Edited transcriptions keep original page/number pairs, including repeated copies.
+de=read('de.json')
+with pymupdf.open(DOWNLOADS/'de.pdf') as pdf:
+    assert len(pdf)==230
+    for n in range(2,231):
+        page=pdf[n-1]
+        # Skip cover and the downloader attribution outside the question area.
+        assert all(r.y0>818 for r in page.search_for('Downloaded')+page.search_for('@'))
+        slides.append(dict(file='de.pdf',slide=n,text='',
+                           **preview(page,(40,32,555,818),2,f'de-{n}.webp')))
+for q in de.pop('quiz'):
+    refs=q.pop('refs')
+    first=refs[0]
+    nums=list(dict.fromkeys(n for r in refs for n in range(r['page'],r['end']+1)))
+    key=q.pop('keyPage',None)
+    if key and key not in nums:
+        nums.append(key)
+    label=f"Đề TDMU · Câu {first['number']} · Trang {first['page']}"
+    q['source']=dict(kind='de',file='de.pdf',label=label,page=nums[0],related=nums[1:],refs=refs,evidence=label)
+    q['explanation']='Đáp án tham khảo theo bản tổng hợp của sinh viên. Chưa có khóa chấm chính thức.'
+    questions.append(q)
+
 assert len(set(q['id'] for q in questions))==len(questions)
 print(len(questions),len(slides))
 (OUT/'cnxh-data.json').write_text(json.dumps(dict(questionRevision='full-v1',questions=questions,
-    notes=notes,slidePages=slides),ensure_ascii=False),encoding='utf8')
+    notes=notes,slidePages=slides,de=de),ensure_ascii=False),encoding='utf8')

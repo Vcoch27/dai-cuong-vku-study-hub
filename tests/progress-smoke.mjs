@@ -844,7 +844,7 @@ console.log('PASS: revised syllabus preserves retained progress, isolates old te
  full.click('[data-answer]',String(full.api.current().answer));
  assert(full.html.includes('Mở Google Docs'));
  const images=new Map(data.slidePages.map(p=>[p.file+'::'+p.slide,p.image]));
- assert.equal(images.size,300);
+ assert.equal(images.size,529);
  for(const q of data.questions){
   assert(q.choices[q.answer]);
   if(q.source.kind==='doc')continue;
@@ -902,7 +902,7 @@ console.log('PASS: revised syllabus preserves retained progress, isolates old te
 
 {
  const {questions}=JSON.parse(await fs.readFile(new URL('../dist/cnxh-data.json',import.meta.url),'utf8'));
- const practice=questions.filter(q=>['doc','slide'].includes(q.source.kind));
+ const practice=questions.filter(q=>['doc','slide','de'].includes(q.source.kind));
  for(const q of practice){
   assert.doesNotMatch(q.question,/slide|tài liệu|ghi chú|bài giảng|bản tổng hợp|ghi chép|sơ đồ|biểu đồ|theo bảng|trong bảng|trong bài\b|cuối chương|theo mục \d|trong mục \d|theo phần /iu,q.id);
  }
@@ -910,4 +910,24 @@ console.log('PASS: revised syllabus preserves retained progress, isolates old te
   assert.match(practice.find(q=>q.id===id).question,/giai cấp công nhân hiện đại/i);
  }
  console.log('PASS: standalone CNXH question stems across Google Docs and slides');
+}
+
+{
+ const data=JSON.parse(await fs.readFile(new URL('../dist/cnxh-data.json',import.meta.url),'utf8'));
+ const page=await boot({},{course:'full',data,query:'?track=de'});
+ const items=page.api.visibleQuestions();
+ assert.equal(items.length,724);
+ assert.equal(new Set(items.map(q=>q.chapter)).size,7);
+ assert.equal(items.reduce((n,q)=>n+q.source.refs.length,0)+data.de.pending.reduce((n,q)=>n+q.refs.length,0),1010);
+ assert.equal(data.de.notes.reduce((n,q)=>n+q.refs.length,0),540);
+ assert(items.every(q=>q.choices.length===4&&q.choices[q.answer]));
+ assert(!page.html.includes('data-slide-open'));
+ page.click('[data-answer]','1');
+ assert(page.html.includes('de.pdf::2'));
+ page.click('[data-mode]','reader');
+ assert(page.html.includes('Trả lời ngắn (503)'));
+ page.click('[data-de-review]','pending');
+ assert(page.html.includes('Cần đối chiếu (97)'));
+ assert.equal(page.api.overall(),1);
+ console.log('PASS: TDMU source positions, practice, evidence, short answers and ungraded review');
 }
