@@ -16,6 +16,7 @@
     <input id="search" type="search" placeholder="Tìm 8 đặc trưng, 4 chức năng, tôn giáo…" aria-label="Tìm theo số hoặc từ khóa">
     <nav aria-label="Lọc theo chương"></nav>
     <div class="saved-bar">
+      <button id="cards" class="primary" aria-haspopup="dialog">Ôn bằng thẻ</button>
       <button id="saved" aria-pressed="false"></button>
       <span id="notice" role="status"></span>
     </div>
@@ -27,5 +28,22 @@
     <div id="results"></div>
     <a href="#search">↑ Về ô tìm kiếm</a>
   </main>
+  <dialog id="deck" aria-labelledby="prompt">
+    <div class="deck-bar">
+      <small id="position"></small>
+      <button id="mark"></button>
+      <button id="close">Đóng</button>
+    </div>
+    <div id="face" aria-live="polite">
+      <h2 id="prompt"></h2>
+      <p id="hint">Có bao nhiêu ý? Hãy thử kể tên từng ý.</p>
+      <div id="answer" hidden></div>
+    </div>
+    <div class="deck-bar">
+      <button id="prev">← Trước</button>
+      <button id="flip" class="primary" autofocus>Lật thẻ</button>
+      <button id="next">Tiếp →</button>
+    </div>
+  </dialog>
 </body>
 </html>

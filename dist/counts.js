@@ -59,6 +59,17 @@ const filters = ['Tất cả', ...chapters].map((title, i) => {
   return button
 })
 
+function toggleSaved(group) {
+  if (saved.has(group.id)) saved.delete(group.id)
+  else saved.add(group.id)
+  try {
+    localStorage.setItem(storageKey, JSON.stringify([...saved]))
+    notice.textContent = ''
+  } catch {
+    notice.textContent = 'Trình duyệt chặn lưu. Thay đổi chỉ có hiệu lực đến khi tải lại trang.'
+  }
+}
+
 function addGroup(section, group) {
   const wrapper = add(section, 'div')
   wrapper.className = 'group'
@@ -74,19 +85,12 @@ function addGroup(section, group) {
   }
   updateStar()
   star.onclick = () => {
-    if (saved.has(group.id)) saved.delete(group.id)
-    else saved.add(group.id)
-    try {
-      localStorage.setItem(storageKey, JSON.stringify([...saved]))
-      notice.textContent = ''
-    } catch {
-      notice.textContent = 'Trình duyệt chặn lưu. Thay đổi chỉ có hiệu lực đến khi tải lại trang.'
-    }
+    toggleSaved(group)
     if (savedOnly) {
       const next = wrapper.nextElementSibling || wrapper.previousElementSibling
       const nextId = next?.dataset.id
       render()
-      const target = results.querySelector('[data-id="' + nextId + '"] button') || savedFilter
+      const target = results.querySelector('[data-id="' + nextId + '"] > button') || savedFilter
       target.focus({preventScroll:true})
     } else {
       updateStar()
@@ -97,6 +101,18 @@ function addGroup(section, group) {
   const summary = add(row, 'summary')
   add(summary, 'b', String(group.items.length))
   add(summary, 'span', group.title)
+  const sources = addAnswer(row, group)
+  const start = add(sources, 'button', 'Ôn từ thẻ này')
+  start.onclick = () => startDeck(group)
+  row.ontoggle = () => {
+    if (!row.isConnected) return
+    if (row.open) expanded.add(group.id)
+    else expanded.delete(group.id)
+    updateExpand()
+  }
+}
+
+function addAnswer(row, group) {
   const list = add(row, 'ol')
   for (const item of group.items) add(list, 'li', item)
   const sources = add(row, 'footer')
@@ -106,12 +122,7 @@ function addGroup(section, group) {
     link.target = '_blank'
     link.rel = 'noopener'
   }
-  row.ontoggle = () => {
-    if (!row.isConnected) return
-    if (row.open) expanded.add(group.id)
-    else expanded.delete(group.id)
-    updateExpand()
-  }
+  return sources
 }
 
 const expanded = new Set()
@@ -124,7 +135,7 @@ function render() {
   filters.forEach((button,i) => button.setAttribute('aria-pressed', i === chapter))
   const terms = clean(search.value.trim()).split(/\s+/)
   results.replaceChildren()
-  let total = 0
+  visible = []
   chapters.forEach((name, i) => {
     const n = i + 1
     if (chapter && n !== chapter) return
@@ -134,13 +145,15 @@ function render() {
       return terms.every(t => /^\d+$/.test(t) ? g.items.length === Number(t) || text.split(/\D+/).includes(t) : text.includes(t))
     })
     if (!matches.length) return
-    total += matches.length
+    visible.push(...matches)
     const section = add(results, 'section')
     add(section, 'small', 'Chương ' + n)
     add(section, 'h2', name)
     if (reminders[n] && !hide.checked) add(section, 'aside', reminders[n])
     matches.forEach(group => addGroup(section, group))
   })
+  const total = visible.length
+  cards.disabled = !total
   if (!total) add(results, 'p', savedOnly && !saved.size
     ? 'Bạn chưa lưu nhóm nào. Tắt bộ lọc “Đã lưu”, rồi nhấn ☆ bên cạnh nhóm muốn ôn.'
     : 'Không có nhóm phù hợp. Thử đổi từ khóa hoặc bỏ bộ lọc.')
@@ -159,4 +172,76 @@ hide.onchange = () => {
   render()
 }
 search.oninput = render
+
+const cards = document.querySelector('#cards')
+const deck = document.querySelector('#deck')
+const face = deck.querySelector('#face')
+const answer = deck.querySelector('#answer')
+const hint = deck.querySelector('#hint')
+const mark = deck.querySelector('#mark')
+const flip = deck.querySelector('#flip')
+const prev = deck.querySelector('#prev')
+const next = deck.querySelector('#next')
+let visible = []
+let index = 0
+let changed = false
+
+function startDeck(group) {
+  index = visible.indexOf(group)
+  showCard()
+  deck.showModal()
+}
+
+function updateMark() {
+  const active = saved.has(visible[index].id)
+  mark.textContent = active ? '★ Đã lưu' : '☆ Lưu'
+  mark.setAttribute('aria-pressed', active)
+}
+
+function showCard() {
+  const group = visible[index]
+  deck.querySelector('#position').textContent = 'Ch. ' + group.chapter + ' · ' + (index + 1) + '/' + visible.length
+  deck.querySelector('#prompt').textContent = group.title
+  answer.replaceChildren()
+  add(answer, 'strong', String(group.items.length))
+  addAnswer(answer, group)
+  prev.disabled = index === 0
+  next.textContent = index === visible.length - 1 ? 'Ôn lại' : 'Tiếp →'
+  updateMark()
+  showAnswer(false)
+}
+
+function showAnswer(open) {
+  answer.hidden = !open
+  hint.hidden = open
+  flip.textContent = open ? 'Ẩn đáp án' : 'Lật thẻ'
+  face.scrollTop = 0
+}
+
+cards.onclick = () => startDeck(visible[0])
+flip.onclick = () => showAnswer(answer.hidden)
+face.onclick = e => { if (!e.target.closest('a') && !window.getSelection().toString()) flip.click() }
+prev.onclick = () => { index--; showCard() }
+next.onclick = () => { index = (index + 1) % visible.length; showCard() }
+mark.onclick = () => {
+  toggleSaved(visible[index])
+  changed = true
+  updateMark()
+}
+deck.querySelector('#close').onclick = () => deck.close()
+deck.onclose = () => {
+  if (changed) render()
+  changed = false
+}
+deck.onkeydown = e => {
+  if (e.altKey || e.ctrlKey || e.metaKey) return
+  const action = e.key === 'ArrowLeft' ? prev : e.key === 'ArrowRight' ? next : e.key === ' ' ? flip : null
+  if (action) {
+    e.preventDefault()
+    if (!e.repeat) action.click()
+  }
+}
 render()
+const cardId = Number(new URLSearchParams(location.search).get('card'))
+const initialCard = visible.find(group => group.id === cardId)
+if (initialCard) startDeck(initialCard)
