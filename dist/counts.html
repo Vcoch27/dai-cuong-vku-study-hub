@@ -12,9 +12,13 @@
   <header><a href="/">← Ôn tập 7 chương</a><span>CNXH khoa học</span></header>
   <main>
     <h1>Số đếm cần nhớ</h1>
-    <p>Chọn một nhóm để xem từng ý. Bật “Che số” để tự nhớ trước khi mở.</p>
+    <p>Nhấn ☆ để lưu nhóm cần ôn trên trình duyệt này. Bật “Che số” để tự kiểm tra.</p>
     <input id="search" type="search" placeholder="Tìm 8 đặc trưng, 4 chức năng, tôn giáo…" aria-label="Tìm theo số hoặc từ khóa">
     <nav aria-label="Lọc theo chương"></nav>
+    <div class="saved-bar">
+      <button id="saved" aria-pressed="false"></button>
+      <span id="notice" role="status"></span>
+    </div>
     <div class="tools">
       <span id="total" role="status"></span>
       <label><input type="checkbox" id="hide"> Che số</label>

@@ -23,6 +23,27 @@ const expand = document.querySelector('#expand')
 const results = document.querySelector('#results')
 const clean = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('đ','d')
 let chapter = 0
+const savedFilter = document.querySelector('#saved')
+const notice = document.querySelector('#notice')
+const storageKey = 'cnxh-counts-saved-v1'
+let savedOnly = false
+let saved = new Set()
+try {
+  const ids = JSON.parse(localStorage.getItem(storageKey))
+  if (Array.isArray(ids)) saved = new Set(ids)
+} catch {
+  notice.textContent = 'Không đọc được danh sách đã lưu trên trình duyệt này.'
+}
+
+function updateSavedFilter() {
+  savedFilter.textContent = '★ Đã lưu (' + saved.size + ')'
+  savedFilter.setAttribute('aria-pressed', savedOnly)
+}
+
+savedFilter.onclick = () => {
+  savedOnly = !savedOnly
+  render()
+}
 
 function add(parent, tag, text) {
   const node = document.createElement(tag)
@@ -39,7 +60,40 @@ const filters = ['Tất cả', ...chapters].map((title, i) => {
 })
 
 function addGroup(section, group) {
-  const row = add(section, 'details')
+  const wrapper = add(section, 'div')
+  wrapper.className = 'group'
+  const row = add(wrapper, 'details')
+  row.open = expanded.has(group.id)
+  const star = add(wrapper, 'button')
+  function updateStar() {
+    const selected = saved.has(group.id)
+    star.textContent = selected ? '★' : '☆'
+    star.title = selected ? 'Bỏ lưu' : 'Lưu nhóm'
+    star.setAttribute('aria-label', 'Lưu nhóm ' + group.title)
+    star.setAttribute('aria-pressed', selected)
+  }
+  updateStar()
+  star.onclick = () => {
+    if (saved.has(group.id)) saved.delete(group.id)
+    else saved.add(group.id)
+    try {
+      localStorage.setItem(storageKey, JSON.stringify([...saved]))
+      notice.textContent = ''
+    } catch {
+      notice.textContent = 'Trình duyệt chặn lưu. Thay đổi chỉ có hiệu lực đến khi tải lại trang.'
+    }
+    if (savedOnly) {
+      const next = wrapper.nextElementSibling || wrapper.previousElementSibling
+      const nextId = next?.dataset.id
+      render()
+      const target = results.querySelector('[data-id="' + nextId + '"] button') || savedFilter
+      target.focus({preventScroll:true})
+    } else {
+      updateStar()
+      updateSavedFilter()
+    }
+  }
+  wrapper.dataset.id = group.id
   const summary = add(row, 'summary')
   add(summary, 'b', String(group.items.length))
   add(summary, 'span', group.title)
@@ -52,14 +106,21 @@ function addGroup(section, group) {
     link.target = '_blank'
     link.rel = 'noopener'
   }
-  row.ontoggle = updateExpand
+  row.ontoggle = () => {
+    if (!row.isConnected) return
+    if (row.open) expanded.add(group.id)
+    else expanded.delete(group.id)
+    updateExpand()
+  }
 }
 
+const expanded = new Set()
 function updateExpand() {
   expand.textContent = results.querySelector('details:not([open])') ? 'Mở tất cả' : 'Thu gọn'
 }
 
 function render() {
+  updateSavedFilter()
   filters.forEach((button,i) => button.setAttribute('aria-pressed', i === chapter))
   const terms = clean(search.value.trim()).split(/\s+/)
   results.replaceChildren()
@@ -68,7 +129,7 @@ function render() {
     const n = i + 1
     if (chapter && n !== chapter) return
     const matches = groups.filter(g => {
-      if (g.chapter !== n) return false
+      if (g.chapter !== n || (savedOnly && !saved.has(g.id))) return false
       const text = clean([g.title, ...g.items].join(' '))
       return terms.every(t => /^\d+$/.test(t) ? g.items.length === Number(t) || text.split(/\D+/).includes(t) : text.includes(t))
     })
@@ -80,7 +141,9 @@ function render() {
     if (reminders[n] && !hide.checked) add(section, 'aside', reminders[n])
     matches.forEach(group => addGroup(section, group))
   })
-  if (!total) add(results, 'p', 'Không có nhóm phù hợp. Thử rút ngắn từ khóa hoặc chọn Tất cả.')
+  if (!total) add(results, 'p', savedOnly && !saved.size
+    ? 'Bạn chưa lưu nhóm nào. Tắt bộ lọc “Đã lưu”, rồi nhấn ☆ bên cạnh nhóm muốn ôn.'
+    : 'Không có nhóm phù hợp. Thử đổi từ khóa hoặc bỏ bộ lọc.')
   document.querySelector('#total').textContent = total + ' nhóm'
   expand.disabled = !total
   updateExpand()
@@ -91,6 +154,7 @@ expand.onclick = () => {
   results.querySelectorAll('details').forEach(row => { row.open = open })
 }
 hide.onchange = () => {
+  expanded.clear()
   document.body.classList.toggle('hidden-counts', hide.checked)
   render()
 }
