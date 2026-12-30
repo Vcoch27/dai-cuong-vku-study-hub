@@ -103,6 +103,19 @@ for q in de.pop('quiz'):
     q['explanation']='Đáp án tham khảo theo bản tổng hợp của sinh viên. Chưa có khóa chấm chính thức.'
     questions.append(q)
 
+video=read('video50.json')
+video_file='Bo_50_Cau_Hoi_CNXHKH.pdf'
+with pymupdf.open(DOWNLOADS/video_file) as pdf:
+    for n,page in enumerate(pdf,1):
+        slides.append(dict(file=video_file,slide=n,text='',
+                           **preview(page,page.rect,2,f'video-{n}.webp')))
+# The first stem and part of option A were cut off in the original video.
+for n,q in enumerate(video[1:],2):
+    assert q['id']==f'video-{n}' and len(q['choices'])==4 and q['answer'] in range(4)
+    label=f'Đề 50 · Câu gốc {n}'
+    q['source']=dict(kind='video',file=video_file,label=label,page=q.pop('page'),related=[],evidence=label)
+    questions.append(q)
+
 assert len(set(q['id'] for q in questions))==len(questions)
 print(len(questions),len(slides))
 (OUT/'cnxh-data.json').write_text(json.dumps(dict(questionRevision='full-v1',questions=questions,

@@ -1,0 +1,700 @@
+[
+  {
+    "id": "video-1",
+    "question": "[Nội dung câu hỏi bị khuất ở đầu video]",
+    "choices": [
+      "[Bị khuất]... thước đo lao động",
+      "Thước đo lao động thực chất là thước đo quyền sở hữu tư bản",
+      "Thước đo lao động ngang nhau bảo đảm đáp ứng mọi nhu cầu",
+      "Thước đo lao động ngang nhau chưa bảo đảm bình đẳng về nhu cầu"
+    ],
+    "page": 1,
+    "answer": 3
+  },
+  {
+    "id": "video-2",
+    "question": "Người dân bầu đại biểu hội đồng nhân dân và trực tiếp biểu quyết một nội dung cộng đồng theo luật. Hai hoạt động thể hiện gì?",
+    "choices": [
+      "Lần lượt là dân chủ trực tiếp và dân chủ đại diện",
+      "Cả hai chỉ là dân chủ trực tiếp",
+      "Lần lượt là dân chủ đại diện và dân chủ trực tiếp",
+      "Cả hai chỉ là dân chủ đại diện"
+    ],
+    "page": 1,
+    "answer": 2,
+    "chapter": 4,
+    "explanation": "Bầu đại biểu là trao quyền cho người đại diện. Khi trực tiếp biểu quyết, người dân tự quyết định vấn đề chung."
+  },
+  {
+    "id": "video-3",
+    "question": "Chức năng nào của gia đình trực tiếp bảo đảm sự tiếp nối các thế hệ?",
+    "choices": [
+      "Chức năng thỏa mãn nhu cầu tâm lý",
+      "Chức năng nuôi dưỡng và giáo dục",
+      "Chức năng kinh tế và tiêu dùng",
+      "Chức năng tái sản xuất con người"
+    ],
+    "page": 1,
+    "answer": 3,
+    "chapter": 7,
+    "explanation": "Tái sản xuất con người giúp duy trì các thế hệ. Nuôi dưỡng và giáo dục giúp thế hệ mới trưởng thành."
+  },
+  {
+    "id": "video-4",
+    "question": "Một dự án nông nghiệp công nghệ cao có doanh nghiệp, nông dân và nhà khoa học tham gia nhưng lợi ích phân bổ thiếu công bằng. Điều kiện nào giúp củng cố liên minh?",
+    "choices": [
+      "Hài hòa lợi ích, phát huy thế mạnh và hợp tác thực chất",
+      "Giảm vai trò chuyên môn để hạn chế khác biệt về lợi ích",
+      "Phân chia thu nhập ngang nhau không phụ thuộc mức đóng góp",
+      "Ưu tiên lợi ích của bên sở hữu vốn để duy trì đầu tư"
+    ],
+    "page": 1,
+    "answer": 0,
+    "chapter": 5,
+    "explanation": "Liên minh bền vững khi mỗi bên phát huy thế mạnh và được hưởng lợi ích phù hợp với đóng góp của mình."
+  },
+  {
+    "id": "video-5",
+    "question": "Vì sao tính tổ chức, kỷ luật của công nhân có cơ sở khách quan trong nền đại công nghiệp?",
+    "choices": [
+      "Tính kỷ luật bắt nguồn từ sự đồng nhất về trình độ và thu nhập",
+      "Sản xuất tập thể và sự phối hợp giữa các khâu tạo cơ sở tổ chức",
+      "Tính kỷ luật hình thành chủ yếu từ cạnh tranh giữa các cá nhân",
+      "Tính kỷ luật bắt nguồn chủ yếu từ việc nắm giữ quyền lực chính trị"
+    ],
+    "page": 1,
+    "answer": 1,
+    "chapter": 2,
+    "explanation": "Trong sản xuất công nghiệp, công việc ở mỗi khâu phụ thuộc các khâu khác nên người lao động phải phối hợp và tuân thủ quy trình chung."
+  },
+  {
+    "id": "video-6",
+    "question": "Quá độ gián tiếp lên chủ nghĩa xã hội được đặt ra đối với những nước nào?",
+    "choices": [
+      "Các nước đã đạt giai đoạn cao của chủ nghĩa cộng sản",
+      "Các nước tư bản chủ nghĩa đã phát triển cao",
+      "Các nước chưa trải qua chủ nghĩa tư bản phát triển cao",
+      "Các nước đã hoàn thành xây dựng chủ nghĩa xã hội"
+    ],
+    "page": 2,
+    "answer": 2,
+    "chapter": 3,
+    "explanation": "Quá độ gián tiếp đặt ra với những nước chưa trải qua chủ nghĩa tư bản phát triển cao, còn phải xây dựng nhiều tiền đề vật chất cho chủ nghĩa xã hội."
+  },
+  {
+    "id": "video-7",
+    "question": "Phong trào công nhân đạt nhiều thỏa thuận tiền lương nhưng chưa có mục tiêu chính trị. Nhận định nào chính xác nhất?",
+    "choices": [
+      "Thắng lợi kinh tế đủ để chuyển phong trào sang đấu tranh chính trị tự giác",
+      "Thắng lợi kinh tế chưa bảo đảm sự trưởng thành chính trị tự giác",
+      "Đấu tranh kinh tế cần chấm dứt để chuyển sang đấu tranh chính trị",
+      "Thắng lợi kinh tế đã hoàn thành nhiệm vụ chính trị của phong trào"
+    ],
+    "page": 2,
+    "answer": 1,
+    "chapter": 2,
+    "explanation": "Thỏa thuận tiền lương thể hiện kết quả đấu tranh kinh tế. Sự tự giác chính trị đòi hỏi công nhân nhận thức được mục tiêu và lợi ích chung của giai cấp."
+  },
+  {
+    "id": "video-8",
+    "question": "Chủ nghĩa xã hội là giai đoạn nào của hình thái kinh tế – xã hội cộng sản chủ nghĩa?",
+    "choices": [
+      "Giai đoạn thấp của hình thái cộng sản chủ nghĩa",
+      "Giai đoạn cao của hình thái cộng sản chủ nghĩa",
+      "Giai đoạn chuyển tiếp trước chủ nghĩa tư bản",
+      "Giai đoạn phát triển cao của chủ nghĩa tư bản"
+    ],
+    "page": 2,
+    "answer": 0,
+    "chapter": 3,
+    "explanation": "Hình thái kinh tế – xã hội cộng sản chủ nghĩa gồm giai đoạn thấp là chủ nghĩa xã hội và giai đoạn cao là chủ nghĩa cộng sản."
+  },
+  {
+    "id": "video-9",
+    "question": "Cương lĩnh dân tộc của chủ nghĩa Mác – Lênin gồm những nội dung nào?",
+    "choices": [
+      "Bình đẳng dân tộc, đồng hóa văn hóa, phân lập công nhân",
+      "Thống nhất ngôn ngữ, đồng nhất tôn giáo, xóa bỏ bản sắc",
+      "Quyền tự quyết, ưu tiên dân tộc đông người, biệt lập kinh tế",
+      "Bình đẳng dân tộc, quyền tự quyết, liên hiệp công nhân các dân tộc"
+    ],
+    "page": 2,
+    "answer": 3,
+    "chapter": 6,
+    "explanation": "Ba nội dung kết hợp quyền bình đẳng, quyền tự quyết của các dân tộc và sự đoàn kết của công nhân thuộc mọi dân tộc."
+  },
+  {
+    "id": "video-10",
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam, khối liên minh cơ bản gồm những lực lượng nào?",
+    "choices": [
+      "Công nhân, nông dân và đội ngũ trí thức",
+      "Công nhân, doanh nhân và tầng lớp tiểu thương",
+      "Nông dân, tiểu thương và đội ngũ trí thức",
+      "Công nhân, địa chủ và đội ngũ doanh nhân"
+    ],
+    "page": 2,
+    "answer": 0,
+    "chapter": 5,
+    "explanation": "Công nhân, nông dân và trí thức là ba lực lượng cơ bản của khối liên minh trong thời kỳ quá độ ở Việt Nam."
+  },
+  {
+    "id": "video-11",
+    "question": "Nhà nước xã hội chủ nghĩa thực hiện những chức năng cơ bản nào xét theo tính chất quyền lực?",
+    "choices": [
+      "Chức năng trấn áp và điều tiết lưu thông hàng hóa",
+      "Chức năng phân phối và quản lý hoạt động đối ngoại",
+      "Chức năng trấn áp và tổ chức, xây dựng xã hội mới",
+      "Chức năng đối ngoại và tổ chức hoạt động thị trường"
+    ],
+    "page": 2,
+    "answer": 2,
+    "chapter": 4,
+    "explanation": "Xét theo tính chất quyền lực, nhà nước vừa trấn áp các lực lượng chống phá vừa tổ chức xây dựng xã hội mới. Đối nội và đối ngoại là cách phân loại theo phạm vi tác động."
+  },
+  {
+    "id": "video-12",
+    "question": "Một chương trình liên minh giữa công nhân, nông dân và trí thức chỉ hỗ trợ sản xuất mà không chú trọng giáo dục, đời sống văn hóa và sự tham gia chính trị. Chương trình này có hạn chế gì?",
+    "choices": [
+      "Chưa chuyển trọng tâm hợp tác kinh tế sang quản lý hành chính",
+      "Chưa kết hợp liên minh kinh tế, chính trị và văn hóa – xã hội",
+      "Chưa chuyển dịch toàn bộ lao động nông nghiệp sang công nghiệp",
+      "Chưa đồng nhất nghề nghiệp và trình độ của các lực lượng"
+    ],
+    "page": 3,
+    "answer": 1,
+    "chapter": 5,
+    "explanation": "Hỗ trợ sản xuất mới đáp ứng mặt kinh tế. Giáo dục và đời sống tinh thần thuộc mặt văn hóa – xã hội, còn quyền tham gia quyết định thuộc mặt chính trị."
+  },
+  {
+    "id": "video-13",
+    "question": "Theo lý luận Mác – Lênin, dân chủ với tư cách quyền lực thuộc về ai?",
+    "choices": [
+      "Tầng lớp quý tộc",
+      "Giới chủ sở hữu",
+      "Toàn thể nhân dân",
+      "Nhóm người cầm quyền"
+    ],
+    "page": 3,
+    "answer": 2,
+    "chapter": 4,
+    "explanation": "Xét trên phương diện quyền lực, nhân dân là chủ thể của quyền lực. Cơ quan đại diện được nhân dân ủy quyền."
+  },
+  {
+    "id": "video-14",
+    "question": "Giai cấp nào mang sứ mệnh lịch sử xóa bỏ chủ nghĩa tư bản, xây dựng chủ nghĩa xã hội theo chủ nghĩa Mác – Lênin?",
+    "choices": [
+      "Giai cấp địa chủ",
+      "Giai cấp tư sản",
+      "Giai cấp nông dân",
+      "Giai cấp công nhân"
+    ],
+    "page": 3,
+    "answer": 3,
+    "chapter": 2,
+    "explanation": "Địa vị của giai cấp công nhân trong nền đại công nghiệp và trong quan hệ sản xuất tư bản chủ nghĩa quy định sứ mệnh lịch sử của giai cấp này."
+  },
+  {
+    "id": "video-15",
+    "question": "Tác phẩm nào đánh dấu sự ra đời của chủ nghĩa xã hội khoa học?",
+    "choices": [
+      "Tuyên ngôn của Đảng Cộng sản",
+      "Tác phẩm Nhà nước và cách mạng",
+      "Tác phẩm Tư bản",
+      "Tác phẩm Chống Đuy-rinh"
+    ],
+    "page": 3,
+    "answer": 0,
+    "chapter": 1,
+    "explanation": "Tuyên ngôn của Đảng Cộng sản do C. Mác và Ph. Ăngghen soạn thảo, công bố năm 1848, đánh dấu sự ra đời của chủ nghĩa xã hội khoa học."
+  },
+  {
+    "id": "video-16",
+    "question": "Một cán bộ viện dẫn mục tiêu phục vụ nhân dân để bỏ qua thủ tục pháp luật. Cách đánh giá nào phù hợp với nhà nước pháp quyền xã hội chủ nghĩa?",
+    "choices": [
+      "Mục tiêu công vụ đúng có thể thay thế yêu cầu về thủ tục pháp luật",
+      "Mục tiêu phục vụ nhân dân phải gắn với tuân thủ pháp luật",
+      "Nghĩa vụ tuân thủ pháp luật của cán bộ phụ thuộc vào mục tiêu công vụ",
+      "Trách nhiệm giải trình chỉ phát sinh khi có thiệt hại vật chất"
+    ],
+    "page": 3,
+    "answer": 1,
+    "chapter": 4,
+    "explanation": "Trong nhà nước pháp quyền, cán bộ thực hiện quyền lực trong giới hạn thẩm quyền và theo trình tự pháp luật quy định, kể cả khi hướng tới lợi ích chung."
+  },
+  {
+    "id": "video-17",
+    "question": "Tiền đề lý luận trực tiếp của chủ nghĩa xã hội khoa học là gì?",
+    "choices": [
+      "Triết học thực chứng phương Tây",
+      "Kinh tế chính trị học cổ điển Anh",
+      "Triết học cổ điển Đức",
+      "Chủ nghĩa xã hội không tưởng phê phán"
+    ],
+    "page": 4,
+    "answer": 3,
+    "chapter": 1,
+    "explanation": "Chủ nghĩa xã hội không tưởng phê phán là tiền đề lý luận trực tiếp. C. Mác và Ph. Ăngghen kế thừa những giá trị tiến bộ và khắc phục các hạn chế của trào lưu này."
+  },
+  {
+    "id": "video-18",
+    "question": "Một chương trình bảo tồn văn hóa dân tộc yêu cầu giữ nguyên mọi tập tục, kể cả tập tục xâm hại quyền con người. Cách tiếp cận phù hợp là gì?",
+    "choices": [
+      "Bảo tồn tập tục theo nguyên trạng để duy trì bản sắc dân tộc",
+      "Giữ bản sắc tốt đẹp, loại bỏ hủ tục, bảo đảm quyền cá nhân",
+      "Thống nhất tập tục giữa các dân tộc để giảm khác biệt văn hóa",
+      "Đánh giá tập tục dựa chủ yếu vào mức độ phổ biến trong cộng đồng"
+    ],
+    "page": 4,
+    "answer": 1,
+    "chapter": 6,
+    "explanation": "Bảo tồn văn hóa cần tôn trọng bản sắc và quyền của từng người. Không phải tập tục nào cũng cần duy trì nguyên trạng."
+  },
+  {
+    "id": "video-19",
+    "question": "Một quốc gia tiếp thu công nghệ tư bản nhưng không xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa. Theo quan điểm của Đảng Cộng sản Việt Nam, điều này thể hiện gì?",
+    "choices": [
+      "Bỏ qua chế độ tư bản không phủ nhận thành tựu văn minh",
+      "Tiếp thu công nghệ tất yếu xác lập chế độ tư bản chủ nghĩa",
+      "Bỏ qua chế độ tư bản chỉ là rút ngắn công nghiệp hóa",
+      "Bỏ qua chế độ tư bản đòi hỏi loại bỏ kinh tế tư nhân"
+    ],
+    "page": 4,
+    "answer": 0,
+    "chapter": 3,
+    "explanation": "Bỏ qua chế độ tư bản chủ nghĩa vẫn cho phép tiếp thu các thành tựu khoa học, công nghệ mà nhân loại đã tạo ra dưới chế độ đó."
+  },
+  {
+    "id": "video-20",
+    "question": "Nội dung văn hóa – tư tưởng của sứ mệnh lịch sử giai cấp công nhân hướng đến điều gì?",
+    "choices": [
+      "Xây dựng hệ giá trị mới, khắc phục tư tưởng lạc hậu",
+      "Xây dựng quan hệ sở hữu phù hợp với sản xuất",
+      "Tổ chức quyền lực nhà nước và quản lý xã hội",
+      "Phát triển lực lượng sản xuất và nâng cao năng suất"
+    ],
+    "page": 4,
+    "answer": 0,
+    "chapter": 2,
+    "explanation": "Trên lĩnh vực văn hóa, tư tưởng, giai cấp công nhân góp phần xây dựng hệ giá trị mới và khắc phục những quan niệm lạc hậu."
+  },
+  {
+    "id": "video-21",
+    "question": "Gia đình hạt nhân tăng lên trong quá trình đô thị hóa, đồng thời nhu cầu chăm sóc người cao tuổi tăng. Định hướng nào phù hợp với xây dựng gia đình Việt Nam hiện nay?",
+    "choices": [
+      "Chuyển trách nhiệm chăm sóc người cao tuổi sang dịch vụ công",
+      "Kết hợp trách nhiệm liên thế hệ với dịch vụ chăm sóc xã hội",
+      "Khôi phục mô hình nhiều thế hệ như điều kiện bắt buộc chăm sóc",
+      "Xem quy mô gia đình thu nhỏ là căn cứ thay thế chức năng gia đình"
+    ],
+    "page": 4,
+    "answer": 1,
+    "chapter": 7,
+    "explanation": "Gia đình hạt nhân ít thế hệ cùng cư trú. Dịch vụ xã hội có thể hỗ trợ con cháu thực hiện trách nhiệm chăm sóc người cao tuổi."
+  },
+  {
+    "id": "video-22",
+    "question": "Điểm đặc thù trong quy luật ra đời của Đảng Cộng sản Việt Nam là gì?",
+    "choices": [
+      "Kết hợp phong trào công nhân với phong trào dân chủ tư sản và yêu nước",
+      "Kết hợp chủ nghĩa Mác – Lênin với phong trào nông dân và yêu nước",
+      "Kết hợp chủ nghĩa Mác – Lênin với phong trào công nhân và yêu nước",
+      "Kết hợp chủ nghĩa Mác – Lênin với phong trào công nhân và tiểu tư sản"
+    ],
+    "page": 5,
+    "answer": 2,
+    "chapter": 2,
+    "explanation": "Ngoài chủ nghĩa Mác – Lênin và phong trào công nhân, sự ra đời của Đảng Cộng sản Việt Nam còn gắn với phong trào yêu nước."
+  },
+  {
+    "id": "video-23",
+    "question": "Khi đánh giá đặc trưng phát triển con người trong xã hội xã hội chủ nghĩa Việt Nam, tiêu chí nào phản ánh đầy đủ nhất?",
+    "choices": [
+      "Có việc làm ổn định và thu nhập cao hơn mức trung bình",
+      "Ấm no, tự do, hạnh phúc và phát triển toàn diện",
+      "Có mức tiêu dùng cao và khả năng tiếp cận hàng hóa",
+      "Có thu nhập cao và khả năng tích lũy tài sản cá nhân"
+    ],
+    "page": 5,
+    "answer": 1,
+    "chapter": 3,
+    "explanation": "Mục tiêu phát triển con người bao gồm đời sống ấm no, tự do, hạnh phúc và điều kiện để mỗi người phát triển toàn diện."
+  },
+  {
+    "id": "video-24",
+    "question": "Một nước đã giành chính quyền nhưng cơ sở vật chất còn lạc hậu. Vì sao không thể coi nhiệm vụ xây dựng chủ nghĩa xã hội đã hoàn tất?",
+    "choices": [
+      "Cơ sở vật chất lạc hậu phủ nhận ý nghĩa của tiền đề chính trị",
+      "Giành chính quyền chỉ có ý nghĩa khi công nghiệp hóa đã hoàn thành",
+      "Thay đổi hình thức sở hữu đủ để hoàn thành cải biến xã hội",
+      "Tiền đề chính trị cần đi cùng xây dựng cơ sở vật chất và cải biến xã hội"
+    ],
+    "page": 5,
+    "answer": 3,
+    "chapter": 3,
+    "explanation": "Giành chính quyền tạo tiền đề chính trị. Xây dựng cơ sở vật chất và cải biến các quan hệ xã hội cần một quá trình lâu dài."
+  },
+  {
+    "id": "video-25",
+    "question": "Cương lĩnh năm 1991 và Cương lĩnh bổ sung, phát triển năm 2011 lần lượt xác định bao nhiêu đặc trưng của xã hội xã hội chủ nghĩa ở Việt Nam?",
+    "choices": [
+      "Bảy và tám",
+      "Sáu và tám",
+      "Sáu và bảy",
+      "Tám và sáu"
+    ],
+    "page": 5,
+    "answer": 1,
+    "chapter": 3,
+    "explanation": "Cương lĩnh năm 1991 xác định sáu đặc trưng. Cương lĩnh bổ sung, phát triển năm 2011 xác định tám đặc trưng."
+  },
+  {
+    "id": "video-26",
+    "question": "Một cơ quan cho rằng quyền lực nhà nước thống nhất nên không cần kiểm soát giữa các cơ quan. Theo nguyên tắc nhà nước pháp quyền Việt Nam, nhận định nào đúng?",
+    "choices": [
+      "Kiểm soát quyền lực đòi hỏi các cơ quan độc lập hoàn toàn với nhau",
+      "Quyền lực thống nhất cần phân công, phối hợp và kiểm soát",
+      "Phối hợp quyền lực giữa các cơ quan đủ để thay thế cơ chế kiểm soát",
+      "Quyền lực thống nhất đòi hỏi tập trung mọi chức năng vào một cơ quan"
+    ],
+    "page": 5,
+    "answer": 1,
+    "chapter": 4,
+    "explanation": "Quyền lực nhà nước thống nhất đi cùng phân công, phối hợp và kiểm soát giữa các cơ quan thực hiện quyền lập pháp, hành pháp và tư pháp."
+  },
+  {
+    "id": "video-27",
+    "question": "Đặc điểm kinh tế của thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+    "choices": [
+      "Nền kinh tế không có trao đổi hàng hóa",
+      "Nền kinh tế tồn tại nhiều thành phần",
+      "Nền kinh tế chỉ có sở hữu nhà nước",
+      "Nền kinh tế chủ yếu tự cấp tự túc"
+    ],
+    "page": 6,
+    "answer": 1,
+    "chapter": 3,
+    "explanation": "Nhiều hình thức sở hữu cùng tồn tại trong thời kỳ quá độ, tạo cơ sở cho nền kinh tế nhiều thành phần."
+  },
+  {
+    "id": "video-28",
+    "question": "Nhân tố chủ quan quan trọng nhất bảo đảm giai cấp công nhân thực hiện thắng lợi sứ mệnh lịch sử là gì?",
+    "choices": [
+      "Sự vận động của quan hệ sản xuất",
+      "Sự xã hội hóa của nền sản xuất",
+      "Sự phát triển của lực lượng sản xuất",
+      "Sự lãnh đạo của Đảng Cộng sản"
+    ],
+    "page": 6,
+    "answer": 3,
+    "chapter": 2,
+    "explanation": "Đảng Cộng sản là đội tiên phong chính trị, tổ chức và lãnh đạo giai cấp công nhân thực hiện sứ mệnh lịch sử."
+  },
+  {
+    "id": "video-29",
+    "question": "Đời sống tư tưởng và văn hóa trong thời kỳ quá độ lên chủ nghĩa xã hội có đặc điểm gì?",
+    "choices": [
+      "Nhiều tư tưởng và giá trị văn hóa cùng tồn tại",
+      "Hệ giá trị mới hình thành không cần kế thừa văn hóa",
+      "Hệ tư tưởng cũ biến mất ngay khi giành chính quyền",
+      "Các hình thức sinh hoạt văn hóa trở nên đồng nhất"
+    ],
+    "page": 6,
+    "answer": 0,
+    "chapter": 3,
+    "explanation": "Việc hình thành hệ tư tưởng và văn hóa mới diễn ra dần dần trong khi các giá trị và quan niệm cũ vẫn còn tồn tại."
+  },
+  {
+    "id": "video-30",
+    "question": "Đối tượng nghiên cứu đặc thù của chủ nghĩa xã hội khoa học là gì?",
+    "choices": [
+      "Quy luật hình thành và vận động của giá trị hàng hóa",
+      "Quy luật chính trị – xã hội của quá trình đi lên chủ nghĩa cộng sản",
+      "Quy luật chung của tự nhiên, xã hội và tư duy",
+      "Quy luật kinh tế của các phương thức sản xuất"
+    ],
+    "page": 6,
+    "answer": 1,
+    "chapter": 1,
+    "explanation": "Chủ nghĩa xã hội khoa học tập trung nghiên cứu các quy luật chính trị – xã hội của quá trình hình thành và phát triển hình thái kinh tế – xã hội cộng sản chủ nghĩa."
+  },
+  {
+    "id": "video-31",
+    "question": "Một chương trình phát triển công nhân chỉ tăng số lượng tuyển dụng, không nâng cao tay nghề và ý thức chính trị. Hạn chế chủ yếu là gì?",
+    "choices": [
+      "Chưa bảo đảm tỷ trọng công nhân tương ứng với quy mô dân số",
+      "Chưa chuyển trọng tâm tuyển dụng sang đào tạo đội ngũ quản lý",
+      "Chưa kết hợp phát triển số lượng với nâng cao chất lượng công nhân",
+      "Chưa chuyển trọng tâm đào tạo nghề sang đào tạo chính trị"
+    ],
+    "page": 6,
+    "answer": 2,
+    "chapter": 2,
+    "explanation": "Số lượng tuyển dụng phản ánh quy mô. Trình độ chuyên môn, kỹ năng nghề nghiệp và bản lĩnh chính trị phản ánh chất lượng đội ngũ công nhân."
+  },
+  {
+    "id": "video-32",
+    "question": "Một học thuyết phê phán bất công tư bản nhưng chỉ trông chờ vào lòng tốt của người giàu. Hạn chế căn bản theo chủ nghĩa xã hội khoa học là gì?",
+    "choices": [
+      "Chưa xác định được hình thức quản lý kinh tế trong xã hội mới",
+      "Chưa xác định được nguyên tắc phân phối sản phẩm trong xã hội mới",
+      "Chưa phân tích đầy đủ cơ chế hình thành thu nhập của nhà tư bản",
+      "Chưa phát hiện quy luật xã hội và lực lượng cải biến cách mạng"
+    ],
+    "page": 7,
+    "answer": 3,
+    "chapter": 1,
+    "explanation": "Trông chờ vào thiện chí của người có quyền lực là hạn chế của chủ nghĩa xã hội không tưởng. Muốn cải biến xã hội cần nhận diện quy luật và lực lượng thực hiện."
+  },
+  {
+    "id": "video-33",
+    "question": "Một chính sách áp đặt quan hệ sản xuất mới vượt xa trình độ lực lượng sản xuất. Theo quan điểm duy vật lịch sử, cần điều chỉnh theo hướng nào?",
+    "choices": [
+      "Duy trì quan hệ sản xuất hiện có bất kể trình độ lực lượng sản xuất",
+      "Điều chỉnh quan hệ sản xuất phù hợp và thúc đẩy lực lượng sản xuất",
+      "Tách cải cách quan hệ sản xuất khỏi phát triển lực lượng sản xuất",
+      "Đồng nhất quan hệ sở hữu trước khi phát triển lực lượng sản xuất"
+    ],
+    "page": 7,
+    "answer": 1,
+    "chapter": 3,
+    "explanation": "Quan hệ sản xuất phải phù hợp với trình độ phát triển của lực lượng sản xuất để tạo điều kiện cho sản xuất phát triển."
+  },
+  {
+    "id": "video-34",
+    "question": "Vì sao cơ cấu xã hội – giai cấp giữ vị trí quan trọng trong cơ cấu xã hội?",
+    "choices": [
+      "Gắn với quan hệ dân cư, độ tuổi và phân bố địa lý",
+      "Gắn với phân bố nghề nghiệp nhưng độc lập với cơ cấu kinh tế",
+      "Gắn với sở hữu, quản lý và phân phối, chi phối các quan hệ xã hội",
+      "Gắn với quan hệ văn hóa, tín ngưỡng và truyền thống dân tộc"
+    ],
+    "page": 7,
+    "answer": 2,
+    "chapter": 5,
+    "explanation": "Vị trí của các giai cấp trong quan hệ sở hữu, quản lý và phân phối ảnh hưởng trực tiếp đến lợi ích và các quan hệ khác trong xã hội."
+  },
+  {
+    "id": "video-35",
+    "question": "Vợ chồng cùng đi làm nhưng một người phải đảm nhận toàn bộ việc chăm sóc không được trả công. Giải pháp nào phù hợp với bình đẳng gia đình?",
+    "choices": [
+      "Phân chia mọi công việc giống nhau bất kể hoàn cảnh cá nhân",
+      "Chia sẻ thu nhập nhưng giữ phân công công việc theo giới",
+      "Chia sẻ trách nhiệm chăm sóc và quyền quyết định trong gia đình",
+      "Phân chia quyền quyết định tương ứng với thu nhập bằng tiền"
+    ],
+    "page": 7,
+    "answer": 2,
+    "chapter": 7,
+    "explanation": "Bình đẳng vợ chồng thể hiện trong cả quyền quyết định và việc phân chia trách nhiệm chăm sóc, kể cả công việc không có thu nhập."
+  },
+  {
+    "id": "video-36",
+    "question": "Khi nghiên cứu một mô hình xã hội chủ nghĩa, cách tiếp cận nào phù hợp với phương pháp lịch sử – logic?",
+    "choices": [
+      "Phân tích điều kiện lịch sử và khái quát các mối liên hệ bản chất",
+      "Xuất phát từ mô hình lý tưởng để giải thích mọi điều kiện lịch sử",
+      "Khái quát quy luật chung bằng cách loại bỏ mọi khác biệt lịch sử",
+      "Tái hiện trình tự sự kiện và lấy trình tự đó thay cho phân tích bản chất"
+    ],
+    "page": 7,
+    "answer": 0,
+    "chapter": 1,
+    "explanation": "Phương pháp lịch sử xem xét hoàn cảnh và quá trình phát triển cụ thể. Phương pháp lôgíc làm rõ những mối liên hệ bản chất của quá trình đó."
+  },
+  {
+    "id": "video-37",
+    "question": "Một gia đình có thu nhập cao nhưng cha mẹ phó mặc toàn bộ việc hình thành nhân cách con cho nhà trường. Hạn chế chủ yếu là gì?",
+    "choices": [
+      "Chưa thực hiện đầy đủ chức năng nuôi dưỡng và giáo dục",
+      "Chưa thực hiện đầy đủ chức năng tái sản xuất con người",
+      "Chưa thực hiện đầy đủ chức năng thỏa mãn nhu cầu tâm lý",
+      "Chưa thực hiện đầy đủ chức năng kinh tế và tiêu dùng"
+    ],
+    "page": 8,
+    "answer": 0,
+    "chapter": 7,
+    "explanation": "Bảo đảm thu nhập đáp ứng nhu cầu vật chất. Cha mẹ còn có trách nhiệm giáo dục và đồng hành trong quá trình hình thành nhân cách của con."
+  },
+  {
+    "id": "video-38",
+    "question": "Một doanh nghiệp tự động hóa mạnh, công nhân chuyển sang giám sát hệ thống số. Căn cứ nào phù hợp nhất để đánh giá sự biến đổi của giai cấp công nhân?",
+    "choices": [
+      "Xét mức thu nhập và khả năng tiêu dùng của người lao động",
+      "Xét trình độ chuyên môn và bằng cấp của người lao động",
+      "Xét tính chất lao động công nghiệp và địa vị trong quan hệ sản xuất",
+      "Xét tỷ lệ lao động thủ công trong toàn bộ quá trình sản xuất"
+    ],
+    "page": 8,
+    "answer": 2,
+    "chapter": 2,
+    "explanation": "Tự động hóa thay đổi phương thức thao tác. Để xác định vị trí giai cấp cần xét cả tính chất lao động công nghiệp và quan hệ của người lao động với tư liệu sản xuất."
+  },
+  {
+    "id": "video-39",
+    "question": "Chuyển dịch cơ cấu kinh tế làm xuất hiện nhiều nhóm nghề nghiệp và thay đổi vị trí của các tầng lớp. Nhận định nào phù hợp?",
+    "choices": [
+      "Biến đổi nghề nghiệp luôn đồng nghĩa với hình thành giai cấp mới",
+      "Biến đổi dân số là nguyên nhân duy nhất của biến đổi giai cấp",
+      "Biến đổi cơ cấu kinh tế không làm thay đổi vị trí các giai cấp",
+      "Biến đổi cơ cấu giai cấp gắn với biến đổi cơ cấu kinh tế"
+    ],
+    "page": 8,
+    "answer": 3,
+    "chapter": 5,
+    "explanation": "Sự thay đổi cơ cấu ngành và nghề nghiệp làm biến đổi quy mô, vị trí và quan hệ giữa các giai cấp, tầng lớp."
+  },
+  {
+    "id": "video-40",
+    "question": "Một người có tín ngưỡng tham gia hoạt động từ thiện hợp pháp, trong khi người khác lợi dụng danh nghĩa tôn giáo để trục lợi trái pháp luật. Nguyên tắc xử lý phù hợp là gì?",
+    "choices": [
+      "Áp dụng cùng biện pháp xử lý cho mọi hoạt động tôn giáo",
+      "Miễn trách nhiệm pháp lý cho hành vi mang danh nghĩa tôn giáo",
+      "Phân biệt tín ngưỡng chính đáng với hành vi lợi dụng tôn giáo",
+      "Đánh giá hoạt động tôn giáo dựa chủ yếu vào quy mô tham gia"
+    ],
+    "page": 8,
+    "answer": 2,
+    "chapter": 6,
+    "explanation": "Cần phân biệt việc thực hành tín ngưỡng hợp pháp với hành vi lợi dụng danh nghĩa tôn giáo để gây hại."
+  },
+  {
+    "id": "video-41",
+    "question": "Chế độ hôn nhân tiến bộ trong xây dựng gia đình xã hội chủ nghĩa bao gồm nội dung nào?",
+    "choices": [
+      "Hôn nhân bình đẳng, tự nguyện nhưng không cần bảo đảm pháp lý",
+      "Hôn nhân một vợ một chồng, do gia đình định thay cá nhân",
+      "Hôn nhân tự nguyện, quyền quyết định phụ thuộc vào thu nhập",
+      "Hôn nhân tự nguyện, một vợ một chồng, bình đẳng, hợp pháp"
+    ],
+    "page": 8,
+    "answer": 3,
+    "chapter": 7,
+    "explanation": "Hôn nhân tiến bộ dựa trên sự tự nguyện, một vợ một chồng, bình đẳng giữa vợ chồng và sự bảo đảm về pháp lý."
+  },
+  {
+    "id": "video-42",
+    "question": "Nội dung kinh tế của liên minh công nhân – nông dân – trí thức có vai trò gì?",
+    "choices": [
+      "Tạo cơ sở vật chất bằng cách đồng nhất nghề nghiệp các lực lượng",
+      "Tạo cơ sở vật chất cho liên minh trên các lĩnh vực khác",
+      "Tạo cơ sở vật chất nhưng chỉ sau khi hoàn thành quá độ",
+      "Tạo cơ sở vật chất để thay thế liên minh chính trị và văn hóa"
+    ],
+    "page": 9,
+    "answer": 1,
+    "chapter": 5,
+    "explanation": "Liên minh kinh tế tạo nguồn lực vật chất để các lực lượng tham gia hợp tác bền vững trên lĩnh vực chính trị và văn hóa – xã hội."
+  },
+  {
+    "id": "video-43",
+    "question": "Một nhóm viện dẫn quyền dân tộc tự quyết để khẳng định mọi dân tộc bắt buộc phải thành lập quốc gia riêng. Nhận định nào đúng theo lý luận Mác – Lênin?",
+    "choices": [
+      "Quyền tự quyết đồng nghĩa với nghĩa vụ thành lập quốc gia riêng",
+      "Quyền tự quyết bao gồm phân lập hoặc tự nguyện liên hiệp",
+      "Quyền tự quyết chỉ bao gồm lựa chọn chính sách phát triển kinh tế",
+      "Quyền tự quyết đòi hỏi các dân tộc phải liên hiệp với nhau"
+    ],
+    "page": 9,
+    "answer": 1,
+    "chapter": 6,
+    "explanation": "Quyền tự quyết cho phép dân tộc lựa chọn con đường phát triển, bao gồm quyền phân lập hoặc tự nguyện liên hiệp với dân tộc khác."
+  },
+  {
+    "id": "video-44",
+    "question": "Nguồn gốc của tôn giáo theo chủ nghĩa Mác – Lênin được xem xét trên những phương diện nào?",
+    "choices": [
+      "Tự nhiên, văn hóa, pháp luật và truyền thống",
+      "Kinh tế, chính trị, pháp luật và tổ chức giáo hội",
+      "Tự nhiên, kinh tế, truyền thống và tổ chức xã hội",
+      "Tự nhiên, kinh tế – xã hội, nhận thức và tâm lý"
+    ],
+    "page": 9,
+    "answer": 3,
+    "chapter": 6,
+    "explanation": "Nguồn gốc tôn giáo gắn với điều kiện tự nhiên, hoàn cảnh kinh tế – xã hội, giới hạn nhận thức và nhu cầu tâm lý của con người."
+  },
+  {
+    "id": "video-45",
+    "question": "Một địa phương công khai dự thảo chính sách nhưng không tiếp nhận hoặc phản hồi ý kiến người dân. Hạn chế về thực hành dân chủ là gì?",
+    "choices": [
+      "Quyền tham gia đòi hỏi mọi quyết định được nhất trí tuyệt đối",
+      "Quyền góp ý phải đi kèm quyền trực tiếp điều hành cơ quan",
+      "Công khai thông tin có thể thay thế cơ chế tham gia ý kiến",
+      "Công khai cần đi cùng cơ chế tham gia và giải trình"
+    ],
+    "page": 9,
+    "answer": 3,
+    "chapter": 4,
+    "explanation": "Công khai thông tin là bước đầu. Người dân cần có cơ hội đóng góp ý kiến và biết cơ quan có thẩm quyền tiếp thu, giải trình ra sao."
+  },
+  {
+    "id": "video-46",
+    "question": "Nguyên tắc nào phù hợp khi giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "choices": [
+      "Bảo đảm tự do tín ngưỡng cho người theo tôn giáo",
+      "Tôn trọng tự do tín ngưỡng và không tín ngưỡng",
+      "Khắc phục ảnh hưởng tôn giáo bằng biện pháp hành chính",
+      "Đánh giá sinh hoạt tôn giáo chủ yếu theo tiêu chí chính trị"
+    ],
+    "page": 9,
+    "answer": 1,
+    "chapter": 6,
+    "explanation": "Tự do tín ngưỡng bao gồm quyền lựa chọn theo hoặc không theo tôn giáo. Cả hai lựa chọn đều cần được tôn trọng."
+  },
+  {
+    "id": "video-47",
+    "question": "Nền dân chủ xã hội chủ nghĩa có bản chất chính trị như thế nào?",
+    "choices": [
+      "Mang bản chất công nhân, tính nhân dân và tính dân tộc",
+      "Mang tính nhân dân rộng rãi và không có bản chất giai cấp",
+      "Mang bản chất giai cấp công nhân nhưng không có tính dân tộc",
+      "Mang tính dân tộc sâu sắc nhưng không có tính nhân dân"
+    ],
+    "page": 10,
+    "answer": 0,
+    "chapter": 4,
+    "explanation": "Nền dân chủ xã hội chủ nghĩa mang bản chất giai cấp công nhân, đồng thời có tính nhân dân rộng rãi và tính dân tộc sâu sắc."
+  },
+  {
+    "id": "video-48",
+    "question": "Đặc điểm nào phản ánh địa vị kinh tế của công nhân trong chủ nghĩa tư bản?",
+    "choices": [
+      "Không sở hữu tư liệu sản xuất chủ yếu, bán sức lao động",
+      "Thu nhập chủ yếu từ quyền sở hữu tư bản",
+      "Sở hữu tư liệu sản xuất chủ yếu và thuê lao động",
+      "Sản xuất độc lập bằng tư liệu sản xuất của mình"
+    ],
+    "page": 10,
+    "answer": 0,
+    "chapter": 2,
+    "explanation": "Trong quan hệ sản xuất tư bản chủ nghĩa, công nhân không sở hữu những tư liệu sản xuất chủ yếu nên phải bán sức lao động."
+  },
+  {
+    "id": "video-49",
+    "question": "Trong điều kiện Việt Nam, việc đẩy mạnh công nghiệp hóa gắn với xây dựng giai cấp công nhân có ý nghĩa nào?",
+    "choices": [
+      "Phát triển quy mô công nghiệp chủ yếu bằng lao động giản đơn",
+      "Phát triển cơ sở vật chất và lực lượng thực hiện sứ mệnh lịch sử",
+      "Phát triển cơ sở vật chất để thay thế nhiệm vụ xây dựng tổ chức chính trị",
+      "Phát triển công nghiệp như tiêu chí duy nhất của tiến bộ xã hội"
+    ],
+    "page": 10,
+    "answer": 1,
+    "chapter": 2,
+    "explanation": "Công nghiệp hóa vừa phát triển cơ sở vật chất của xã hội vừa tạo điều kiện phát triển đội ngũ công nhân thực hiện sứ mệnh lịch sử."
+  },
+  {
+    "id": "video-50",
+    "question": "Một chính sách cấp nguồn lực như nhau cho mọi vùng dân tộc dù điều kiện phát triển rất chênh lệch. Cách tiếp cận nào phù hợp với bình đẳng dân tộc thực chất?",
+    "choices": [
+      "Phân bổ nguồn lực bằng nhau không xét điều kiện từng vùng",
+      "Thay thế quyền bình đẳng bằng ưu tiên lâu dài cho một dân tộc",
+      "Ưu tiên vùng phát triển cao nhằm tối đa hóa hiệu quả đầu tư",
+      "Bảo đảm quyền bình đẳng và hỗ trợ thu hẹp chênh lệch phát triển"
+    ],
+    "page": 10,
+    "answer": 3,
+    "chapter": 6,
+    "explanation": "Khi điều kiện xuất phát khác nhau, hỗ trợ phù hợp với nhu cầu của từng vùng giúp thu hẹp khoảng cách và bảo đảm cơ hội phát triển bình đẳng."
+  }
+]

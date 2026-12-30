@@ -844,7 +844,7 @@ console.log('PASS: revised syllabus preserves retained progress, isolates old te
  full.click('[data-answer]',String(full.api.current().answer));
  assert(full.html.includes('Mở Google Docs'));
  const images=new Map(data.slidePages.map(p=>[p.file+'::'+p.slide,p.image]));
- assert.equal(images.size,529);
+ assert.equal(images.size,539);
  for(const q of data.questions){
   assert(q.choices[q.answer]);
   if(q.source.kind==='doc')continue;
@@ -902,7 +902,7 @@ console.log('PASS: revised syllabus preserves retained progress, isolates old te
 
 {
  const {questions}=JSON.parse(await fs.readFile(new URL('../dist/cnxh-data.json',import.meta.url),'utf8'));
- const practice=questions.filter(q=>['doc','slide','de'].includes(q.source.kind));
+ const practice=questions.filter(q=>['doc','slide','de','video'].includes(q.source.kind));
  for(const q of practice){
   assert.doesNotMatch(q.question,/slide|tài liệu|ghi chú|bài giảng|bản tổng hợp|ghi chép|sơ đồ|biểu đồ|theo bảng|trong bảng|trong bài\b|cuối chương|theo mục \d|trong mục \d|theo phần /iu,q.id);
  }
@@ -930,4 +930,20 @@ console.log('PASS: revised syllabus preserves retained progress, isolates old te
  assert(page.html.includes('Cần đối chiếu (97)'));
  assert.equal(page.api.overall(),1);
  console.log('PASS: TDMU source positions, practice, evidence, short answers and ungraded review');
+}
+
+{
+ const data=JSON.parse(await fs.readFile(new URL('../dist/cnxh-data.json',import.meta.url),'utf8'));
+ const page=await boot({},{course:'full',data,query:'?track=video'});
+ const items=page.api.visibleQuestions();
+ assert.equal(items.length,49);
+ assert.equal(new Set(items.map(q=>q.chapter)).size,7);
+ assert(items.every((q,i)=>q.id==='video-'+(i+2)&&q.choices.length===4&&q.choices[q.answer]&&q.explanation));
+ assert(!page.html.includes('data-slide-open'));
+ page.click('[data-answer]','2');
+ assert(page.html.includes('Bo_50_Cau_Hoi_CNXHKH.pdf::1'));
+ page.click('[data-mode]','reader');
+ assert(page.html.includes('Câu gốc 1 · Không tính điểm'));
+ assert.equal(page.api.overall(),1);
+ console.log('PASS: 49 graded video questions, 7 chapters, incomplete first item only in reader');
 }

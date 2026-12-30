@@ -316,3 +316,6 @@
 }
 .reader-item .de-open{margin:0 6px 12px 14px}
 .de-caption{margin:0 0 10px;color:#526780;font-size:12px;line-height:1.5}
+@media(max-width:720px){
+ .sidebar .cnxh-tracks .source-card:last-child:nth-child(odd){grid-column:1/-1}
+}

@@ -11,6 +11,7 @@ const cnxhTracks = {
  slide:['Slide bài giảng','269 slide · 7 chương'],
  pdf:['Đề tổng hợp','Chương 2, 3, 4 và 6'],
  de:['Đề TDMU','Thủ Dầu Một · 7 chương'],
+ video:['Đề 50 câu','Đề trực tuyến · 49 câu chấm điểm'],
 };
 const letters = ['A','B','C','D','E'];
 const raw = await fetch(isBank ? '/hcm-bank-data.json' : isHcm ? '/hcm-data.json' : fullCourse ? '/cnxh-data.json' : '/data.json').then(r => { if(!r.ok) throw Error('Không tải được học liệu'); return r.json(); });
@@ -37,8 +38,9 @@ let slideViewer=null,slideZoom=1;
 const storageKey = `dai-cuong-${isBank?'hcm-bank':isHcm?'hcm':'cnxh'}-${raw.questionRevision || 'v1'}`;
 let stored = {}, previous = {};
 try { stored = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch {}
-if(fullCourse&&window.location.search.slice(1).split('&').includes('track=de')&&stored.source!=='de'){
- Object.assign(stored,{source:'de',chapter:0,index:stored.study?.slots?.['de/0']?.index||0,mode:'quiz',review:'all',search:'',reviewIds:null});
+const linkedPractice=fullCourse&&['de','video'].find(kind=>window.location.search.slice(1).split('&').includes('track='+kind));
+if(linkedPractice&&stored.source!==linkedPractice){
+ Object.assign(stored,{source:linkedPractice,chapter:0,index:stored.study?.slots?.[linkedPractice+'/0']?.index||0,mode:'quiz',review:'all',search:'',reviewIds:null});
 }
 const linkedSet=isBank && raw.sets.find(set=>set.period==='final' && window.location.search.replace(/^\?/,'').split('&').includes('set='+set.id));
 if(linkedSet && stored.bankScope!==linkedSet.id){
@@ -548,7 +550,7 @@ function practiceChoice(q,i){
  return 'Các phương án '+labels+(/và nâng cao/.test(choice)?' và nâng cao trình độ học vấn':'');
 }
 function shufflePractice(q){
- if(['pdf','de'].includes(q.source.kind))return;
+ if(['pdf','de','video'].includes(q.source.kind))return;
  if(!q.finalExam&&q.choices.some(c=>/\b[A-D]\s*(?:,|và|hoặc)\s*[A-D]\b|phương án trên/i.test(c))){delete state.practiceOrders[q.id];return;}
  if(!q||!Number.isInteger(q.answer)||q.choices.length<2)return;
  const previous=practiceOrder(q),oldPosition=previous.indexOf(q.answer),order=previous.slice();
@@ -813,7 +815,7 @@ function render({position='preserve',resetEvidence=false,keepSearch=false,practi
    ${Object.entries(chapters).map(([k,v])=>`<button class="chapter-btn ${state.chapter===Number(k)?'active':''}" data-chapter="${k}"><span>${k}. ${escapeHtml(v)}</span><span>${sourceQuestions().filter(x=>x.chapter===Number(k)).length}</span></button>`).join('')}</div>`}
    ${state.mode==='exam'?'':`${!isBank&&all.length?`<select class="mobile-chapter" aria-label="Chọn chương"><option value="0">Tất cả chương</option>${Object.keys(chapters).map(k=>`<option value="${k}" ${state.chapter===Number(k)?'selected':''}>Chương ${k}</option>`).join('')}</select>`:''}
    <input class="search" type="search" placeholder="Tìm ${state.mode==='reader'?'học liệu':'câu hỏi'}…" value="${escapeHtml(state.mode==='reader'?readerSearch:state.search)}" aria-label="Tìm kiếm" ${isHcm&&!all.length?'disabled':''}>`}
-   <p class="side-note">${isBank?'Câu xuất hiện ở nhiều tập dùng chung một tiến trình. Câu cần đối chiếu và tự luận không tính vào số trắc nghiệm đã làm.':raw.theoryNotes?escapeHtml(state.mode==='exam'?'Mỗi đề có 30 câu trong 15 phút. Nộp bài để xem giải thích và đối chiếu.':theoryFocus[state.chapter]):isHcm?'Nội dung được bổ sung theo từng chương. Tiến trình, câu đã lưu và kết quả làm bài được giữ riêng cho môn này.':fullCourse?(state.source==='de'?'Đáp án tham khảo từ bản tổng hợp sinh viên. Mở Hỏi đáp để xem câu trả lời ngắn và các câu cần đối chiếu.':state.source==='pdf'?'Đáp án tham khảo theo bản quét. Trang 18 trống, thiếu câu 12–14 phần 4.1.':'Chọn Đọc học liệu để xem nội dung từng chương. Sau khi trả lời, bạn có thể mở nguồn ngay bên cạnh.'):'Làm hết phần ghi chú trước khi chuyển sang slide. Tám đề giữa kỳ có đồng hồ 15 phút và chấm sau khi nộp.'}</p>
+   <p class="side-note">${isBank?'Câu xuất hiện ở nhiều tập dùng chung một tiến trình. Câu cần đối chiếu và tự luận không tính vào số trắc nghiệm đã làm.':raw.theoryNotes?escapeHtml(state.mode==='exam'?'Mỗi đề có 30 câu trong 15 phút. Nộp bài để xem giải thích và đối chiếu.':theoryFocus[state.chapter]):isHcm?'Nội dung được bổ sung theo từng chương. Tiến trình, câu đã lưu và kết quả làm bài được giữ riêng cho môn này.':fullCourse?(state.source==='video'?'Câu 1 bị cắt trong video. Mở Đọc học liệu để xem bản gốc. Đáp án tham khảo theo PDF.':state.source==='de'?'Đáp án tham khảo từ bản tổng hợp sinh viên. Mở Hỏi đáp để xem câu trả lời ngắn và các câu cần đối chiếu.':state.source==='pdf'?'Đáp án tham khảo theo bản quét. Trang 18 trống, thiếu câu 12–14 phần 4.1.':'Chọn Đọc học liệu để xem nội dung từng chương. Sau khi trả lời, bạn có thể mở nguồn ngay bên cạnh.'):'Làm hết phần ghi chú trước khi chuyển sang slide. Tám đề giữa kỳ có đồng hồ 15 phút và chấm sau khi nộp.'}</p>
   </aside>
   <main class="main"><div class="eyebrow">${isBank?'Tư tưởng Hồ Chí Minh · Ngân hàng riêng':isHcm?'Tư tưởng Hồ Chí Minh · Học theo bài giảng':fullCourse?'Ôn tập · 7 chương':'Ôn thi giữa kỳ · Trắc nghiệm'}</div><h1 class="page-title">${state.mode==='exam'?(raw.theoryNotes?'Đề ôn tập':'Đề giữa kỳ'):sourceName}</h1><p class="intro">${isBank?'Luyện toàn bộ không lặp câu hoặc chọn đúng tập, nhóm trong tài liệu của bạn.':isHcm?'Học theo từng ý, luyện câu hỏi và đối chiếu nội dung gốc ngay bên cạnh.':fullCourse?cnxhTracks[state.source][1]:state.mode==='exam'?'Tám đề 30 câu, 15 phút mỗi đề. Đáp án và nguồn chỉ hiện sau khi nộp bài.':state.source==='doc'?'Ưu tiên toàn bộ nội dung tài liệu ghi chú. Mỗi đáp án đều có đoạn nguồn đối chiếu.':'Các ý chính từ bốn bộ slide, gồm cả những nội dung đã gặp trong ghi chú để luyện thêm một lượt.'}</p>
    ${isHcm?`<nav class="study-track-nav" aria-label="Chọn nguồn ôn tập"><a href="/?course=hcm" ${!isBank?'aria-current="page"':''}>Ôn theo slide</a><a href="/?course=hcm&track=bank" ${isBank?'aria-current="page"':''}>Ngân hàng câu hỏi</a></nav>`:`<nav class="study-track-nav" aria-label="Học liệu CNXH"><a href="/" ${fullCourse?'aria-current="page"':''}>Ôn tập 7 chương</a><a href="/?track=archive" ${archive?'aria-current="page"':''}>Kho giữa kỳ cũ</a></nav>`}
@@ -918,7 +920,7 @@ function renderCoursePreparation(mode){
  const description=mode==='reader'?'Nội dung bạn gửi sẽ được chia thành từng mục để đọc và đối chiếu khi làm bài.':mode==='exam'?'Mỗi đề gồm 30 câu trong 15 phút. Kết quả, giải thích và nguồn đối chiếu sẽ hiện sau khi nộp.':'Đang chờ nội dung bạn trích xuất. Bộ câu hỏi sẽ được biên soạn lần lượt cho chương 1 và chương 2.';
  return `<section class="course-preparation"><div class="preparation-heading"><span class="preparation-status"><span></span>Chờ nội dung</span><h2>${heading}</h2><p>${description}</p></div><div class="preparation-chapters" aria-label="Các chương dự kiến">${raw.chapters.map(chapter=>`<button class="preparation-chapter ${state.chapter===chapter.id?'active':''}" data-chapter="${chapter.id}" aria-pressed="${state.chapter===chapter.id}"><span class="chapter-kicker">Chương ${String(chapter.id).padStart(2,'0')}</span><strong>${escapeHtml(chapter.title)}</strong><span class="chapter-topic-count">${chapter.topics.length} nhóm nội dung · Chưa có câu hỏi</span><span class="chapter-open">${state.chapter===chapter.id?'Đang xem':'Xem phạm vi chương →'}</span></button>`).join('')}</div><div class="preparation-outline"><h3>${selected?`Phạm vi chương ${selected.id}`:'Nội dung sẽ ôn tập'}</h3>${(selected?[selected]:raw.chapters).map(chapter=>`<div class="outline-chapter"><h4>Chương ${chapter.id}</h4><ul>${chapter.topics.map(topic=>`<li>${escapeHtml(topic)}</li>`).join('')}</ul></div>`).join('')}</div><p class="preparation-footnote">Sau khi có câu hỏi: xem đáp án và giải thích, lưu câu, luyện lại câu sai và theo dõi tiến trình như môn CNXH khoa học.</p></section>`;
 }
-function sourceLabel(q){if(fullCourse)return ['pdf','de'].includes(q.source.kind)?q.source.label:cnxhTracks[q.source.kind][0];if(q.finalExam)return q.source.label;return q.source.kind==='bank'?q.generatedDistractors?'Nhiễu bổ sung':'Câu gốc':q.source.kind==='text'?'Bài học':q.source.kind==='doc'?'Ghi chú':'Slide';}
+function sourceLabel(q){if(fullCourse)return ['pdf','de','video'].includes(q.source.kind)?q.source.label:cnxhTracks[q.source.kind][0];if(q.finalExam)return q.source.label;return q.source.kind==='bank'?q.generatedDistractors?'Nhiễu bổ sung':'Câu gốc':q.source.kind==='text'?'Bài học':q.source.kind==='doc'?'Ghi chú':'Slide';}
 // Expand combined keys using the source order, even after a shuffled practice round.
 function recapAnswerIds(q){
  if(!graded(q))return [];
@@ -965,6 +967,7 @@ function renderQuiz(q,qs){
  if(isBank&&q.kind!=='mcq')return renderBankReadOnly(q,qs);
  const selected=state.practiceAnswers[q.id],answered=selected!==undefined;
  return `<article class="question-card">${renderStudyTools(qs)}
+ ${q.source.kind==='video'?'<p class="de-caption">Đáp án theo video · Câu 1 thiếu đề, chỉ có trong Đọc học liệu.</p>':''}
  ${q.source.kind==='de'?'<p class="de-caption">Đề TDMU · Đáp án tham khảo từ bản tổng hợp sinh viên</p>':''}
  <div class="question-meta"><div class="meta-left"><span class="badge">Câu ${state.index+1} / ${qs.length}</span><span class="badge neutral">${isBank?`${q.setIds.length} tập có câu này`:`Chương ${q.chapter}`}</span><span class="badge neutral">${sourceLabel(q)}</span></div><div class="question-actions">${voiceControls(q)}<button class="outline-button ${isBookmarked(q)?'saved':''}" data-bookmark="${q.id}" aria-label="${isBookmarked(q)?'Bỏ lưu':'Lưu'} câu hỏi">${isBookmarked(q)?'★ Đã lưu':'☆ Lưu câu'}</button></div></div>
   <h2 class="question-title">${escapeHtml(q.question)}</h2><div class="options">${practiceOrder(q).map((i,position)=>`<button class="option ${answered?(i===q.answer?'correct':i===selected?'wrong':'dim'):''}" data-answer="${i}" ${answered?'disabled':''}><span class="option-letter">${letters[position]}</span><span>${escapeHtml(practiceChoice(q,i))}</span></button>`).join('')}</div>
@@ -994,7 +997,7 @@ function renderEvidence(q,examReview=false){
   const src=q.source;
   return `<span class="evidence-label">${escapeHtml(src.label)}</span>`+[src.page,...src.related].map(n=>{
    const page=slidesByKey[slideKey(src.file,n)];
-   const caption=src.kind==='de'?'Đề TDMU · Trang '+n:src.kind==='pdf'?'Trang '+n+' · Bản tổng hợp':'Slide '+n+' · Trang PDF '+Math.ceil(n/4);
+   const caption=src.kind==='video'?'Đề 50 câu · Trang '+n:src.kind==='de'?'Đề TDMU · Trang '+n:src.kind==='pdf'?'Trang '+n+' · Bản tổng hợp':'Slide '+n+' · Trang PDF '+Math.ceil(n/4);
    return `<p class="source-caption">${caption}</p>${renderSlidePreview(page)}`;
   }).join('');
  }
@@ -1015,12 +1018,12 @@ function renderHcmSlideEvidence(q){
 }
 function renderHcmReaderSlide(section){const page=raw.slidePages.find(p=>p.chapter===section.chapter&&p.slide===section.page);return page?renderSlidePreview(page):'';}
 function renderSlidePreview(page){
- if(['Tổng hợp','de.pdf'].includes(page.file))return `<button class="slide-preview" data-slide-open="${slideKey(page.file,page.slide)}"><img loading="lazy" src="${page.image}" width="${page.imageWidth}" height="${page.imageHeight}" alt="Trang ${page.slide} trong ${page.file}"><span>Phóng to trang ${page.slide} ↗</span></button>`;
+ if(!page.chapter&&['Tổng hợp','de.pdf','Bo_50_Cau_Hoi_CNXHKH.pdf'].includes(page.file))return `<button class="slide-preview" data-slide-open="${slideKey(page.file,page.slide)}"><img loading="lazy" src="${page.image}" width="${page.imageWidth}" height="${page.imageHeight}" alt="Trang ${page.slide} trong ${page.file}"><span>Phóng to trang ${page.slide} ↗</span></button>`;
  return `<button class="slide-preview" data-slide-open="${escapeHtml(slideKey(page.file,page.slide))}" aria-label="Phóng to slide chương ${page.chapter}, trang ${page.slide}"><img data-slide-image src="${escapeHtml(page.image)}" width="${page.imageWidth}" height="${page.imageHeight}" loading="lazy" decoding="async" alt="${page.chapter?'Slide gốc chương '+page.chapter:page.file}, trang ${page.slide}"><span>Phóng to slide ↗</span></button>`;}
 function renderSlideViewer(){
  const page=slidesByKey[slideViewer];if(!page)return '';
  const pages=raw.slidePages.filter(item=>item.file===page.file),index=pages.indexOf(page);
- return `<dialog id="slide-viewer" class="slide-dialog" aria-labelledby="slide-viewer-title"><div class="slide-dialog-inner"><header class="slide-dialog-header"><strong id="slide-viewer-title">${page.file==='de.pdf'?'Đề TDMU · Trang '+page.slide+'/230':page.file==='Tổng hợp'?'Bản tổng hợp · Trang '+page.slide+'/32':'Slide chương '+page.chapter+' · Trang '+page.slide+'/'+pages.length}</strong><button class="outline-button" data-slide-close autofocus>Đóng ×</button></header><div class="slide-viewport">${page.corrected?'<div class="evidence-card"><strong>Bản chữ đã hiệu đính</strong><br>'+escapeHtml(page.text)+'</div>':''}<img class="slide-full-image" src="${escapeHtml(page.image)}" width="${page.imageWidth}" height="${page.imageHeight}" style="${slideZoom===1?'width:auto;max-width:100%;max-height:100%':`width:${slideZoom*100}%;max-height:none`}" alt="${page.chapter?'Slide gốc chương '+page.chapter:page.file}, trang ${page.slide}"></div><footer class="slide-dialog-footer"><div><button class="outline-button" data-slide-step="-1" ${index===0?'disabled':''}>← Trang trước</button><button class="outline-button" data-slide-step="1" ${index===pages.length-1?'disabled':''}>Trang sau →</button></div><div><button class="outline-button" data-slide-zoom>${slideZoom===1?'Phóng to +':'Vừa màn hình'}</button><a class="source-link" href="${escapeHtml(page.image)}" target="_blank" rel="noopener noreferrer">Mở ảnh gốc ↗</a></div></footer></div></dialog>`;
+ return `<dialog id="slide-viewer" class="slide-dialog" aria-labelledby="slide-viewer-title"><div class="slide-dialog-inner"><header class="slide-dialog-header"><strong id="slide-viewer-title">${page.file==='Bo_50_Cau_Hoi_CNXHKH.pdf'?'Đề 50 câu · Trang '+page.slide+'/10':page.file==='de.pdf'?'Đề TDMU · Trang '+page.slide+'/230':page.file==='Tổng hợp'?'Bản tổng hợp · Trang '+page.slide+'/32':'Slide chương '+page.chapter+' · Trang '+page.slide+'/'+pages.length}</strong><button class="outline-button" data-slide-close autofocus>Đóng ×</button></header><div class="slide-viewport">${page.corrected?'<div class="evidence-card"><strong>Bản chữ đã hiệu đính</strong><br>'+escapeHtml(page.text)+'</div>':''}<img class="slide-full-image" src="${escapeHtml(page.image)}" width="${page.imageWidth}" height="${page.imageHeight}" style="${slideZoom===1?'width:auto;max-width:100%;max-height:100%':`width:${slideZoom*100}%;max-height:none`}" alt="${page.chapter?'Slide gốc chương '+page.chapter:page.file}, trang ${page.slide}"></div><footer class="slide-dialog-footer"><div><button class="outline-button" data-slide-step="-1" ${index===0?'disabled':''}>← Trang trước</button><button class="outline-button" data-slide-step="1" ${index===pages.length-1?'disabled':''}>Trang sau →</button></div><div><button class="outline-button" data-slide-zoom>${slideZoom===1?'Phóng to +':'Vừa màn hình'}</button><a class="source-link" href="${escapeHtml(page.image)}" target="_blank" rel="noopener noreferrer">Mở ảnh gốc ↗</a></div></footer></div></dialog>`;
 }
 function closeSlideViewer(){const opener=slideViewer;slideViewer=null;render();[...document.querySelectorAll('[data-slide-open]')].find(button=>button.dataset.slideOpen===opener)?.focus?.({preventScroll:true});}
 function changeSlide(step){const page=slidesByKey[slideViewer];if(!page)return;const pages=raw.slidePages.filter(item=>item.file===page.file),next=pages[pages.indexOf(page)+step];if(next){slideViewer=slideKey(next.file,next.slide);slideZoom=1;render();}}
@@ -1062,6 +1065,10 @@ function renderCnxhReader(){
   list=raw.slidePages.filter(p=>p.chapter&&inChapter(p)).map(p=>item('Chương '+p.chapter+' · Slide '+p.slide,p.text||'Xem slide',renderSlidePreview(p)+`<p>${escapeHtml(p.text)}</p>`));
  }else{
   list=sourceQuestions().filter(inChapter).map(q=>item(q.source.label,q.question,`<p>${escapeHtml(q.question)}</p>${renderEvidence(q,true)}`));
+ }
+ if(state.source==='video'&&!state.chapter){
+  const page=slidesByKey[slideKey('Bo_50_Cau_Hoi_CNXHKH.pdf',1)];
+  list.unshift(item('Đề 50 · Câu gốc 1 · Không tính điểm','Thiếu câu hỏi và một phần phương án A',`<p>Video bị cắt ở đầu. PDF đánh dấu phương án D nhưng không đủ dữ kiện để chấm câu này.</p>${renderSlidePreview(page)}`));
  }
  return `<div class="reader-list">${list.join('')}</div>`;
 }
